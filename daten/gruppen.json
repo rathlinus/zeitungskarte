@@ -130,7 +130,7 @@
   "name": "Lensing Media",
   "sitz": "Dortmund",
   "website": "https://www.lensingmedia.de",
-  "auflage": 133780
+  "auflage": 151644
  },
  {
   "id": "swmh",
@@ -475,11 +475,6 @@
   "id": "rhein-neckar-zeitung",
   "name": "Rhein-Neckar-Zeitung",
   "auflage": 65010
- },
- {
-  "id": "rubens",
-  "name": "Rubens",
-  "auflage": 17864
  },
  {
   "id": "roehm",

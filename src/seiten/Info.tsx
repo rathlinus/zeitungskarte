@@ -24,10 +24,10 @@ function Ueber({ zahlen }: { zahlen: Zahlen | null }) {
       <p>Aufgenommen sind Zeitungen mit allgemeinem Nachrichtenteil, die mindestens zweimal in der Woche erscheinen, gedruckt oder als E-Paper. Lokalausgaben mit eigenem Titel haben einen eigenen Eintrag. Wochenzeitungen und Anzeigenblätter fehlen.</p>
       <p>Die Gebiete stammen aus den Mediadaten der Verlage, also aus ihren Preislisten und Verbreitungskarten. Jedes Gebiet wurde zweimal unabhängig ausgelesen und verglichen. Welche Unterlage zugrunde liegt, steht bei jeder Zeitung unter „Quellen“. Ist ein Gebiet nur ungefähr bekannt, steht das dabei.</p>
       <p>Gestreifte Gemeinden haben mehrere Lokalzeitungen. Wälder und andere Gebiete ohne Einwohner sind wie ihre Umgebung gefärbt. Benachbarte Zeitungen bekommen verschiedene Farben, eine weitere Bedeutung haben die Farben nicht.</p>
-      <p>Die Auflage ist die verkaufte Auflage je Erscheinungstag einschließlich E-Paper, wie sie die Informationsgemeinschaft zur Feststellung der Verbreitung von Werbeträgern (IVW) ausweist. Meldet eine Zeitung nicht an die IVW, steht dort die Angabe des Verlags oder nichts.</p>
+      <p>Die Auflage ist die verkaufte Auflage je Erscheinungstag einschließlich E-Paper, wie sie die Informationsgemeinschaft zur Feststellung der Verbreitung von Werbeträgern (IVW) ausweist. Manche Zeitungen führt die IVW nur gemeinsam oder ohne E-Paper, dann steht das bei der Zahl. Gibt es dort keine, steht hier die Angabe des Verlags oder nichts.</p>
 
       <h2>Schülerzeitungen</h2>
-      <p>Aufgenommen sind Zeitungen, Magazine und Blogs, die Schülerinnen und Schüler einer Schule machen, von der Grundschule bis zur Berufsschule. Gefunden wurden sie auf den Websites der Schulen, in den Siegerlisten der Schülerzeitungswettbewerbe, in der Zeitschriftendatenbank und in Presseberichten.</p>
+      <p>Aufgenommen sind Zeitungen, Magazine und Blogs, die Schülerinnen und Schüler einer Schule machen, von der Grundschule bis zur Berufsschule. Gefunden wurden sie auf den Websites der Schulen, in den Siegerlisten der Schülerzeitungswettbewerbe, in der Zeitschriftendatenbank, in der Wikipedia und in Presseberichten.</p>
       <dl>
         <div><dt>{STAND_TEXT.aktiv}</dt><dd>Nachweis seit dem Schuljahr 2025/26, oder die Schule nennt die Zeitung heute auf ihrer Website.</dd></div>
         <div><dt>{STAND_TEXT.ruhend}</dt><dd>Der neueste Nachweis stammt aus den Jahren 2018 bis 2025 oder hat kein Datum.</dd></div>

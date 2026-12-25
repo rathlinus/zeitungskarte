@@ -4,7 +4,7 @@
  "kuerzel": "HA",
  "art": "hauptzeitung",
  "verlag": "Zeitungsverlag Rubens GmbH & Co. KG",
- "gruppe": "Rubens",
+ "gruppe": "Lensing Media",
  "sitz": {
   "ort": "Unna",
   "ags": "05978036"
@@ -16,7 +16,7 @@
   "nur_epaper": ["So"]
  },
  "gegruendet": 1845,
- "geschichte": "Die Zeitung erschien am 15. Februar 1845 zuerst als Hellweger Bote. Seit 2015 macht die Redaktion in Unna die überregionalen Seiten selbst, der Hauptsport kommt vom Medienhaus Lensing.",
+ "geschichte": "Die Zeitung erschien am 15. Februar 1845 zuerst als Hellweger Bote. Seit 2015 macht die Redaktion in Unna die überregionalen Seiten selbst, der Hauptsport kommt vom Medienhaus Lensing. Im Dezember 2025 gab das Bundeskartellamt die Übernahme durch den Verlag der Ruhr Nachrichten frei.",
  "ausgaben": [
   {
    "id": "unna",
@@ -153,9 +153,12 @@
   {
    "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
    "was": "Auflage"
+  },
+  {
+   "url": "https://www.radiowoche.de/gruenes-licht-fuer-medienfusion-ruhr-nachrichten-uebernehmen-rubens-gruppe/",
+   "was": "Übernahme durch Ruhr Nachrichten / Lensing"
   }
  ],
- "notiz": "Das Medienhaus Lensing ist laut Wikipedia am Hellweger Anzeiger beteiligt und vermarktet ihn; die Höhe des Anteils ist nicht belegt.",
  "ivw": ["6828"],
  "ivw_notiz": "Die Zahl gilt gemeinsam mit den Ausgaben Unna und Kamen der Westfälischen Rundschau."
 }
