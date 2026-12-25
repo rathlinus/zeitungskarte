@@ -46,7 +46,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter. Der Dahlener Ortsteil Börln liegt in der Karte im Gebiet der Muldentalzeitung."
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt. Die Karte zieht die Kreisgrenze bei Dahlen gerade und schneidet dabei den Ortsteil Börln ab. Er gehört zu Dahlen und damit zu diesem Gebiet."
   }
  ],
  "auflage_verlag": {

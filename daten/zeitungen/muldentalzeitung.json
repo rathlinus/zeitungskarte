@@ -30,16 +30,6 @@
    "name": "Gesamtausgabe",
    "belegung": "MTK / ZIS 102924",
    "kern": ["14729020", "14729030", "14729060", "14729070", "14729080", "14729160", "14729190", "14729245", "14729250", "14729300", "14729330", "14729340", "14729380", "14729400", "14729410"],
-   "teile": [
-    {
-     "gemeinde": "14729010",
-     "teil": "Thierbaum"
-    },
-    {
-     "gemeinde": "14730060",
-     "teil": "Börln"
-    }
-   ],
    "auflage": {
     "verkauft": 8114,
     "verbreitet": 10772,
@@ -56,7 +46,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter. In Großpösna gehören der Hauptort, Seifertshain und Oberholz dazu, die südlichen Ortsteile um Störmthal liegen im Gebiet der Borna-Geithainer Zeitung."
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt. In Großpösna gehören der Hauptort, Seifertshain und Oberholz dazu, die südlichen Ortsteile um Störmthal liegen im Gebiet der Borna-Geithainer Zeitung. Die Karte ist vereinfacht gezeichnet. Einzelne Orte direkt an der Gebietsgrenze lassen sich daraus nicht sicher zuordnen."
   }
  ],
  "auflage_verlag": {

@@ -33,10 +33,6 @@
     {
      "gemeinde": "14522190",
      "teil": "Holzhausen, Neuwallwitz, Hoyersdorf"
-    },
-    {
-     "gemeinde": "14522300",
-     "teil": "Kriebethal, Höckendorf, Unter Rauschenthal"
     }
    ],
    "auflage": {
@@ -61,7 +57,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter. Aus Geringswalde und Kriebstein gehören nur die genannten Ortsteile zur Fläche. Die Karte ist dieselbe für Döbelner Anzeiger und Döbelner Allgemeine Zeitung."
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt. Die Karte ist dieselbe für Döbelner Anzeiger und Döbelner Allgemeine Zeitung. Aus Geringswalde gehören nur die genannten Ortsteile zur Fläche. Bei Kriebstein widersprechen sich zwei Karten des Vermarkters, der Nordrand der Gemeinde ist deshalb nicht eingetragen."
   }
  ],
  "auflage_verlag": {

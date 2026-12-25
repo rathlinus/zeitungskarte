@@ -28,8 +28,8 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "101010",
-   "kern": ["01004000", "01057008", "01057024", "01057068", "01057071", "01057083", "01058007", "01058009", "01058011", "01058044", "01058059", "01058064", "01058074", "01058076", "01058091", "01058098", "01058103", "01058106", "01058108", "01058109", "01058128", "01058131", "01058144", "01058147", "01058163", "01058169", "01060009", "01060011", "01060013", "01060026", "01060027", "01060028", "01060033", "01060035", "01060052", "01060099"],
-   "rand": ["01057069", "01058022", "01058038", "01058170", "01060003", "01060038", "01060068", "01061019", "01061096", "01061111", "01061112"],
+   "kern": ["01004000", "01057008", "01057024", "01057068", "01057071", "01057083", "01057085", "01058007", "01058009", "01058022", "01058044", "01058059", "01058091", "01058098", "01058108", "01058109", "01058117", "01058128", "01058144", "01058163", "01058169", "01058170", "01060011", "01060012", "01060026", "01060027", "01060028", "01060033", "01060035", "01060038", "01060052", "01060068", "01060089"],
+   "rand": ["01057069", "01058064", "01058076", "01060003"],
    "auflage": {
     "verkauft": 10409,
     "mo_fr": 10122,
@@ -46,7 +46,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte des Verlags wurde an den Gemeindegrenzen ausgerichtet. Als Randgebiet eingetragen sind Gemeinden, durch die die Grenze auf der Karte verläuft. Zwischen Nortorf und Hohenwestedt überlagern sich die Flächen mit der Landeszeitung, dort ist die Zuordnung einzelner Gemeinden unsicher (Bargstedt, Mörel, Rade, Schülp). Brokstedt, Sarlhusen, Willenscharen und Wiedenborstel liegen auch in der Fläche der Norddeutschen Rundschau."
+   "notiz": "Die Fläche ist auf der Karte des Verlags etwas zu weit westlich gezeichnet. Sie wurde deshalb an den Gemeindegrenzen neu ausgerichtet. Danach gehören Nortorf, Bordesholm, Wankendorf und Trappenkamp dazu. Als Randgebiet eingetragen sind Gemeinden, durch die oder an denen die Grenze verläuft. Dort ist die Zuordnung unsicher."
   }
  ],
  "auflage_verlag": {

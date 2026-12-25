@@ -28,8 +28,7 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "100979",
-   "kern": ["01055001", "01055002", "01055007", "01055012", "01055024", "01055028", "01055038", "01055039", "01055041", "01055044", "01057009", "01057034", "01057057", "01060025"],
-   "rand": ["01057013", "01057022", "01057027", "01057038", "01057065", "01057067"],
+   "kern": ["01055001", "01055002", "01055007", "01055012", "01055024", "01055028", "01055038", "01055039", "01055041", "01055044", "01057009", "01057013", "01057017", "01057022", "01057027", "01057034", "01057038", "01057057", "01057065", "01057067", "01057089", "01060025"],
    "auflage": {
     "verkauft": 4422,
     "mo_fr": 4393,
@@ -51,7 +50,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte des Verlags wurde an den Gemeindegrenzen ausgerichtet. Als Randgebiet eingetragen sind Gemeinden, durch die die Grenze auf der Karte verläuft. Im Text nennt der Verlag die Kreise Ostholstein und Plön, seine Karte zeigt nur das Gebiet um Eutin, Malente und Plön."
+   "notiz": "Die Fläche ist auf der Karte des Verlags etwas zu weit östlich gezeichnet. Sie wurde deshalb an den Gemeindegrenzen neu ausgerichtet. Im Text nennt der Verlag die Kreise Ostholstein und Plön, seine Karte zeigt nur das Gebiet um Eutin, Malente und Plön."
   }
  ],
  "auflage_verlag": {

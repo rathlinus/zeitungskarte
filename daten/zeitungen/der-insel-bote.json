@@ -28,7 +28,8 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "100249",
-   "kern": ["01054005", "01054015", "01054025", "01054039", "01054050", "01054074", "01054083", "01054085", "01054087", "01054089", "01054094", "01054098", "01054129", "01054143", "01054158", "01054160", "01054163", "01054164"],
+   "kern": ["01054005", "01054015", "01054025", "01054083", "01054085", "01054087", "01054089", "01054094", "01054098", "01054129", "01054143", "01054158", "01054160", "01054163", "01054164"],
+   "rand": ["01054039", "01054050", "01054074"],
    "auflage": {
     "verkauft": 2224,
     "mo_fr": 2196,
@@ -42,10 +43,16 @@
      "url": "https://noz-mhn.de/app/uploads/2026/03/26-0265-Mediadaten-shz-2026_WEB-005.pdf",
      "seite": 3,
      "art": "karte"
+    },
+    {
+     "titel": "Mediadaten-Übersicht sh:z",
+     "url": "https://noz-mhn.de/vermarktung/shz-mediadaten/",
+     "seite": 35,
+     "art": "text"
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Die Karte nennt Föhr, Amrum, Langeneß und Hooge beim Insel-Boten. Die Halligen rechnet der Verlag auch den Husumer Nachrichten zu. Pellworm steht dort und nicht hier."
+   "notiz": "Kerngebiet sind Föhr und Amrum. Die Halligen rechnet der Verlag den Husumer Nachrichten zu, der Insel-Bote berichtet aber auch von dort."
   }
  ],
  "auflage_verlag": {

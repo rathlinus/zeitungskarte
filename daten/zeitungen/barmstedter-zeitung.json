@@ -27,8 +27,8 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "104678",
-   "kern": ["01056002", "01056004", "01056006", "01056008", "01056010", "01056014", "01056022", "01056026", "01056034", "01056035", "01056051"],
-   "rand": ["01056003", "01056011", "01056030", "01056038"],
+   "kern": ["01056002", "01056003", "01056004", "01056006", "01056008", "01056010", "01056011", "01056014", "01056022", "01056026", "01056034", "01056035", "01056038", "01056051"],
+   "rand": ["01056030"],
    "auflage": {
     "verkauft": 1495,
     "mo_fr": 1468,
@@ -60,10 +60,16 @@
      "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2009/B6-38-09.pdf?__blob=publicationFile&v=2",
      "seite": 21,
      "art": "text"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss B6-38-09",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2009/B6-38-09.pdf?__blob=publicationFile&v=2",
+     "seite": 27,
+     "art": "text"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte zeigt nur die Nordausgabe des Kreises Pinneberg als Ganzes. Die Aufteilung auf die Titel folgt einem Beschluss des Bundeskartellamts von 2009. Danach überschneiden sich Barmstedter Zeitung und Elmshorner Nachrichten in mehreren Gemeinden, die mit geringer Überschneidung sind Randgebiet. Bei Ellerhoop ist die Zuordnung unsicher."
+   "notiz": "Die Karte zeigt nur die Nordausgabe des Kreises Pinneberg als Ganzes. Die Aufteilung auf die Titel folgt der Gemeindeliste in einem Beschluss des Bundeskartellamts von 2009. In mehreren Gemeinden überschneidet sich die Zeitung mit den Elmshorner Nachrichten. In Klein Offenseth-Sparrieshoop wurde sie 2009 nur in geringer Zahl verkauft."
   }
  ],
  "auflage_verlag": {

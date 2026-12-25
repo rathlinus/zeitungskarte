@@ -29,7 +29,7 @@
    "name": "Gesamtausgabe",
    "belegung": "101814",
    "kern": ["01058004", "01058005", "01058008", "01058012", "01058030", "01058035", "01058037", "01058039", "01058043", "01058051", "01058052", "01058057", "01058058", "01058066", "01058067", "01058069", "01058080", "01058081", "01058082", "01058083", "01058084", "01058088", "01058090", "01058096", "01058099", "01058102", "01058110", "01058111", "01058116", "01058121", "01058123", "01058127", "01058137", "01058142", "01058150", "01058157", "01058162", "01058165", "01058166", "01058173", "01058175"],
-   "rand": ["01058112", "01058152"],
+   "rand": ["01058112"],
    "auflage": {
     "verkauft": 6516,
     "mo_fr": 6387,
@@ -46,7 +46,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Die Karte des Verlags wurde an den Gemeindegrenzen ausgerichtet. Als Randgebiet eingetragen sind Gemeinden, durch die die Grenze auf der Karte verläuft. Sehestedt wird auf der Karte von keinem Titel ganz erfasst und ist hier als Randgebiet eingetragen, weil das übrige Amt Hüttener Berge überwiegend dazugehört."
+   "notiz": "Die Karte des Verlags wurde an den Gemeindegrenzen ausgerichtet. Am Nord-Ostsee-Kanal ist die Grenze nur grob gezeichnet, dort ist die Zuordnung von Schinkel und Neuwittenbek unsicher. Sehestedt liegt auf der Karte außerhalb."
   }
  ],
  "auflage_verlag": {

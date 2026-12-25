@@ -43,10 +43,14 @@
      "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2023/11/karte-lvz-delitzsch-eilenburg.svg",
      "seite": 1,
      "art": "karte"
+    },
+    {
+     "url": "https://zdb-katalog.de/title.xhtml?idn=1336959215",
+     "art": "text"
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter. Schkeuditz und Taucha sind Teil der Verlagskarte, für beide Städte gibt es zusätzlich eine eigene Ausgabe der Leipziger Volkszeitung. Der Westrand von Mockrehna und Trossin gehört in der Karte ebenfalls zu dieser Ausgabe, dort liegen keine größeren Orte."
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt. Schkeuditz und Taucha liegen auf der Karte in diesem Gebiet und stehen seit Juli 2024 auch im Untertitel der Ausgabe. Für beide Städte gibt es zusätzlich eine eigene Ausgabe der Leipziger Volkszeitung. Der Westrand von Mockrehna und Trossin gehört in der Karte ebenfalls zu dieser Ausgabe, dort liegen keine größeren Orte."
   }
  ],
  "auflage_verlag": {
@@ -99,6 +103,10 @@
   {
    "url": "https://zdb-katalog.de/title.xhtml?idn=024339903",
    "was": "Titelgeschichte: Vorgänger, Beginn im August 2002, neuer Untertitel ab Juli 2024"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1336959215",
+   "was": "Untertitel der Ausgabe seit Juli 2024: Delitzsch, Eilenburg, Schkeuditz, Taucha"
   }
  ],
  "notiz": "Den Titel Delitzsch-Eilenburger Kreiszeitung nennen die Beilagenliste des Verlags und die IVW, im E-Paper heißt die Ausgabe LVZ Delitzsch - Eilenburg. Seit dem 1. Juli 2024 führt der Verlag die Ausgabe als Leipziger Volkszeitung mit dem Gebietsnamen im Untertitel.",

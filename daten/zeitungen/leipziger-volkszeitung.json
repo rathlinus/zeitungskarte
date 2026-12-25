@@ -55,10 +55,14 @@
      "url": "https://epaper.lvz.de/ausgaben/",
      "seite": 1,
      "art": "liste"
+    },
+    {
+     "url": "https://zdb-katalog.de/title.xhtml?idn=1335515933",
+     "art": "text"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Nur die beiden Orte im Namen der Ausgabe sind belegt. Die Karte in den Mediadaten zeigt für diese Ausgabe kein eigenes Gebiet, sie rechnet beide Städte zur Ausgabe Borna-Geithain."
+   "notiz": "Nur die beiden Orte im Namen der Ausgabe sind belegt. Die Zeitschriftendatenbank führt sie seit Juli 2024 als Ausgabe Süd. Die Karte in den Mediadaten zeigt dafür kein eigenes Gebiet, sie rechnet beide Städte zur Ausgabe Borna-Geithain."
   },
   {
    "id": "schkeuditz-taucha",
@@ -70,10 +74,14 @@
      "url": "https://epaper.lvz.de/ausgaben/",
      "seite": 1,
      "art": "liste"
+    },
+    {
+     "url": "https://zdb-katalog.de/title.xhtml?idn=1335512071",
+     "art": "text"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Nur die beiden Orte im Namen der Ausgabe sind belegt. Die Karte in den Mediadaten zeigt für diese Ausgabe kein eigenes Gebiet, sie rechnet beide Städte zur Ausgabe Delitzsch-Eilenburg."
+   "notiz": "Nur die beiden Orte im Namen der Ausgabe sind belegt. Die Zeitschriftendatenbank führt sie seit Juli 2024 als Ausgabe Nord. Die Karte in den Mediadaten zeigt dafür kein eigenes Gebiet, sie rechnet beide Städte zur Ausgabe Delitzsch-Eilenburg."
   }
  ],
  "auflage_verlag": {
@@ -144,6 +152,14 @@
   {
    "url": "https://zdb-katalog.de/title.xhtml?idn=024339903",
    "was": "Neuordnung der Ausgaben zum 1. Juli 2024"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1335515933",
+   "was": "Ausgabe Süd, seit Juli 2024"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1335512071",
+   "was": "Ausgabe Nord, seit Juli 2024"
   }
  ],
  "notiz": "Eigene Einträge haben die Ausgaben mit eigenem Titel: Borna-Geithainer Zeitung, Delitzsch-Eilenburger Kreiszeitung, Muldentalzeitung, Oschatzer Allgemeine Zeitung und Osterländer Volkszeitung.",

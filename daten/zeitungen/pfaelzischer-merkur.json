@@ -1,0 +1,86 @@
+{
+ "id": "pfaelzischer-merkur",
+ "name": "Pfälzischer Merkur",
+ "kuerzel": "PM",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Der Merkur wird als Teilbelegung der Saarbrücker Zeitung verkauft. Ob er deren überregionale Seiten vollständig übernimmt, ist nicht belegt."
+ },
+ "verlag": "Saarbrücker Zeitung Medienhaus GmbH",
+ "gruppe": "Rheinische Post Mediengruppe",
+ "sitz": {
+  "ort": "Zweibrücken",
+  "ags": "07320000"
+ },
+ "website": "https://www.pfaelzischer-merkur.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1713,
+ "geschichte": "Als Gründungsjahr gilt 1713, damit gehört der Pfälzische Merkur zu den ältesten deutschen Tageszeitungen. 1980 kaufte ihn der Verlag der Saarbrücker Zeitung. Mit diesem gehört er seit 2013 zur Rheinische Post Mediengruppe.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "800",
+   "kern": ["07320000", "07335201", "07335203", "07340201", "07340202", "07340203", "07340204", "07340206", "07340207", "07340208", "07340209", "07340210", "07340211", "07340212", "07340213", "07340214", "07340215", "07340216", "07340217", "07340218", "07340220", "07340221", "07340222", "07340223", "07340224", "07340225", "07340226", "07340227", "07340228", "10045111", "10045112", "10045113", "10045114", "10045115"],
+   "auflage": {
+    "stand": "2026-Q3",
+    "quelle": "Mediadaten Nr. 75, Seite 25; mit E-Paper",
+    "mo_fr": 3208,
+    "sa": 3276
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 25,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 38,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Verlag nennt Zweibrücken, Zweibrücken-Land, Homburg, Blieskastel und Gersheim. Auf der Karte sind auch Bexbach und Kirkel schraffiert, dazu Orte der Verbandsgemeinde Thaleischweiler-Wallhalben sowie Lambsborn und Martinshöhe. In der Pfalz trägt die Karte keine Ortsnamen, dort wurde die Umrisslinie mit den Gemeindegrenzen verglichen. Am Ostrand (Herschberg, Nünschweiler, Bottenbach, Gerhardsbrunn, Langwieden) kann sie um eine Gemeinde abweichen."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nr. 75",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf"
+  },
+  {
+   "titel": "Preisliste Privatanzeigen Nr. 31",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/305/3048407_bc97ca2ffee4953f6f1357493b789a45.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+   "was": "Gebiet, Karte, Auflage und Verlag 2027"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Pf%C3%A4lzischer_Merkur",
+   "was": "Gründungsjahr, Übernahme 1980, Verbreitungsgebiet mit Bexbach, Kirkel und Thaleischweiler-Wallhalben"
+  },
+  {
+   "url": "https://epaper.saarbruecker-zeitung.de/titles/",
+   "was": "Ausgabe vom 24.12.2026"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  }
+ ],
+ "notiz": "Das Gebiet in Homburg, Bexbach, Kirkel, Blieskastel und Gersheim überschneidet sich laut Verlag mit der Saarbrücker Zeitung. In der Beilagenliste führt der Verlag dafür eine „PM Saarausgabe“ mit 1.200 Exemplaren.",
+ "ivw": ["1368"]
+}

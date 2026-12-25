@@ -52,7 +52,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter. Großpösna, Seifertshain und Oberholz liegen in der Karte im Gebiet der Muldentalzeitung. Markkleeberg und Markranstädt sind Teil der Verlagskarte, für beide Städte gibt es zusätzlich eine eigene Ausgabe der Leipziger Volkszeitung."
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt. Großpösna, Seifertshain und Oberholz liegen in der Karte im Gebiet der Muldentalzeitung. Die Karte rechnet auch Markkleeberg und Markranstädt zu dieser Ausgabe. Für beide Städte gibt es zusätzlich eine eigene Ausgabe der Leipziger Volkszeitung. Wie sich die gedruckten Exemplare dort verteilen, gibt der Verlag nicht an."
   }
  ],
  "auflage_verlag": {

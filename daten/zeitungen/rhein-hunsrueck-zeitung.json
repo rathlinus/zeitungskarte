@@ -1,0 +1,77 @@
+{
+ "id": "rhein-hunsrueck-zeitung",
+ "name": "Rhein-Hunsrück-Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "rhein-zeitung",
+ "mantel": {
+  "von": "rhein-zeitung",
+  "text": "Überregionale Seiten der Rhein-Zeitung aus Koblenz"
+ },
+ "verlag": "Mittelrhein-Verlag GmbH",
+ "gruppe": "Mittelrhein-Verlag",
+ "sitz": {
+  "ort": "Simmern",
+  "ags": "07143071"
+ },
+ "website": "https://www.rhein-zeitung.de/lokales/rhein-hunsrueck-zeitung/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Heimatausgabe der Rhein-Zeitung für den Rhein-Hunsrück-Kreis. Der Simmerner Lokalteil besteht seit Januar 1947, 1954 übernahm der Verlag die Hunsrücker Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Rhein-Hunsrück-Zeitung",
+   "belegung": "J",
+   "kern": ["07140001", "07140002", "07140003", "07140005", "07140006", "07140007", "07140008", "07140009", "07140010", "07140011", "07140012", "07140014", "07140015", "07140016", "07140018", "07140020", "07140021", "07140023", "07140024", "07140025", "07140027", "07140028", "07140029", "07140030", "07140031", "07140035", "07140036", "07140037", "07140039", "07140040", "07140041", "07140042", "07140043", "07140044", "07140045", "07140046", "07140047", "07140048", "07140049", "07140050", "07140053", "07140055", "07140056", "07140058", "07140060", "07140062", "07140063", "07140064", "07140065", "07140067", "07140068", "07140070", "07140071", "07140073", "07140075", "07140076", "07140077", "07140079", "07140080", "07140081", "07140082", "07140084", "07140085", "07140086", "07140087", "07140089", "07140090", "07140092", "07140093", "07140094", "07140095", "07140096", "07140098", "07140099", "07140100", "07140101", "07140102", "07140104", "07140105", "07140106", "07140107", "07140108", "07140109", "07140110", "07140111", "07140112", "07140113", "07140115", "07140116", "07140117", "07140118", "07140119", "07140120", "07140121", "07140122", "07140123", "07140125", "07140126", "07140127", "07140128", "07140129", "07140130", "07140131", "07140133", "07140134", "07140135", "07140138", "07140139", "07140140", "07140141", "07140144", "07140145", "07140146", "07140147", "07140148", "07140149", "07140150", "07140151", "07140153", "07140154", "07140155", "07140156", "07140158", "07140159", "07140161", "07140163", "07140164", "07140165", "07140166", "07140201", "07140202", "07140204", "07140205", "07140501", "07140502", "07140503", "07140504"],
+   "auflage": {
+    "stand": "2026-Q2",
+    "quelle": "Anzeigenpreisliste Nr. 86, Seite 15; samstags, mit E-Paper",
+    "sa": 8317
+   },
+   "beleg": [
+    {
+     "titel": "Anzeigenpreisliste Nr. 86",
+     "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf",
+     "seite": 15,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Anzeigenpreisliste Nr. 86",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf",
+   "was": "Ausgaben, Karte und Auflage 2027"
+  },
+  {
+   "url": "https://epaper.rhein-zeitung.de/titles/preferred/choose",
+   "was": "Liste der aktuellen Ausgaben (25.12.2026)"
+  },
+  {
+   "url": "https://www.rhein-zeitung.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Rhein-Zeitung",
+   "was": "Geschichte der Ausgaben, Format"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  }
+ ],
+ "notiz": "Seit wann die Ausgabe diesen Namen trägt, ist nicht belegt.",
+ "ivw": ["1699"]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "schifferstadter-tagblatt",
+ "name": "Schifferstadter Tagblatt",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "allgemeine-zeitung-mainz",
+  "text": "Überregionaler Teil von der VRM in Mainz"
+ },
+ "verlag": "Geier-Druck-Verlag KG",
+ "gruppe": "Geier-Druck-Verlag",
+ "sitz": {
+  "ort": "Schifferstadt",
+  "ags": "07338025"
+ },
+ "website": "https://www.schifferstadter-tagblatt.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1905,
+ "geschichte": "Die Zeitung erschien zuerst am 28. Oktober 1905 als Anzeiger für Schifferstadt. Seit dem 21. Januar 1927 heißt sie Schifferstadter Tagblatt und kommt täglich heraus. Von 1942 bis 1949 erschien sie nicht.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["07338025"],
+   "auflage": {
+    "gedruckt": 2500,
+    "stand": "2027",
+    "quelle": "Mediadaten Nr. 44, Seite 5; Angabe des Verlags"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027",
+     "url": "https://www.schifferstadter-tagblatt.de/wp-content/uploads/2026/10/Mediadaten_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Verlag nennt eine „intensive Verbreitung nur in der Stadt Schifferstadt“."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nr. 44",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.schifferstadter-tagblatt.de/wp-content/uploads/2026/10/Mediadaten_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.schifferstadter-tagblatt.de/wp-content/uploads/2026/10/Mediadaten_2027.pdf",
+   "was": "Verbreitungsgebiet, Erscheinungstage, Druckauflage"
+  },
+  {
+   "url": "https://www.schifferstadter-tagblatt.de/unternehmen/geschichte/",
+   "was": "Gründung, Namen, Unterbrechung"
+  },
+  {
+   "url": "https://www.schifferstadter-tagblatt.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Schifferstadter_Tagblatt",
+   "was": "Überregionaler Teil von der VRM"
+  }
+ ],
+ "notiz": "Amtsblatt der Stadt Schifferstadt. Der Satzspiegel beträgt 325 × 480 mm, ein Format nennt der Verlag nicht.",
+ "ivw_notiz": "Nicht bei der IVW gemeldet."
+}

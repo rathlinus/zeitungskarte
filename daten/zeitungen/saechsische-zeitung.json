@@ -99,7 +99,7 @@
    "teile": [
     {
      "gemeinde": "14627260",
-     "teil": "Ibanitz, Gleina"
+     "teil": "Ibanitz"
     }
    ],
    "auflage": {
@@ -118,7 +118,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter."
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt. Die Karte ist vereinfacht gezeichnet. Einzelne Orte direkt an der Gebietsgrenze lassen sich daraus nicht sicher zuordnen."
   },
   {
    "id": "riesa-grossenhain",
@@ -133,10 +133,6 @@
     {
      "gemeinde": "14627170",
      "teil": "Großdobritz"
-    },
-    {
-     "gemeinde": "14627150",
-     "teil": "Steinbach"
     }
    ],
    "auflage": {
@@ -155,7 +151,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter."
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt. Die Karte ist vereinfacht gezeichnet. Einzelne Orte direkt an der Gebietsgrenze lassen sich daraus nicht sicher zuordnen."
   },
   {
    "id": "pirna-sebnitz",

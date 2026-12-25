@@ -1,0 +1,124 @@
+{
+ "id": "pfaelzische-volkszeitung",
+ "name": "Pfälzische Volkszeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "die-rheinpfalz",
+ "mantel": {
+  "von": "die-rheinpfalz",
+  "text": "Überregionale Seiten der Rheinpfalz aus Ludwigshafen"
+ },
+ "verlag": "RHEINPFALZ Verlag und Druckerei GmbH & Co. KG",
+ "gruppe": "Medien Union (Ludwigshafen)",
+ "sitz": {
+  "ort": "Kaiserslautern",
+  "ags": "07312000"
+ },
+ "website": "https://www.rheinpfalz.de/lokal/kaiserslautern.html",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1866,
+ "geschichte": "Von 1866 bis 1971 erschien die Pfälzische Volkszeitung als eigene Zeitung in Kaiserslautern, mit einem Vorläufer ab 1865. Seit 1971 ist sie eine Lokalausgabe der Rheinpfalz.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Pfälzische Volkszeitung",
+   "belegung": "8",
+   "kern": ["07312000", "07333080", "07335002", "07335003", "07335004", "07335005", "07335006", "07335007", "07335009", "07335010", "07335011", "07335012", "07335013", "07335014", "07335015", "07335016", "07335017", "07335018", "07335019", "07335020", "07335021", "07335022", "07335023", "07335024", "07335025", "07335026", "07335027", "07335028", "07335029", "07335030", "07335031", "07335033", "07335034", "07335035", "07335037", "07335038", "07335040", "07335041", "07335042", "07335043", "07335044", "07335045", "07335046", "07335047", "07335048", "07335049", "07335201", "07335202", "07335204", "07335205", "07335501", "07336036", "07336053", "07340219"],
+   "auflage": {
+    "verkauft": 28736,
+    "stand": "2025-Q1",
+    "quelle": "MWS Mediadaten Nr. 4, Seite 6; mit E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Die Rheinpfalz Verbreitungskarte 2026",
+     "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2025/12/RHEINPFALZ-Verbreitungskarte-2026.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Die Rheinpfalz Beilagen-Belegungskarte 2026",
+     "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/04/BBE-Verbreitungskarte_gueltig-ab-April-2026.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Ortsliste der Lokalausgaben",
+     "url": "https://www.rheinpfalz.de/REST/frontend/download/b2IvNDAwMC8yMDAwMDMyXzFfb3J0c2xpc3RlLnBkZg,,/ortsliste.pdf",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Hefersweiler, Kreimbach-Kaulbach und Wartenberg-Rohrbach liegen auf der Beilagenkarte in Nachbargebieten. Verbreitungskarte und Ortsliste zeigen sie bei dieser Ausgabe. Lambsborn steht in der älteren Ortsliste bei Zweibrücken, auf beiden Karten von 2026 bei Kaiserslautern."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 28736,
+  "stand": "2025-Q1",
+  "beleg": "MWS Mediadaten Nr. 4, Seite 6; mit E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verbreitungskarte 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2025/12/RHEINPFALZ-Verbreitungskarte-2026.pdf"
+  },
+  {
+   "titel": "Beilagen-Belegungskarte ab April 2026",
+   "gueltig_ab": "2026-04-01",
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/04/BBE-Verbreitungskarte_gueltig-ab-April-2026.pdf"
+  },
+  {
+   "titel": "MWS Mediadaten Print Nr. 4",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/10/MWS-Mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Ortsliste der Lokalausgaben (Stand November 2022)",
+   "url": "https://www.rheinpfalz.de/REST/frontend/download/b2IvNDAwMC8yMDAwMDMyXzFfb3J0c2xpc3RlLnBkZg,,/ortsliste.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2025/12/RHEINPFALZ-Verbreitungskarte-2026.pdf",
+   "was": "Verbreitungskarte mit den zwölf Lokalausgaben (Stand Januar 2026)"
+  },
+  {
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/04/BBE-Verbreitungskarte_gueltig-ab-April-2026.pdf",
+   "was": "Orte je Lokalausgabe und Beilagengebiet"
+  },
+  {
+   "url": "https://www.rheinpfalz.de/REST/frontend/download/b2IvNDAwMC8yMDAwMDMyXzFfb3J0c2xpc3RlLnBkZg,,/ortsliste.pdf",
+   "was": "Zuordnung der Orte zu den Lokalausgaben"
+  },
+  {
+   "url": "https://epaper.rheinpfalz.de/",
+   "was": "Lokalausgabe erscheint aktuell (25.12.2026)"
+  },
+  {
+   "url": "https://www.rheinpfalz.de/impressum.html",
+   "was": "Verlag und Herausgeber"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2194229-8",
+   "was": "Laufzeit laut Zeitschriftendatenbank"
+  },
+  {
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/10/MWS-Mediadaten-2026.pdf",
+   "was": "Ausgabe, ZIS-Nummer und Auflage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Die_Rheinpfalz",
+   "was": "Format, Lokalausgaben"
+  }
+ ],
+ "ivw": ["1543"]
+}

@@ -1,0 +1,124 @@
+{
+ "id": "donnersberger-rundschau",
+ "name": "Donnersberger Rundschau",
+ "art": "lokalausgabe",
+ "gehoert_zu": "die-rheinpfalz",
+ "mantel": {
+  "von": "die-rheinpfalz",
+  "text": "Überregionale Seiten der Rheinpfalz aus Ludwigshafen"
+ },
+ "verlag": "RHEINPFALZ Verlag und Druckerei GmbH & Co. KG",
+ "gruppe": "Medien Union (Ludwigshafen)",
+ "sitz": {
+  "ort": "Kirchheimbolanden",
+  "ags": "07333039"
+ },
+ "website": "https://www.rheinpfalz.de/lokal/donnersbergkreis.html",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Rheinpfalz für den Donnersbergkreis.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Donnersberger Rundschau",
+   "belegung": "10",
+   "kern": ["07331044", "07333001", "07333003", "07333004", "07333005", "07333007", "07333008", "07333009", "07333010", "07333011", "07333012", "07333013", "07333014", "07333016", "07333017", "07333018", "07333020", "07333021", "07333022", "07333023", "07333024", "07333025", "07333026", "07333027", "07333028", "07333030", "07333031", "07333032", "07333033", "07333034", "07333035", "07333036", "07333037", "07333039", "07333040", "07333042", "07333043", "07333045", "07333046", "07333047", "07333048", "07333049", "07333050", "07333051", "07333053", "07333054", "07333055", "07333056", "07333057", "07333058", "07333061", "07333062", "07333064", "07333065", "07333066", "07333067", "07333068", "07333069", "07333071", "07333072", "07333073", "07333074", "07333075", "07333076", "07333077", "07333078", "07333079", "07333081", "07333083", "07333084", "07333201", "07333202", "07333203", "07333501", "07333502", "07333503"],
+   "auflage": {
+    "verkauft": 8464,
+    "stand": "2025-Q1",
+    "quelle": "MWS Mediadaten Nr. 4, Seite 6; mit E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Die Rheinpfalz Verbreitungskarte 2026",
+     "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2025/12/RHEINPFALZ-Verbreitungskarte-2026.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Die Rheinpfalz Beilagen-Belegungskarte 2026",
+     "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/04/BBE-Verbreitungskarte_gueltig-ab-April-2026.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Ortsliste der Lokalausgaben",
+     "url": "https://www.rheinpfalz.de/REST/frontend/download/b2IvNDAwMC8yMDAwMDMyXzFfb3J0c2xpc3RlLnBkZg,,/ortsliste.pdf",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Mauchenheim im Kreis Alzey-Worms steht auf der Beilagenkarte und in der Ortsliste, auf der Verbreitungskarte liegt es außerhalb. Hochstätten (Kreis Bad Kreuznach) nennt nur die Ortsliste von 2022, deshalb fehlt es hier."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 8464,
+  "stand": "2025-Q1",
+  "beleg": "MWS Mediadaten Nr. 4, Seite 6; mit E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verbreitungskarte 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2025/12/RHEINPFALZ-Verbreitungskarte-2026.pdf"
+  },
+  {
+   "titel": "Beilagen-Belegungskarte ab April 2026",
+   "gueltig_ab": "2026-04-01",
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/04/BBE-Verbreitungskarte_gueltig-ab-April-2026.pdf"
+  },
+  {
+   "titel": "MWS Mediadaten Print Nr. 4",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/10/MWS-Mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Ortsliste der Lokalausgaben (Stand November 2022)",
+   "url": "https://www.rheinpfalz.de/REST/frontend/download/b2IvNDAwMC8yMDAwMDMyXzFfb3J0c2xpc3RlLnBkZg,,/ortsliste.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2025/12/RHEINPFALZ-Verbreitungskarte-2026.pdf",
+   "was": "Verbreitungskarte mit den zwölf Lokalausgaben (Stand Januar 2026)"
+  },
+  {
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/04/BBE-Verbreitungskarte_gueltig-ab-April-2026.pdf",
+   "was": "Orte je Lokalausgabe und Beilagengebiet"
+  },
+  {
+   "url": "https://www.rheinpfalz.de/REST/frontend/download/b2IvNDAwMC8yMDAwMDMyXzFfb3J0c2xpc3RlLnBkZg,,/ortsliste.pdf",
+   "was": "Zuordnung der Orte zu den Lokalausgaben"
+  },
+  {
+   "url": "https://epaper.rheinpfalz.de/",
+   "was": "Lokalausgabe erscheint aktuell (25.12.2026)"
+  },
+  {
+   "url": "https://www.rheinpfalz.de/impressum.html",
+   "was": "Verlag und Herausgeber"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1212876-4",
+   "was": "Laufzeit laut Zeitschriftendatenbank"
+  },
+  {
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/10/MWS-Mediadaten-2026.pdf",
+   "was": "Ausgabe, ZIS-Nummer und Auflage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Die_Rheinpfalz",
+   "was": "Format, Lokalausgaben"
+  }
+ ],
+ "notiz": "Gründungsjahr der Lokalausgabe nicht gefunden.",
+ "ivw": ["1675"]
+}

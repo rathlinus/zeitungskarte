@@ -1,5 +1,17 @@
 [
  {
+  "datei": "allgaeuer-zeitungsverlag/2027-01-mediadaten-2027-allgaeuer-zeitung-v2.pdf",
+  "titel": "Mediadaten 2027 Allgäuer Zeitung V2",
+  "art": "preisliste",
+  "zeitungen": ["allgaeuer-anzeigeblatt", "allgaeuer-zeitung", "buchloer-zeitung", "der-westallgaeuer", "memminger-zeitung"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/673/Mediadaten-2027_Allg%C3%A4uer-Zeitung_V2.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "02872fb9e14452352c4795055774ec3c3baee1953ef6c7174cb94f32c0ca36ea",
+  "bytes": 5814308,
+  "seiten": 28
+ },
+ {
   "datei": "aschendorff/2027-01-westfaelische-medien-solutions-mediadaten-2027.pdf",
   "titel": "Westfälische Medien Solutions Mediadaten 2027",
   "art": "preisliste",
@@ -22,6 +34,17 @@
   "sha256": "869aac146844ee0a4722971b862918d717aca857037c4efd0f4feaf119243565",
   "bytes": 2390435,
   "seiten": 29
+ },
+ {
+  "datei": "aschendorff/muenstersche-zeitung-impressum.pdf",
+  "titel": "Münstersche Zeitung Impressum",
+  "art": "webseite",
+  "zeitungen": ["muenstersche-zeitung"],
+  "url": "https://www.muensterschezeitung.de/service/impressum",
+  "abgerufen": "2026-12-25",
+  "sha256": "d2b63d51dc563ae3e4059b4aaaa5eba46094851a53b7492f8010ab069d404576",
+  "bytes": 54836,
+  "seiten": 4
  },
  {
   "datei": "badischer-verlag/2026-01-bz-beilagen-bedarfsmengen-2026.pdf",
@@ -155,6 +178,30 @@
   "seiten": 53
  },
  {
+  "datei": "bnn/2026-12-ortsmenue-bnn-de-karlsruher-norden.pdf",
+  "titel": "Ortsmenü bnn.de Karlsruher Norden",
+  "art": "webseite",
+  "zeitungen": ["badische-neueste-nachrichten", "brettener-nachrichten"],
+  "stand": "2026-12-25",
+  "url": "https://bnn.de/karlsruhe/karlsruher-norden",
+  "abgerufen": "2026-12-25",
+  "sha256": "7905b715f1d3497220c992f998a2a09b218ca3b7cbeacadbfaf6305a010992f4",
+  "bytes": 1378770,
+  "seiten": 4
+ },
+ {
+  "datei": "bnn/2026-12-ortsmenue-bnn-de-rastatt.pdf",
+  "titel": "Ortsmenü bnn.de Rastatt",
+  "art": "webseite",
+  "zeitungen": ["badisches-tagblatt"],
+  "stand": "2026-12-25",
+  "url": "https://bnn.de/mittelbaden/rastatt",
+  "abgerufen": "2026-12-25",
+  "sha256": "edb6abfd199e70dc10e52f524ead7966d5799d285b62e810b2f1880561f8bbfa",
+  "bytes": 1564780,
+  "seiten": 4
+ },
+ {
   "datei": "bnn/2027-02-preisliste-nr-78b-print-und-digital-2027.pdf",
   "titel": "Preisliste Nr. 78b Print und Digital 2027",
   "art": "preisliste",
@@ -236,6 +283,30 @@
   "sha256": "8dec0bdb5f7548d6e5b54a387a45af52fdaa38e2680b524807cfd34f80618504",
   "bytes": 7325206,
   "seiten": 15
+ },
+ {
+  "datei": "borgardt/2026-12-impressum-bremervoerder-zeitung.pdf",
+  "titel": "Impressum Bremervörder Zeitung",
+  "art": "webseite",
+  "zeitungen": ["bremervoerder-zeitung"],
+  "stand": "2026-12",
+  "url": "https://www.brv-zeitung.de/impressum",
+  "abgerufen": "2026-12-25",
+  "sha256": "6d30f0dd255d3cedee34db7407ca1284019331d07135594462543f8bc8f46652",
+  "bytes": 64428,
+  "seiten": 2
+ },
+ {
+  "datei": "borgardt/2026-12-ortsrubriken-bremervoerder-zeitung.pdf",
+  "titel": "Ortsrubriken Bremervörder Zeitung",
+  "art": "webseite",
+  "zeitungen": ["bremervoerder-zeitung"],
+  "stand": "2026-12",
+  "url": "https://www.brv-zeitung.de/",
+  "abgerufen": "2026-12-25",
+  "sha256": "71cfc88f01a79ac62ff31ce8e7862dc848a6cc3aef3758f648cc33b90a31ddbb",
+  "bytes": 75256257,
+  "seiten": 6
  },
  {
   "datei": "boyens/2026-01-boyens-medien-gesamtpreisliste-2026.pdf",
@@ -328,6 +399,30 @@
   "abgerufen": "2026-12-25",
   "sha256": "7b65e3d2d2009220655ed5b1c6c190088e0061bcaf075d82ae15e5d41771d8c0",
   "bytes": 686227,
+  "seiten": 2
+ },
+ {
+  "datei": "bremer-tageszeitungen/2026-12-ortsrubriken-verdener-nachrichten.pdf",
+  "titel": "Ortsrubriken Verdener Nachrichten",
+  "art": "webseite",
+  "zeitungen": ["verdener-nachrichten"],
+  "stand": "2026-12",
+  "url": "https://www.weser-kurier.de/regionalausgaben/verdener-nachrichten/",
+  "abgerufen": "2026-12-25",
+  "sha256": "83c1c464ff63555a2234f5090e24045f31ce7399638afb5deebb7ed59141752c",
+  "bytes": 4483376,
+  "seiten": 15
+ },
+ {
+  "datei": "bremer-tageszeitungen/2026-12-zeitungstitel-der-bremer-tageszeitungen-ag.pdf",
+  "titel": "Zeitungstitel der Bremer Tageszeitungen AG",
+  "art": "webseite",
+  "zeitungen": ["bremer-nachrichten", "verdener-nachrichten", "weser-kurier"],
+  "stand": "2026-12",
+  "url": "https://www.weser-kurier.de/ueber-uns/",
+  "abgerufen": "2026-12-25",
+  "sha256": "d5b39febcf83a1048b122d1649eae20e1a1b470edc23816f0b1856d59deb0f40",
+  "bytes": 803055,
   "seiten": 2
  },
  {
@@ -1111,6 +1206,40 @@
   "seiten": 20
  },
  {
+  "datei": "funke-niedersachsen/2026-12-gifhorner-rundschau-ortsmenue-auszug.txt",
+  "titel": "gifhorner-rundschau Ortsmenü Auszug",
+  "art": "webseite",
+  "zeitungen": ["gifhorner-rundschau"],
+  "stand": "2026-12-25",
+  "url": "https://www.braunschweiger-zeitung.de/niedersachsen/gifhorn/",
+  "abgerufen": "2026-12-25",
+  "sha256": "31efcbc339883d4184521d7ae882a9870668fe2ec69820e8e7dab6e5cf29ec39",
+  "bytes": 251
+ },
+ {
+  "datei": "funke-niedersachsen/2026-12-harz-kurier-lokalrubriken.pdf",
+  "titel": "harz-kurier Lokalrubriken",
+  "art": "webseite",
+  "zeitungen": ["harz-kurier"],
+  "stand": "2026-12-25",
+  "url": "https://www.harzkurier.de/",
+  "abgerufen": "2026-12-25",
+  "sha256": "85191ceeed9151f44a245b47198bc2b9ec783410c06b15b82663a406d23d99cd",
+  "bytes": 21607129,
+  "seiten": 11
+ },
+ {
+  "datei": "funke-niedersachsen/2026-12-harz-kurier-ortsmenue-auszug.txt",
+  "titel": "harz-kurier Ortsmenü Auszug",
+  "art": "webseite",
+  "zeitungen": ["harz-kurier"],
+  "stand": "2026-12-25",
+  "url": "https://www.harzkurier.de/",
+  "abgerufen": "2026-12-25",
+  "sha256": "11ffe8666a38b165285c0b273a5f59045712de75c6caccbcacd0d2fd5136717b",
+  "bytes": 320
+ },
+ {
   "datei": "funke-niedersachsen/2026-12-helmstedter-nachrichten-lokalrubriken.pdf",
   "titel": "helmstedter-nachrichten Lokalrubriken",
   "art": "webseite",
@@ -1121,6 +1250,17 @@
   "sha256": "6d8eca6ca58e991628be4920a96c7cca1690771e644894f14d442d80aae40bcb",
   "bytes": 55780536,
   "seiten": 21
+ },
+ {
+  "datei": "funke-niedersachsen/2026-12-helmstedter-nachrichten-ortsmenue-auszug.txt",
+  "titel": "helmstedter-nachrichten Ortsmenü Auszug",
+  "art": "webseite",
+  "zeitungen": ["helmstedter-nachrichten"],
+  "stand": "2026-12-25",
+  "url": "https://www.braunschweiger-zeitung.de/niedersachsen/helmstedt/",
+  "abgerufen": "2026-12-25",
+  "sha256": "8b4948dd5edccbf3e2ce7a4bd1c6571a79cb39f40d91f0445286d9e4b7a9cfa7",
+  "bytes": 239
  },
  {
   "datei": "funke-niedersachsen/2026-12-peiner-nachrichten-lokalrubriken.pdf",
@@ -1135,6 +1275,17 @@
   "seiten": 20
  },
  {
+  "datei": "funke-niedersachsen/2026-12-peiner-nachrichten-ortsmenue-auszug.txt",
+  "titel": "peiner-nachrichten Ortsmenü Auszug",
+  "art": "webseite",
+  "zeitungen": ["peiner-nachrichten"],
+  "stand": "2026-12-25",
+  "url": "https://www.braunschweiger-zeitung.de/niedersachsen/peine/",
+  "abgerufen": "2026-12-25",
+  "sha256": "f0a51219a0822c5d9e9c0d48ca93a3c815bbe150252f562073df4d7db8de417f",
+  "bytes": 200
+ },
+ {
   "datei": "funke-niedersachsen/2026-12-wolfenbuetteler-zeitung-lokalrubriken.pdf",
   "titel": "wolfenbuetteler-zeitung Lokalrubriken",
   "art": "webseite",
@@ -1145,6 +1296,17 @@
   "sha256": "b63ddb7f190ceff03b6298a7d69a07ad7265629f34c9500ac7fb1437c1108c26",
   "bytes": 57943719,
   "seiten": 20
+ },
+ {
+  "datei": "funke-niedersachsen/2026-12-wolfenbuetteler-zeitung-ortsmenue-auszug.txt",
+  "titel": "wolfenbuetteler-zeitung Ortsmenü Auszug",
+  "art": "webseite",
+  "zeitungen": ["wolfenbuetteler-zeitung"],
+  "stand": "2026-12-25",
+  "url": "https://www.braunschweiger-zeitung.de/niedersachsen/wolfenbuettel/",
+  "abgerufen": "2026-12-25",
+  "sha256": "e6aa3577b29dde178a605f5c56c2b4f297bb727c8776aaaeb8bc2c9762fffacd",
+  "bytes": 226
  },
  {
   "datei": "funke-niedersachsen/2027-01-funke-mediasales-niedersachsen-preisliste-nr-7.pdf",
@@ -1493,6 +1655,42 @@
   "seiten": 29
  },
  {
+  "datei": "haas/2027-01-fraenkische-nachrichten-preisliste-nr-73.pdf",
+  "titel": "Fränkische Nachrichten Preisliste Nr. 73",
+  "art": "preisliste",
+  "zeitungen": ["fraenkische-nachrichten"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://www.fnmedia.info/mediadaten/mediadaten_fn/",
+  "abgerufen": "2026-12-25",
+  "sha256": "0f529a2ac1985d3e7c35df43da7ee9c5c51041cc51fb891a4cca8029929ff285",
+  "bytes": 2439753,
+  "seiten": 27
+ },
+ {
+  "datei": "haas/2027-01-mannheimer-morgen-preisliste-nr-78.pdf",
+  "titel": "Mannheimer Morgen Preisliste Nr. 78",
+  "art": "preisliste",
+  "zeitungen": ["mannheimer-morgen"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://www.haas.media/mediadaten/mm_mediadaten/",
+  "abgerufen": "2026-12-25",
+  "sha256": "4b1aceb6b87dae08fd7912e6046443d0d70ca28fd238f78453b3b5253680159c",
+  "bytes": 5516382,
+  "seiten": 33
+ },
+ {
+  "datei": "haas/2027-01-schwetzinger-zeitung-preisliste-nr-64.pdf",
+  "titel": "Schwetzinger Zeitung Preisliste Nr. 64",
+  "art": "preisliste",
+  "zeitungen": ["hockenheimer-tageszeitung", "schwetzinger-zeitung"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://www.haas.media/mediadaten/sz_mediadaten/",
+  "abgerufen": "2026-12-25",
+  "sha256": "0dbdc81d7ae07bdf4b939cadce087b0c1136b1a92c849dec75ee3e1a4bdfafcf",
+  "bytes": 5966370,
+  "seiten": 32
+ },
+ {
   "datei": "haas/2027-01-suedhessen-morgen-mediadaten-2027.pdf",
   "titel": "Südhessen Morgen Mediadaten 2027",
   "art": "preisliste",
@@ -1646,6 +1844,16 @@
   "abgerufen": "2026-12-25",
   "sha256": "59deb010aaa08802f3370d1a464afcd9fb0c21d940c22bdc83516adcb41e3498",
   "bytes": 134536
+ },
+ {
+  "datei": "ippen/epaper-mediengruppe-westfaelischer-anzeiger-ausgaben.png",
+  "titel": "ePaper Mediengruppe Westfälischer Anzeiger: Ausgaben",
+  "art": "webseite",
+  "zeitungen": ["allgemeiner-anzeiger-halver", "altenaer-kreisblatt", "luedenscheider-nachrichten", "meinerzhagener-zeitung", "soester-anzeiger", "suederlaender-tageblatt", "suederlaender-volksfreund", "westfaelischer-anzeiger"],
+  "url": "https://epaper.wa.de/titles/",
+  "abgerufen": "2026-12-25",
+  "sha256": "e49d8de67b5e7f96c759b41523bd52df5fcc389c579f874ba2abde91502b7215",
+  "bytes": 55840
  },
  {
   "datei": "ippen/tageszeitungen-der-mediengruppe-westfaelischer-anzeiger.pdf",
@@ -3132,6 +3340,66 @@
   "seiten": 10
  },
  {
+  "datei": "main-echo/2026-01-main-echo-anzeigenpreisliste-nr-72.pdf",
+  "titel": "Main-Echo Anzeigenpreisliste Nr. 72",
+  "art": "preisliste",
+  "zeitungen": ["wertheimer-zeitung"],
+  "gueltig_ab": "2026-01-01",
+  "url": "https://www.main-echo.de/pdf/mediadaten.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "500a5364f7a4c35a7f9b2b7e3948887c8a9deac1fe5a658b754e8c68c48370fe",
+  "bytes": 29923697,
+  "seiten": 16
+ },
+ {
+  "datei": "main-post/2027-01-markt-mediadaten-2027-lokalpreise.pdf",
+  "titel": "markt Mediadaten 2027 Lokalpreise",
+  "art": "preisliste",
+  "zeitungen": ["main-post"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Mediadaten-markt-Lokalpreisliste-2027.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "e59c56f59942ade5fbb1df0c8b16f31e82de542037a281e0d14928c709d8f73f",
+  "bytes": 1048863,
+  "seiten": 12
+ },
+ {
+  "datei": "main-post/2027-01-mediadaten-2027-grundpreise.pdf",
+  "titel": "Mediadaten 2027 Grundpreise",
+  "art": "preisliste",
+  "zeitungen": ["bote-vom-grabfeld", "bote-vom-hassgau", "die-kitzinger", "hassfurter-tagblatt", "main-post", "obermain-tagblatt", "rhoen-und-saalepost", "rhoen-und-streubote", "schweinfurter-tagblatt", "volksblatt-wuerzburg", "volkszeitung-schweinfurt", "volkszeitung-und-steigerwald-bote"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "36350020800f2657c8344dbe453197b4c669eef91972a0324171a06c68aafe91",
+  "bytes": 2398003,
+  "seiten": 21
+ },
+ {
+  "datei": "main-post/2027-01-mediadaten-2027-lokalpreise.pdf",
+  "titel": "Mediadaten 2027 Lokalpreise",
+  "art": "preisliste",
+  "zeitungen": ["bote-vom-grabfeld", "bote-vom-hassgau", "die-kitzinger", "hassfurter-tagblatt", "main-post", "obermain-tagblatt", "rhoen-und-saalepost", "rhoen-und-streubote", "schweinfurter-tagblatt", "volksblatt-wuerzburg", "volkszeitung-schweinfurt", "volkszeitung-und-steigerwald-bote"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Lokalpreise.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "05c5fa7e254c55dcb0664630a7078a3dd47e75354756dc32b0f18d750bf71a45",
+  "bytes": 2399741,
+  "seiten": 20
+ },
+ {
+  "datei": "main-post/2027-01-werntal-zeitung-mediadaten-2027-lokalpreise.pdf",
+  "titel": "Werntal-Zeitung Mediadaten 2027 Lokalpreise",
+  "art": "preisliste",
+  "zeitungen": ["main-post"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Werntal-Zeitung-2027-Mediadaten-Lokalpreise.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "6d82a726b6363f6682fa04971b68f8920ecef0d195e2cf0b0432210a61c234c2",
+  "bytes": 285650,
+  "seiten": 1
+ },
+ {
   "datei": "mdv/2026-10-preisliste-tageszeitungen-2026-stand-oktober.pdf",
   "titel": "Preisliste Tageszeitungen 2026 (Stand Oktober)",
   "art": "preisliste",
@@ -3180,6 +3448,78 @@
   "seiten": 6
  },
  {
+  "datei": "mediengruppe-bayern/2026-01-mittelbayerische-zeitung-preisliste-nr-79.pdf",
+  "titel": "Mittelbayerische Zeitung Preisliste Nr. 79",
+  "art": "preisliste",
+  "zeitungen": ["bayerwald-echo", "koetztinger-umschau", "mittelbayerische-zeitung", "neumarkter-tagblatt", "woerther-anzeiger"],
+  "gueltig_ab": "2026-01-01",
+  "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/MZ_Preisliste_Nr_79_2026.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "f25762368b71e5d6a564fbf173224d265d1e7795819fcbad596ef6e1f892fb4d",
+  "bytes": 6708632,
+  "seiten": 44
+ },
+ {
+  "datei": "mediengruppe-bayern/2026-01-passauer-neue-presse-preisliste-nr-70.pdf",
+  "titel": "Passauer Neue Presse Preisliste Nr. 70",
+  "art": "preisliste",
+  "zeitungen": ["alt-neuoettinger-anzeiger", "burghauser-anzeiger", "deggendorfer-zeitung", "der-bayerwald-bote", "freilassinger-anzeiger", "grafenauer-anzeiger", "landauer-neue-presse", "osterhofener-zeitung", "passauer-neue-presse", "plattlinger-zeitung", "reichenhaller-tagblatt", "rottaler-anzeiger", "suedostbayerische-rundschau", "traunreuter-anzeiger", "trostberger-tagblatt", "viechtacher-bayerwald-bote", "vilshofener-anzeiger"],
+  "gueltig_ab": "2026-01-01",
+  "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_70_2026.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "70c811a0872c987e040befde0b183bce0ffa1433f2934d7297aaba8916f4e3d2",
+  "bytes": 10009902,
+  "seiten": 42
+ },
+ {
+  "datei": "mediengruppe-bayern/2027-01-donaukurier-preisliste-nr-67.pdf",
+  "titel": "Donaukurier Preisliste Nr. 67",
+  "art": "preisliste",
+  "zeitungen": ["donaukurier", "eichstaetter-kurier", "hilpoltsteiner-kurier", "pfaffenhofener-kurier", "schrobenhausener-zeitung"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PL_DK_Nr67_2027.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "0bf97b63d2df55c9ac3ccb2dd154a280d149a66c38c5e0bfb22f76427cc481ea",
+  "bytes": 4645782,
+  "seiten": 36
+ },
+ {
+  "datei": "mediengruppe-bayern/2027-01-fraenkischer-tag-mediadaten-nr-10.pdf",
+  "titel": "Fränkischer Tag Mediadaten Nr. 10",
+  "art": "preisliste",
+  "zeitungen": ["bayerische-rundschau", "coburger-tageblatt", "fraenkischer-tag", "saale-zeitung"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Mediadaten_MGO_ZRM_Nr10_2027.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "17388574bcab3ad4aedb663a5da2cfbc333cf8dc08227f53fc52bcd8729046f4",
+  "bytes": 3864240,
+  "seiten": 33
+ },
+ {
+  "datei": "mediengruppe-bayern/2027-01-mittelbayerische-zeitung-preisliste-nr-80.pdf",
+  "titel": "Mittelbayerische Zeitung Preisliste Nr. 80",
+  "art": "preisliste",
+  "zeitungen": ["bayerwald-echo", "koetztinger-umschau", "mittelbayerische-zeitung", "neumarkter-tagblatt", "woerther-anzeiger"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/MZ_Preisliste_Nr_80_2027.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "10655a63a5bd40edb16c83a0dddb4e6f2d06aad25592d4de7c4389bec5f32b81",
+  "bytes": 6484761,
+  "seiten": 44
+ },
+ {
+  "datei": "mediengruppe-bayern/2027-01-passauer-neue-presse-preisliste-nr-71.pdf",
+  "titel": "Passauer Neue Presse Preisliste Nr. 71",
+  "art": "preisliste",
+  "zeitungen": ["alt-neuoettinger-anzeiger", "burghauser-anzeiger", "deggendorfer-zeitung", "der-bayerwald-bote", "freilassinger-anzeiger", "grafenauer-anzeiger", "landauer-neue-presse", "osterhofener-zeitung", "passauer-neue-presse", "plattlinger-zeitung", "reichenhaller-tagblatt", "rottaler-anzeiger", "suedostbayerische-rundschau", "traunreuter-anzeiger", "trostberger-tagblatt", "viechtacher-bayerwald-bote", "vilshofener-anzeiger"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_71_2027.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "3aff75274fdfaa55248ab8b5354af5a571d90f7881e209ad304231ec7d840228",
+  "bytes": 10245978,
+  "seiten": 42
+ },
+ {
   "datei": "mediengruppe-mitteldeutschland/2015-01-mz-preisliste-nr-27.pdf",
   "titel": "MZ Preisliste Nr. 27",
   "art": "preisliste",
@@ -3225,6 +3565,18 @@
   "sha256": "36dc2e7d91f70965ae21e1b08d764fa3ed647e19b15836045f0cc05e46d387d2",
   "bytes": 4221399,
   "seiten": 36
+ },
+ {
+  "datei": "mediengruppe-mitteldeutschland/2024-06-jessener-land-lokalseite-13-vom-26-juni-2024.pdf",
+  "titel": "Jessener Land, Lokalseite 13 vom 26. Juni 2024",
+  "art": "sonstiges",
+  "zeitungen": ["jessener-land"],
+  "stand": "2024-06-26",
+  "url": "https://www.historische-kommission-fuer-sachsen-anhalt.de/images/projekte/lost_places/Artikel_MZ_comp.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "f26ee951358eebe03ebc47478f5731bf36b17d1ad75390d0ba98e57ac8027a62",
+  "bytes": 983639,
+  "seiten": 1
  },
  {
   "datei": "mediengruppe-mitteldeutschland/2024-06-preisliste-nr-1c-2024.pdf",
@@ -3285,6 +3637,30 @@
   "sha256": "9bea33b493febec1360c28cdc2aad7ebba057be643544e3c793f58232f413bf5",
   "bytes": 171038,
   "seiten": 25
+ },
+ {
+  "datei": "medienhaus-lueneburg/2026-12-verlagsprofil-landeszeitung-fuer-die-nordheide.pdf",
+  "titel": "Verlagsprofil Landeszeitung für die Nordheide",
+  "art": "webseite",
+  "zeitungen": ["landeszeitung-fuer-die-nordheide"],
+  "stand": "2026-12",
+  "url": "https://mh-lg.de/medien/landeszeitung-fuer-die-nordheide",
+  "abgerufen": "2026-12-25",
+  "sha256": "39ce638146c41da00444f4217098f0f1ea906d79cc277a383907c2d6b8ceab1d",
+  "bytes": 1012458,
+  "seiten": 3
+ },
+ {
+  "datei": "medienhaus-lueneburg/2026-12-verlagsprofil-winsener-anzeiger.pdf",
+  "titel": "Verlagsprofil Winsener Anzeiger",
+  "art": "webseite",
+  "zeitungen": ["winsener-anzeiger"],
+  "stand": "2026-12",
+  "url": "https://mh-lg.de/medien/winsener-anzeiger",
+  "abgerufen": "2026-12-25",
+  "sha256": "43cb6e77e5a370872a57f404564b50b1aa176e53e8fe9bc25243b15cc82626e8",
+  "bytes": 1131828,
+  "seiten": 3
  },
  {
   "datei": "medienhaus-lueneburg/2027-01-lz-verbreitungskarte.png",
@@ -3379,6 +3755,18 @@
   "sha256": "5fad5f16b46e052b5da7a287e98448ea1bfaa3d9427a250f6191ba3c0b58436d",
   "bytes": 3584753,
   "seiten": 2
+ },
+ {
+  "datei": "mundschenk/2026-12-ortsrubriken-boehme-zeitung.pdf",
+  "titel": "Ortsrubriken Böhme-Zeitung",
+  "art": "webseite",
+  "zeitungen": ["boehme-zeitung"],
+  "stand": "2026-12",
+  "url": "https://www.boehme-zeitung.de/",
+  "abgerufen": "2026-12-25",
+  "sha256": "044f9c66d1778554f435d9509de0bfc19b129700ebce1f35aff25112b2e4116f",
+  "bytes": 8706200,
+  "seiten": 10
  },
  {
   "datei": "naumann/2027-01-rhein-main-medienhaus-preisliste-2027.pdf",
@@ -3857,6 +4245,41 @@
   "seiten": 57
  },
  {
+  "datei": "nordsee-zeitung/2026-12-ortsrubriken-kreiszeitung-wesermarsch.pdf",
+  "titel": "Ortsrubriken Kreiszeitung Wesermarsch",
+  "art": "webseite",
+  "zeitungen": ["kreiszeitung-wesermarsch"],
+  "stand": "2026-12",
+  "url": "https://www.kreiszeitung-wesermarsch.de/",
+  "abgerufen": "2026-12-25",
+  "sha256": "5fcde01ac68023dc3d15d4f7da53847ac6c113bde50ae5c7e3cdfb64e5d45af8",
+  "bytes": 8475176,
+  "seiten": 10
+ },
+ {
+  "datei": "nordsee-zeitung/2026-12-ortsrubriken-zevener-zeitung.pdf",
+  "titel": "Ortsrubriken Zevener Zeitung",
+  "art": "webseite",
+  "zeitungen": ["zevener-zeitung"],
+  "stand": "2026-12",
+  "url": "https://www.zevener-zeitung.de/",
+  "abgerufen": "2026-12-25",
+  "sha256": "fe6e7f79b4fa58645a5f3f1a11754cc52326391601d8be86f762dc7e642f1729",
+  "bytes": 8033404,
+  "seiten": 9
+ },
+ {
+  "datei": "nordwest-zeitung/2026-12-nordwest-zeitung-ortsmenue-auszug.txt",
+  "titel": "nordwest-zeitung Ortsmenü Auszug",
+  "art": "webseite",
+  "zeitungen": ["nordwest-zeitung"],
+  "stand": "2026-12-25",
+  "url": "https://www.nwzonline.de/services/ihr-kontakt-zur-nordwest-zeitung-nwz-4T32PYR2VJC2FMXG3IDPVOCMWI.html",
+  "abgerufen": "2026-12-25",
+  "sha256": "5fc7a00d3f95927ee3eb0305755d7b999190485300a5a2e37f6f05e3523f410f",
+  "bytes": 461
+ },
+ {
   "datei": "nordwest-zeitung/2026-12-nwz-beilagen-und-auflagen-2027.pdf",
   "titel": "NWZ Beilagen und Auflagen 2027",
   "art": "webseite",
@@ -4282,6 +4705,18 @@
   "seiten": 6
  },
  {
+  "datei": "ostfriesischer-kurier/2026-12-ortsrubriken-des-ostfriesischen-kuriers.pdf",
+  "titel": "Ortsrubriken des Ostfriesischen Kuriers",
+  "art": "webseite",
+  "zeitungen": ["norderneyer-badezeitung", "ostfriesischer-kurier"],
+  "stand": "2026-12",
+  "url": "https://www.noz.de/lokales/ostfriesland",
+  "abgerufen": "2026-12-25",
+  "sha256": "234ef03fec918a8165b53a128657187fc77b3cf3e30d1a6cd9115eb57ff7db5d",
+  "bytes": 6538328,
+  "seiten": 15
+ },
+ {
   "datei": "ovb/2027-01-mediadaten-nr-78.pdf",
   "titel": "Mediadaten Nr. 78",
   "art": "preisliste",
@@ -4351,6 +4786,221 @@
   "sha256": "8d90bfa7a395bf2f702fce5be0815ac94fab21704f48e9e72274bdd7a18d4686",
   "bytes": 550417,
   "seiten": 7
+ },
+ {
+  "datei": "pirmasenser-zeitung/verbreitungsgebiet-der-pz-ortsliste.pdf",
+  "titel": "Verbreitungsgebiet der PZ, Ortsliste",
+  "art": "webseite",
+  "zeitungen": ["pirmasenser-zeitung"],
+  "url": "https://service.pirmasenser-zeitung.de/verbreitungsgebiet-der-pz/",
+  "abgerufen": "2026-12-25",
+  "sha256": "c7f81a552e629486647a3cf6baf1edc82f0e975aefeb4e084c442f339413ea82",
+  "bytes": 72567,
+  "seiten": 3
+ },
+ {
+  "datei": "presse-druck/2026-01-mediadaten-bayernkombi-2026.pdf",
+  "titel": "Mediadaten Bayernkombi 2026",
+  "art": "preisliste",
+  "zeitungen": ["allgaeuer-zeitung", "augsburger-allgemeine", "main-post"],
+  "gueltig_ab": "2026-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/548/Mediadaten-Bayernkombi-PDV-MP_V1_2026_einzel.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "971ef4c46de646f868f1cfd939288f101a222b4155483e34206021dad4a2f0cd",
+  "bytes": 548729,
+  "seiten": 4
+ },
+ {
+  "datei": "presse-druck/2027-01-mediadaten-und-preise-2027.pdf",
+  "titel": "Mediadaten und Preise 2027",
+  "art": "preisliste",
+  "zeitungen": ["aichacher-nachrichten", "allgaeuer-zeitung", "augsburger-allgemeine", "donau-zeitung", "donauwoerther-zeitung", "friedberger-allgemeine", "guenzburger-zeitung", "illertisser-zeitung", "koenigsbrunner-zeitung", "landsberger-tagblatt", "mindelheimer-zeitung", "mittelschwaebische-nachrichten", "neu-ulmer-zeitung", "neuburger-rundschau", "rieser-nachrichten", "schwabmuenchner-allgemeine", "wertinger-zeitung"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "4aae8f01974c0791ea477dd096a936e227b3b52fc224790f424f07d91bbe60fb",
+  "bytes": 15701169,
+  "seiten": 32
+ },
+ {
+  "datei": "presse-druck/2027-01-preisliste-2027-aichacher-nachrichten.pdf",
+  "titel": "Preisliste 2027 Aichacher Nachrichten",
+  "art": "preisliste",
+  "zeitungen": ["aichacher-nachrichten"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/627/AN_PL_2027_DINA4_wickelfalz_web.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "952d3d112d3b1638f386e08f9b941ead103fc66ef89c4a5ac29bd66b08e6cc4b",
+  "bytes": 2890315,
+  "seiten": 6
+ },
+ {
+  "datei": "presse-druck/2027-01-preisliste-2027-augsburg-land.pdf",
+  "titel": "Preisliste 2027 Augsburg Land",
+  "art": "preisliste",
+  "zeitungen": ["augsburger-allgemeine"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/629/AL_PL_2027_DINA4_wickelfalz_web.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "07e4fccf522fba279a6e2179509643b66084e28f344f70ad00918234534c3b99",
+  "bytes": 4360402,
+  "seiten": 6
+ },
+ {
+  "datei": "presse-druck/2027-01-preisliste-2027-donau-zeitung.pdf",
+  "titel": "Preisliste 2027 Donau Zeitung",
+  "art": "preisliste",
+  "zeitungen": ["donau-zeitung"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/633/DZ_PL_2027_DINA4_wickelfalz_web.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "e88466835cfc889a8a7e1f1e6cff7dffe458bb6ad133c6452b45b2c1ba8332f9",
+  "bytes": 3503805,
+  "seiten": 6
+ },
+ {
+  "datei": "presse-druck/2027-01-preisliste-2027-donauwoerther-zeitung.pdf",
+  "titel": "Preisliste 2027 Donauwörther Zeitung",
+  "art": "preisliste",
+  "zeitungen": ["donauwoerther-zeitung"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/631/DWZ_PL_2027_DINA4_wickelfalz_web.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "668799f538c092c42079fab7cdffc26f6c9c047e95d25551402d67c632add9b4",
+  "bytes": 3373731,
+  "seiten": 6
+ },
+ {
+  "datei": "presse-druck/2027-01-preisliste-2027-friedberger-allgemeine.pdf",
+  "titel": "Preisliste 2027 Friedberger Allgemeine",
+  "art": "preisliste",
+  "zeitungen": ["friedberger-allgemeine"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/635/FA_PL_2027_DINA4_wickelfalz_web.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "d3d4de65e5936f810ac48c036b67798daa890c0522dfe34194f4306f4a482cd1",
+  "bytes": 2859874,
+  "seiten": 6
+ },
+ {
+  "datei": "presse-druck/2027-01-preisliste-2027-guenzburger-zeitung.pdf",
+  "titel": "Preisliste 2027 Günzburger Zeitung",
+  "art": "preisliste",
+  "zeitungen": ["guenzburger-zeitung"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/637/GZ_PL_2027_DINA4_wickelfalz_web.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "50209ae74ca3afa74c179c133f78f7ec9e7e336b88a3da03dc7c6dc3c256ed65",
+  "bytes": 4032647,
+  "seiten": 6
+ },
+ {
+  "datei": "presse-druck/2027-01-preisliste-2027-illertisser-zeitung.pdf",
+  "titel": "Preisliste 2027 Illertisser Zeitung",
+  "art": "preisliste",
+  "zeitungen": ["illertisser-zeitung"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/670/IZ_PL_2027_DINA4_wickelfalz_web.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "586e9bd716532d6d210a2a6d1452a77e6f9f9d1fe6d9be7c39fcdbee31f96bfe",
+  "bytes": 3864718,
+  "seiten": 6
+ },
+ {
+  "datei": "presse-druck/2027-01-preisliste-2027-landsberger-tagblatt.pdf",
+  "titel": "Preisliste 2027 Landsberger Tagblatt",
+  "art": "preisliste",
+  "zeitungen": ["landsberger-tagblatt"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/641/LT_PL_2027_DINA4_wickelfalz_web.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "4bdecfb3d30eea19520e89389ce8ecd577351c7726741eb3519befb40ce6ff42",
+  "bytes": 3189407,
+  "seiten": 6
+ },
+ {
+  "datei": "presse-druck/2027-01-preisliste-2027-mindelheimer-zeitung.pdf",
+  "titel": "Preisliste 2027 Mindelheimer Zeitung",
+  "art": "preisliste",
+  "zeitungen": ["mindelheimer-zeitung"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/645/MZ_PL_2027_DINA4_wickelfalz_web.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "592c20dbe35abad66044b9ca76f1e21ef496085823f9484da6fb487b896933b4",
+  "bytes": 3517707,
+  "seiten": 6
+ },
+ {
+  "datei": "presse-druck/2027-01-preisliste-2027-mittelschwaebische-nachrichten.pdf",
+  "titel": "Preisliste 2027 Mittelschwäbische Nachrichten",
+  "art": "preisliste",
+  "zeitungen": ["mittelschwaebische-nachrichten"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/643/MN_PL_2027_DINA4_wickelfalz_web.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "b37199e7a0962caa00d5345bb290439263ff310d11dd685dd04ed6e9cbce7ea4",
+  "bytes": 2449690,
+  "seiten": 6
+ },
+ {
+  "datei": "presse-druck/2027-01-preisliste-2027-neu-ulmer-zeitung.pdf",
+  "titel": "Preisliste 2027 Neu-Ulmer Zeitung",
+  "art": "preisliste",
+  "zeitungen": ["neu-ulmer-zeitung"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/649/NUZ_PL_2027_DINA4_wickelfalz_web.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "77286d3f36e8c833646402ac36a62ac168b2b55a3d55bd186de6f9a9598c1b98",
+  "bytes": 3923433,
+  "seiten": 6
+ },
+ {
+  "datei": "presse-druck/2027-01-preisliste-2027-neuburger-rundschau.pdf",
+  "titel": "Preisliste 2027 Neuburger Rundschau",
+  "art": "preisliste",
+  "zeitungen": ["neuburger-rundschau"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/647/NR_PL_2027_DINA4_wickelfalz_web.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "fcd491589bb4e09be9237e65c0f70a0ea4cef60306d6ec74dee83fd71036651f",
+  "bytes": 3258205,
+  "seiten": 6
+ },
+ {
+  "datei": "presse-druck/2027-01-preisliste-2027-rieser-nachrichten.pdf",
+  "titel": "Preisliste 2027 Rieser Nachrichten",
+  "art": "preisliste",
+  "zeitungen": ["rieser-nachrichten"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/651/RN_PL_2027_DINA4_wickelfalz_web.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "53925dcaccfe5f45fb82f84236c3ccab03210dfb8245786d502fdf17a075f73b",
+  "bytes": 3501643,
+  "seiten": 6
+ },
+ {
+  "datei": "presse-druck/2027-01-preisliste-2027-schwabmuenchner-allgemeine.pdf",
+  "titel": "Preisliste 2027 Schwabmünchner Allgemeine",
+  "art": "preisliste",
+  "zeitungen": ["koenigsbrunner-zeitung", "schwabmuenchner-allgemeine"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/653/SA_PL_2027_DINA4_wickelfalz_web.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "3649989f10ced6b1faabff7cba790c5fa6445e90db45cf34cf99ea344dd748ad",
+  "bytes": 3725392,
+  "seiten": 6
+ },
+ {
+  "datei": "presse-druck/2027-01-preisliste-2027-wertinger-zeitung.pdf",
+  "titel": "Preisliste 2027 Wertinger Zeitung",
+  "art": "preisliste",
+  "zeitungen": ["wertinger-zeitung"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://mediadaten.augsburger-allgemeine.de/storage/655/WZ_PL_2027_DINA4_wickelfalz_web.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "e2b366727c03a66898e1b0cab5dbdc6a71a25396079351a0bae127bb84fe2117",
+  "bytes": 3910412,
+  "seiten": 6
  },
  {
   "datei": "reiff/2026-01-mittelbadische-presse-preisliste-2026.pdf",
@@ -4461,6 +5111,28 @@
   "seiten": 1
  },
  {
+  "datei": "rheinpfalz/e-paper-liste-der-lokalausgaben.pdf",
+  "titel": "E-Paper: Liste der Lokalausgaben",
+  "art": "webseite",
+  "zeitungen": ["die-rheinpfalz", "germersheimer-rundschau"],
+  "url": "https://epaper.rheinpfalz.de/",
+  "abgerufen": "2026-12-25",
+  "sha256": "604b25a3693c99ebf46259c1feb2086eae3e4bcc392fdf1a849aaf52af86bdb0",
+  "bytes": 24103,
+  "seiten": 1
+ },
+ {
+  "datei": "rheinpfalz/germersheim-ganz-vorne-13-ausgabe.pdf",
+  "titel": "Germersheim ganz vorne: 13. Ausgabe",
+  "art": "webseite",
+  "zeitungen": ["germersheimer-rundschau", "pfaelzer-tageblatt"],
+  "url": "https://www.rheinpfalz.de/lokal/kreis-germersheim_artikel,-germersheim-ganz-vorne-_arid,5062291.html",
+  "abgerufen": "2026-12-25",
+  "sha256": "37d505195157b11b699c76f7986c08ceffc9a4be0d687e8e8bc2adddbe58e670",
+  "bytes": 716889,
+  "seiten": 1
+ },
+ {
   "datei": "rheinpfalz/ortsliste.pdf",
   "titel": "Ortsliste der Lokalausgaben",
   "art": "verbreitungsanalyse",
@@ -4482,6 +5154,54 @@
   "sha256": "09082c48019ca9317d94cda71f37e981f3baa8589f975a67ec352a0332cf0b41",
   "bytes": 5206956,
   "seiten": 20
+ },
+ {
+  "datei": "rnz/2021-01-eberbacher-zeitung-mediadaten-2021-preisliste-nr-45.pdf",
+  "titel": "Eberbacher Zeitung Mediadaten 2021, Preisliste Nr. 45",
+  "art": "preisliste",
+  "zeitungen": ["eberbacher-zeitung"],
+  "gueltig_ab": "2021-01-01",
+  "url": "https://www.eberbacher-zeitung.de/downloads/ebz_mediadaten_2021.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "74a206b3c46fe7cd37eeb42fb0008445bf72fd25e50eaa6052ac7f2708442049",
+  "bytes": 2045551,
+  "seiten": 8
+ },
+ {
+  "datei": "rnz/2025-11-verbreitungsgebiet-und-auflagen-gesamt-haupt-und-landausgabe.pdf",
+  "titel": "Verbreitungsgebiet und Auflagen Gesamt-, Haupt- und Landausgabe",
+  "art": "verbreitungskarte",
+  "zeitungen": ["eberbacher-nachrichten", "heidelberger-nachrichten", "mosbacher-nachrichten", "nordbadische-nachrichten", "rhein-neckar-zeitung", "sinsheimer-nachrichten", "weinheimer-rundschau", "wieslocher-nachrichten"],
+  "stand": "2025-11",
+  "url": "https://www.rnz.de/rnzPdf/StellenanzeigenPreiseAusgaben.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "8a41ccd5374ad279d36e151e2997439c068e6eb8b3736266cc629f58a3896eda",
+  "bytes": 580301,
+  "seiten": 6
+ },
+ {
+  "datei": "rnz/2026-01-mediadaten-2026-preisliste-nr-78.pdf",
+  "titel": "Mediadaten 2026, Preisliste Nr. 78",
+  "art": "preisliste",
+  "zeitungen": ["eberbacher-nachrichten", "eberbacher-zeitung", "heidelberger-nachrichten", "mosbacher-nachrichten", "nordbadische-nachrichten", "rhein-neckar-zeitung", "sinsheimer-nachrichten", "weinheimer-rundschau", "wieslocher-nachrichten"],
+  "gueltig_ab": "2026-01-01",
+  "url": "https://www.rnz.de/rnzPdf/Mediadaten.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "4cd5cc1adf37d1e39c623c2bb162e975f12af4e9e474563df4672a29ebee4833",
+  "bytes": 2658760,
+  "seiten": 36
+ },
+ {
+  "datei": "rnz/2026-12-e-paper-ausgabenliste-rnz.pdf",
+  "titel": "E-Paper Ausgabenliste RNZ",
+  "art": "webseite",
+  "zeitungen": ["rhein-neckar-zeitung", "weinheimer-rundschau", "wieslocher-nachrichten"],
+  "stand": "2026-12-25",
+  "url": "https://epaper.rnz.de/epaper/ausgaben/",
+  "abgerufen": "2026-12-25",
+  "sha256": "c94e681d79d702281bffdc254676a535ab86fb2aea0c93d9d18bb806e987e87f",
+  "bytes": 2897975,
+  "seiten": 2
  },
  {
   "datei": "roehm/2026-01-mediadaten-sz-bz-und-wochenblatt-2026.pdf",
@@ -4912,5 +5632,41 @@
   "sha256": "075e4ee85ff48c2a63f6be157c9a8c00f70d660bdb326efe7766c4329339ba76",
   "bytes": 76395,
   "seiten": 2
+ },
+ {
+  "datei": "zvw/2026-01-backnanger-kreiszeitung-anzeigenpreisliste-nr-63.pdf",
+  "titel": "Backnanger Kreiszeitung Anzeigenpreisliste Nr. 63",
+  "art": "preisliste",
+  "zeitungen": ["backnanger-kreiszeitung", "murrhardter-zeitung"],
+  "gueltig_ab": "2026-01-01",
+  "url": "https://www.bkz.de/CustomImages/downloads/bkz-mediadaten-2026.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "07d2a40f343dbd1ce137936e960f3ff30526346489df2c836c4b6c1820edbe8d",
+  "bytes": 4544153,
+  "seiten": 28
+ },
+ {
+  "datei": "zvw/2026-01-murrhardter-zeitung-anzeigenpreisliste-nr-56.pdf",
+  "titel": "Murrhardter Zeitung Anzeigenpreisliste Nr. 56",
+  "art": "preisliste",
+  "zeitungen": ["backnanger-kreiszeitung", "murrhardter-zeitung"],
+  "gueltig_ab": "2026-01-01",
+  "url": "https://www.murrhardter-zeitung.de/CustomImages/muz/downloads/muz-mediadaten-2026.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "a2d3c7eda72f0f9042291f0127b98b0bb820b0c96f4e39278e19a51d308a00e9",
+  "bytes": 364135,
+  "seiten": 20
+ },
+ {
+  "datei": "zvw/2027-01-crossmedia-preisliste-nr-60.pdf",
+  "titel": "Crossmedia Preisliste Nr. 60",
+  "art": "preisliste",
+  "zeitungen": ["backnanger-kreiszeitung", "murrhardter-zeitung", "schorndorfer-nachrichten", "waiblinger-kreiszeitung", "welzheimer-zeitung", "winnender-zeitung"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://red.zvw.de/REST/frontend/download/b2IvMi8xMDI0XzFfTWVkaWFkYXRlbl8yMDI3LnBkZg,,/Mediadaten_2027.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "9e1b9ef5bead8b2f0c9dc7ccdbc3b624eb1a20c6cde2f954d76d567f0a6d80ab",
+  "bytes": 18666192,
+  "seiten": 48
  }
 ]

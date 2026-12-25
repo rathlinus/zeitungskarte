@@ -1,0 +1,177 @@
+{
+ "id": "rhein-zeitung",
+ "name": "Rhein-Zeitung",
+ "kuerzel": "RZ",
+ "art": "hauptzeitung",
+ "verlag": "Mittelrhein-Verlag GmbH",
+ "gruppe": "Mittelrhein-Verlag",
+ "sitz": {
+  "ort": "Koblenz",
+  "ags": "07111000"
+ },
+ "website": "https://www.rhein-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Rhein-Zeitung erschien zum ersten Mal am 20. April 1946 mit einer Lizenz der französischen Militärregierung. Seit 1948 gibt sie der Mittelrhein-Verlag heraus. Ihre Mainzer Ausgabe wurde Ende 2013 eingestellt.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "neuwied",
+   "name": "Kreis Neuwied",
+   "belegung": "A",
+   "kern": ["07138002", "07138003", "07138004", "07138005", "07138006", "07138007", "07138008", "07138009", "07138010", "07138011", "07138012", "07138013", "07138014", "07138015", "07138019", "07138023", "07138024", "07138025", "07138026", "07138027", "07138030", "07138031", "07138034", "07138036", "07138037", "07138038", "07138040", "07138041", "07138042", "07138043", "07138044", "07138045", "07138047", "07138048", "07138050", "07138052", "07138053", "07138054", "07138055", "07138057", "07138058", "07138059", "07138061", "07138062", "07138063", "07138064", "07138065", "07138066", "07138068", "07138069", "07138070", "07138071", "07138072", "07138073", "07138074", "07138075", "07138076", "07138077", "07138078", "07138080", "07138201", "07138501"],
+   "auflage": {
+    "stand": "2026-Q2",
+    "quelle": "Anzeigenpreisliste Nr. 86, Seite 15; samstags, mit E-Paper",
+    "sa": 13017
+   },
+   "beleg": [
+    {
+     "titel": "Anzeigenpreisliste Nr. 86",
+     "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf",
+     "seite": 15,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "koblenz",
+   "name": "Koblenz und Region",
+   "belegung": "B0",
+   "kern": ["07111000", "07137201", "07137202", "07137203", "07137204", "07137205", "07137206", "07137207", "07137208", "07137209", "07137211", "07137212", "07137214", "07137215", "07137216", "07137217", "07137218", "07137219", "07137220", "07137221", "07137222", "07137223", "07137224", "07137225", "07137226", "07137227", "07137228", "07137229", "07137230", "07137231", "07137504"],
+   "auflage": {
+    "stand": "2026-Q2",
+    "quelle": "Anzeigenpreisliste Nr. 86, Seite 15; samstags, mit E-Paper",
+    "sa": 19931
+   },
+   "beleg": [
+    {
+     "titel": "Anzeigenpreisliste Nr. 86",
+     "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf",
+     "seite": 15,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Grenze zur Ausgabe Andernach/Mayen verläuft auf der Karte entlang der Verbandsgemeinden."
+  },
+  {
+   "id": "andernach-mayen",
+   "name": "Andernach und Mayen",
+   "belegung": "B1",
+   "kern": ["07137001", "07137003", "07137004", "07137006", "07137007", "07137008", "07137011", "07137014", "07137019", "07137023", "07137025", "07137027", "07137029", "07137030", "07137034", "07137035", "07137036", "07137041", "07137043", "07137048", "07137049", "07137053", "07137055", "07137056", "07137057", "07137060", "07137061", "07137063", "07137065", "07137066", "07137068", "07137069", "07137070", "07137074", "07137077", "07137079", "07137080", "07137081", "07137086", "07137087", "07137088", "07137089", "07137092", "07137093", "07137095", "07137096", "07137097", "07137099", "07137101", "07137102", "07137105", "07137106", "07137110", "07137112", "07137113", "07137114", "07137501"],
+   "auflage": {
+    "stand": "2026-Q2",
+    "quelle": "Anzeigenpreisliste Nr. 86, Seite 15; samstags, mit E-Paper",
+    "sa": 8531
+   },
+   "beleg": [
+    {
+     "titel": "Anzeigenpreisliste Nr. 86",
+     "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf",
+     "seite": 15,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Grenze zur Ausgabe Koblenz verläuft auf der Karte entlang der Verbandsgemeinden."
+  },
+  {
+   "id": "cochem-zell",
+   "name": "Kreis Cochem-Zell",
+   "belegung": "D",
+   "kern": ["07135001", "07135002", "07135003", "07135004", "07135005", "07135007", "07135008", "07135009", "07135010", "07135011", "07135012", "07135013", "07135014", "07135015", "07135016", "07135017", "07135018", "07135019", "07135020", "07135021", "07135022", "07135023", "07135024", "07135025", "07135026", "07135027", "07135028", "07135029", "07135030", "07135031", "07135032", "07135033", "07135034", "07135035", "07135036", "07135037", "07135038", "07135039", "07135040", "07135041", "07135042", "07135043", "07135044", "07135045", "07135046", "07135048", "07135049", "07135051", "07135052", "07135053", "07135054", "07135056", "07135057", "07135058", "07135060", "07135061", "07135062", "07135064", "07135065", "07135066", "07135067", "07135068", "07135069", "07135070", "07135071", "07135072", "07135073", "07135074", "07135075", "07135076", "07135077", "07135078", "07135079", "07135080", "07135081", "07135082", "07135083", "07135084", "07135085", "07135086", "07135087", "07135088", "07135089", "07135090", "07135091", "07135092", "07135093", "07135501", "07135502"],
+   "auflage": {
+    "stand": "2026-Q2",
+    "quelle": "Anzeigenpreisliste Nr. 86, Seite 15; samstags, mit E-Paper",
+    "sa": 4458
+   },
+   "beleg": [
+    {
+     "titel": "Anzeigenpreisliste Nr. 86",
+     "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf",
+     "seite": 15,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "altenkirchen",
+   "name": "Kreis Altenkirchen",
+   "belegung": "H",
+   "kern": ["07132001", "07132002", "07132004", "07132005", "07132006", "07132007", "07132008", "07132009", "07132010", "07132011", "07132012", "07132013", "07132014", "07132015", "07132016", "07132017", "07132018", "07132019", "07132020", "07132022", "07132023", "07132024", "07132025", "07132026", "07132027", "07132028", "07132029", "07132030", "07132031", "07132032", "07132033", "07132034", "07132035", "07132036", "07132037", "07132038", "07132039", "07132040", "07132041", "07132042", "07132043", "07132044", "07132045", "07132046", "07132047", "07132048", "07132049", "07132050", "07132051", "07132052", "07132053", "07132054", "07132055", "07132056", "07132057", "07132058", "07132059", "07132060", "07132061", "07132062", "07132063", "07132064", "07132065", "07132066", "07132067", "07132068", "07132069", "07132070", "07132071", "07132072", "07132073", "07132075", "07132076", "07132077", "07132078", "07132079", "07132080", "07132081", "07132082", "07132083", "07132085", "07132086", "07132087", "07132088", "07132089", "07132090", "07132091", "07132092", "07132093", "07132094", "07132095", "07132096", "07132097", "07132098", "07132099", "07132100", "07132101", "07132102", "07132103", "07132104", "07132105", "07132106", "07132107", "07132108", "07132109", "07132110", "07132111", "07132112", "07132113", "07132114", "07132115", "07132116", "07132117", "07132118", "07132119", "07132201", "07132501", "07132502"],
+   "auflage": {
+    "stand": "2026-Q2",
+    "quelle": "Anzeigenpreisliste Nr. 86, Seite 15; samstags, mit E-Paper",
+    "sa": 8548
+   },
+   "beleg": [
+    {
+     "titel": "Anzeigenpreisliste Nr. 86",
+     "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf",
+     "seite": 15,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "ahrweiler",
+   "name": "Kreis Ahrweiler",
+   "belegung": "K",
+   "kern": ["07131001", "07131002", "07131003", "07131004", "07131005", "07131006", "07131007", "07131008", "07131009", "07131011", "07131014", "07131015", "07131016", "07131017", "07131018", "07131021", "07131022", "07131025", "07131026", "07131027", "07131028", "07131029", "07131030", "07131032", "07131033", "07131034", "07131036", "07131037", "07131039", "07131040", "07131041", "07131042", "07131044", "07131047", "07131049", "07131050", "07131051", "07131052", "07131054", "07131055", "07131058", "07131059", "07131060", "07131062", "07131065", "07131066", "07131068", "07131069", "07131070", "07131072", "07131073", "07131074", "07131075", "07131076", "07131077", "07131079", "07131081", "07131082", "07131083", "07131084", "07131085", "07131086", "07131090", "07131201", "07131202", "07131204", "07131205", "07131206", "07131208", "07131209", "07131210", "07131211", "07131501", "07131502"],
+   "auflage": {
+    "stand": "2026-Q2",
+    "quelle": "Anzeigenpreisliste Nr. 86, Seite 15; samstags, mit E-Paper",
+    "sa": 6306
+   },
+   "beleg": [
+    {
+     "titel": "Anzeigenpreisliste Nr. 86",
+     "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf",
+     "seite": 15,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Anzeigenpreisliste Nr. 86",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf",
+   "was": "Ausgaben, Karte und Auflage 2027"
+  },
+  {
+   "url": "https://epaper.rhein-zeitung.de/titles/preferred/choose",
+   "was": "Liste der aktuellen Ausgaben (25.12.2026)"
+  },
+  {
+   "url": "https://www.rhein-zeitung.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Rhein-Zeitung",
+   "was": "Geschichte der Ausgaben, Format"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  }
+ ],
+ "notiz": "Nahe-Zeitung, Oeffentlicher Anzeiger, Rhein-Hunsrück-Zeitung, Rhein-Lahn-Zeitung und Westerwälder Zeitung haben eigene Einträge.",
+ "ivw": ["1190"],
+ "ivw_notiz": "Gesamtausgabe mit den Heimatausgaben unter eigenem Namen. Eigene Nummern der Ausgaben: Neuwied 1633, Koblenz 1928, Mayen/Andernach 4251, Cochem-Zell 1429, Altenkirchen 1386, Ahrweiler 1625."
+}

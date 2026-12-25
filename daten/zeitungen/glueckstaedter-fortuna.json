@@ -29,7 +29,6 @@
    "name": "Gesamtausgabe",
    "belegung": "102113",
    "kern": ["01061012", "01061015", "01061027", "01061029", "01061037", "01061054", "01061074", "01061118"],
-   "rand": ["01061026"],
    "auflage": {
     "verkauft": 1883,
     "mo_fr": 1839,
@@ -46,7 +45,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Die Karte des Verlags wurde an den Gemeindegrenzen ausgerichtet. Elskop wird von der Grenze geteilt und ist als Randgebiet eingetragen, Kern ist dort die Norddeutsche Rundschau."
+   "notiz": "Die Karte des Verlags wurde an den Gemeindegrenzen ausgerichtet. Die Linie zur Norddeutschen Rundschau verläuft östlich von Borsfleth, Krempdorf und Herzhorn."
   }
  ],
  "auflage_verlag": {

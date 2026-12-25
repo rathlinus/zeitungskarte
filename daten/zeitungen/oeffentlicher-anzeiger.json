@@ -1,0 +1,78 @@
+{
+ "id": "oeffentlicher-anzeiger",
+ "name": "Oeffentlicher Anzeiger",
+ "art": "kopfblatt",
+ "gehoert_zu": "rhein-zeitung",
+ "mantel": {
+  "von": "rhein-zeitung",
+  "text": "Überregionale Seiten der Rhein-Zeitung aus Koblenz"
+ },
+ "verlag": "Mittelrhein-Verlag GmbH",
+ "gruppe": "Mittelrhein-Verlag",
+ "sitz": {
+  "ort": "Bad Kreuznach",
+  "ags": "07133006"
+ },
+ "website": "https://www.rhein-zeitung.de/lokales/oeffentlicher-anzeiger/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Der Oeffentliche Anzeiger ist die Heimatausgabe der Rhein-Zeitung für den Kreis Bad Kreuznach. Der Verlag übernahm den Titel 1954, später auch die Kirner Zeitung (1972) und den Allgemeinen Anzeiger (1981).",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Oeffentlicher Anzeiger",
+   "belegung": "E",
+   "kern": ["07133001", "07133002", "07133003", "07133004", "07133005", "07133006", "07133008", "07133009", "07133010", "07133011", "07133012", "07133013", "07133014", "07133015", "07133016", "07133017", "07133018", "07133019", "07133020", "07133021", "07133022", "07133023", "07133024", "07133025", "07133026", "07133027", "07133028", "07133030", "07133031", "07133032", "07133033", "07133035", "07133036", "07133037", "07133038", "07133039", "07133040", "07133041", "07133042", "07133043", "07133044", "07133045", "07133046", "07133047", "07133048", "07133049", "07133050", "07133051", "07133052", "07133053", "07133054", "07133055", "07133056", "07133057", "07133058", "07133059", "07133060", "07133061", "07133062", "07133063", "07133064", "07133065", "07133066", "07133067", "07133068", "07133069", "07133070", "07133071", "07133072", "07133073", "07133074", "07133075", "07133076", "07133077", "07133078", "07133080", "07133081", "07133082", "07133083", "07133084", "07133085", "07133086", "07133087", "07133088", "07133089", "07133090", "07133091", "07133092", "07133093", "07133094", "07133095", "07133096", "07133098", "07133099", "07133100", "07133101", "07133102", "07133103", "07133104", "07133105", "07133106", "07133107", "07133108", "07133109", "07133110", "07133111", "07133112", "07133113", "07133114", "07133115", "07133116", "07133117", "07133201", "07133202", "07133203", "07133204", "07133205", "07133501", "07336001", "07336012", "07336013", "07336014", "07336029", "07336030", "07336033", "07336035", "07336038", "07336040", "07336043", "07336044", "07336045", "07336049", "07336050", "07336057", "07336058", "07336060", "07336061", "07336062", "07336065", "07336074", "07336075", "07336095", "07336100", "07336104"],
+   "auflage": {
+    "stand": "2026-Q2",
+    "quelle": "Anzeigenpreisliste Nr. 86, Seite 15; samstags, mit E-Paper",
+    "sa": 13454
+   },
+   "beleg": [
+    {
+     "titel": "Anzeigenpreisliste Nr. 86",
+     "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf",
+     "seite": 15,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt neben dem Kreis Bad Kreuznach auch das Gebiet um Lauterecken im Kreis Kusel. Seine Grenze wurde mit den Gemeindegrenzen verglichen und folgt etwa der früheren Verbandsgemeinde Lauterecken. Im Westen (Homberg, Unterjeckenbach) ist sie nicht genau ablesbar."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Anzeigenpreisliste Nr. 86",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf",
+   "was": "Ausgaben, Karte und Auflage 2027"
+  },
+  {
+   "url": "https://epaper.rhein-zeitung.de/titles/preferred/choose",
+   "was": "Liste der aktuellen Ausgaben (25.12.2026)"
+  },
+  {
+   "url": "https://www.rhein-zeitung.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Rhein-Zeitung",
+   "was": "Geschichte der Ausgaben, Format"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  }
+ ],
+ "notiz": "Gründungsjahr des ursprünglichen Titels nicht gefunden.",
+ "ivw": ["1560"]
+}

@@ -1,0 +1,135 @@
+{
+ "id": "pfaelzer-tageblatt",
+ "name": "Pfälzer Tageblatt",
+ "art": "lokalausgabe",
+ "gehoert_zu": "die-rheinpfalz",
+ "mantel": {
+  "von": "die-rheinpfalz",
+  "text": "Überregionale Seiten der Rheinpfalz aus Ludwigshafen"
+ },
+ "verlag": "RHEINPFALZ Verlag und Druckerei GmbH & Co. KG",
+ "gruppe": "Medien Union (Ludwigshafen)",
+ "sitz": {
+  "ort": "Landau in der Pfalz",
+  "ags": "07313000"
+ },
+ "website": "https://www.rheinpfalz.de/lokal/landau.html",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1954,
+ "geschichte": "Von 1954 bis 1971 erschien das Pfälzer Tageblatt als eigene Zeitung im Tageblatt-Verlag. Seit 1971 ist es eine Lokalausgabe der Rheinpfalz.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Pfälzer Tageblatt",
+   "belegung": "7",
+   "kern": ["07313000", "07337001", "07337002", "07337005", "07337006", "07337007", "07337008", "07337009", "07337011", "07337012", "07337013", "07337014", "07337015", "07337017", "07337018", "07337019", "07337020", "07337021", "07337022", "07337023", "07337024", "07337025", "07337026", "07337027", "07337028", "07337029", "07337031", "07337032", "07337033", "07337035", "07337036", "07337037", "07337038", "07337039", "07337040", "07337041", "07337042", "07337043", "07337044", "07337045", "07337046", "07337048", "07337049", "07337050", "07337051", "07337054", "07337055", "07337056", "07337058", "07337059", "07337060", "07337061", "07337062", "07337064", "07337065", "07337066", "07337067", "07337068", "07337069", "07337071", "07337072", "07337073", "07337074", "07337076", "07337077", "07337078", "07337079", "07337080", "07337081", "07337082", "07337083", "07337084", "07337501", "07340005", "07340006", "07340030", "07340047", "07340049", "07340057"],
+   "auflage": {
+    "verkauft": 42475,
+    "stand": "2025-Q1",
+    "quelle": "MWS Mediadaten Nr. 4, Seite 6; mit E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Die Rheinpfalz Verbreitungskarte 2026",
+     "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2025/12/RHEINPFALZ-Verbreitungskarte-2026.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Die Rheinpfalz Beilagen-Belegungskarte 2026",
+     "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/04/BBE-Verbreitungskarte_gueltig-ab-April-2026.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Ortsliste der Lokalausgaben",
+     "url": "https://www.rheinpfalz.de/REST/frontend/download/b2IvNDAwMC8yMDAwMDMyXzFfb3J0c2xpc3RlLnBkZg,,/ortsliste.pdf",
+     "art": "liste"
+    },
+    {
+     "titel": "Germersheim ganz vorne: 13. Ausgabe",
+     "url": "https://www.rheinpfalz.de/lokal/kreis-germersheim_artikel,-germersheim-ganz-vorne-_arid,5062291.html",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Verlag zeigt in seinen Karten auch den größten Teil des Kreises Germersheim unter dem Namen Pfälzer Tageblatt. Dort erscheint seit Mai 2020 die Germersheimer Rundschau mit den Germersheimer Seiten vorn, deshalb steht dieser Teil in deren Eintrag. Anzeigen und Auflage beider Ausgaben gibt es nur zusammen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 42475,
+  "stand": "2025-Q1",
+  "beleg": "MWS Mediadaten Nr. 4, Seite 6; mit E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verbreitungskarte 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2025/12/RHEINPFALZ-Verbreitungskarte-2026.pdf"
+  },
+  {
+   "titel": "Beilagen-Belegungskarte ab April 2026",
+   "gueltig_ab": "2026-04-01",
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/04/BBE-Verbreitungskarte_gueltig-ab-April-2026.pdf"
+  },
+  {
+   "titel": "MWS Mediadaten Print Nr. 4",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/10/MWS-Mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Ortsliste der Lokalausgaben (Stand November 2022)",
+   "url": "https://www.rheinpfalz.de/REST/frontend/download/b2IvNDAwMC8yMDAwMDMyXzFfb3J0c2xpc3RlLnBkZg,,/ortsliste.pdf"
+  },
+  {
+   "titel": "Artikel zum Start der 13. Ausgabe",
+   "url": "https://www.rheinpfalz.de/lokal/kreis-germersheim_artikel,-germersheim-ganz-vorne-_arid,5062291.html"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2025/12/RHEINPFALZ-Verbreitungskarte-2026.pdf",
+   "was": "Verbreitungskarte mit den zwölf Lokalausgaben (Stand Januar 2026)"
+  },
+  {
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/04/BBE-Verbreitungskarte_gueltig-ab-April-2026.pdf",
+   "was": "Orte je Lokalausgabe und Beilagengebiet"
+  },
+  {
+   "url": "https://www.rheinpfalz.de/REST/frontend/download/b2IvNDAwMC8yMDAwMDMyXzFfb3J0c2xpc3RlLnBkZg,,/ortsliste.pdf",
+   "was": "Zuordnung der Orte zu den Lokalausgaben"
+  },
+  {
+   "url": "https://epaper.rheinpfalz.de/",
+   "was": "Lokalausgabe erscheint aktuell (25.12.2026)"
+  },
+  {
+   "url": "https://www.rheinpfalz.de/impressum.html",
+   "was": "Verlag und Herausgeber"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1431481-2",
+   "was": "Laufzeit laut Zeitschriftendatenbank"
+  },
+  {
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/10/MWS-Mediadaten-2026.pdf",
+   "was": "Ausgabe, ZIS-Nummer und Auflage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Die_Rheinpfalz",
+   "was": "Format, Lokalausgaben"
+  }
+ ],
+ "ivw": ["1569"],
+ "ivw_notiz": "Die IVW-Zahl umfasst auch die Germersheimer Rundschau."
+}

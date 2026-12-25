@@ -1,0 +1,81 @@
+{
+ "id": "rhein-lahn-zeitung",
+ "name": "Rhein-Lahn-Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "rhein-zeitung",
+ "mantel": {
+  "von": "rhein-zeitung",
+  "text": "Überregionale Seiten der Rhein-Zeitung aus Koblenz"
+ },
+ "verlag": "Mittelrhein-Verlag GmbH",
+ "gruppe": "Mittelrhein-Verlag",
+ "sitz": {
+  "ort": "Bad Ems",
+  "ags": "07141006"
+ },
+ "website": "https://www.rhein-zeitung.de/lokales/rhein-lahn-zeitung/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Heimatausgabe der Rhein-Zeitung für den Rhein-Lahn-Kreis. Der Verlag übernahm 1950 die Lahn-Zeitung, den heutigen Namen trägt die Ausgabe seit dem 1. April 1985. Bis 2023 gab es eine eigene Ausgabe für Diez.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Rhein-Lahn-Zeitung",
+   "belegung": "B2",
+   "kern": ["07141001", "07141002", "07141003", "07141004", "07141005", "07141006", "07141008", "07141009", "07141010", "07141011", "07141012", "07141013", "07141014", "07141015", "07141016", "07141018", "07141019", "07141020", "07141021", "07141022", "07141023", "07141024", "07141025", "07141026", "07141027", "07141029", "07141030", "07141031", "07141032", "07141033", "07141034", "07141035", "07141036", "07141037", "07141038", "07141039", "07141040", "07141041", "07141042", "07141043", "07141044", "07141045", "07141046", "07141047", "07141049", "07141050", "07141051", "07141052", "07141053", "07141054", "07141055", "07141057", "07141058", "07141059", "07141060", "07141061", "07141062", "07141063", "07141064", "07141065", "07141066", "07141067", "07141068", "07141069", "07141070", "07141071", "07141072", "07141073", "07141074", "07141075", "07141076", "07141077", "07141078", "07141079", "07141080", "07141081", "07141082", "07141083", "07141084", "07141085", "07141086", "07141087", "07141088", "07141089", "07141091", "07141092", "07141093", "07141094", "07141095", "07141096", "07141097", "07141098", "07141099", "07141100", "07141101", "07141102", "07141103", "07141104", "07141105", "07141106", "07141107", "07141108", "07141109", "07141110", "07141111", "07141112", "07141113", "07141114", "07141115", "07141116", "07141117", "07141118", "07141120", "07141121", "07141122", "07141124", "07141125", "07141126", "07141127", "07141128", "07141129", "07141130", "07141131", "07141132", "07141133", "07141134", "07141135", "07141136", "07141137", "07141138", "07141139", "07141140", "07141141", "07141201", "07141501", "07141502", "07141503"],
+   "auflage": {
+    "stand": "2026-Q2",
+    "quelle": "Anzeigenpreisliste Nr. 86, Seite 15; samstags, mit E-Paper",
+    "sa": 8515
+   },
+   "beleg": [
+    {
+     "titel": "Anzeigenpreisliste Nr. 86",
+     "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf",
+     "seite": 15,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Anzeigenpreisliste Nr. 86",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf",
+   "was": "Ausgaben, Karte und Auflage 2027"
+  },
+  {
+   "url": "https://epaper.rhein-zeitung.de/titles/preferred/choose",
+   "was": "Liste der aktuellen Ausgaben (25.12.2026)"
+  },
+  {
+   "url": "https://www.rhein-zeitung.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Rhein-Zeitung",
+   "was": "Geschichte der Ausgaben, Format"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1398909-1",
+   "was": "Ausgabe Diez 1997 bis 2023"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr nennt der Verlag nicht, Lokalausgaben im Gebiet gibt es seit 1947.",
+ "ivw": ["4252"]
+}

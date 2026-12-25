@@ -22,12 +22,7 @@
    "id": "bonn",
    "name": "Bonn und Hardtberg",
    "belegung": "BN",
-   "teile": [
-    {
-     "gemeinde": "05314000",
-     "teil": "Bonn, Hardtberg"
-    }
-   ],
+   "kern": ["05314000"],
    "beleg": [
     {
      "titel": "General-Anzeiger Mediadaten Prospektbeilagen 2027",
@@ -49,7 +44,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Anzeigen lassen sich nur zusammen mit Beuel buchen, Beilagen einzeln. Bonn und Beuel haben zusammen 19.203 verkaufte Exemplare (Preisliste Nr. 67, Seite 10)."
+   "notiz": "Umfasst die Stadtbezirke Bonn und Hardtberg. Beuel und Bad Godesberg haben eigene Ausgaben. Anzeigen lassen sich nur zusammen mit Beuel buchen, Beilagen einzeln. Bonn und Beuel haben zusammen 19.203 verkaufte Exemplare (Preisliste Nr. 67, Seite 10)."
   },
   {
    "id": "beuel",

@@ -1,0 +1,77 @@
+{
+ "id": "westerwaelder-zeitung",
+ "name": "Westerwälder Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "rhein-zeitung",
+ "mantel": {
+  "von": "rhein-zeitung",
+  "text": "Überregionale Seiten der Rhein-Zeitung aus Koblenz"
+ },
+ "verlag": "Mittelrhein-Verlag GmbH",
+ "gruppe": "Mittelrhein-Verlag",
+ "sitz": {
+  "ort": "Montabaur",
+  "ags": "07143048"
+ },
+ "website": "https://www.rhein-zeitung.de/lokales/westerwaelder-zeitung/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Heimatausgabe der Rhein-Zeitung für den Westerwaldkreis. Eine Lokalausgabe gibt es seit 1946, den Titel Westerwälder Zeitung übernahm der Verlag 1950.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Westerwälder Zeitung",
+   "belegung": "F",
+   "kern": ["07143001", "07143003", "07143005", "07143006", "07143007", "07143008", "07143009", "07143010", "07143011", "07143012", "07143013", "07143015", "07143018", "07143019", "07143020", "07143021", "07143022", "07143023", "07143024", "07143025", "07143026", "07143027", "07143028", "07143029", "07143030", "07143031", "07143032", "07143033", "07143034", "07143036", "07143037", "07143038", "07143039", "07143040", "07143041", "07143042", "07143044", "07143045", "07143046", "07143047", "07143048", "07143049", "07143050", "07143051", "07143052", "07143053", "07143054", "07143055", "07143056", "07143057", "07143058", "07143059", "07143060", "07143061", "07143062", "07143064", "07143065", "07143066", "07143067", "07143068", "07143069", "07143070", "07143071", "07143072", "07143073", "07143074", "07143075", "07143077", "07143078", "07143079", "07143080", "07143081", "07143082", "07143084", "07143085", "07143200", "07143202", "07143203", "07143204", "07143205", "07143206", "07143207", "07143208", "07143209", "07143210", "07143211", "07143212", "07143213", "07143214", "07143215", "07143216", "07143218", "07143219", "07143220", "07143221", "07143222", "07143223", "07143224", "07143225", "07143226", "07143227", "07143228", "07143229", "07143230", "07143231", "07143232", "07143233", "07143234", "07143235", "07143236", "07143237", "07143238", "07143239", "07143240", "07143241", "07143242", "07143243", "07143244", "07143245", "07143246", "07143247", "07143248", "07143249", "07143250", "07143251", "07143252", "07143253", "07143254", "07143255", "07143256", "07143257", "07143258", "07143259", "07143260", "07143261", "07143262", "07143263", "07143264", "07143265", "07143266", "07143267", "07143268", "07143269", "07143270", "07143271", "07143272", "07143273", "07143274", "07143275", "07143276", "07143277", "07143278", "07143279", "07143280", "07143281", "07143282", "07143283", "07143284", "07143285", "07143286", "07143287", "07143288", "07143289", "07143290", "07143291", "07143292", "07143293", "07143294", "07143295", "07143296", "07143297", "07143298", "07143299", "07143300", "07143301", "07143302", "07143303", "07143304", "07143305", "07143306", "07143307", "07143308", "07143309", "07143310", "07143311", "07143312", "07143313", "07143314", "07143315", "07143316", "07143501", "07143502"],
+   "auflage": {
+    "stand": "2026-Q2",
+    "quelle": "Anzeigenpreisliste Nr. 86, Seite 15; samstags, mit E-Paper",
+    "sa": 14898
+   },
+   "beleg": [
+    {
+     "titel": "Anzeigenpreisliste Nr. 86",
+     "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf",
+     "seite": 15,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Anzeigenpreisliste Nr. 86",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf",
+   "was": "Ausgaben, Karte und Auflage 2027"
+  },
+  {
+   "url": "https://epaper.rhein-zeitung.de/titles/preferred/choose",
+   "was": "Liste der aktuellen Ausgaben (25.12.2026)"
+  },
+  {
+   "url": "https://www.rhein-zeitung.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Rhein-Zeitung",
+   "was": "Geschichte der Ausgaben, Format"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  }
+ ],
+ "notiz": "Gründungsjahr des ursprünglichen Titels nicht eindeutig: Eine Westerwälder Zeitung ist ab 1884 in Hachenburg nachgewiesen, der Zusammenhang ist nicht belegt.",
+ "ivw": ["1608"]
+}

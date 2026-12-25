@@ -28,8 +28,8 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "102113",
-   "kern": ["01061007", "01061008", "01061018", "01061020", "01061023", "01061025", "01061059", "01061060", "01061062", "01061063", "01061070", "01061077", "01061095", "01061102", "01061110", "01061113", "01061119"],
-   "rand": ["01061002", "01061052", "01061106"],
+   "kern": ["01061007", "01061008", "01061018", "01061020", "01061023", "01061025", "01061052", "01061059", "01061060", "01061062", "01061063", "01061070", "01061077", "01061095", "01061102", "01061106", "01061110", "01061113", "01061119"],
+   "rand": ["01061002"],
    "auflage": {
     "verkauft": 1568,
     "mo_fr": 1550,
@@ -46,7 +46,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte des Verlags wurde an den Gemeindegrenzen ausgerichtet. Am westlichen Rand trifft die Fläche die Gemeindegrenzen nicht genau. Büttel, Ecklak und Kudensee sind zugeordnet, weil sie zur Wilstermarsch gehören, die Wikipedia als Gebiet nennt. Aebtissinwisch, Kleve und Vaalermoor sind Randgebiet, sie gehören vor allem zur Norddeutschen Rundschau."
+   "notiz": "Die Karte des Verlags wurde an den Gemeindegrenzen ausgerichtet. Am westlichen Rand trifft die Fläche die Gemeindegrenzen nicht genau. Büttel, Ecklak und Kudensee sind zugeordnet, weil sie zur Wilstermarsch gehören, die Wikipedia als Gebiet nennt. Aebtissinwisch ist Randgebiet, dort erscheint vor allem die Norddeutsche Rundschau."
   }
  ],
  "auflage_verlag": {
