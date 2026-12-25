@@ -1,0 +1,90 @@
+{
+ "id": "delmenhorster-kreisblatt",
+ "name": "Delmenhorster Kreisblatt",
+ "kuerzel": "dk",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "neue-osnabruecker-zeitung",
+  "text": "Überregionale Seiten von der Neuen Osnabrücker Zeitung"
+ },
+ "verlag": "DK Medien GmbH & Co. KG",
+ "gruppe": "NOZ/mh:n Medien",
+ "sitz": {
+  "ort": "Delmenhorst",
+  "ags": "03401000"
+ },
+ "website": "https://www.dk-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1832,
+ "geschichte": "Das Blatt erschien erstmals 1832. Seit 2015 ist NOZ Medien über die Gesellschaft DK Medien beteiligt.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101134",
+   "kern": ["03251037", "03401000", "03458001", "03458002", "03458003", "03458004", "03458005", "03458006", "03458008", "03458010", "03458011", "03458012", "03458014", "03458015", "03461001", "03461006"],
+   "teile": [
+    {
+     "gemeinde": "04011000",
+     "teil": "Huchting, Strom, Seehausen, Woltmershausen, Neustadt, Kattenturm, Kattenesch"
+    }
+   ],
+   "auflage": {
+    "verkauft": 8964,
+    "verbreitet": 16018,
+    "gedruckt": 8242,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Delmenhorster Kreisblatt 2026",
+     "url": "https://noz-mhn.de/app/uploads/2026/03/Mediadaten-Delmenhorster-Kreisblatt-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte umrandet das Verbreitungsgebiet mit einer klaren Linie, Delmenhorst ist darin nur dunkler gefärbt. In Bremen reicht es bis zur Weser, beschriftet ist dort nur Huchting. Die übrigen Bremer Ortsteile sind aus der Grenzlinie abgelesen. Im Osten schneidet sie den Stadtteil Obervieland, Arsten und Habenhausen liegen außerhalb."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 8964,
+  "verbreitet": 16018,
+  "gedruckt": 8242,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Zahlen, Daten, Fakten, Preisliste Nr. 63",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://noz-mhn.de/app/uploads/2026/03/Mediadaten-Delmenhorster-Kreisblatt-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Delmenhorster_Kreisblatt",
+   "was": "Gründungsjahr, Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_Osnabr%C3%BCcker_Zeitung",
+   "was": "Geschichte, Kopfblätter"
+  },
+  {
+   "url": "https://www.dk-online.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://mein.dk-online.de/epaper",
+   "was": "Aktuelle Ausgabe, nur eine Ausgabe im E-Paper"
+  }
+ ],
+ "notiz": "Eine eigene Ausgabe für Ganderkesee und den Landkreis Oldenburg, die es seit 2008 gab, steht weder in der Preisliste 2026 noch in der Ausgabenliste des E-Papers.",
+ "ivw": ["1040"]
+}

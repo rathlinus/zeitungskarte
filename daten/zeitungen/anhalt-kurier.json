@@ -1,0 +1,135 @@
+{
+ "id": "anhalt-kurier",
+ "name": "Anhalt-Kurier",
+ "weitere_namen": ["AnhaltKurier"],
+ "art": "lokalausgabe",
+ "gehoert_zu": "mitteldeutsche-zeitung",
+ "mantel": {
+  "von": "mitteldeutsche-zeitung",
+  "text": "Mantel der Mitteldeutschen Zeitung aus Halle, Politik und Wirtschaft mit Inhalten der Neuen Berliner Redaktionsgesellschaft (NBR)"
+ },
+ "verlag": "Mediengruppe Mitteldeutsche Zeitung GmbH & Co. KG",
+ "gruppe": "Bauer Media Group / Mediengruppe Mitteldeutschland",
+ "sitz": {
+  "ort": "Dessau-Roßlau",
+  "ags": "15001000"
+ },
+ "website": "https://www.mz.de/lokal/dessau-rosslau",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Mitteldeutschen Zeitung, die 1990 aus der SED-Bezirkszeitung „Freiheit“ hervorging und seit 2020 zur Bauer Media Group gehört.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100489",
+   "kern": ["15001000"],
+   "auflage": {
+    "verkauft": 8801,
+    "verbreitet": 9600,
+    "gedruckt": 7728,
+    "stand": "2026-Q3",
+    "mo_fr": 8773,
+    "sa": 8969,
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2025 Sachsen-Anhalt (wiederhergestellte Archivkopie)",
+     "url": "https://web.archive.org/web/20250709115620id_/https://www.media-mitteldeutschland.de/uploads/J0aPOUxP/Media-Daten-MM-Sachsen-Anhalt-2025.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 1c 2024",
+     "url": "https://web.archive.org/web/20240622033805id_/https://www.media-mitteldeutschland.de/uploads/fpOH8GJS/Preisliste-Nr-1c__ab08_06_2024__KLEIN.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Belegungskarte Super Sonntag Juli 2022 (Bild aus Archivkopie)",
+     "url": "https://web.archive.org/web/20230207084612id_/https://www.media-mitteldeutschland.de/uploads/pRDT6GzV/KarteWS-Sued_SuSo_ab07.2022.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "MZ Preisliste Nr. 27",
+     "url": "https://www.abschied-nehmen.de/data/66/editor/file/Preisliste27-MZ-web.pdf",
+     "seite": 13,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet aus den Karten des Verlags: Einzelkarte der Lokalausgabe (Preisliste 2015) und gemeindegenaue Karte des Anzeigenblatts Super Sonntag, das dieselben Belegungen hat (Juli 2022). Beide zeigen genau die Stadt Dessau-Roßlau. Die Übersichtskarte von 2024 zieht die Grenze gröber und schließt den Westen von Coswig ein; die Orte dort stehen auf der Karte der Ausgabe Wittenberg."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 8801,
+  "verbreitet": 9600,
+  "gedruckt": 7728,
+  "stand": "2026-Q3",
+  "mo_fr": 8773,
+  "sa": 8969,
+  "beleg": "IVW 3. Quartal 2026, Mitteldeutsche Zeitung Dessau, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preise für gewerbliche Firmennachrufe 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://web.archive.org/web/20260216225438id_/https://www.media-mitteldeutschland.de/uploads/6waFMaA8/Anlage1gewerblicheFirmennachrufe2026_MZ-NTB-SuSo.pdf"
+  },
+  {
+   "titel": "Mediadaten 2025 Sachsen-Anhalt (wiederhergestellte Archivkopie)",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://web.archive.org/web/20250709115620id_/https://www.media-mitteldeutschland.de/uploads/J0aPOUxP/Media-Daten-MM-Sachsen-Anhalt-2025.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 1c",
+   "gueltig_ab": "2024-06-08",
+   "url": "https://web.archive.org/web/20240622033805id_/https://www.media-mitteldeutschland.de/uploads/fpOH8GJS/Preisliste-Nr-1c__ab08_06_2024__KLEIN.pdf"
+  },
+  {
+   "titel": "MZ Preisliste Nr. 35b",
+   "gueltig_ab": "2023-10-16",
+   "url": "https://web.archive.org/web/20231024203417id_/https://www.media-mitteldeutschland.de/uploads/P2dKwEXH/Preisliste2023_MZ__ab_16_10_2023__WEB.pdf"
+  },
+  {
+   "titel": "Belegungskarte Super Sonntag Juli 2022 (Bild aus Archivkopie)",
+   "gueltig_ab": "2022-07-01",
+   "url": "https://web.archive.org/web/20230207084612id_/https://www.media-mitteldeutschland.de/uploads/pRDT6GzV/KarteWS-Sued_SuSo_ab07.2022.pdf"
+  },
+  {
+   "titel": "MZ Preisliste Nr. 27",
+   "gueltig_ab": "2015-01-01",
+   "url": "https://www.abschied-nehmen.de/data/66/editor/file/Preisliste27-MZ-web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.mz.de/dashboard.act",
+   "was": "Erscheint aktuell (Ausgabe vom 24.12.2026), Liste der Regionen"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Mitteldeutsche_Zeitung",
+   "was": "Geschichte, Eigentümer, Namen der Lokalausgaben"
+  },
+  {
+   "url": "https://kress.de/news/detail/beitrag/137258-mz-chefredakteur-hartmut-augustin-warnt-investigativ-teams-senden-das-falsche-signal.html",
+   "was": "Namen der Lokalausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2024/volksstimme-und-mitteldeutsche-zeitung-sind-mantelpartner-der-neuen-berliner-redaktionsgesellschaft",
+   "was": "Politik und Wirtschaft von der NBR seit Juli 2024"
+  }
+ ],
+ "notiz": "Neuere Preislisten verschickt der Vermarkter nur auf Anfrage. Die Mediadaten 2025 stammen aus einer unvollständigen Archivkopie; die Karte dort hat dieselben Grenzen wie die der Preisliste Nr. 1c von 2024. Auf der Titelseite steht heute „Mitteldeutsche Zeitung“ mit der Region; der Name „Anhalt-Kurier“ bezeichnet die Lokalausgabe.",
+ "ivw": ["2578"]
+}

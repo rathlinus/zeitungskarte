@@ -1,0 +1,420 @@
+{
+ "id": "neue-presse-hannover",
+ "name": "Neue Presse",
+ "kuerzel": "NP",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Verlagsgesellschaft Madsack GmbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Hannover",
+  "ags": "03241001"
+ },
+ "website": "https://www.neuepresse.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Vorgänger ist die Hannoversche Presse, die ab 19. Juli 1946 erschien. Sie hieß ab April 1971 Neue Hannoversche Presse und trägt seit 1981 den heutigen Namen.",
+ "ausgaben": [
+  {
+   "id": "stadt-hannover",
+   "name": "Stadt Hannover",
+   "belegung": "100",
+   "kern": ["03241001"],
+   "beleg": [
+    {
+     "titel": "HAZ NP Karte Hannover Gesamt (100)",
+     "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-np-100.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Zur Ausgabe gehört donnerstags einer der vier Stadt-Anzeiger."
+  },
+  {
+   "id": "langenhagen-wedemark",
+   "name": "Langenhagen / Wedemark",
+   "belegung": "3261",
+   "kern": ["03241010", "03241019"],
+   "beleg": [
+    {
+     "titel": "HAZ NP Karte Region Hannover Nord (3261)",
+     "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-3261.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Buchbar als Teil der Belegung Region Hannover Nord (3261). Dafür meldet die IVW im 3. Quartal 2026 8.261 verkaufte Exemplare von HAZ und NP zusammen."
+  },
+  {
+   "id": "burgwedel-isernhagen",
+   "name": "Burgwedel / Isernhagen",
+   "belegung": "3261",
+   "kern": ["03241004", "03241008"],
+   "beleg": [
+    {
+     "titel": "HAZ NP Karte Region Hannover Nord (3261)",
+     "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-3261.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Buchbar als Teil der Belegung Region Hannover Nord (3261). Dafür meldet die IVW im 3. Quartal 2026 8.261 verkaufte Exemplare von HAZ und NP zusammen."
+  },
+  {
+   "id": "neustadt",
+   "name": "Neustadt",
+   "belegung": "4010",
+   "kern": ["03241012"],
+   "beleg": [
+    {
+     "titel": "HAZ NP Karte Region Hannover Nordwest (4010)",
+     "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-4010.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Buchbar als Teil der Belegung Region Hannover Nordwest (4010). Dafür meldet die IVW im 3. Quartal 2026 9.968 verkaufte Exemplare von HAZ und NP zusammen."
+  },
+  {
+   "id": "wunstorf",
+   "name": "Wunstorf",
+   "belegung": "4010",
+   "kern": ["03241021"],
+   "beleg": [
+    {
+     "titel": "HAZ NP Karte Region Hannover Nordwest (4010)",
+     "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-4010.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Buchbar als Teil der Belegung Region Hannover Nordwest (4010). Dafür meldet die IVW im 3. Quartal 2026 9.968 verkaufte Exemplare von HAZ und NP zusammen."
+  },
+  {
+   "id": "garbsen-seelze",
+   "name": "Garbsen / Seelze",
+   "belegung": "4010",
+   "kern": ["03241005", "03241015"],
+   "beleg": [
+    {
+     "titel": "HAZ NP Karte Region Hannover Nordwest (4010)",
+     "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-4010.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Buchbar als Teil der Belegung Region Hannover Nordwest (4010). Dafür meldet die IVW im 3. Quartal 2026 9.968 verkaufte Exemplare von HAZ und NP zusammen."
+  },
+  {
+   "id": "barsinghausen-wennigsen",
+   "name": "Barsinghausen / Wennigsen",
+   "belegung": "3271",
+   "kern": ["03241002", "03241020"],
+   "beleg": [
+    {
+     "titel": "HAZ NP Karte Region Hannover West (3271)",
+     "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-3271.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Buchbar als Teil der Belegung Region Hannover West (3271). Dafür meldet die IVW im 3. Quartal 2026 6.113 verkaufte Exemplare von HAZ und NP zusammen."
+  },
+  {
+   "id": "gehrden-ronnenberg",
+   "name": "Gehrden / Ronnenberg",
+   "belegung": "3271",
+   "kern": ["03241006", "03241014"],
+   "beleg": [
+    {
+     "titel": "HAZ NP Karte Region Hannover West (3271)",
+     "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-3271.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Buchbar als Teil der Belegung Region Hannover West (3271). Dafür meldet die IVW im 3. Quartal 2026 6.113 verkaufte Exemplare von HAZ und NP zusammen."
+  },
+  {
+   "id": "springe",
+   "name": "Springe",
+   "belegung": "3273",
+   "kern": ["03241017", "03252002"],
+   "beleg": [
+    {
+     "titel": "HAZ NP Karte Region Hannover Südwest (3273)",
+     "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-3273.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zählt Bad Münder dazu. Buchbar als Teil der Belegung Region Hannover Südwest (3273). Dafür meldet die IVW im 3. Quartal 2026 1.543 verkaufte Exemplare von HAZ und NP zusammen."
+  },
+  {
+   "id": "hemmingen-pattensen",
+   "name": "Hemmingen / Pattensen",
+   "belegung": "3291",
+   "kern": ["03241007", "03241013"],
+   "beleg": [
+    {
+     "titel": "HAZ NP Karte Region Hannover Süd (3291)",
+     "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-3291.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Buchbar als Teil der Belegung Region Hannover Süd (3291). Dafür meldet die IVW im 3. Quartal 2026 6.164 verkaufte Exemplare von HAZ und NP zusammen."
+  },
+  {
+   "id": "laatzen-sarstedt",
+   "name": "Laatzen / Sarstedt",
+   "belegung": "3291",
+   "kern": ["03241009", "03254028"],
+   "beleg": [
+    {
+     "titel": "HAZ NP Karte Region Hannover Süd (3291)",
+     "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-3291.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Buchbar als Teil der Belegung Region Hannover Süd (3291). Dafür meldet die IVW im 3. Quartal 2026 6.164 verkaufte Exemplare von HAZ und NP zusammen."
+  },
+  {
+   "id": "lehrte-sehnde",
+   "name": "Lehrte / Sehnde",
+   "belegung": "3281",
+   "kern": ["03241011", "03241016"],
+   "beleg": [
+    {
+     "titel": "HAZ NP Karte Region Hannover Ost (3281)",
+     "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-3281.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Buchbar als Teil der Belegung Region Hannover Ost (3281). Dafür meldet die IVW im 3. Quartal 2026 6.443 verkaufte Exemplare von HAZ und NP zusammen."
+  },
+  {
+   "id": "burgdorf-uetze",
+   "name": "Burgdorf / Uetze",
+   "belegung": "3281",
+   "kern": ["03241003", "03241018"],
+   "beleg": [
+    {
+     "titel": "HAZ NP Karte Region Hannover Ost (3281)",
+     "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-3281.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Buchbar als Teil der Belegung Region Hannover Ost (3281). Dafür meldet die IVW im 3. Quartal 2026 6.443 verkaufte Exemplare von HAZ und NP zusammen."
+  },
+  {
+   "id": "stadt-anzeiger-nord",
+   "name": "Stadt-Anzeiger Nord",
+   "belegung": "322",
+   "teile": [
+    {
+     "gemeinde": "03241001",
+     "teil": "Stöcken, Marienwerder, Nordhafen, Vinnhorst, Brinkhafen, Ledeburg, Vahrenheide, Hainholz, Leinhausen, Herrenhausen, Vahrenwald, Nordstadt, Mitte"
+    }
+   ],
+   "auflage": {
+    "verkauft": 3121,
+    "verbreitet": 3171,
+    "gedruckt": 3679,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, wöchentlich, HAZ und NP zusammen, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "HAZ NP Karte Stadt-Anzeiger Nord (322)",
+     "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-322.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Wöchentliche Stadtteilbeilage der Hannover-Ausgabe, erscheint donnerstags."
+  },
+  {
+   "id": "stadt-anzeiger-west",
+   "name": "Stadt-Anzeiger West",
+   "belegung": "323",
+   "teile": [
+    {
+     "gemeinde": "03241001",
+     "teil": "Ahlem, Limmer, Linden-Nord, Linden-Mitte, Linden-Süd, Calenberger Neustadt, Davenstedt, Badenstedt, Bornum, Ricklingen, Mühlenberg, Wettbergen"
+    }
+   ],
+   "auflage": {
+    "verkauft": 4963,
+    "verbreitet": 4992,
+    "gedruckt": 5431,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, wöchentlich, HAZ und NP zusammen, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "HAZ NP Karte Stadt-Anzeiger West (323)",
+     "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-323.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Wöchentliche Stadtteilbeilage der Hannover-Ausgabe, erscheint donnerstags."
+  },
+  {
+   "id": "stadt-anzeiger-sued",
+   "name": "Stadt-Anzeiger Süd",
+   "belegung": "324",
+   "teile": [
+    {
+     "gemeinde": "03241001",
+     "teil": "Bult, Südstadt, Waldheim, Waldhausen, Kirchrode, Anderten, Seelhorst, Bemerode, Döhren, Mittelfeld, Wülfel, Wülferode"
+    }
+   ],
+   "auflage": {
+    "verkauft": 6759,
+    "verbreitet": 6790,
+    "gedruckt": 7372,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, wöchentlich, HAZ und NP zusammen, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "HAZ NP Karte Stadt-Anzeiger Süd (324)",
+     "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-324.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Wöchentliche Stadtteilbeilage der Hannover-Ausgabe, erscheint donnerstags."
+  },
+  {
+   "id": "stadt-anzeiger-ost",
+   "name": "Stadt-Anzeiger Ost",
+   "belegung": "325",
+   "teile": [
+    {
+     "gemeinde": "03241001",
+     "teil": "Isernhagen-Süd, Bothfeld, Sahlkamp, Lahe, Groß-Buchholz, List, Misburg-Nord, Misburg-Süd, Oststadt, Heideviertel, Zoo, Kleefeld"
+    }
+   ],
+   "auflage": {
+    "verkauft": 8854,
+    "verbreitet": 8899,
+    "gedruckt": 9564,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, wöchentlich, HAZ und NP zusammen, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "HAZ NP Karte Stadt-Anzeiger Ost (325)",
+     "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-325.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Wöchentliche Stadtteilbeilage der Hannover-Ausgabe, erscheint donnerstags."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 91461,
+  "verbreitet": 94715,
+  "gedruckt": 71570,
+  "stand": "2026-Q3",
+  "mo_fr": 89805,
+  "sa": 99874,
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper, Neue Presse und Hannoversche Allgemeine zusammen"
+ },
+ "mediadaten": [
+  {
+   "titel": "HAZ NP Karte Hannover Gesamt (100)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-np-100.svg"
+  },
+  {
+   "titel": "HAZ NP Karte Region Hannover Nord (3261)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-3261.svg"
+  },
+  {
+   "titel": "HAZ NP Karte Region Hannover Nordwest (4010)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-4010.svg"
+  },
+  {
+   "titel": "HAZ NP Karte Region Hannover West (3271)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-3271.svg"
+  },
+  {
+   "titel": "HAZ NP Karte Region Hannover Südwest (3273)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-3273.svg"
+  },
+  {
+   "titel": "HAZ NP Karte Region Hannover Süd (3291)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-3291.svg"
+  },
+  {
+   "titel": "HAZ NP Karte Region Hannover Ost (3281)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-3281.svg"
+  },
+  {
+   "titel": "HAZ NP Karte Stadt-Anzeiger Nord (322)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-322.svg"
+  },
+  {
+   "titel": "HAZ NP Karte Stadt-Anzeiger West (323)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-323.svg"
+  },
+  {
+   "titel": "HAZ NP Karte Stadt-Anzeiger Süd (324)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-324.svg"
+  },
+  {
+   "titel": "HAZ NP Karte Stadt-Anzeiger Ost (325)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://haz.2027.mediadaten.online/wp-content/uploads/sites/5/2023/11/karte-haz-325.svg"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://haz.2027.mediadaten.online/angebote/neue-presse/",
+   "was": "Ausgaben, Belegungen und Karten 2027"
+  },
+  {
+   "url": "https://www.neuepresse.de/impressum/",
+   "was": "Verlag und Redaktionsgesellschaft"
+  },
+  {
+   "url": "https://epaper.neuepresse.de/ausgaben/",
+   "was": "Lokalausgaben vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=tit%3D%22Neue+Hannoversche+Presse%22&recordSchema=MARC21-xml",
+   "was": "Gründung und Titelwechsel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Hannoversche Allgemeine Zeitung und Neue Presse haben dieselben Lokalausgaben und werden zusammen vermarktet. Die Redaktion gehört zur Neue Presse Redaktion GmbH & Co. KG.",
+ "ivw": ["1888"],
+ "ivw_notiz": "Die IVW meldet HAZ und NP gemeinsam als HAZ/NP Hannover (100)."
+}

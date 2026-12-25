@@ -1,0 +1,347 @@
+{
+ "id": "general-anzeiger-bonn",
+ "name": "General-Anzeiger",
+ "kuerzel": "GA",
+ "art": "hauptzeitung",
+ "verlag": "General-Anzeiger Bonn GmbH",
+ "gruppe": "Rheinische Post Mediengruppe",
+ "sitz": {
+  "ort": "Bonn",
+  "ags": "05314000"
+ },
+ "website": "https://ga.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1889,
+ "geschichte": "Der General-Anzeiger erschien erstmals 1889, die Wurzeln des Verlags der Familie Neusser reichen bis 1725 zurück. Seit dem 1. Juni 2018 gehört er zur Rheinische Post Mediengruppe.",
+ "ausgaben": [
+  {
+   "id": "bonn",
+   "name": "Bonn und Hardtberg",
+   "belegung": "BN",
+   "teile": [
+    {
+     "gemeinde": "05314000",
+     "teil": "Bonn, Hardtberg"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "General-Anzeiger Mediadaten Prospektbeilagen 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2026/11/2027_Mediadaten_Prospektbeilagen.pdf",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 10,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 8,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Anzeigen lassen sich nur zusammen mit Beuel buchen, Beilagen einzeln. Bonn und Beuel haben zusammen 19.203 verkaufte Exemplare (Preisliste Nr. 67, Seite 10)."
+  },
+  {
+   "id": "beuel",
+   "name": "Beuel",
+   "belegung": "BE",
+   "teile": [
+    {
+     "gemeinde": "05314000",
+     "teil": "Beuel"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "General-Anzeiger Mediadaten Prospektbeilagen 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2026/11/2027_Mediadaten_Prospektbeilagen.pdf",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 10,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 8,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Rechtsrheinischer Stadtbezirk von Bonn. Einzeln nur für Beilagen buchbar."
+  },
+  {
+   "id": "bad-godesberg",
+   "name": "Bad Godesberg",
+   "belegung": "GO",
+   "kern": ["05382072"],
+   "teile": [
+    {
+     "gemeinde": "05314000",
+     "teil": "Bad Godesberg"
+    }
+   ],
+   "auflage": {
+    "verkauft": 5877,
+    "verbreitet": 6060,
+    "gedruckt": 5902,
+    "quelle": "Preisliste Nr. 67, Seite 10, anteilige Berechnung des Verlags"
+   },
+   "beleg": [
+    {
+     "titel": "General-Anzeiger Mediadaten Prospektbeilagen 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2026/11/2027_Mediadaten_Prospektbeilagen.pdf",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 10,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 8,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "vorgebirge-nord",
+   "name": "Vorgebirge Nord",
+   "belegung": "VON",
+   "kern": ["05382004", "05382012"],
+   "beleg": [
+    {
+     "titel": "General-Anzeiger Mediadaten Prospektbeilagen 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2026/11/2027_Mediadaten_Prospektbeilagen.pdf",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 10,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 8,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Teil der Rhein-Sieg-Zeitung linksrheinisch (VO), die zusammen 7.838 verkaufte Exemplare hat."
+  },
+  {
+   "id": "vorgebirge-sued",
+   "name": "Vorgebirge Süd",
+   "belegung": "VOS",
+   "kern": ["05382032", "05382048", "05382064"],
+   "beleg": [
+    {
+     "titel": "General-Anzeiger Mediadaten Prospektbeilagen 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2026/11/2027_Mediadaten_Prospektbeilagen.pdf",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 10,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 8,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Teil der Rhein-Sieg-Zeitung linksrheinisch (VO), die zusammen 7.838 verkaufte Exemplare hat."
+  },
+  {
+   "id": "rhein-sieg",
+   "name": "Rhein-Sieg-Zeitung rechtsrheinisch",
+   "belegung": "SU",
+   "kern": ["05382020", "05382044", "05382056", "05382060", "05382068"],
+   "auflage": {
+    "verkauft": 3962,
+    "verbreitet": 4186,
+    "gedruckt": 4363,
+    "quelle": "Preisliste Nr. 67, Seite 10, anteilige Berechnung des Verlags"
+   },
+   "beleg": [
+    {
+     "titel": "General-Anzeiger Mediadaten Prospektbeilagen 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2026/11/2027_Mediadaten_Prospektbeilagen.pdf",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 10,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 8,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "siebengebirge",
+   "name": "Siebengebirge",
+   "belegung": "SI",
+   "kern": ["05382024"],
+   "beleg": [
+    {
+     "titel": "General-Anzeiger Mediadaten Prospektbeilagen 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2026/11/2027_Mediadaten_Prospektbeilagen.pdf",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 10,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 8,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Für Anzeigen nur zusammen mit Bad Honnef buchbar, beide haben zusammen 5.025 verkaufte Exemplare."
+  },
+  {
+   "id": "bad-honnef",
+   "name": "Bad Honnef und nördlicher Kreis Neuwied",
+   "belegung": "BH",
+   "kern": ["05382008", "07138003", "07138004", "07138008", "07138009", "07138019", "07138024", "07138037", "07138038", "07138041", "07138055", "07138062", "07138063", "07138068", "07138073", "07138075", "07138077", "07138080", "07138501"],
+   "rand": ["07138044"],
+   "beleg": [
+    {
+     "titel": "General-Anzeiger Mediadaten Prospektbeilagen 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2026/11/2027_Mediadaten_Prospektbeilagen.pdf",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 10,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 8,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Neustadt (Wied) liegt nur auf der Übersichtskarte (Seite 8) im Gebiet, auf den Karten der Ausgaben nicht, und steht deshalb als Randgebiet."
+  },
+  {
+   "id": "rhein-ahr",
+   "name": "Rhein-Ahr-Zeitung",
+   "belegung": "AH",
+   "kern": ["07131003", "07131006", "07131007", "07131011", "07131017", "07131036", "07131049", "07131068", "07131070", "07131077", "07131090"],
+   "rand": ["07131002", "07131014", "07131025", "07131027", "07131039", "07131081"],
+   "auflage": {
+    "verkauft": 1898,
+    "verbreitet": 1989,
+    "gedruckt": 2287,
+    "quelle": "Preisliste Nr. 67, Seite 10, anteilige Berechnung des Verlags"
+   },
+   "beleg": [
+    {
+     "titel": "General-Anzeiger Mediadaten Prospektbeilagen 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2026/11/2027_Mediadaten_Prospektbeilagen.pdf",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 10,
+     "art": "karte"
+    },
+    {
+     "titel": "General-Anzeiger Mediadaten Print 2027",
+     "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf",
+     "seite": 8,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte ist über die Gemeindegrenzen gelegt. Die Karten der Ausgaben enden südlich von Altenahr und Bad Breisig, die Übersichtskarte (Seite 8) reicht weiter in beide Verbandsgemeinden hinein. Die Orte, die nur dort im Gebiet liegen, stehen als Randgebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 42857,
+  "verbreitet": 44247,
+  "gedruckt": 38818,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "General-Anzeiger Mediadaten Print 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://medien.ga.de/wp-content/uploads/2027/2027_Mediadaten_Print.pdf"
+  },
+  {
+   "titel": "General-Anzeiger Mediadaten Prospektbeilagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://medien.ga.de/wp-content/uploads/2026/11/2027_Mediadaten_Prospektbeilagen.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/General-Anzeiger_(Bonn)",
+   "was": "Geschichte, Eigentümer, Lokalausgaben"
+  },
+  {
+   "url": "https://ga.de/verlag/impressum/impressum_aid-86621835",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://medien.ga.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026, erscheint montags bis samstags"
+  }
+ ],
+ "notiz": "Die Namen Rhein-Sieg-Zeitung und Rhein-Ahr-Zeitung stehen in der Preisliste für Lokalausgaben des General-Anzeigers, der Titelkopf ist in allen Ausgaben derselbe. Wikipedia nennt außerdem Bonner Stadtanzeiger, Bad Godesberger Nachrichten, Beueler Nachrichten und Honnefer Volkszeitung.",
+ "ivw": ["1020"]
+}

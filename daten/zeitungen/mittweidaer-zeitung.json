@@ -27,12 +27,6 @@
    "name": "Mittweidaer Zeitung",
    "belegung": "653",
    "kern": ["14522010", "14522150", "14522230", "14522300", "14522360", "14522500", "14522540", "14522570"],
-   "teile": [
-    {
-     "gemeinde": "14522510",
-     "teil": "Roßwein, Otzdorf, Grunau, Littdorf, Hohenlauft, Goldborn"
-    }
-   ],
    "auflage": {
     "verkauft": 5455,
     "stand": "2026-Q3",
@@ -53,10 +47,15 @@
     {
      "url": "https://www.freiepresse.de/mittelsachsen/mittweida",
      "art": "web"
+    },
+    {
+     "titel": "Freie Presse Ortsmenü Mittweidaer Zeitung (HTML-Auszug)",
+     "url": "https://www.freiepresse.de/mittelsachsen/mittweida",
+     "art": "web"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die vereinfachte Karte des Verlags zeigt Altmittweida, den Westen Mittweidas und den Süden Frankenbergs bei Nachbarausgaben; die Website führt diese Orte im Teil Mittweida. Bei Roßwein schneidet die Grenze auf der Karte das Stadtgebiet, die Ortsteile sind danach geschätzt. Über Döbeln berichtet die Website nur gelegentlich, auf der Karte liegt es außerhalb."
+   "notiz": "Die vereinfachte Karte des Verlags zeigt Altmittweida, den Westen Mittweidas und den Süden Frankenbergs bei Nachbarausgaben; die Website führt diese Orte im Teil Mittweida. Waldheim liegt auf der Karte am nördlichen Rand des Gebiets und steht auf der Website im Ortsmenü von Mittweida. Roßwein und Döbeln liegen nach der Karte außerhalb, die Website berichtet von dort nur gelegentlich."
   }
  ],
  "auflage_verlag": {

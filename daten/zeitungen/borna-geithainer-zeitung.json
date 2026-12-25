@@ -1,0 +1,112 @@
+{
+ "id": "borna-geithainer-zeitung",
+ "name": "Borna-Geithainer Zeitung",
+ "weitere_namen": ["LVZ Landkreis Leipzig, Borna, Geithain"],
+ "kuerzel": "BGZ",
+ "art": "lokalausgabe",
+ "gehoert_zu": "leipziger-volkszeitung",
+ "mantel": {
+  "von": "leipziger-volkszeitung",
+  "text": "Überregionaler und regionaler Teil der Leipziger Volkszeitung, mit Seiten vom RedaktionsNetzwerk Deutschland"
+ },
+ "verlag": "Leipziger Verlags- und Druckereigesellschaft mbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Borna",
+  "ags": "14729050"
+ },
+ "website": "https://www.lvz.de/lokales/leipzig-lk/borna/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag, sonntags als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 2003,
+ "geschichte": "Die Ausgabe entstand im Oktober 2003 aus der Bornaer Zeitung und der Geithainer Zeitung, zwei Lokalausgaben der Leipziger Volkszeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "BGZ / ZIS 100152",
+   "kern": ["14729010", "14729040", "14729050", "14729100", "14729140", "14729150", "14729170", "14729220", "14729260", "14729270", "14729320", "14729350", "14729360", "14729370", "14729430"],
+   "teile": [
+    {
+     "gemeinde": "14729190",
+     "teil": "Störmthal, Güldengossa, Dreiskau-Muckern"
+    }
+   ],
+   "auflage": {
+    "verkauft": 6043,
+    "verbreitet": 8089,
+    "gedruckt": 5395,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 100152"
+   },
+   "beleg": [
+    {
+     "titel": "Leipziger Volkszeitung Karte Borna Geithain",
+     "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2023/11/karte-lvz-borna-geithain.svg",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter. Großpösna, Seifertshain und Oberholz liegen in der Karte im Gebiet der Muldentalzeitung. Markkleeberg und Markranstädt sind Teil der Verlagskarte, für beide Städte gibt es zusätzlich eine eigene Ausgabe der Leipziger Volkszeitung."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6043,
+  "verbreitet": 8089,
+  "gedruckt": 5395,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3/2026, ZIS 100152"
+ },
+ "mediadaten": [
+  {
+   "titel": "Karte der Ausgabe in den Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2023/11/karte-lvz-borna-geithain.svg"
+  },
+  {
+   "titel": "Preisliste 2027, Ausgabe BGZ",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/ausgaben/leipziger-volkszeitung-borna-geithainer-zeitung-bgz/"
+  },
+  {
+   "titel": "Leipziger Volkszeitung, Ausgabenübersicht 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/angebote/leipziger-volkszeitung/"
+  },
+  {
+   "titel": "Preisliste 2027, Gesamtausgabe",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/ausgaben/leipziger-volkszeitung-gesamtausgabe/"
+  },
+  {
+   "titel": "Prospektbeilagen, Preise 2027 und Auflagen 2026",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/startseite/beilagen-tageszeitung/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://leipzig.2027.mediadaten.online/startseite/leistungsdaten-tz/verlagsangaben/",
+   "was": "Verlag, Erscheinungsweise"
+  },
+  {
+   "url": "https://epaper.lvz.de/ausgaben/",
+   "was": "Ausgabe vom 24. Dezember 2026, Sonntagsausgabe vom 20. Dezember 2026 als E-Paper"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=025223216",
+   "was": "Titelgeschichte: Vorgänger, Beginn im Oktober 2003, neuer Untertitel ab Juli 2024"
+  }
+ ],
+ "notiz": "In der Preisliste 2027 heißt die Ausgabe Leipziger Volkszeitung Borna/Geithainer Zeitung, im E-Paper LVZ Landkreis Leipzig-Borna-Geithain. Seit dem 1. Juli 2024 führt der Verlag die Ausgabe als Leipziger Volkszeitung mit dem Gebietsnamen im Untertitel.",
+ "ivw": ["2701"]
+}

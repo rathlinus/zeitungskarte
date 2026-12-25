@@ -1,0 +1,85 @@
+{
+ "id": "cuxhavener-nachrichten",
+ "name": "Cuxhavener Nachrichten",
+ "kuerzel": "CN",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "nordsee-zeitung",
+  "text": "Überregionale Seiten von der Redaktionsgemeinschaft Nordsee bei der Nordsee-Zeitung in Bremerhaven"
+ },
+ "verlag": "Cuxhaven-Niederelbe Verlagsgesellschaft mbH & Co. KG",
+ "gruppe": "Cuxhaven-Niederelbe",
+ "sitz": {
+  "ort": "Cuxhaven",
+  "ags": "03352011"
+ },
+ "website": "https://www.cnv-medien.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1976,
+ "geschichte": "Die Zeitung entstand 1976 aus der Neuen Cuxhavener Zeitung und der Cuxhavener Presse. Seit 2005 erscheint sie im selben Verlag wie die Niederelbe-Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03352011"],
+   "teile": [
+    {
+     "gemeinde": "03352061",
+     "teil": "Nordholz"
+    }
+   ],
+   "auflage": {
+    "verkauft": 6754,
+    "verbreitet": 6874,
+    "gedruckt": 5894,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "CNV Mediadaten Preisliste",
+     "url": "https://www.cnv-mediakompass.de/wp-content/uploads/2026/11/CNV-Mediadaten2027.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte markiert die Orte der Stadt Cuxhaven und Nordholz in Rot. Spieka-Neufeld, Cappel, Wanhöden, Dorum, Misselwarden und Wremen in derselben Gemeinde sind grau markiert. Die Karte erklärt die graue Farbe nicht, diese Orte sind deshalb nicht eingetragen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6754,
+  "verbreitet": 6874,
+  "gedruckt": 5894,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten und Preisliste 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.cnv-mediakompass.de/wp-content/uploads/2026/11/CNV-Mediadaten2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://cuxpedia.de/index.php?title=Cuxhavener_Nachrichten",
+   "was": "Gründung, Geschichte, Mantel und Gesellschafter"
+  },
+  {
+   "url": "https://www.cnv-medien.de/information/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Rund ein Drittel des Verlags gehört laut Cuxpedia der SPD-Medienholding DDVG. Der BDZV führt die Nordsee-Zeitung GmbH als Mitgliedsverlag, Impressum und Mediadaten nennen die Cuxhaven-Niederelbe Verlagsgesellschaft.",
+ "ivw": ["1032"]
+}

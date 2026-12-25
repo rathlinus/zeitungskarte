@@ -1,0 +1,79 @@
+{
+ "id": "elbe-jeetzel-zeitung",
+ "name": "Elbe-Jeetzel-Zeitung",
+ "kuerzel": "EJZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Druck- und Verlagsgesellschaft Köhring GmbH & Co. KG",
+ "gruppe": "Köhring",
+ "sitz": {
+  "ort": "Lüchow (Wendland)",
+  "ags": "03354018"
+ },
+ "website": "https://www.ejz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1854,
+ "geschichte": "Die Zeitung entstand aus dem Allgemeinen Anzeiger, der Zeitung für das Wendland und der Jeetzel-Zeitung. Der Verlag führt seine Zeitungsgeschichte bis 1854 zurück.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100513",
+   "kern": ["03354001", "03354002", "03354003", "03354004", "03354005", "03354006", "03354007", "03354008", "03354009", "03354010", "03354011", "03354012", "03354013", "03354014", "03354015", "03354016", "03354017", "03354018", "03354019", "03354020", "03354021", "03354022", "03354023", "03354024", "03354025", "03354026", "03354027"],
+   "auflage": {
+    "verkauft": 9285,
+    "verbreitet": 9559,
+    "gedruckt": 8398,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Elbe-Jeetzel-Zeitung Preisliste Nr. 60",
+     "url": "https://www.ejz.de/sites/default/files/static/preisliste_ejz_online_2027.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9285,
+  "verbreitet": 9559,
+  "gedruckt": 8398,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 60",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.ejz.de/sites/default/files/static/preisliste_ejz_online_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Elbe-Jeetzel-Zeitung",
+   "was": "Geschichte, Mantel und Format"
+  },
+  {
+   "url": "https://www.ejz.de/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Das Gründungsjahr 1854 stammt aus dem Titel einer Verlagsbeilage von 2004 zu 150 Jahren Zeitung im Wendland. Es gilt für die Vorgänger, nicht für den heutigen Namen.",
+ "ivw": ["1352"]
+}

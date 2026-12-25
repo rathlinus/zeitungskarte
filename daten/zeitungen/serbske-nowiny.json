@@ -1,0 +1,104 @@
+{
+ "id": "serbske-nowiny",
+ "name": "Serbske Nowiny",
+ "kuerzel": "SN",
+ "art": "minderheit",
+ "verlag": "Domowina-Verlag GmbH",
+ "gruppe": "Domowina-Verlag",
+ "sitz": {
+  "ort": "Bautzen",
+  "ags": "14625020"
+ },
+ "website": "https://www.serbske-nowiny.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr"],
+  "text": "Montag bis Freitag, als Abendzeitung",
+  "nur_epaper": []
+ },
+ "gegruendet": 1842,
+ "geschichte": "Die Zeitung in obersorbischer Sprache geht auf die Tydźenska Nowina von 1842 zurück und heißt seit 1854 Serbske Nowiny. Sie wurde 1937 von der Gestapo geschlossen und erschien ab 1947 als Nowa doba. Seit 1991 trägt sie wieder den alten Namen.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "rand": ["14625020", "14625080", "14625110", "14625120", "14625150", "14625160", "14625190", "14625230", "14625240", "14625250", "14625280", "14625290", "14625330", "14625340", "14625350", "14625360", "14625390", "14625440", "14625460", "14625470", "14625490", "14625500", "14625570", "14625610", "14625640", "14626010", "14626060", "14626100", "14626120", "14626190", "14626250", "14626260", "14626320", "14626460", "14626490", "14626560", "14626590", "14626600"],
+   "teile": [
+    {
+     "gemeinde": "14625060",
+     "teil": "Neuhof"
+    },
+    {
+     "gemeinde": "14625130",
+     "teil": "Kriepitz"
+    },
+    {
+     "gemeinde": "14625420",
+     "teil": "Milstrich"
+    },
+    {
+     "gemeinde": "14626440",
+     "teil": "Horscha, Petershain"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Saechsisches Sorbengesetz Anlage Siedlungsgebiet",
+     "url": "https://www.revosax.sachsen.de/attachments/33575",
+     "seite": 1,
+     "art": "liste"
+    },
+    {
+     "titel": "Serbske Nowiny Geschaeftsbedingungen",
+     "url": "https://www.serbske-nowiny.de/index.php/de/component/content/article?id=11",
+     "seite": 3,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "niedrig",
+   "notiz": "Der Verlag veröffentlicht kein Verbreitungsgebiet. Als Ersatz dient das sorbische Siedlungsgebiet in Sachsen nach der Anlage zum Sächsischen Sorbengesetz, deshalb alles als Randgebiet. Belegt ist nur, dass Zusteller die Zeitung in einem nicht genannten Gebiet am Erscheinungstag austragen und Abonnenten außerhalb sie deutschlandweit per Post bekommen."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Abonnement, Preise und Zustellung",
+   "url": "https://www.serbske-nowiny.de/index.php/de/serbske-nowiny-bestellen"
+  },
+  {
+   "titel": "Geschäftsbedingungen für Abonnements",
+   "gueltig_ab": "2021-01-01",
+   "url": "https://www.serbske-nowiny.de/index.php/de/component/content/article?id=11"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.serbske-nowiny.de/index.php/de/wo-nami",
+   "was": "Gründung, Geschichte"
+  },
+  {
+   "url": "https://www.serbske-nowiny.de/index.php/de/impressum",
+   "was": "Verlag, Förderung"
+  },
+  {
+   "url": "https://www.serbske-nowiny.de/index.php/de/serbske-nowiny-bestellen",
+   "was": "Erscheinungsweise"
+  },
+  {
+   "url": "https://www.serbske-nowiny.de/index.php/de/component/content/article?id=11",
+   "was": "Zustellung, Erscheinungsweise"
+  },
+  {
+   "url": "https://www.revosax.sachsen.de/attachments/33575",
+   "was": "Siedlungsgebiet"
+  },
+  {
+   "url": "https://market.crossvertise.com/de-de/serbske-nowiny-/media/print/details/674541",
+   "was": "Auflage, ohne Datum"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Serbske_Nowiny",
+   "was": "Geschichte"
+  }
+ ],
+ "notiz": "Der Verlag wird aus Mitteln der Stiftung für das sorbische Volk gefördert. Einmal im Monat erscheint eine Ausgabe in deutscher Sprache. Das Format ist nicht belegt.",
+ "ivw_notiz": "Die Zeitung ist nicht bei der IVW gemeldet."
+}

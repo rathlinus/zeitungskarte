@@ -1,0 +1,109 @@
+{
+ "id": "westhavellaender",
+ "name": "Westhavelländer",
+ "art": "kopfblatt",
+ "gehoert_zu": "maerkische-allgemeine",
+ "mantel": {
+  "von": "maerkische-allgemeine",
+  "text": "Mantel der Märkischen Allgemeinen mit überregionalen Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Märkische Verlags- und Druck-Gesellschaft mbH Potsdam",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Rathenow",
+  "ags": "12063252"
+ },
+ "website": "https://www.maz-online.de/lokales/havelland/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1990,
+ "geschichte": "„Westhavelländer“ steht laut Zeitschriftendatenbank seit 1990 als Name der Lokalausgabe im Titel der Märkischen Allgemeinen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101248",
+   "kern": ["12063094", "12063112", "12063134", "12063161", "12063165", "12063186", "12063189", "12063212", "12063244", "12063252", "12063260", "12063274", "12063293"],
+   "auflage": {
+    "verkauft": 1821,
+    "verbreitet": 2341,
+    "gedruckt": 835,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Märkische Allgemeine Karte Havelland",
+     "url": "https://maz.2027.mediadaten.online/wp-content/uploads/sites/9/2025/09/karte-maz-hvl.svg",
+     "art": "karte"
+    },
+    {
+     "titel": "Märkische Allgemeine Traueranzeigen Ergänzung zu Mediadaten Nr. 31",
+     "url": "https://trauer-anzeigen.de/data/212/editor/file/Preisliste-MAZ_Traueranzeigen_Nr31.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Außengrenze stammt aus der Karte für 2027, die nur das ganze Havelland zeigt. Die Grenze zwischen Der Havelländer und Westhavelländer stammt aus der gröberen Karte des Verlags von 2022. Dort liegt das Amt Friesack beim Havelländer, auf der Karte der Märkischen Oderzeitung von 2026 beim Raum Rathenow. Entschieden hat die Karte des eigenen Verlags."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 1821,
+  "verbreitet": 2341,
+  "gedruckt": 835,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Märkische Allgemeine Verbreitungsgebiete 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/leistungsdaten/verbreitungsgebiete/"
+  },
+  {
+   "titel": "Märkische Allgemeine Karte Havelland",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/wp-content/uploads/sites/9/2025/09/karte-maz-hvl.svg"
+  },
+  {
+   "titel": "Märkische Allgemeine Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/leistungsdaten/verlagsangaben/"
+  },
+  {
+   "titel": "Märkische Allgemeine Prospektbeilagen, Auflagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/beilagen-tageszeitung/"
+  },
+  {
+   "titel": "Märkische Allgemeine Traueranzeigen, Ergänzung zu den Mediadaten Nr. 31",
+   "gueltig_ab": "2022-01-01",
+   "url": "https://trauer-anzeigen.de/data/212/editor/file/Preisliste-MAZ_Traueranzeigen_Nr31.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.maz-online.de/ausgaben/",
+   "was": "Titelköpfe aller Lokalausgaben vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://maz.2027.mediadaten.online/leistungsdaten/verlagsangaben/",
+   "was": "Verlag, Format, Erscheinungsweise"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3D%22Westhavell%C3%A4nder%22",
+   "was": "Zeitschriftendatenbank: Erscheinungsverlauf"
+  }
+ ],
+ "ivw": ["2541"],
+ "ivw_notiz": "Die IVW weist zusätzlich die Kombination Havelland (Belegung 105831) mit 6.356 verkauften Exemplaren aus."
+}

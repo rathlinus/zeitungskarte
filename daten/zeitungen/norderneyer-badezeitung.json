@@ -1,0 +1,84 @@
+{
+ "id": "norderneyer-badezeitung",
+ "name": "Norderneyer Badezeitung",
+ "kuerzel": "NBZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "ostfriesischer-kurier",
+ "mantel": {
+  "von": "neue-osnabruecker-zeitung",
+  "text": "Mantelseiten wie beim Ostfriesischen Kurier von der Neuen Osnabrücker Zeitung"
+ },
+ "verlag": "Ostfriesischer Kurier Medien GmbH",
+ "gruppe": "OM-Mediengruppe",
+ "sitz": {
+  "ort": "Norderney",
+  "ags": "03452020"
+ },
+ "website": "https://www.noz.de/lokales/ostfriesland/norderney",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1868,
+ "geschichte": "Die Zeitung wurde 1868 als Ableger des Ostfriesischen Kuriers gegründet. Von 1922 bis 2011 gehörte sie zu anderen Verlagen, seit 2026 gehört sie zur OM-Mediengruppe.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03452020"],
+   "auflage": {
+    "verkauft": 375,
+    "verbreitet": 424,
+    "gedruckt": 419,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "ZGO Media-Daten 2026",
+     "url": "https://www.oz-online.de/pdfs/Mediadaten-2026.pdf",
+     "seite": 18,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte steht in den Mediadaten der Zeitungsgruppe Ostfriesland und zeigt Ostfriesischen Kurier und Norderneyer Badezeitung als gemeinsame Fläche. Dass die Badezeitung für Norderney erscheint, belegt ihre eigene Titelzeile als amtliche Zeitung der Stadt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 375,
+  "verbreitet": 424,
+  "gedruckt": 419,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "ZGO Media-Daten 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.oz-online.de/pdfs/Mediadaten-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Norderneyer_Badezeitung",
+   "was": "Gründungsjahr, Geschichte und Gebiet"
+  },
+  {
+   "url": "https://de.readkong.com/page/mediadaten-2022-norderneyer-badezeitung-4590478",
+   "was": "Titelkopf und Format"
+  },
+  {
+   "url": "https://www.om-online.de/landkreis-cloppenburg/emstek/artikel/die-om-mediengruppe-uebernimmt-zwei-weitere-titel-51484800",
+   "was": "Übernahme durch die OM-Mediengruppe 2026"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Der Mantel ist nur für den Ostfriesischen Kurier direkt belegt. Wikipedia nennt für die Badezeitung noch einen älteren Stand mit Seiten der Nordwest-Zeitung.",
+ "ivw": ["1241"]
+}

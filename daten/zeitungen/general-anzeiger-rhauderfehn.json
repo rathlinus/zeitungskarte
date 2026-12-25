@@ -1,0 +1,100 @@
+{
+ "id": "general-anzeiger-rhauderfehn",
+ "name": "General-Anzeiger",
+ "weitere_namen": ["Fehntjer Blatt"],
+ "kuerzel": "GA",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "ostfriesen-zeitung",
+  "text": "Überregionale Seiten von der gemeinsamen Mantelredaktion der Zeitungsgruppe Ostfriesland, mit Inhalten der Neuen Osnabrücker Zeitung und der dpa"
+ },
+ "verlag": "ZGO Zeitungsgruppe Ostfriesland GmbH",
+ "gruppe": "NOZ/mh:n Medien",
+ "sitz": {
+  "ort": "Rhauderfehn",
+  "ags": "03457018"
+ },
+ "website": "https://www.ga-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1888,
+ "geschichte": "Das Blatt erschien erstmals 1888 als „Anzeiger für das Oberledingerland und Nachbargebiet“. 2002 kaufte die Ostfriesen-Zeitung die Verlagsrechte.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100480",
+   "kern": ["03451001", "03453001", "03453013", "03454041", "03457017", "03457018", "03457022"],
+   "auflage": {
+    "verkauft": 6346,
+    "verbreitet": 6589,
+    "gedruckt": 3368,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "ZGO Mediadaten 2026",
+     "url": "https://zgo.de/wp-content/uploads/2026/02/Mediadaten-2026.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Webseite General-Anzeiger",
+     "url": "https://zgo.de/ueber-uns/tageszeitungen/general-anzeiger/",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Verlagsseite und Karte nennen dieselben sieben Gemeinden. Die Farbfläche ragt etwas in die Samtgemeinden Jümme und Nordhümmling, beide werden im Text nicht genannt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6346,
+  "verbreitet": 6589,
+  "gedruckt": 3368,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Media-Daten 2026 der Zeitungsgruppe Ostfriesland",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://zgo.de/wp-content/uploads/2026/02/Mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Zahlen, Daten, Fakten 2027, Preisliste Nr. 62",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://drive.google.com/uc?export=download&id=1ljhZAHVfXiJBmWDfoVTOOiYLTP9toIml"
+  },
+  {
+   "titel": "Verlagsseite General-Anzeiger",
+   "url": "https://zgo.de/ueber-uns/tageszeitungen/general-anzeiger/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://zgo.de/ueber-uns/tageszeitungen/general-anzeiger/",
+   "was": "Verbreitungsgebiet, Gründung"
+  },
+  {
+   "url": "https://zgo.de/ueber-uns/historie/",
+   "was": "Geschichte der Zeitungsgruppe"
+  },
+  {
+   "url": "https://newsroom.manda.co/uebernahme-einer-mehrheitsbeteiligung-an-der-zeitungsgruppe-ostfriesland-durch-die-neue-osnabruecker-zeitung-genehmigt/",
+   "was": "Freigabe der Mehrheitsübernahme durch das Bundeskartellamt am 21. Oktober 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/General-Anzeiger_(Rhauderfehn)",
+   "was": "Geschichte, Mantel"
+  }
+ ],
+ "notiz": "Das Bundeskartellamt hat die Mehrheitsübernahme der Zeitungsgruppe Ostfriesland durch NOZ/mh:n Medien am 21. Oktober 2026 freigegeben.",
+ "ivw": ["1262"]
+}

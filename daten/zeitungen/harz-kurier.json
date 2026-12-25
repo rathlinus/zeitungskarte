@@ -1,0 +1,104 @@
+{
+ "id": "harz-kurier",
+ "name": "Harz Kurier",
+ "weitere_namen": ["HarzKurier"],
+ "kuerzel": "HK",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "funke",
+  "text": "Überregionale Seiten von der Funke Zentralredaktion in Berlin"
+ },
+ "verlag": "FUNKE Harz Kurier GmbH",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Osterode am Harz",
+  "ags": "03159026"
+ },
+ "website": "https://www.harzkurier.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1970,
+ "geschichte": "Der Harz Kurier entstand 1970 aus der Osteroder Rundschau und der Herzberger Zeitung. Seit 1997 ist er die einzige Lokalzeitung in seinem Gebiet, seit 2007 gehört er zur heutigen Funke Mediengruppe.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "43TA1100",
+   "kern": ["03159002", "03159003", "03159004", "03159012", "03159018", "03159019", "03159020", "03159026", "03159036", "03159039"],
+   "rand": ["03159027", "03159030", "03159038"],
+   "auflage": {
+    "verkauft": 7892,
+    "verbreitet": 8046,
+    "gedruckt": 6157,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE MediaSales Niedersachsen Preisliste Nr. 7",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf",
+     "seite": 16,
+     "art": "karte"
+    },
+    {
+     "titel": "Karte Wirtschaftsraum Göttingen mit Harz Kurier",
+     "url": "https://gt.2027.mediadaten.online/wp-content/uploads/sites/4/2023/11/karte-gt-et-goettingen-eichsfeld-harz.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags ist im Süden stark vereinfacht. Sie entspricht dem früheren Kreis Osterode, das bestätigen die Partnerkarte des Göttinger Tageblatts und die Ortsressorts der Website. Rhumspringe, Rüdershausen und Wollershausen stehen als Rand, weil die Partnerkarte sie dem Gebiet des Harz Kurier zuschlägt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7892,
+  "verbreitet": 8046,
+  "gedruckt": 6157,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "FUNKE MediaSales Niedersachsen, Preisliste Nr. 7",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf"
+  },
+  {
+   "titel": "BCN Braunschweiger Zeitung und Harz Kurier, Preisliste Nr. 5",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2025/Mediadaten_Regional_2025/BCN_Tarif_Niedersachen_Zeitung_Funke_02_2025.pdf"
+  },
+  {
+   "titel": "Karte Wirtschaftsraum Göttingen mit Harz Kurier",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://gt.2027.mediadaten.online/wp-content/uploads/sites/4/2023/11/karte-gt-et-goettingen-eichsfeld-harz.svg"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf",
+   "was": "Verbreitungskarte, Verlag"
+  },
+  {
+   "url": "https://www.harzkurier.de/impressum/",
+   "was": "Verlag und Gruppe"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Harz_Kurier",
+   "was": "Gründung, Geschichte"
+  },
+  {
+   "url": "https://rundblick-niedersachsen.de/medienkonzentration-in-niedersachsen-wie-madsack-noz-und-funke-dominieren",
+   "was": "Mantel aus der Zentralredaktion in Berlin"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1250"]
+}

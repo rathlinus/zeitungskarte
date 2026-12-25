@@ -1,0 +1,109 @@
+{
+ "id": "dresdner-neueste-nachrichten",
+ "name": "Dresdner Neueste Nachrichten",
+ "kuerzel": "DNN",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Partner im RedaktionsNetzwerk Deutschland (Madsack), überregionale Seiten von dort"
+ },
+ "verlag": "Dresdener Medien GmbH",
+ "gruppe": "Verlegerfamilie Pfingsten (Cellesche Zeitung)",
+ "sitz": {
+  "ort": "Dresden",
+  "ags": "14612000"
+ },
+ "website": "https://www.dnn.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag, sonntags als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1990,
+ "geschichte": "Die Zeitung entstand am 1. September 1990 aus den Sächsischen Neuesten Nachrichten und dem Sächsischen Tageblatt. Ende 1991 kam Die Union hinzu. Eine ältere Zeitung mit dem Titel gab es von 1903 bis 1943. Madsack verkaufte das Blatt zum 1. Mai 2024 an die Verleger der Celleschen Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "ZIS 100398",
+   "kern": ["14612000", "14625480", "14628050", "14628110", "14628160", "14628220", "14628270", "14628410"],
+   "auflage": {
+    "verkauft": 9828,
+    "verbreitet": 13850,
+    "gedruckt": 10679,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 100398"
+   },
+   "beleg": [
+    {
+     "titel": "Leipziger Volkszeitung Karte Gesamtausgabe",
+     "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2023/11/karte-lvz-gesamtausgabe.svg",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Leipziger Volkszeitung Gesamtausgabe Preisliste 2027",
+     "url": "https://leipzig.2027.mediadaten.online/ausgaben/leipziger-volkszeitung-gesamtausgabe/",
+     "seite": 1,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Gebiet aus der Karte der LVZ-Gesamtausgabe, zu der die Zeitung als Anzeigenbelegung gehört. Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter. Die Zeichnung stammt aus der Zeit vor dem Verkauf 2024 und steht unverändert in den Mediadaten 2027. Der neue Verlag veröffentlicht keine eigene Karte, seine Website hat Rubriken für Dresden und das Umland."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9828,
+  "verbreitet": 13850,
+  "gedruckt": 10679,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3/2026, ZIS 100398"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste 2027, LVZ-Gesamtausgabe mit DNN",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/ausgaben/leipziger-volkszeitung-gesamtausgabe/"
+  },
+  {
+   "titel": "Karte Gesamtausgabe, Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2023/11/karte-lvz-gesamtausgabe.svg"
+  },
+  {
+   "titel": "Preisliste 2027, Dresden Stadt Plus / Radeberg mit DNN",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/ausgaben/saechsische-zeitung-dresden-stadt-plus-radeberg/"
+  },
+  {
+   "titel": "Prospektbeilagen, Preise 2027 und Auflagen 2026",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/startseite/prospektbeilagen-tageszeitung-preise-und-auflagen/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://epaper.dnn.de/ausgaben/",
+   "was": "Ausgabe vom 24. Dezember 2026, Sonntagsausgabe vom 20. Dezember 2026 als E-Paper"
+  },
+  {
+   "url": "https://www.dnn.de/impressum/",
+   "was": "Verlag, Rubriken der Website"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Dresdner_Neueste_Nachrichten",
+   "was": "Gründung, Geschichte, Verkauf 2024"
+  },
+  {
+   "url": "https://archiv.nw-ihk.de/2024/04/madsack-sachsen/",
+   "was": "Verkauf an die Gesellschafter der Celleschen Zeitung zum 1. Mai 2024"
+  }
+ ],
+ "notiz": "Eigene Mediadaten des Verlags wurden nicht gefunden. Anzeigen verkauft die Sachsen Medien GmbH in Kombination mit Sächsischer Zeitung und Leipziger Volkszeitung.",
+ "ivw": ["2699"]
+}

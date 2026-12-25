@@ -27,6 +27,7 @@
    "name": "Reichenbacher Zeitung",
    "belegung": "644",
    "kern": ["14523150", "14523170", "14523190", "14523260", "14523280", "14523340"],
+   "rand": ["16076022"],
    "auflage": {
     "verkauft": 5556,
     "stand": "2026-Q3",
@@ -47,10 +48,15 @@
     {
      "url": "https://www.freiepresse.de/vogtland/reichenbach",
      "art": "web"
+    },
+    {
+     "titel": "Freie Presse Ortsmenü Reichenbacher Zeitung (HTML-Auszug)",
+     "url": "https://www.freiepresse.de/vogtland/reichenbach",
+     "art": "web"
     }
    ],
-   "sicherheit": "hoch",
-   "notiz": "Die Website berichtet im Teil Reichenbach auch über das thüringische Greiz. Auf der Karte des Verlags liegt Greiz außerhalb des Gebiets, deshalb fehlt es hier."
+   "sicherheit": "mittel",
+   "notiz": "Greiz in Thüringen steht am Rand: Die Website berichtet im Teil Reichenbach regelmäßig aus der Stadt und führt eine eigene Ortsseite. Auf der Karte des Verlags liegt Greiz außerhalb des Gebiets, und eine regelmäßige Zustellung der gedruckten Zeitung ist nicht belegt."
   }
  ],
  "auflage_verlag": {

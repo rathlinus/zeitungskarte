@@ -1,0 +1,109 @@
+{
+ "id": "winsener-anzeiger",
+ "name": "Winsener Anzeiger",
+ "kuerzel": "WA",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack) über die gemeinsame Redaktion des Medienhauses Lüneburg"
+ },
+ "verlag": "Winsener Anzeiger GmbH & Co. KG",
+ "gruppe": "Medienhaus Lüneburg",
+ "sitz": {
+  "ort": "Winsen (Luhe)",
+  "ags": "03353040"
+ },
+ "website": "https://www.winsener-anzeiger.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1949,
+ "geschichte": "Die erste Ausgabe erschien am 1. November 1949. Die Zeitung entstand aus den Winsener Nachrichten und der Winsener Zeitung, 2024 übernahm sie das Medienhaus Lüneburg vollständig.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03353002", "03353004", "03353007", "03353009", "03353010", "03353011", "03353012", "03353013", "03353016", "03353023", "03353024", "03353030", "03353031", "03353032", "03353033", "03353034", "03353036", "03353037", "03353040", "03353042"],
+   "auflage": {
+    "verkauft": 4884,
+    "verbreitet": 5016,
+    "gedruckt": 4853,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, gemeinsam mit der Landeszeitung für die Nordheide"
+   },
+   "beleg": [
+    {
+     "titel": "Verbreitungsgebiet Winsener Anzeiger und Landeszeitung Nordheide",
+     "url": "https://mediadaten.lz-wa.de/2027/",
+     "art": "karte"
+    },
+    {
+     "titel": "Medienhaus Lueneburg Preisliste 2027 Seite 5",
+     "url": "https://mediadaten.lz-wa.de/2027/",
+     "seite": 1,
+     "art": "text"
+    },
+    {
+     "titel": "Pressemitteilung Landeszeitung Nordheide",
+     "url": "https://d-force-one.de/wp-content/uploads/PM_Landeszeitung_Nordheide.pdf",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags zeigt den Landkreis Harburg für den Winsener Anzeiger und die Landeszeitung für die Nordheide gemeinsam. Laut Verlag erscheint die Nordheide-Ausgabe in Buchholz und im westlichen Landkreis, der Winsener Anzeiger im übrigen Teil. Die genaue Grenze nennt er nicht. Die Aufteilung folgt den Zuständigkeiten der Redaktion von 2024: Winsen, Salzhausen/Hanstedt, Elbmarsch und Stelle/Seevetal getrennt von Buchholz/Jesteburg. "
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4884,
+  "verbreitet": 5016,
+  "gedruckt": 4853,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, gemeinsam mit der Landeszeitung für die Nordheide"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verbreitungskarte 2027 Winsener Anzeiger und Landeszeitung für die Nordheide",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.lz-wa.de/2027/"
+  },
+  {
+   "titel": "Preisliste 2027, Seite 5",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.lz-wa.de/2027/"
+  },
+  {
+   "titel": "Pressemitteilung zum Start der Landeszeitung für die Nordheide",
+   "gueltig_ab": "2024-11-01",
+   "url": "https://d-force-one.de/wp-content/uploads/PM_Landeszeitung_Nordheide.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Winsen_(Luhe)",
+   "was": "Gründung und Vorgänger"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2024/medienhaus-lueneburg-erwirbt-den-winsener-anzeiger",
+   "was": "Übernahme 2024"
+  },
+  {
+   "url": "https://mh-lg.de/medien/winsener-anzeiger",
+   "was": "Format und Erscheinungsweise"
+  },
+  {
+   "url": "https://www.landeszeitung.de/lokales/lueneburg-lk/lueneburg/medienhaus-lueneburg-stellt-sich-neu-auf-das-sind-ihre-ansprechpartner-in-der-region-GRWKLQNYRNC3XDX76K2L66DQBY.html",
+   "was": "Zuständigkeiten der Redaktion nach Gemeinden"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Die eigene Webadresse leitet auf den Winsener Bereich von landeszeitung.de weiter. Die Herkunft des Mantels ist nur für die Landeszeitung direkt belegt.",
+ "ivw": ["1317"],
+ "ivw_notiz": "Die IVW weist Winsener Anzeiger und Landeszeitung für die Nordheide gemeinsam aus."
+}

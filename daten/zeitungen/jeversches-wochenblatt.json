@@ -1,0 +1,126 @@
+{
+ "id": "jeversches-wochenblatt",
+ "name": "Jeversches Wochenblatt",
+ "weitere_namen": ["Friesisches Tageblatt"],
+ "kuerzel": "JW",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "neue-osnabruecker-zeitung",
+  "text": "Überregionale Seiten von der Neuen Osnabrücker Zeitung"
+ },
+ "verlag": "Medienhaus BruneMettcker GmbH",
+ "gruppe": "NOZ/mh:n Medien",
+ "sitz": {
+  "ort": "Jever",
+  "ags": "03455007"
+ },
+ "website": "https://www.wilhelmshavener-zeitung.de/lokales/friesland",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1791,
+ "geschichte": "Die Zeitung erschien erstmals am 5. Mai 1791 als Wochenblatt und ist seit 1890 Tageszeitung. 1999 schlossen sich die Verlage in Jever und Wilhelmshaven zusammen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101016",
+   "kern": ["03455007", "03455014", "03455015", "03455020", "03455021"],
+   "rand": ["03455025", "03455026", "03455027"],
+   "auflage": {
+    "verkauft": 4685,
+    "verbreitet": 4798,
+    "gedruckt": 3704,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Media-Daten 2020 Preisliste Nr 55 Zeitungsgruppe Wilhelmshaven",
+     "url": "https://info.brune-mettcker.de/brune-mettcker-gmbh/preislisten/mediadaten-afh-jw-2020.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Die Tageszeitungen",
+     "url": "https://brunemettcker.de/die-tageszeitungen/",
+     "seite": 4,
+     "art": "text"
+    },
+    {
+     "titel": "ZN Regio Preisliste Nr 57 2023",
+     "url": "https://web.archive.org/web/20230622001637id_/https://werben.nwzonline.de/app/uploads/2023/01/ZN_Tarif_2023_V2.pdf",
+     "seite": 14,
+     "art": "karte"
+    },
+    {
+     "titel": "Media-Daten 2020 der Wilhelmshavener Zeitung",
+     "url": "https://info.brune-mettcker.de/brune-mettcker-gmbh/preislisten/mediadaten-wz-2020.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Kern folgt der Karte in den Media-Daten 2020. Varel, Zetel und Bockhorn liegen dort außerhalb. Sie stehen am Rand, weil die Kombinationskarte von 2023 den Süden des Landkreises nur auslaufend einfärbt und der Verlag 2026 den ganzen Landkreis Friesland als Berichtsgebiet nennt. Sande zeigt eine zweite Karte von 2020 nur bei der Wilhelmshavener Zeitung."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4685,
+  "verbreitet": 4798,
+  "gedruckt": 3704,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verlagsseite „Die Tageszeitungen“",
+   "url": "https://brunemettcker.de/die-tageszeitungen/"
+  },
+  {
+   "titel": "ZN Regio, Preisliste Nr. 57",
+   "gueltig_ab": "2023-01-01",
+   "url": "https://web.archive.org/web/20230622001637id_/https://werben.nwzonline.de/app/uploads/2023/01/ZN_Tarif_2023_V2.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 52 der Zeitungsgruppe Wilhelmshaven (Wilhelmshavener Zeitung)",
+   "gueltig_ab": "2020-01-01",
+   "url": "https://info.brune-mettcker.de/brune-mettcker-gmbh/preislisten/mediadaten-wz-2020.pdf"
+  },
+  {
+   "titel": "Media-Daten 2020 der Zeitungsgruppe Wilhelmshaven, Preisliste Nr. 55",
+   "gueltig_ab": "2020-01-01",
+   "url": "https://info.brune-mettcker.de/brune-mettcker-gmbh/preislisten/mediadaten-afh-jw-2020.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://brunemettcker.de/die-tageszeitungen/",
+   "was": "Erscheinungsgebiet, Geschichte"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2026/brunemettcker-wechselt-mantelpartner",
+   "was": "Mantel seit 15. April 2026 von NOZ/mh:n Medien"
+  },
+  {
+   "url": "https://friesenblog.com/2026/07/07/noz-hat-bei-brunemettcker-jetzt-das-sagen/",
+   "was": "Übernahme zum 30. Juni 2026"
+  },
+  {
+   "url": "https://www.wilhelmshavener-zeitung.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://meine.wilhelmshavener-zeitung.de/epaper",
+   "was": "Ausgaben im E-Paper, 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Jeversches_Wochenblatt",
+   "was": "Verbreitungsgebiet"
+  }
+ ],
+ "notiz": "Nach dem Verkauf der Mehrheit an NOZ/mh:n Medien war im Dezember 2026 keine aktuelle Preisliste online. Die jüngsten verfügbaren Karten nach Titeln stehen in den Preislisten 2020. Wikipedia nennt außerdem den Norden der Stadt Wilhelmshaven, die Karten des Verlags geben die Stadt nur der Wilhelmshavener Zeitung.",
+ "ivw": ["1187"]
+}

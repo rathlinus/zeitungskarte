@@ -1,0 +1,79 @@
+{
+ "id": "oldenburgische-volkszeitung",
+ "name": "Oldenburgische Volkszeitung",
+ "kuerzel": "OV",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "neue-osnabruecker-zeitung",
+  "text": "Mantelseiten von der Neuen Osnabrücker Zeitung"
+ },
+ "verlag": "OM-Medien GmbH & Co. KG",
+ "gruppe": "OM-Mediengruppe",
+ "sitz": {
+  "ort": "Vechta",
+  "ags": "03460009"
+ },
+ "website": "https://www.om-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1895,
+ "geschichte": "Die Zeitung erschien erstmals am 1. Januar 1895. Seit 2020 bildet sie mit der Münsterländischen Tageszeitung die OM-Mediengruppe.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100173",
+   "kern": ["03460001", "03460002", "03460003", "03460004", "03460005", "03460006", "03460007", "03460008", "03460009", "03460010"],
+   "auflage": {
+    "verkauft": 15795,
+    "verbreitet": 15964,
+    "gedruckt": 10447,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "OM-Medien Preisliste Nr. 8",
+     "url": "https://mein.om-online.de/files/om/om_medien_mediadaten_2026.pdf",
+     "seite": 12,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 15795,
+  "verbreitet": 15964,
+  "gedruckt": 10447,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 8",
+   "gueltig_ab": "2025-10-01",
+   "url": "https://mein.om-online.de/files/om/om_medien_mediadaten_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Oldenburgische_Volkszeitung",
+   "was": "Gründungsjahr, Geschichte und Mantel"
+  },
+  {
+   "url": "https://medien.epd.de/article/3304",
+   "was": "Mantelseiten von der Neuen Osnabrücker Zeitung ab Oktober 2025"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Eine Preisliste für 2027 war am 25. Dezember 2026 nicht online.",
+ "ivw": ["1309"]
+}

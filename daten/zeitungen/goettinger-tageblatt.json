@@ -1,0 +1,90 @@
+{
+ "id": "goettinger-tageblatt",
+ "name": "Göttinger Tageblatt",
+ "kuerzel": "GT",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Göttinger Tageblatt GmbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Göttingen",
+  "ags": "03159016"
+ },
+ "website": "https://www.goettinger-tageblatt.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1889,
+ "geschichte": "Die Zeitung wurde 1889 gegründet und gehört seit 1973 zu Madsack. Nach dem Krieg erscheint sie seit 1949 wieder.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Göttinger Tageblatt",
+   "belegung": "100151",
+   "kern": ["03155010", "03159001", "03159007", "03159008", "03159009", "03159013", "03159015", "03159016", "03159021", "03159024", "03159029", "03159031"],
+   "auflage": {
+    "verkauft": 14950,
+    "verbreitet": 15980,
+    "gedruckt": 12999,
+    "stand": "2026-Q3",
+    "mo_fr": 14238,
+    "sa": 18563,
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Göttinger Tageblatt Karte",
+     "url": "https://gt.2027.mediadaten.online/wp-content/uploads/sites/4/2023/11/karte-gt-et-goettingen.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Hann. Münden und Staufenberg sind auf der Karte nicht Teil des Gebiets. Der Kreisosten steht unter Eichsfelder Tageblatt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 14950,
+  "verbreitet": 15980,
+  "gedruckt": 12999,
+  "stand": "2026-Q3",
+  "mo_fr": 14238,
+  "sa": 18563,
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Göttinger Tageblatt Karte",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://gt.2027.mediadaten.online/wp-content/uploads/sites/4/2023/11/karte-gt-et-goettingen.svg"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://gt.2027.mediadaten.online/angebote/goettinger-tageblatt/",
+   "was": "Ausgaben und Karten 2027"
+  },
+  {
+   "url": "https://gt.2027.mediadaten.online/leistungsdaten/verlagsangaben/",
+   "was": "Verlag, Format, Erscheinungsweise"
+  },
+  {
+   "url": "https://epaper.goettinger-tageblatt.de/ausgaben/",
+   "was": "Ausgaben vom Dezember 2026, auch sonntags"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/G%C3%B6ttinger_Tageblatt",
+   "was": "Gründung, Geschichte"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1844"]
+}

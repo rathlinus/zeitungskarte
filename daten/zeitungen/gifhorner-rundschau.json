@@ -1,0 +1,110 @@
+{
+ "id": "gifhorner-rundschau",
+ "name": "Gifhorner Rundschau",
+ "art": "kopfblatt",
+ "gehoert_zu": "braunschweiger-zeitung",
+ "mantel": {
+  "von": "funke",
+  "text": "Überregionale Seiten von der Funke Zentralredaktion in Berlin"
+ },
+ "verlag": "FUNKE Medien Niedersachsen GmbH",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Gifhorn",
+  "ags": "03151009"
+ },
+ "website": "https://www.braunschweiger-zeitung.de/niedersachsen/gifhorn/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Gifhorner Rundschau ist eine Lokalausgabe der Braunschweiger Zeitung und in der Zeitschriftendatenbank ab 1966 nachgewiesen. Seit dem 1. Juli 2026 ist sie mit den Helmstedter Nachrichten in gemeinsamen Ausgaben vereinigt.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "nord",
+   "name": "Wolfsburg, Gifhorn, Helmstedt-Ost (Teil Gifhorn)",
+   "belegung": "41TA1430",
+   "kern": ["03151002", "03151003", "03151004", "03151005", "03151008", "03151009", "03151010", "03151014", "03151017", "03151018", "03151020", "03151021", "03151024", "03151025", "03151026", "03151030", "03151031", "03151032", "03151033", "03151035", "03151036", "03151038", "03151039"],
+   "teile": [
+    {
+     "gemeinde": "03151040",
+     "teil": "Knesebeck, Vorhop, Radenbeck, Zasenbeck, Boitzenhagen, Schneflingen, Teschendorf, Plastau, Küstorf"
+    },
+    {
+     "gemeinde": "03151007",
+     "teil": "Oerrel, Langwedel, Lingwedel"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "FUNKE MediaSales Niedersachsen Preisliste Nr. 7",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf",
+     "seite": 16,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Diese Ausgabe erscheint mit dem Titelkopf Wolfsburger Nachrichten. Die Grenze zu Gifhorn-Süd ist auf der Karte eine gerade Linie knapp südlich der Stadt Gifhorn, zugeordnet ist nach der Lage der Hauptorte. Im Norden endet die Karte mit einer geraden Linie: Hankensbüttel, Obernholz, Sprakensehl, Steinhorst und die Stadt Wittingen liegen außerhalb."
+  },
+  {
+   "id": "sued",
+   "name": "Gifhorn-Süd, Helmstedt-West (Teil Gifhorn)",
+   "belegung": "41TA1420",
+   "kern": ["03151001", "03151006", "03151012", "03151013", "03151015", "03151016", "03151022", "03151023", "03151027", "03151034", "03151037", "03151041"],
+   "beleg": [
+    {
+     "titel": "FUNKE MediaSales Niedersachsen Preisliste Nr. 7",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf",
+     "seite": 16,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Diese Ausgabe erscheint mit dem Titelkopf Braunschweiger Zeitung. Die Grenze zum nördlichen Kreis ist auf der Karte eine gerade Linie, zugeordnet ist nach der Lage der Hauptorte."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 12165,
+  "verbreitet": 12376,
+  "gedruckt": 10458,
+  "stand": "2026-Q3",
+  "mo_fr": 12029,
+  "sa": 12854,
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper, zusammen mit den Wolfsburger Nachrichten"
+ },
+ "mediadaten": [
+  {
+   "titel": "FUNKE MediaSales Niedersachsen, Preisliste Nr. 7",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf"
+  },
+  {
+   "titel": "BCN Braunschweiger Zeitung und Harz Kurier, Preisliste Nr. 5",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2025/Mediadaten_Regional_2025/BCN_Tarif_Niedersachen_Zeitung_Funke_02_2025.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf",
+   "was": "Ausgaben, Verbreitungskarten, Verlag"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=tit%3D%22Gifhorner+Rundschau%22&recordSchema=MARC21-xml",
+   "was": "Titelnachweis und Änderung zum 1. Juli 2026"
+  },
+  {
+   "url": "https://rundblick-niedersachsen.de/medienkonzentration-in-niedersachsen-wie-madsack-noz-und-funke-dominieren",
+   "was": "Mantel aus der Zentralredaktion in Berlin"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "In der Preisliste 2027 heißen die Belegungen nach den Gebieten. Der Name Gifhorner Rundschau steht dort in der Beschreibung der Hauptausgabe.",
+ "ivw": ["2200"],
+ "ivw_notiz": "Die IVW meldet Wolfsburger Nachrichten und Gifhorner Rundschau gemeinsam."
+}

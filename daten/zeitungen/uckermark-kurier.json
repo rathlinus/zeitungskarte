@@ -1,0 +1,118 @@
+{
+ "id": "uckermark-kurier",
+ "name": "Uckermark Kurier",
+ "art": "kopfblatt",
+ "gehoert_zu": "nordkurier",
+ "mantel": {
+  "von": "nordkurier",
+  "text": "Überregionaler Teil vom Nordkurier aus Neubrandenburg"
+ },
+ "verlag": "Nordkurier Mediengruppe GmbH & Co. KG",
+ "gruppe": "SV Gruppe (Schwäbischer Verlag)",
+ "sitz": {
+  "ort": "Prenzlau",
+  "ags": "12073452"
+ },
+ "website": "https://www.nordkurier.de/regional/uckermark/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Gedruckt Dienstag bis Sonntag, zugestellt jeweils am Vorabend. Das E-Paper erscheint an sieben Tagen.",
+  "nur_epaper": ["Mo"]
+ },
+ "geschichte": "Der Uckermark Kurier ist die Brandenburger Ausgabe des Nordkuriers. Seit Oktober 1993 erscheinen die Prenzlauer Zeitung und die Templiner Zeitung unter diesem Namen. Anfang der 1990er Jahre gab es auch eine Ausgabe für Schwedt und Angermünde.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100894",
+   "kern": ["12073069", "12073085", "12073093", "12073157", "12073201", "12073216", "12073225", "12073261", "12073384", "12073396", "12073404", "12073429", "12073430", "12073452", "12073458", "12073490", "12073520", "12073569", "12073572", "12073578", "12073579"],
+   "auflage": {
+    "verkauft": 5380,
+    "verbreitet": 5547,
+    "gedruckt": 5153,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Dienstag bis Sonntag, einschließlich E-Paper, Summe beider Ausgaben"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2026",
+     "url": "https://a.storyblok.com/f/293255839257592/x/42ffec4cb6/agentur-pl-nordkurier-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
+     "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+     "seite": 25,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
+     "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+     "seite": 5,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet ist die Summe der Prenzlauer und der Templiner Zeitung, die eigene Einträge haben. In der Preisliste heißt die Kombination \"Wirtschaftsraum Prenzlau/Templin\"."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 5380,
+  "verbreitet": 5547,
+  "gedruckt": 5153,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Dienstag bis Sonntag, einschließlich E-Paper, Summe aus Prenzlauer und Templiner Zeitung"
+ },
+ "mediadaten": [
+  {
+   "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027 (Nr. 52)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf"
+  },
+  {
+   "titel": "Ortspreisliste Nordkurier Mediengruppe 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/0f58f56b5d/lokale_ortspreisliste_nordkuriermediengruppe_2027.pdf"
+  },
+  {
+   "titel": "Agenturpreisliste Nordkurier Mediengruppe 2026 (Nr. 51)",
+   "gueltig_ab": "2026-09-29",
+   "url": "https://a.storyblok.com/f/293255839257592/x/42ffec4cb6/agentur-pl-nordkurier-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+   "was": "Ausgaben, Verlag, Erscheinungstage"
+  },
+  {
+   "url": "https://www.nordkurier.de/regional/mecklenburg-vorpommern/mit-diesem-verfahren-koennen-wir-die-gedruckte-zeitung-auch-in-zehn-jahren-noch-zustellen-4758328",
+   "was": "Umstellung auf Dienstag bis Sonntag und Zustellung am Vorabend"
+  },
+  {
+   "url": "https://epaper.nordkurier.de/titles/",
+   "was": "Ausgabenliste des E-Papers"
+  },
+  {
+   "url": "https://www.nordkurier-mediengruppe.de/geschaeftsfelder/medien/",
+   "was": "Titel der Mediengruppe"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Nordkurier",
+   "was": "Name, Format"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=tit%3D%22Uckermark-Kurier%22&recordSchema=MARC21-xml",
+   "was": "Erscheinungsverlauf laut Zeitschriftendatenbank"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Gründungsjahr nicht belegt. Die Zeitschriftendatenbank weist den Titel ab April 1991 nach.",
+ "ivw": ["2349", "1819"],
+ "ivw_notiz": "Die IVW führt den Titel nicht einzeln. Angegeben ist die Summe von Prenzlauer Zeitung und Templiner Zeitung."
+}

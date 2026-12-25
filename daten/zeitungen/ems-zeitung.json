@@ -1,0 +1,121 @@
+{
+ "id": "ems-zeitung",
+ "name": "Ems-Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "neue-osnabruecker-zeitung",
+ "mantel": {
+  "von": "neue-osnabruecker-zeitung",
+  "text": "Überregionale Seiten von der Neuen Osnabrücker Zeitung"
+ },
+ "verlag": "Neue Osnabrücker Zeitung GmbH & Co. KG",
+ "gruppe": "NOZ/mh:n Medien",
+ "sitz": {
+  "ort": "Papenburg",
+  "ags": "03454041"
+ },
+ "website": "https://www.noz.de/ems-zeitung",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1850,
+ "geschichte": "Der Verlag nennt 1850 als Gründungsjahr. Die Zeitung ist eine Regionalausgabe der Neuen Osnabrücker Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101830",
+   "kern": ["03454004", "03454005", "03454006", "03454007", "03454008", "03454011", "03454013", "03454020", "03454022", "03454025", "03454027", "03454029", "03454030", "03454033", "03454037", "03454038", "03454039", "03454040", "03454041", "03454042", "03454043", "03454044", "03454047", "03454048", "03454051", "03454052", "03454055", "03454056", "03454057", "03454058", "03454060"],
+   "auflage": {
+    "verkauft": 11475,
+    "verbreitet": 18919,
+    "gedruckt": 8221,
+    "stand": "2026-Q3",
+    "mo_fr": 11415,
+    "sa": 11787,
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Webseite Ausgabe ems-zeitung",
+     "url": "https://www.noz-mediadaten.de/medienportfolio/tageszeitungen/anzeige-ems-zeitung/",
+     "seite": 1,
+     "art": "liste"
+    },
+    {
+     "titel": "Verbreitungskarte Ems-Zeitung B3",
+     "url": "https://www.noz-mediadaten.de/wp-content/uploads/Emszeitung_Verbreitungskarte_B3.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Zahlen Daten Fakten Zeitungsgruppe Südwest-Niedersachsen 2027",
+     "url": "https://drive.google.com/uc?export=download&id=1ljhZAHVfXiJBmWDfoVTOOiYLTP9toIml",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungskarte Zeitungsgruppe Südwest-Niedersachsen",
+     "url": "https://drive.google.com/uc?export=download&id=1lHB0xSfFjnXtkw4Ebzcx6pzB8yqeDimp",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Verlag nennt Papenburg und den Altkreis Aschendorf-Hümmling. Der Süden der Samtgemeinde Sögel gehört laut Karte zur Meppener Tagespost."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 11475,
+  "verbreitet": 18919,
+  "gedruckt": 8221,
+  "stand": "2026-Q3",
+  "mo_fr": 11415,
+  "sa": 11787,
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Zahlen, Daten, Fakten 2027, Preisliste Nr. 62",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://drive.google.com/uc?export=download&id=1ljhZAHVfXiJBmWDfoVTOOiYLTP9toIml"
+  },
+  {
+   "titel": "Sonderwerbeformen Nr. 22",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://drive.google.com/uc?export=download&id=1QXhARdSDIu2N3pHt_2vFzaq1wyzGJwX2"
+  },
+  {
+   "titel": "Verbreitungskarte der Zeitungsgruppe Südwest-Niedersachsen",
+   "url": "https://drive.google.com/uc?export=download&id=1lHB0xSfFjnXtkw4Ebzcx6pzB8yqeDimp"
+  },
+  {
+   "titel": "Verlagsseite Ems-Zeitung",
+   "url": "https://www.noz-mediadaten.de/medienportfolio/tageszeitungen/anzeige-ems-zeitung/"
+  },
+  {
+   "titel": "Verbreitungskarte Ems-Zeitung",
+   "url": "https://www.noz-mediadaten.de/wp-content/uploads/Emszeitung_Verbreitungskarte_B3.png"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.noz-mediadaten.de/medienportfolio/tageszeitungen/anzeige-ems-zeitung/",
+   "was": "Erscheinungsgebiet, Gründungsjahr"
+  },
+  {
+   "url": "https://mein.noz.de/epaper",
+   "was": "Ausgabenliste des E-Papers, Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_Osnabr%C3%BCcker_Zeitung",
+   "was": "Geschichte, Kopfblätter"
+  },
+  {
+   "url": "https://www.noz.de/lokales",
+   "was": "Ortsmenü der Website"
+  }
+ ],
+ "ivw": ["1651"]
+}

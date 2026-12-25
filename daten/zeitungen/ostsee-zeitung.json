@@ -1,0 +1,126 @@
+{
+ "id": "ostsee-zeitung",
+ "name": "Ostsee-Zeitung",
+ "kuerzel": "OZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Ostsee-Zeitung GmbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Rostock",
+  "ags": "13003000"
+ },
+ "website": "https://www.ostsee-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1952,
+ "geschichte": "Erschien zuerst am 15. August 1952 als Zeitung der SED im Bezirk Rostock. 1991 kauften die Lübecker Nachrichten den Verlag. Seit 2009 gehört er mehrheitlich zu Madsack. Seit März 2023 wird die Zeitung in Neubrandenburg gedruckt.",
+ "format": "Berliner Format (Satzspiegel 280 × 430 mm)",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101988",
+   "kern": ["13003000", "13072001", "13072002", "13072005", "13072006", "13072007", "13072008", "13072011", "13072012", "13072014", "13072015", "13072017", "13072018", "13072019", "13072021", "13072022", "13072027", "13072029", "13072030", "13072032", "13072034", "13072036", "13072037", "13072047", "13072057", "13072058", "13072060", "13072064", "13072072", "13072074", "13072075", "13072076", "13072077", "13072080", "13072081", "13072083", "13072085", "13072086", "13072087", "13072088", "13072091", "13072093", "13072095", "13072097", "13072098", "13072099", "13072102", "13072105", "13072107", "13072108", "13072112", "13072116", "13072117", "13072118", "13072121", "13073001", "13073002", "13073003", "13073004", "13073005", "13073006", "13073007", "13073009", "13073010", "13073011", "13073012", "13073013", "13073014", "13073015", "13073016", "13073017", "13073018", "13073019", "13073020", "13073021", "13073022", "13073023", "13073024", "13073025", "13073027", "13073028", "13073029", "13073030", "13073031", "13073032", "13073033", "13073034", "13073035", "13073036", "13073037", "13073038", "13073039", "13073040", "13073041", "13073042", "13073043", "13073044", "13073045", "13073046", "13073048", "13073049", "13073050", "13073051", "13073052", "13073053", "13073054", "13073055", "13073057", "13073059", "13073060", "13073061", "13073062", "13073063", "13073064", "13073065", "13073066", "13073067", "13073068", "13073069", "13073070", "13073071", "13073072", "13073073", "13073074", "13073075", "13073076", "13073077", "13073078", "13073079", "13073080", "13073081", "13073082", "13073083", "13073084", "13073085", "13073086", "13073087", "13073088", "13073089", "13073090", "13073092", "13073093", "13073094", "13073095", "13073096", "13073097", "13073098", "13073099", "13073100", "13073101", "13073102", "13073103", "13073104", "13073105", "13073106", "13073107", "13074002", "13074003", "13074004", "13074005", "13074007", "13074008", "13074009", "13074010", "13074016", "13074017", "13074019", "13074022", "13074023", "13074026", "13074027", "13074030", "13074031", "13074032", "13074034", "13074035", "13074037", "13074039", "13074044", "13074046", "13074047", "13074049", "13074052", "13074053", "13074056", "13074057", "13074060", "13074067", "13074069", "13074071", "13074074", "13074076", "13074077", "13074079", "13074085", "13074087", "13074089", "13074090", "13074091", "13074093", "13074094", "13075006", "13075008", "13075010", "13075018", "13075021", "13075025", "13075026", "13075027", "13075034", "13075039", "13075040", "13075041", "13075044", "13075046", "13075049", "13075050", "13075056", "13075058", "13075059", "13075060", "13075065", "13075066", "13075069", "13075072", "13075074", "13075076", "13075080", "13075081", "13075083", "13075087", "13075090", "13075091", "13075092", "13075097", "13075102", "13075106", "13075111", "13075114", "13075120", "13075124", "13075129", "13075133", "13075135", "13075137", "13075141", "13075142", "13075144", "13075145", "13075146", "13075147", "13075148", "13075151", "13075152", "13075154", "13075156"],
+   "teile": [
+    {
+     "gemeinde": "13072046",
+     "teil": "Klein Sprenz, Neu Woland"
+    },
+    {
+     "gemeinde": "13072062",
+     "teil": "Laage, Kronskamp, Klein Lantow, Pinnow, Levkendorf"
+    },
+    {
+     "gemeinde": "13072090",
+     "teil": "Göldenitz"
+    }
+   ],
+   "auflage": {
+    "verkauft": 64232,
+    "verbreitet": 69598,
+    "gedruckt": 58452,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3. Quartal 2026, Ostsee-Zeitung Gesamtausgabe, Mo-Sa; darin 14.804 E-Paper",
+    "mo_fr": 61076,
+    "sa": 80259
+   },
+   "beleg": [
+    {
+     "titel": "Ostsee-Zeitung Karte gesamt",
+     "url": "https://oz.2027.mediadaten.online/wp-content/uploads/sites/10/2024/02/karte-oz-gesamt.svg",
+     "art": "karte"
+    },
+    {
+     "titel": "Ostsee-Zeitung Ausgaben und Auflagen 2027",
+     "url": "https://oz.2027.mediadaten.online/angebote/ostsee-zeitung/",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet ist die Summe der zehn Lokalausgaben, die alle einen eigenen Namen und einen eigenen Eintrag haben. Das Gebiet stammt aus der Karte des Verlags für 2027. Sie wurde an der Küste und an den Kreisgrenzen auf die Gemeindegrenzen eingepasst."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 64232,
+  "verbreitet": 69598,
+  "gedruckt": 58452,
+  "mo_fr": 61076,
+  "sa": 80259,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Ostsee-Zeitung Gesamtausgabe, Mo-Sa; darin 14.804 E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verbreitungskarte 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/wp-content/uploads/sites/10/2024/02/karte-oz-gesamt.svg"
+  },
+  {
+   "titel": "Ausgaben und Auflagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/angebote/ostsee-zeitung/"
+  },
+  {
+   "titel": "Prospektbeilagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/prospekte-tageszeitung/"
+  },
+  {
+   "titel": "Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/leistungsdaten/verlagsangaben/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://oz.2027.mediadaten.online/angebote/ostsee-zeitung/",
+   "was": "Ausgaben und Auflagen 2027"
+  },
+  {
+   "url": "https://epaper.ostsee-zeitung.de/ausgaben/",
+   "was": "Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ostsee-Zeitung",
+   "was": "Geschichte und Eigentümer"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.dokumentation.landtag-mv.de/parldok/dokument/50762/bericht_zur_entwicklung_der_medienlandschaft_in_mecklenburg_vorpommern_2016_bis_2020_mit_exkurs_zu_den_auswirkungen_der_corona_krise.pdf",
+   "was": "Lokalausgaben und Mantel vom RND"
+  }
+ ],
+ "notiz": "Die Mediadaten bieten außerdem die Wirtschaftsräume Mecklenburg (33.001 verkaufte Exemplare) und Vorpommern (31.231) an, die mehrere Lokalausgaben bündeln.",
+ "ivw": ["2115"],
+ "ivw_notiz": "Gesamtausgabe. Die Lokalausgaben haben eigene IVW-Nummern und stehen bei den einzelnen Titeln."
+}

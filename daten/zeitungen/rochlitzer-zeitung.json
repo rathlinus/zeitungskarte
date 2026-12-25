@@ -19,14 +19,15 @@
   "text": "Montag bis Samstag",
   "nur_epaper": []
  },
- "geschichte": "Lokalausgabe der Freien Presse für Rochlitz, Penig, Geringswalde, Hartha und Umgebung.",
+ "geschichte": "Lokalausgabe der Freien Presse für Rochlitz, Penig, Geringswalde und Umgebung.",
  "format": "Rheinisches Format",
  "ausgaben": [
   {
    "id": "gesamt",
    "name": "Rochlitzer Zeitung",
    "belegung": "654",
-   "kern": ["14522120", "14522190", "14522250", "14522280", "14522290", "14522350", "14522460", "14522490", "14522530", "14522580", "14522600"],
+   "kern": ["14522120", "14522190", "14522280", "14522290", "14522350", "14522460", "14522490", "14522530", "14522580", "14522600"],
+   "rand": ["14522250", "14522310"],
    "auflage": {
     "verkauft": 3990,
     "stand": "2026-Q3",
@@ -47,10 +48,15 @@
     {
      "url": "https://www.freiepresse.de/mittelsachsen/rochlitz",
      "art": "web"
+    },
+    {
+     "titel": "Freie Presse Ortsmenü Rochlitzer Zeitung (HTML-Auszug)",
+     "url": "https://www.freiepresse.de/mittelsachsen/rochlitz",
+     "art": "web"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die vereinfachte Karte des Verlags zieht die Grenze zur Chemnitzer Ausgabe durch Penig, Lunzenau und Königshain-Wiederau. Die Website führt alle drei im Teil Rochlitz. Am Nordwestrand reicht die Fläche der Karte ein bis zwei Kilometer nach Colditz und Geithain hinein; das wurde als Ungenauigkeit gewertet. Über Döbeln und Leisnig berichtet die Website nur gelegentlich, auf der Karte liegen beide außerhalb."
+   "notiz": "Die vereinfachte Karte des Verlags zieht die Grenze zur Chemnitzer Ausgabe durch Penig, Lunzenau und Königshain-Wiederau. Die Website führt alle drei im Teil Rochlitz. Hartha und Leisnig stehen am Rand: Durch Hartha verläuft die Grenze der Karte, und die Website berichtet im Teil Rochlitz regelmäßig aus der Stadt. Leisnig liegt auf der Karte außerhalb, hat aber eine eigene Ortsseite. Ob die gedruckte Zeitung in beiden Städten regelmäßig zugestellt wird, ist nicht belegt."
   }
  ],
  "auflage_verlag": {

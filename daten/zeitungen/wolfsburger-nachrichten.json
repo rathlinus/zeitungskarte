@@ -1,0 +1,90 @@
+{
+ "id": "wolfsburger-nachrichten",
+ "name": "Wolfsburger Nachrichten",
+ "kuerzel": "WN",
+ "art": "kopfblatt",
+ "gehoert_zu": "braunschweiger-zeitung",
+ "mantel": {
+  "von": "funke",
+  "text": "Überregionale Seiten von der Funke Zentralredaktion in Berlin"
+ },
+ "verlag": "FUNKE Medien Niedersachsen GmbH",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Wolfsburg",
+  "ags": "03103000"
+ },
+ "website": "https://www.braunschweiger-zeitung.de/niedersachsen/wolfsburg/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Wolfsburger Nachrichten sind eine Lokalausgabe der Braunschweiger Zeitung und in der Zeitschriftendatenbank ab 1966 nachgewiesen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Wolfsburg, Gifhorn, Helmstedt-Ost (Teil Wolfsburg)",
+   "belegung": "41TA1430",
+   "kern": ["03103000"],
+   "beleg": [
+    {
+     "titel": "FUNKE MediaSales Niedersachsen Preisliste Nr. 7",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf",
+     "seite": 16,
+     "art": "karte"
+    },
+    {
+     "titel": "BCN Braunschweiger Zeitung und Harz Kurier Preisliste Nr. 5",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2025/Mediadaten_Regional_2025/BCN_Tarif_Niedersachen_Zeitung_Funke_02_2025.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Ausgabe mit dem Titelkopf Wolfsburger Nachrichten erscheint auch im nördlichen Kreis Gifhorn und im Osten des Kreises Helmstedt. Diese Gebiete stehen unter Gifhorner Rundschau und Helmstedter Nachrichten."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 12165,
+  "verbreitet": 12376,
+  "gedruckt": 10458,
+  "stand": "2026-Q3",
+  "mo_fr": 12029,
+  "sa": 12854,
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper, zusammen mit der Gifhorner Rundschau"
+ },
+ "mediadaten": [
+  {
+   "titel": "FUNKE MediaSales Niedersachsen, Preisliste Nr. 7",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf"
+  },
+  {
+   "titel": "BCN Braunschweiger Zeitung und Harz Kurier, Preisliste Nr. 5",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2025/Mediadaten_Regional_2025/BCN_Tarif_Niedersachen_Zeitung_Funke_02_2025.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf",
+   "was": "Ausgaben, Verbreitungskarten, Verlag"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=tit%3D%22Wolfsburger+Nachrichten%22&recordSchema=MARC21-xml",
+   "was": "Titelnachweis und Änderung zum 1. Juli 2026"
+  },
+  {
+   "url": "https://rundblick-niedersachsen.de/medienkonzentration-in-niedersachsen-wie-madsack-noz-und-funke-dominieren",
+   "was": "Mantel aus der Zentralredaktion in Berlin"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["2200"],
+ "ivw_notiz": "Die IVW meldet Wolfsburger Nachrichten und Gifhorner Rundschau gemeinsam."
+}

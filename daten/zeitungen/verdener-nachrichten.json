@@ -1,0 +1,82 @@
+{
+ "id": "verdener-nachrichten",
+ "name": "Verdener Nachrichten",
+ "kuerzel": "VN",
+ "art": "kopfblatt",
+ "gehoert_zu": "weser-kurier",
+ "mantel": {
+  "von": "weser-kurier",
+  "text": "Mantelteil vom Weser-Kurier"
+ },
+ "verlag": "Bremer Tageszeitungen AG",
+ "gruppe": "Bremer Tageszeitungen",
+ "sitz": {
+  "ort": "Verden (Aller)",
+  "ags": "03361012"
+ },
+ "website": "https://www.weser-kurier.de/regionalausgaben/verdener-nachrichten/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Zeitung ist die Ausgabe des Weser-Kuriers für den Landkreis Verden. Sie hat einen eigenen Titelkopf und denselben Mantelteil.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101111",
+   "kern": ["03361003", "03361005", "03361012"],
+   "beleg": [
+    {
+     "titel": "Weser-Kurier Preisliste und Mediadaten Nr. 81",
+     "url": "https://pageeditor.weser-kurier.de/filemanager/WK_Preisliste_2027_81_A4_09_Digital.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Weser-Kurier Preisliste und Mediadaten Nr. 80",
+     "url": "https://verlag.weser-kurier.de/media/Mediadaten/weser-kurier-preisliste-und-mediadaten-nr-80.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelkoepfe der Regionalausgaben 2",
+     "url": "https://ezeitung.weser-kurier.de/titles",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Preisliste und Karte zeigen Achimer Kurier und Verdener Nachrichten gemeinsam. Der Titelkopf der Verdener Nachrichten nennt keine Orte. Eingetragen sind die Gemeinden des Landkreises Verden, die nicht im Titelkopf des Achimer Kuriers stehen."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste und Mediadaten Nr. 81",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://pageeditor.weser-kurier.de/filemanager/WK_Preisliste_2027_81_A4_09_Digital.pdf"
+  },
+  {
+   "titel": "Preisliste und Mediadaten Nr. 80",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://verlag.weser-kurier.de/media/Mediadaten/weser-kurier-preisliste-und-mediadaten-nr-80.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Bremer_Tageszeitungen",
+   "was": "Geschichte und Ausgaben"
+  },
+  {
+   "url": "https://ezeitung.weser-kurier.de/titles",
+   "was": "Erscheint am 24. Dezember 2026 als eigene Ausgabe"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "ivw": ["1331"],
+ "ivw_notiz": "Die IVW weist Achimer Kurier und Verdener Nachrichten gemeinsam aus. Zusammen verkauften sie im 3. Quartal 2026 täglich 5.776 Exemplare."
+}

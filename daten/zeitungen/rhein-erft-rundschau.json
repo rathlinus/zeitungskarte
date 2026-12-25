@@ -1,0 +1,101 @@
+{
+ "id": "rhein-erft-rundschau",
+ "name": "Rhein-Erft-Rundschau",
+ "art": "lokalausgabe",
+ "gehoert_zu": "koelnische-rundschau",
+ "mantel": {
+  "von": "koelnische-rundschau",
+  "text": "Mantel der Kölnischen Rundschau, die seit April 2026 bei Kölner Stadt-Anzeiger Medien entsteht"
+ },
+ "verlag": "M. DuMont Schauberg Expedition der Kölnischen Zeitung GmbH & Co. KG",
+ "gruppe": "DuMont",
+ "sitz": {
+  "ort": "Bergheim",
+  "ags": "05362008"
+ },
+ "website": "https://www.rundschau-online.de/region/rhein-erft",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Rhein-Erft-Rundschau ist die Ausgabe der Kölnischen Rundschau für den Rhein-Erft-Kreis. Die Zeitschriftendatenbank weist sie unter diesem Namen ab 2005 nach.",
+ "ausgaben": [
+  {
+   "id": "koeln-land",
+   "name": "Rhein-Erft-Kreis/Köln-Land",
+   "belegung": "KL",
+   "kern": ["05362012", "05362020", "05362024", "05362028", "05362036", "05362040"],
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.rundschau-online.de/region/rhein-erft",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "bergheim",
+   "name": "Rhein-Erft-Kreis/Bergheim",
+   "belegung": "BG",
+   "kern": ["05362004", "05362008", "05362016", "05362032"],
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.rundschau-online.de/region/rhein-erft",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Bedburg hat auf rundschau-online.de keine eigene Rubrik, liegt auf der Karte aber klar im Gebiet."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf"
+  },
+  {
+   "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/8b7e82b7-cb7f-4b7e-ba18-88e2196cfebe/KStAM-Mediadaten-2026-final.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+   "was": "Ausgaben, Titel und Gebiete ab 1. Januar 2027"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3D%22Rhein-Erft-Rundschau%22",
+   "was": "Nachweis ab 2005, seit 2023 als eine Ausgabe Rhein-Erft"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kölnische_Rundschau",
+   "was": "Geschichte und Titel der Lokalausgaben"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2026/dumont-uebernimmt-marke-koelnische-rundschau",
+   "was": "DuMont führt die Marke seit 1. April 2026 allein"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026, erscheint montags bis samstags"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ist nicht belegt. Die Zeitschriftendatenbank führt seit 2023 nur noch eine Ausgabe Rhein-Erft, in der Preisliste 2027 sind beide Teile weiter einzeln buchbar.",
+ "ivw": ["1398", "1772"],
+ "ivw_notiz": "IVW-Belegungen Zeitungsgruppe Köln KL (13.666 verkaufte Exemplare) und BG (5.971), 3. Quartal 2026, jeweils zusammen mit dem Kölner Stadt-Anzeiger."
+}

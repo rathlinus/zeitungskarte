@@ -1,0 +1,121 @@
+{
+ "id": "meppener-tagespost",
+ "name": "Meppener Tagespost",
+ "art": "kopfblatt",
+ "gehoert_zu": "neue-osnabruecker-zeitung",
+ "mantel": {
+  "von": "neue-osnabruecker-zeitung",
+  "text": "Überregionale Seiten von der Neuen Osnabrücker Zeitung"
+ },
+ "verlag": "Neue Osnabrücker Zeitung GmbH & Co. KG",
+ "gruppe": "NOZ/mh:n Medien",
+ "sitz": {
+  "ort": "Meppen",
+  "ags": "03454035"
+ },
+ "website": "https://www.noz.de/meppener-tagespost",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Der Verlag nennt 1946 als Gründungsjahr. Die Zeitung ist eine Regionalausgabe der Neuen Osnabrücker Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101403",
+   "kern": ["03454009", "03454014", "03454016", "03454018", "03454019", "03454021", "03454023", "03454024", "03454026", "03454035", "03454050", "03454054"],
+   "auflage": {
+    "verkauft": 13904,
+    "verbreitet": 22806,
+    "gedruckt": 9879,
+    "stand": "2026-Q3",
+    "mo_fr": 13813,
+    "sa": 14363,
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Webseite Ausgabe meppener-tagespost",
+     "url": "https://www.noz-mediadaten.de/medienportfolio/tageszeitungen/anzeige-meppener-tagespost/",
+     "seite": 1,
+     "art": "liste"
+    },
+    {
+     "titel": "Verbreitungskarte Meppener Tagespost B2",
+     "url": "https://www.noz-mediadaten.de/wp-content/uploads/Meppener_Tagespost_Verbreitungskarte_B2.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Zahlen Daten Fakten Zeitungsgruppe Südwest-Niedersachsen 2027",
+     "url": "https://drive.google.com/uc?export=download&id=1ljhZAHVfXiJBmWDfoVTOOiYLTP9toIml",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungskarte Zeitungsgruppe Südwest-Niedersachsen",
+     "url": "https://drive.google.com/uc?export=download&id=1lHB0xSfFjnXtkw4Ebzcx6pzB8yqeDimp",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Grenze zur Ems-Zeitung läuft durch die Samtgemeinde Sögel. Klein Berßen und Stavern stehen auf der Karte. Groß Berßen und Hüven sind nicht beschriftet, liegen beim Abgleich mit den Gemeindegrenzen aber klar in der Fläche."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 13904,
+  "verbreitet": 22806,
+  "gedruckt": 9879,
+  "stand": "2026-Q3",
+  "mo_fr": 13813,
+  "sa": 14363,
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Zahlen, Daten, Fakten 2027, Preisliste Nr. 62",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://drive.google.com/uc?export=download&id=1ljhZAHVfXiJBmWDfoVTOOiYLTP9toIml"
+  },
+  {
+   "titel": "Sonderwerbeformen Nr. 22",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://drive.google.com/uc?export=download&id=1QXhARdSDIu2N3pHt_2vFzaq1wyzGJwX2"
+  },
+  {
+   "titel": "Verbreitungskarte der Zeitungsgruppe Südwest-Niedersachsen",
+   "url": "https://drive.google.com/uc?export=download&id=1lHB0xSfFjnXtkw4Ebzcx6pzB8yqeDimp"
+  },
+  {
+   "titel": "Verlagsseite Meppener Tagespost",
+   "url": "https://www.noz-mediadaten.de/medienportfolio/tageszeitungen/anzeige-meppener-tagespost/"
+  },
+  {
+   "titel": "Verbreitungskarte Meppener Tagespost",
+   "url": "https://www.noz-mediadaten.de/wp-content/uploads/Meppener_Tagespost_Verbreitungskarte_B2.png"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.noz-mediadaten.de/medienportfolio/tageszeitungen/anzeige-meppener-tagespost/",
+   "was": "Erscheinungsgebiet, Gründungsjahr"
+  },
+  {
+   "url": "https://mein.noz.de/epaper",
+   "was": "Ausgabenliste des E-Papers, Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_Osnabr%C3%BCcker_Zeitung",
+   "was": "Geschichte, Kopfblätter"
+  },
+  {
+   "url": "https://www.noz.de/lokales",
+   "was": "Ortsmenü der Website"
+  }
+ ],
+ "ivw": ["1598"]
+}

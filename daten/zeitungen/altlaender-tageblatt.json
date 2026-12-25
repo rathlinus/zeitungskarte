@@ -1,0 +1,73 @@
+{
+ "id": "altlaender-tageblatt",
+ "name": "Altländer Tageblatt",
+ "art": "kopfblatt",
+ "gehoert_zu": "stader-tageblatt",
+ "mantel": {
+  "von": "nordsee-zeitung",
+  "text": "Überregionale Seiten von der Redaktionsgemeinschaft Nordsee bei der Nordsee-Zeitung in Bremerhaven"
+ },
+ "verlag": "Zeitungsverlag Krause GmbH & Co. KG",
+ "gruppe": "Verlegerfamilie Krause",
+ "sitz": {
+  "ort": "Jork",
+  "ags": "03359028"
+ },
+ "website": "https://www.tageblatt.de/Nachrichten/Altes-Land",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1894,
+ "geschichte": "Die Zeitung erschien erstmals am 1. April 1894 als Altländer Zeitung. 1949 pachtete sie der Verlag des Stader Tageblatts, später kaufte er sie.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100912",
+   "kern": ["03359028"],
+   "teile": [
+    {
+     "gemeinde": "02000000",
+     "teil": "Finkenwerder"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Tageblatt Preisliste Nr. 73",
+     "url": "https://www.tageblatt.de/Uploads/Anzeigen/Preisliste/mediadaten-preisliste-tageblatt-2027.pdf",
+     "seite": 14,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt Buxtehuder und Altländer Tageblatt als eine Fläche, die Trennung ist aus dem Titel abgeleitet. Die Samtgemeinde Lühe gehört zwar zum Alten Land, ist auf der Karte aber dem Stader Tageblatt zugeordnet. Finkenwerder liegt im auslaufenden Farbrand der Karte und zählt nur als Randgebiet."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Tageblatt Preisliste Nr. 73",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.tageblatt.de/Uploads/Anzeigen/Preisliste/mediadaten-preisliste-tageblatt-2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.tageblatt.de/Verlag/wir-ueber-uns",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Stader_Tageblatt",
+   "was": "Mantel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Der Sitz ist nach dem Verbreitungsgebiet angegeben. Die gemeinsame Redaktion mit dem Buxtehuder Tageblatt arbeitet in Buxtehude.",
+ "ivw": ["1012"],
+ "ivw_notiz": "Die IVW weist Buxtehuder und Altländer Tageblatt gemeinsam aus. Zusammen verkauften sie im 3. Quartal 2026 täglich 6.068 Exemplare."
+}

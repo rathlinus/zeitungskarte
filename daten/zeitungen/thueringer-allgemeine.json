@@ -1,0 +1,456 @@
+{
+ "id": "thueringer-allgemeine",
+ "name": "Thüringer Allgemeine",
+ "kuerzel": "TA",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "funke",
+  "text": "Überregionale Seiten in Zusammenarbeit mit der Funke Zentralredaktion in Berlin"
+ },
+ "verlag": "FUNKE Medien Thüringen GmbH",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Erfurt",
+  "ags": "16051000"
+ },
+ "website": "https://www.thueringer-allgemeine.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1990,
+ "geschichte": "Das Blatt ging am 16. Januar 1990 aus der SED-Bezirkszeitung Das Volk hervor, die seit 1946 erschien. Es löste sich als erste der drei Thüringer Bezirkszeitungen von der Partei und kam danach zur WAZ-Gruppe, der heutigen Funke Mediengruppe.",
+ "format": "Satzspiegel 315 × 440 mm",
+ "ausgaben": [
+  {
+   "id": "erfurt",
+   "name": "Erfurt",
+   "belegung": "01TA2005",
+   "kern": ["16051000", "16067004", "16067009", "16067011", "16067026", "16067033", "16067052", "16067082", "16067087", "16068001", "16068002", "16068007", "16068009", "16068014", "16068017", "16068021", "16068025", "16068032", "16068036", "16068037", "16068039", "16068044", "16068045", "16068048", "16068055", "16068057", "16068061", "16071043"],
+   "teile": [
+    {
+     "gemeinde": "16071103",
+     "teil": "Eichelborn, Hayn, Mönchenholzhausen, Obernissa, Sohnstedt"
+    },
+    {
+     "gemeinde": "16070028",
+     "teil": "Bechstedt-Wagd, Rockhausen"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Dazu gehört der frühere Kreis Erfurt-Land mit Orten, die heute in den Kreisen Sömmerda, Gotha, Weimarer Land und im Ilm-Kreis liegen. Die IVW meldet die Auflage nur gemeinsam für Thüringer Allgemeine und Thüringische Landeszeitung: 13.697 verkaufte Exemplare im 3. Quartal 2026."
+  },
+  {
+   "id": "arnstadt-ilmenau",
+   "name": "Arnstadt/Ilmenau",
+   "belegung": "01TA2046",
+   "kern": ["16070001", "16070004", "16070006", "16070008", "16070011", "16070012", "16070013", "16070028", "16070029", "16070034", "16070041", "16070043", "16070048", "16070054", "16070057", "16070058"],
+   "teile": [
+    {
+     "gemeinde": "16054000",
+     "teil": "Gehlberg, Schmiedefeld am Rennsteig, Vesser"
+    },
+    {
+     "gemeinde": "16067053",
+     "teil": "Crawinkel"
+    }
+   ],
+   "auflage": {
+    "verkauft": 4652,
+    "verbreitet": 4697,
+    "gedruckt": 3870,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Gehlberg, Schmiedefeld und Vesser gehören heute zu Suhl, Crawinkel zu Ohrdruf."
+  },
+  {
+   "id": "eichsfeld",
+   "name": "Eichsfeld",
+   "belegung": "01TA2011",
+   "kern": ["16061001", "16061002", "16061003", "16061012", "16061014", "16061015", "16061017", "16061018", "16061019", "16061021", "16061023", "16061024", "16061026", "16061027", "16061031", "16061032", "16061033", "16061034", "16061035", "16061036", "16061037", "16061041", "16061044", "16061045", "16061047", "16061048", "16061056", "16061057", "16061058", "16061062", "16061063", "16061066", "16061069", "16061074", "16061075", "16061076", "16061078", "16061082", "16061083", "16061085", "16061086", "16061089", "16061094", "16061098", "16061101", "16061102", "16061103", "16061105", "16061107", "16061113", "16061114", "16061115", "16061116", "16061117", "16061118", "16061119"],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Die Dingelstädter Ortsteile Beberstedt, Bickenriede, Hüpstedt, Struth und Zella gehörten zum Kreis Mühlhausen und stehen dort. Die IVW meldet die Auflage nur gemeinsam für Thüringer Allgemeine und Thüringische Landeszeitung: 10.422 verkaufte Exemplare im 3. Quartal 2026."
+  },
+  {
+   "id": "eisenach",
+   "name": "Eisenach",
+   "belegung": "01TA2003",
+   "kern": ["16063006", "16063008", "16063046", "16063049", "16063058", "16063066", "16063071", "16063076", "16063092", "16063097", "16063098", "16063103", "16063104", "16063105"],
+   "teile": [
+    {
+     "gemeinde": "16063003",
+     "teil": "Ettenhausen a.d. Suhl, Etterwinden, Kupfersuhl"
+    },
+    {
+     "gemeinde": "16064074",
+     "teil": "Hallungen"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Der Süden des Wartburgkreises um Bad Salzungen liegt außerhalb der Karte. Die IVW meldet die Auflage nur gemeinsam für Thüringer Allgemeine und Thüringische Landeszeitung: 7.239 verkaufte Exemplare im 3. Quartal 2026."
+  },
+  {
+   "id": "gotha",
+   "name": "Gotha",
+   "belegung": "01TA2009",
+   "kern": ["16067013", "16067016", "16067019", "16067022", "16067029", "16067044", "16067047", "16067053", "16067055", "16067059", "16067063", "16067064", "16067065", "16067068", "16067071", "16067072", "16067088", "16067089", "16067091", "16067092"],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Der Nordosten des Landkreises um Neudietendorf und Dachwig gehörte zum Kreis Erfurt-Land und steht bei Erfurt, Tonna bei Bad Langensalza. Die IVW meldet die Auflage nur gemeinsam für Thüringer Allgemeine und Thüringische Landeszeitung: 7.782 verkaufte Exemplare im 3. Quartal 2026."
+  },
+  {
+   "id": "muehlhausen-bad-langensalza",
+   "name": "Mühlhausen/Bad Langensalza",
+   "belegung": "01TA2014",
+   "kern": ["16064003", "16064004", "16064005", "16064007", "16064009", "16064019", "16064021", "16064022", "16064027", "16064032", "16064033", "16064037", "16064038", "16064043", "16064045", "16064046", "16064053", "16064061", "16064062", "16064064", "16064071", "16064074", "16064075", "16064076", "16064077", "16067067"],
+   "teile": [
+    {
+     "gemeinde": "16061118",
+     "teil": "Beberstedt, Bickenriede, Hüpstedt, Struth, Zella"
+    },
+    {
+     "gemeinde": "16063098",
+     "teil": "Behringen, Craula, Reichenbach, Tüngeda, Wolfsbehringen"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Tonna und der Osten von Hörselberg-Hainich gehörten zum Kreis Langensalza. Die IVW meldet die Auflage nur gemeinsam für Thüringer Allgemeine und Thüringische Landeszeitung: 7.544 verkaufte Exemplare im 3. Quartal 2026."
+  },
+  {
+   "id": "nordhausen",
+   "name": "Nordhausen",
+   "belegung": "01TA2017",
+   "kern": ["16062005", "16062008", "16062009", "16062024", "16062026", "16062033", "16062037", "16062041", "16062049", "16062054", "16062062", "16062063", "16062064", "16062065", "16062066"],
+   "auflage": {
+    "verkauft": 6116,
+    "verbreitet": 6176,
+    "gedruckt": 5263,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Landkreis ist seit der Zeit vor 1994 unverändert."
+  },
+  {
+   "id": "soemmerda",
+   "name": "Sömmerda",
+   "belegung": "01TA2022",
+   "kern": ["16068005", "16068013", "16068015", "16068019", "16068022", "16068033", "16068034", "16068041", "16068042", "16068049", "16068051", "16068052", "16068053", "16068056", "16068058", "16068059", "16068062", "16068063", "16068064"],
+   "auflage": {
+    "verkauft": 3498,
+    "verbreitet": 3532,
+    "gedruckt": 2750,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Der Süden des Landkreises um Gebesee und Großrudestedt gehörte zum Kreis Erfurt-Land und steht bei Erfurt."
+  },
+  {
+   "id": "sondershausen-artern",
+   "name": "Sondershausen/Artern",
+   "belegung": "01TA2013",
+   "kern": ["16065001", "16065003", "16065005", "16065008", "16065012", "16065014", "16065016", "16065018", "16065019", "16065032", "16065038", "16065042", "16065046", "16065048", "16065051", "16065052", "16065056", "16065058", "16065067", "16065074", "16065075", "16065077", "16065079", "16065085", "16065086", "16065087", "16065088", "16065089"],
+   "teile": [
+    {
+     "gemeinde": "16068064",
+     "teil": "Bilzingsleben, Kannawurf"
+    }
+   ],
+   "auflage": {
+    "verkauft": 4410,
+    "verbreitet": 4460,
+    "gedruckt": 4292,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Bilzingsleben und Kannawurf gehörten zum Kreis Artern."
+  },
+  {
+   "id": "weimar-apolda",
+   "name": "Weimar/Apolda",
+   "belegung": "01TA2026",
+   "kern": ["16055000", "16071001", "16071003", "16071004", "16071005", "16071008", "16071009", "16071013", "16071015", "16071017", "16071019", "16071022", "16071025", "16071027", "16071031", "16071032", "16071037", "16071046", "16071049", "16071053", "16071056", "16071059", "16071061", "16071064", "16071069", "16071071", "16071079", "16071083", "16071087", "16071089", "16071093", "16071095", "16071101", "16071102", "16071103"],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Klettbach und einige Ortsteile von Grammetal stehen bei Erfurt. Die IVW meldet die Auflage nur gemeinsam für Thüringer Allgemeine und Thüringische Landeszeitung: 10.937 verkaufte Exemplare im 3. Quartal 2026."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 39",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 38a",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2026_FUNKEMediaSalesThueringen.pdf"
+  },
+  {
+   "titel": "BCN Preisliste 2026 Nr. 38a",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/Thueringen_Zeitungen_Preisliste_2026_BCN.pdf"
+  },
+  {
+   "titel": "Bundeskartellamt, Beschluss V-36/20 mit Verbreitungskarte des Verlags",
+   "gueltig_ab": "2021-09-28",
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.thueringer-allgemeine.de/service/impressum/",
+   "was": "Verlag, Mantel"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Th%C3%BCringer_Allgemeine",
+   "was": "Gründung, Geschichte, Verbreitung nach den Kreisgrenzen bis 1994"
+  },
+  {
+   "url": "https://www.ikiosk.de/shop/epaper/thueringer-allgemeine.html",
+   "was": "Ausgaben vom 24. Dezember 2026 und ihre Titelköpfe"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Erfurt-Land",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_M%C3%BChlhausen",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Langensalza",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Artern",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Eisenach",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Arnstadt",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Ilmenau",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Weimar-Land",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  }
+ ],
+ "notiz": "Im Süden des Ilm-Kreises überschneidet sich das Gebiet mit Freies Wort, das bestätigt das Bundeskartellamt. Der Landkreis Schmalkalden-Meiningen, Suhl, Hildburghausen und Sonneberg gehören nicht zum Gebiet.",
+ "ivw": ["2621"],
+ "ivw_notiz": "FUNKE Medien THÜ Gesamt (2621) fasst Thüringer Allgemeine, Ostthüringer Zeitung und Thüringische Landeszeitung zusammen: 120.060 verkaufte Exemplare im 3. Quartal 2026. Einzeln gemeldet werden nur die Ausgaben ohne Thüringische Landeszeitung."
+}

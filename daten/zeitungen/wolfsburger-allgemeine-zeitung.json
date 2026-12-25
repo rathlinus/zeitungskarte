@@ -1,0 +1,80 @@
+{
+ "id": "wolfsburger-allgemeine-zeitung",
+ "name": "Wolfsburger Allgemeine Zeitung",
+ "kuerzel": "WAZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Madsack Medien Ostniedersachsen GmbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Wolfsburg",
+  "ags": "03103000"
+ },
+ "website": "https://www.waz-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1951,
+ "geschichte": "Die erste Ausgabe erschien am 18. Januar 1951. Seit 2013 erscheint die Zeitung bei Madsack Medien Ostniedersachsen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03103000", "03154004", "03154007", "03154009", "03154014", "03154024"],
+   "beleg": [
+    {
+     "titel": "Aller-Zeitung und Wolfsburger Allgemeine Karte",
+     "url": "https://waz.2027.mediadaten.online/wp-content/uploads/sites/14/2023/10/karte-neu-az-waz.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Verlag zeigt für Aller-Zeitung und Wolfsburger Allgemeine nur eine gemeinsame Karte und bucht beide zusammen. Das Gesamtgebiet ist eindeutig. Die Teilung folgt der Grenze, die die Karte zwischen dem Kreis Gifhorn und Wolfsburg zieht. Bahrdorf ist auf der Karte ausgespart."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 17551,
+  "verbreitet": 22488,
+  "gedruckt": 13057,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper, zusammen mit der Aller-Zeitung"
+ },
+ "mediadaten": [
+  {
+   "titel": "Aller-Zeitung und Wolfsburger Allgemeine Karte",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://waz.2027.mediadaten.online/wp-content/uploads/sites/14/2023/10/karte-neu-az-waz.svg"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://waz.2027.mediadaten.online/angebote/wolfsburger-allgemeine/",
+   "was": "Ausgaben und Karte 2027"
+  },
+  {
+   "url": "https://waz.2027.mediadaten.online/leistungsdaten/verlagsangaben/",
+   "was": "Verlag, Erscheinungsweise"
+  },
+  {
+   "url": "https://epaper.waz-online.de/ausgaben/",
+   "was": "Ausgaben vom Dezember 2026, auch sonntags"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Wolfsburger_Allgemeine_Zeitung",
+   "was": "Gründung, Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die Aller-Zeitung für den Kreis Gifhorn hat einen eigenen Eintrag.",
+ "ivw": ["1312"],
+ "ivw_notiz": "Die IVW meldet Aller-Zeitung und Wolfsburger Allgemeine Zeitung gemeinsam."
+}

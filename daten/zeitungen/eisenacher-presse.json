@@ -1,0 +1,124 @@
+{
+ "id": "eisenacher-presse",
+ "name": "Eisenacher Presse",
+ "art": "lokalausgabe",
+ "gehoert_zu": "thueringische-landeszeitung",
+ "mantel": {
+  "von": "thueringische-landeszeitung",
+  "text": "Mantel der Thüringischen Landeszeitung, überregionale Seiten von der Funke Zentralredaktion"
+ },
+ "verlag": "FUNKE Medien Thüringen GmbH",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Eisenach",
+  "ags": "16063105"
+ },
+ "website": "https://www.tlz.de/lokales/wartburgkreis/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1990,
+ "geschichte": "Die Zeitung wurde 1990 mit einem Marburger Verlag gegründet und erschien von 1994 bis 1996 als Ausgabe der Mitteldeutschen Allgemeinen. Seit 1996 ist sie die Eisenacher Ausgabe der Thüringischen Landeszeitung.",
+ "format": "Satzspiegel 315 × 440 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "01TA2003",
+   "kern": ["16063006", "16063008", "16063046", "16063049", "16063058", "16063066", "16063071", "16063076", "16063092", "16063097", "16063098", "16063103", "16063104", "16063105"],
+   "teile": [
+    {
+     "gemeinde": "16063003",
+     "teil": "Ettenhausen a.d. Suhl, Etterwinden, Kupfersuhl"
+    },
+    {
+     "gemeinde": "16064074",
+     "teil": "Hallungen"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Der Süden des Wartburgkreises um Bad Salzungen liegt außerhalb der Karte. Die IVW meldet die Auflage nur gemeinsam für Thüringer Allgemeine und Thüringische Landeszeitung: 7.239 verkaufte Exemplare im 3. Quartal 2026."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 39",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 38a",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2026_FUNKEMediaSalesThueringen.pdf"
+  },
+  {
+   "titel": "BCN Preisliste 2026 Nr. 38a",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/Thueringen_Zeitungen_Preisliste_2026_BCN.pdf"
+  },
+  {
+   "titel": "Bundeskartellamt, Beschluss V-36/20 mit Verbreitungskarte des Verlags",
+   "gueltig_ab": "2021-09-28",
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.tlz.de/service/impressum/",
+   "was": "Verlag, Mantel"
+  },
+  {
+   "url": "https://zdb-katalog.de/list.xhtml?t=Eisenacher+Presse&key=tst",
+   "was": "Gründung, frühere Verlage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Th%C3%BCringische_Landeszeitung",
+   "was": "Übernahme 1996"
+  },
+  {
+   "url": "https://www.ikiosk.de/shop/epaper/eisenach-null/1647915.html",
+   "was": "Titelkopf der Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://kress.de/news/beitrag/122967-neuer-look-fuer-quot-thueringische-landeszeitung-quot.html",
+   "was": "Kopfausgabe der Thüringischen Landeszeitung"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Eisenach",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Langensalza",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  }
+ ],
+ "notiz": "Der eigene Titel steht groß im Kopf der Ausgabe vom 24. Dezember 2026, darüber der Name der Thüringischen Landeszeitung.",
+ "ivw": ["2626"],
+ "ivw_notiz": "Die IVW meldet die Auflage gemeinsam mit der Ausgabe Eisenach der Thüringer Allgemeinen: 7.239 verkaufte Exemplare im 3. Quartal 2026."
+}

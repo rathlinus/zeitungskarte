@@ -32,6 +32,10 @@
     {
      "gemeinde": "05770028",
      "teil": "Schlüsselburg, Wasserstraße"
+    },
+    {
+     "gemeinde": "03251002",
+     "teil": "Graue"
     }
    ],
    "auflage": {
@@ -52,10 +56,16 @@
      "url": "https://dh.2027.mediadaten.online/leistungsdaten/verbreitungsgebiete/",
      "seite": 1,
      "art": "karte"
+    },
+    {
+     "titel": "Die Harke Prospektbeilagen Tageszeitung",
+     "url": "https://dh.2027.mediadaten.online/beilagen-tageszeitung/",
+     "seite": 5,
+     "art": "liste"
     }
    ],
-   "sicherheit": "hoch",
-   "notiz": "Die Karte des Verlags für 2027 zeigt den Landkreis Nienburg, das Gebiet um Siedenburg und den Norden von Petershagen. Siedenburg ist auf der Karte nur grob gezeichnet und als Samtgemeinde übernommen."
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags für 2027 zeigt den Landkreis Nienburg, das Gebiet um Siedenburg und den Norden von Petershagen. Siedenburg ist nur grob gezeichnet und als Samtgemeinde übernommen. Die Ortsliste für Beilagen nennt dort Borstel, Siedenburg, Staffhorst und zusätzlich Graue in der Gemeinde Asendorf, aber nicht Maasen und Mellinghausen."
   }
  ],
  "auflage_verlag": {
@@ -75,6 +85,11 @@
    "titel": "Die Harke Karte Verbreitungsgebiet",
    "gueltig_ab": "2027-01-01",
    "url": "https://dh.2027.mediadaten.online/wp-content/uploads/sites/3/2023/11/karte-die-harke.svg"
+  },
+  {
+   "titel": "Die Harke Prospektbeilagen Tageszeitung",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dh.2027.mediadaten.online/beilagen-tageszeitung/"
   }
  ],
  "quellen": [

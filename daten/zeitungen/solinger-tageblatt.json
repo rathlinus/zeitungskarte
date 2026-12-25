@@ -1,0 +1,89 @@
+{
+ "id": "solinger-tageblatt",
+ "name": "Solinger Tageblatt",
+ "kuerzel": "ST",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack), seit November 2023"
+ },
+ "verlag": "B. Boll Verlag des Solinger Tageblattes GmbH & Co. KG",
+ "gruppe": "B. Boll Mediengruppe",
+ "sitz": {
+  "ort": "Solingen",
+  "ags": "05122000"
+ },
+ "website": "https://www.solinger-tageblatt.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1809,
+ "geschichte": "Die Zeitung geht auf die Wochenzeitung „Der Verkündiger“ von 1809 zurück, erscheint seit 1888 täglich und heißt seit 1912 Solinger Tageblatt. Der Verlag gehört seit 1867 der Familie Boll.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["05122000"],
+   "rand": ["05378016"],
+   "teile": [
+    {
+     "gemeinde": "05158020",
+     "teil": "Wiescheid"
+    }
+   ],
+   "auflage": {
+    "verkauft": 12227,
+    "verbreitet": 12931,
+    "gedruckt": 9620,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Solinger Tageblatt Preisliste 2027",
+     "url": "https://b.boll-mediengruppe.de/wp-content/uploads/2026/12/Preisliste_ST_neues-Layout-2027_A5-quer-11.pdf",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte färbt auch Leichlingen und ganz Langenfeld ein. Nach der Tabelle daneben gehen 12.687 Exemplare nach Solingen, 169 nach Leichlingen und 75 nach Langenfeld-Wiescheid. Leichlingen steht deshalb als Randgebiet, in Langenfeld nur der Ortsteil Wiescheid."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 12227,
+  "verbreitet": 12931,
+  "gedruckt": 9620,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Solinger Tageblatt Preisliste 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://b.boll-mediengruppe.de/wp-content/uploads/2026/12/Preisliste_ST_neues-Layout-2027_A5-quer-11.pdf"
+  },
+  {
+   "titel": "Solinger Tageblatt Preisliste Nr. 72",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://b.boll-mediengruppe.de/wp-content/uploads/2026/12/preisliste_st_nr72_2026_neuDez26-1.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Solinger_Tageblatt",
+   "was": "Geschichte, Eigentümer, Mantel"
+  },
+  {
+   "url": "https://b.boll-mediengruppe.de/ueber-die-b-boll-mediengruppe/unsere-geschichte/",
+   "was": "Gründungsjahr 1809, Umbenennung 1912, Kooperation mit dem RND"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026, erscheint montags bis samstags"
+  }
+ ],
+ "ivw": ["1275"]
+}

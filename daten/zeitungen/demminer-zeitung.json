@@ -1,0 +1,115 @@
+{
+ "id": "demminer-zeitung",
+ "name": "Demminer Zeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "nordkurier",
+ "mantel": {
+  "von": "nordkurier",
+  "text": "Mantel des Nordkuriers"
+ },
+ "verlag": "Nordkurier Mediengruppe GmbH & Co. KG",
+ "gruppe": "SV Gruppe (Schwäbischer Verlag)",
+ "sitz": {
+  "ort": "Demmin",
+  "ags": "13071029"
+ },
+ "website": "https://www.nordkurier.de/regional/demmin/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Dienstag bis Sonntag gedruckt, zugestellt am Vorabend; montags nur als E-Paper",
+  "nur_epaper": ["Mo"]
+ },
+ "gegruendet": 1994,
+ "geschichte": "Lokalausgabe des Nordkuriers, unter diesem Namen seit dem 11. Mai 1994.",
+ "format": "Berliner Format (Satzspiegel 281,5 × 439 mm)",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100168",
+   "kern": ["13071002", "13071006", "13071008", "13071014", "13071029", "13071041", "13071064", "13071065", "13071072", "13071076", "13071089", "13071096", "13071112", "13071128", "13071131", "13071136", "13071139", "13071148", "13071150", "13071157", "13075002", "13075023"],
+   "teile": [
+    {
+     "gemeinde": "13075070",
+     "teil": "Schmarsow, Osten, Marienfelde, Borgwall"
+    }
+   ],
+   "auflage": {
+    "verkauft": 1355,
+    "verbreitet": 1396,
+    "gedruckt": 1310,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3. Quartal 2026, Demminer Zeitung, Di-So; darin 168 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
+     "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 50 Nordkurier und SVZ 2025",
+     "url": "https://www.nordkurier-mediengruppe.de/wp-content/uploads/2025/03/Preisliste-NK_SVZ_2025.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
+     "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+     "seite": 5,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet stammt aus der Karte der Preisliste 2027. Weil deren Bild klein ist, wurden die Grenzen an der größeren, inhaltsgleichen Karte der Preisliste 2025 gemessen und auf die Gemeindegrenzen eingepasst. Die Grenzen zu Jarmen und Altentreptow sind auf der Karte vereinfacht und schneiden mehrere Gemeinden."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 1355,
+  "verbreitet": 1396,
+  "gedruckt": 1310,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Demminer Zeitung, Di-So; darin 168 E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Agenturpreisliste Nr. 52",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf"
+  },
+  {
+   "titel": "Ortspreisliste Nr. 52",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/0f58f56b5d/lokale_ortspreisliste_nordkuriermediengruppe_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 50",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://www.nordkurier-mediengruppe.de/wp-content/uploads/2025/03/Preisliste-NK_SVZ_2025.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mediasales.sv-gruppe.de/preislisten",
+   "was": "Preislisten 2027"
+  },
+  {
+   "url": "https://epaper.nordkurier.de/titles/",
+   "was": "Aktuelle E-Paper-Ausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.nordkurier.de/regional/mecklenburg-vorpommern/mit-diesem-verfahren-koennen-wir-die-gedruckte-zeitung-auch-in-zehn-jahren-noch-zustellen-4758328",
+   "was": "Umstellung auf Dienstag bis Sonntag und Zustellung am Vorabend"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017282519",
+   "was": "Titel und Beginn der Lokalausgabe"
+  }
+ ],
+ "ivw": ["2384"]
+}

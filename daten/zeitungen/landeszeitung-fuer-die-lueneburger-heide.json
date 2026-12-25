@@ -1,0 +1,94 @@
+{
+ "id": "landeszeitung-fuer-die-lueneburger-heide",
+ "name": "Landeszeitung für die Lüneburger Heide",
+ "kuerzel": "LZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Medienhaus Lüneburg GmbH",
+ "gruppe": "Medienhaus Lüneburg",
+ "sitz": {
+  "ort": "Lüneburg",
+  "ags": "03355022"
+ },
+ "website": "https://www.landeszeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erschien erstmals am 15. Januar 1946 mit einer Lizenz der britischen Militärregierung. Seit 2024 gehört auch der Winsener Anzeiger zum Verlag.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100811",
+   "kern": ["03355001", "03355002", "03355003", "03355004", "03355005", "03355006", "03355007", "03355008", "03355009", "03355010", "03355011", "03355012", "03355013", "03355014", "03355015", "03355016", "03355017", "03355018", "03355019", "03355020", "03355021", "03355022", "03355023", "03355024", "03355025", "03355026", "03355027", "03355028", "03355029", "03355030", "03355031", "03355032", "03355033", "03355034", "03355035", "03355036", "03355037", "03355038", "03355039", "03355040", "03355041", "03355042", "03355049"],
+   "rand": ["01053083", "03360004"],
+   "auflage": {
+    "verkauft": 19643,
+    "verbreitet": 20533,
+    "gedruckt": 15326,
+    "stand": "2026-Q3",
+    "mo_fr": 18962,
+    "sa": 23099,
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Verbreitungsgebiet Landeszeitung",
+     "url": "https://mediadaten.lz-wa.de/2027/",
+     "art": "karte"
+    },
+    {
+     "titel": "Medienhaus Lueneburg Preisliste 2027 Seite 4",
+     "url": "https://mediadaten.lz-wa.de/2027/",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zeigt den Landkreis Lüneburg. Lauenburg und Bienenbüttel sind heller gezeichnet und deshalb als Randgebiet eingetragen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 19643,
+  "verbreitet": 20533,
+  "gedruckt": 15326,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag",
+  "mo_fr": 18962,
+  "sa": 23099
+ },
+ "mediadaten": [
+  {
+   "titel": "Verbreitungskarte 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.lz-wa.de/2027/"
+  },
+  {
+   "titel": "Preisliste 2027, Seite 4",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.lz-wa.de/2027/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Landeszeitung_f%C3%BCr_die_L%C3%BCneburger_Heide",
+   "was": "Gründungsjahr und Geschichte"
+  },
+  {
+   "url": "https://mh-lg.de/medien/landeszeitung",
+   "was": "Mantel, Format, Erscheinungsweise"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "ivw": ["1213"]
+}

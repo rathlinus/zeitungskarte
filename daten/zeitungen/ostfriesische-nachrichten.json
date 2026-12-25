@@ -1,0 +1,103 @@
+{
+ "id": "ostfriesische-nachrichten",
+ "name": "Ostfriesische Nachrichten",
+ "kuerzel": "ON",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "neue-osnabruecker-zeitung",
+  "text": "Überregionale Seiten von der Neuen Osnabrücker Zeitung"
+ },
+ "verlag": "Ostfriesische Nachrichten GmbH",
+ "gruppe": "NOZ/mh:n Medien",
+ "sitz": {
+  "ort": "Aurich",
+  "ags": "03452001"
+ },
+ "website": "https://www.on-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1864,
+ "geschichte": "Die Zeitung erschien erstmals 1864 als „Auricher Nachrichten“ und trägt seit 1873 den heutigen Namen. Seit 2009 gehört der Verlag zur Zeitungsgruppe Ostfriesland.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101812",
+   "kern": ["03452001", "03452006", "03452012", "03452015", "03452017", "03452019", "03452021", "03452022", "03452023", "03452024", "03452025", "03452026"],
+   "auflage": {
+    "verkauft": 9853,
+    "verbreitet": 10232,
+    "gedruckt": 5720,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "ZGO Mediadaten 2026",
+     "url": "https://zgo.de/wp-content/uploads/2026/02/Mediadaten-2026.pdf",
+     "seite": 13,
+     "art": "karte"
+    },
+    {
+     "titel": "Webseite Ostfriesische Nachrichten",
+     "url": "https://zgo.de/ueber-uns/tageszeitungen/ostfriesische-nachrichten/",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte färbt die Gemeinden einzeln. Norden ist auf der Karte dabei, gehört nach dem Text der Verlagsseite aber nicht zum Kerngebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9853,
+  "verbreitet": 10232,
+  "gedruckt": 5720,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Media-Daten 2026 der Zeitungsgruppe Ostfriesland",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://zgo.de/wp-content/uploads/2026/02/Mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Zahlen, Daten, Fakten 2027, Preisliste Nr. 62",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://drive.google.com/uc?export=download&id=1ljhZAHVfXiJBmWDfoVTOOiYLTP9toIml"
+  },
+  {
+   "titel": "Verlagsseite Ostfriesische Nachrichten",
+   "url": "https://zgo.de/ueber-uns/tageszeitungen/ostfriesische-nachrichten/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://zgo.de/ueber-uns/tageszeitungen/ostfriesische-nachrichten/",
+   "was": "Verbreitungsgebiet, Gründung"
+  },
+  {
+   "url": "https://zgo.de/ueber-uns/historie/",
+   "was": "Geschichte der Zeitungsgruppe"
+  },
+  {
+   "url": "https://newsroom.manda.co/uebernahme-einer-mehrheitsbeteiligung-an-der-zeitungsgruppe-ostfriesland-durch-die-neue-osnabruecker-zeitung-genehmigt/",
+   "was": "Freigabe der Mehrheitsübernahme durch das Bundeskartellamt am 21. Oktober 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ostfriesische_Nachrichten",
+   "was": "Geschichte, Mantel"
+  },
+  {
+   "url": "https://www.on-online.de/impressum",
+   "was": "Verlag"
+  }
+ ],
+ "notiz": "Das Bundeskartellamt hat die Mehrheitsübernahme der Zeitungsgruppe Ostfriesland durch NOZ/mh:n Medien am 21. Oktober 2026 freigegeben.",
+ "ivw": ["992"]
+}

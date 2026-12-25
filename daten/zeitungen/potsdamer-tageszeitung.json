@@ -1,0 +1,112 @@
+{
+ "id": "potsdamer-tageszeitung",
+ "name": "Potsdamer Tageszeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "maerkische-allgemeine",
+ "mantel": {
+  "von": "maerkische-allgemeine",
+  "text": "Mantel der Märkischen Allgemeinen mit überregionalen Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Märkische Verlags- und Druck-Gesellschaft mbH Potsdam",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Potsdam",
+  "ags": "12054000"
+ },
+ "website": "https://www.maz-online.de/lokales/potsdam/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1990,
+ "geschichte": "„Potsdamer Tageszeitung“ steht laut Zeitschriftendatenbank seit 1990 als Name der Lokalausgabe im Titel der Märkischen Allgemeinen. Unabhängig davon erschien bis 1945 im Verlag Hayn eine Zeitung mit demselben Namen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100866",
+   "kern": ["12054000", "12069017", "12069304", "12069397", "12069454", "12069590", "12069596", "12069604", "12069616", "12069656"],
+   "teile": [
+    {
+     "gemeinde": "12069249",
+     "teil": "Bochow, Neu Bochow"
+    },
+    {
+     "gemeinde": "12069306",
+     "teil": "Göhlsdorf"
+    }
+   ],
+   "auflage": {
+    "verkauft": 11933,
+    "verbreitet": 15470,
+    "gedruckt": 10265,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Märkische Allgemeine Karte Potsdam",
+     "url": "https://maz.2027.mediadaten.online/wp-content/uploads/sites/9/2025/09/karte-maz-pos.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Grenze zur Ausgabe Brandenburg an der Havel und Hoher Fläming folgt auf der Karte nicht überall den heutigen Gemeindegrenzen. Der Ort Groß Kreutz liegt genau auf der Grenze, der größere Teil der Gemeinde gehört zu Brandenburg."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 11933,
+  "verbreitet": 15470,
+  "gedruckt": 10265,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Märkische Allgemeine Verbreitungsgebiete 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/leistungsdaten/verbreitungsgebiete/"
+  },
+  {
+   "titel": "Märkische Allgemeine Karte Potsdam",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/wp-content/uploads/sites/9/2025/09/karte-maz-pos.svg"
+  },
+  {
+   "titel": "Märkische Allgemeine Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/leistungsdaten/verlagsangaben/"
+  },
+  {
+   "titel": "Märkische Allgemeine Prospektbeilagen, Auflagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/beilagen-tageszeitung/"
+  },
+  {
+   "titel": "Märkische Allgemeine Traueranzeigen, Ergänzung zu den Mediadaten Nr. 31",
+   "gueltig_ab": "2022-01-01",
+   "url": "https://trauer-anzeigen.de/data/212/editor/file/Preisliste-MAZ_Traueranzeigen_Nr31.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.maz-online.de/ausgaben/",
+   "was": "Titelköpfe aller Lokalausgaben vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://maz.2027.mediadaten.online/leistungsdaten/verlagsangaben/",
+   "was": "Verlag, Format, Erscheinungsweise"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3D%22Potsdamer%20Tageszeitung%22",
+   "was": "Zeitschriftendatenbank: Erscheinungsverlauf"
+  }
+ ],
+ "ivw": ["2523"]
+}

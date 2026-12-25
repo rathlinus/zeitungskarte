@@ -1,0 +1,116 @@
+{
+ "id": "kieler-nachrichten",
+ "name": "Kieler Nachrichten",
+ "weitere_namen": ["Kieler Zeitung"],
+ "kuerzel": "KN",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Kieler Zeitung Verlags- und Druckerei KG-GmbH & Co.",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Kiel",
+  "ags": "01002000"
+ },
+ "website": "https://www.kn-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die erste Ausgabe erschien am 3. April 1946 als Lizenzzeitung. Die Zeitung beruft sich auf die 1864 gegründete Kieler Zeitung und die 1894 gegründeten Kieler Neuesten Nachrichten.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "kiel",
+   "name": "Kiel",
+   "belegung": "KN Regional Kiel",
+   "kern": ["01002000", "01058005", "01058107"],
+   "auflage": {
+    "verbreitet": 17925,
+    "stand": "2027",
+    "quelle": "Beilagenauflage des Verlags für 2027, Montag bis Freitag, davon 5.725 E-Paper; samstags 21.025"
+   },
+   "beleg": [
+    {
+     "titel": "Kieler Nachrichten Karte Gesamtausgabe",
+     "url": "https://kn.2027.mediadaten.online/wp-content/uploads/sites/6/2023/11/karte-kn-gesamtausgabe.svg",
+     "art": "karte"
+    },
+    {
+     "titel": "Kieler Nachrichten Beilagen Preise und Auflagen 2027",
+     "url": "https://kn.2027.mediadaten.online/beilagen-tageszeitung/",
+     "art": "auflage"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags für 2027 zeigt nur das Gesamtgebiet. Die Trennlinien darin entsprechen den Ausgaben, sind aber nicht beschriftet. Altenholz und Molfsee sind einzeln umrandet und in der Kartendatei der Stadt Kiel zugeordnet. Kronshagen liegt in der Karte jenseits der Linie und steht deshalb bei der Holsteiner Zeitung."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 46334,
+  "verbreitet": 47294,
+  "gedruckt": 35368,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Kieler Nachrichten Anzeigenpreise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/angebote/kieler-nachrichten/"
+  },
+  {
+   "titel": "Kieler Nachrichten Beilagen, Preise und Auflagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/beilagen-tageszeitung/"
+  },
+  {
+   "titel": "Kieler Nachrichten Verbreitungsgebiete 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/leistungsdaten/verbreitungsgebiete/"
+  },
+  {
+   "titel": "Kieler Nachrichten Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/leistungsdaten/verlagsangaben/"
+  },
+  {
+   "titel": "Kieler Nachrichten Karte Gesamtausgabe",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/wp-content/uploads/sites/6/2023/11/karte-kn-gesamtausgabe.svg"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.kn-online.de/ausgaben/",
+   "was": "Titelkopf und Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://kn.2027.mediadaten.online/leistungsdaten/verlagsangaben/",
+   "was": "Verlag, Sitz der Redaktionen"
+  },
+  {
+   "url": "https://kn.2027.mediadaten.online/leistungsdaten/technische-angaben/",
+   "was": "Format"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungstage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/RND_Redaktionsnetzwerk_Deutschland",
+   "was": "Mantel"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kieler_Nachrichten",
+   "was": "Gründung"
+  }
+ ],
+ "notiz": "Die Regionalausgaben Eckernförder Nachrichten, Holsteiner Zeitung, Ostholsteiner Zeitung und Segeberger Zeitung haben eigene Einträge.",
+ "ivw": ["1920"],
+ "ivw_notiz": "1920 ist die Gesamtausgabe einschließlich Segeberger Zeitung, 1921 die Hauptausgabe ohne sie. Die Stadtausgabe Kiel weist die IVW nicht einzeln aus."
+}

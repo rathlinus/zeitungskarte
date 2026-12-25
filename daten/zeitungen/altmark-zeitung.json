@@ -1,0 +1,95 @@
+{
+ "id": "altmark-zeitung",
+ "name": "Altmark Zeitung",
+ "kuerzel": "AZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Laut Wikipedia kam der überregionale Teil ursprünglich von der Kreiszeitung in Syke. Eine aktuelle Quelle für die gedruckten Seiten fehlt."
+ },
+ "verlag": "C. Beckers Buchdruckerei GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Salzwedel",
+  "ags": "15081455"
+ },
+ "website": "https://www.az-online.de/altmark/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1990,
+ "geschichte": "1990 vom Verlag der Allgemeinen Zeitung in Uelzen als Konkurrenz zur Magdeburger Volksstimme gegründet. Anfangs gab es fünf Lokalausgaben, 2014 wurden Stendal und Osterburg zusammengelegt.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101499",
+   "kern": ["15081026", "15081030", "15081045", "15081095", "15081105", "15081135", "15081225", "15081240", "15081280", "15081290", "15081440", "15081455", "15081545", "15090003", "15090007", "15090008", "15090010", "15090070", "15090135", "15090180", "15090220", "15090245", "15090270", "15090415", "15090435", "15090520", "15090535", "15090546", "15090550", "15090610", "15090635"],
+   "auflage": {
+    "verkauft": 7131,
+    "verbreitet": 7769,
+    "gedruckt": 7095,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste AZ Gesamt 2026",
+     "url": "https://az-online.de/content/az-online-de/downloads/pdf/Preisliste_AZ_Gesamt_2026_Druck_6.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste AZ Gesamt 2026",
+     "url": "https://az-online.de/content/az-online-de/downloads/pdf/Preisliste_AZ_Gesamt_2026_Druck_6.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Altmark_Zeitung",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte ist vereinfacht, folgt aber den Grenzen der Kreise Salzwedel und Stendal. Im Osten endet das Gebiet an der Elbe: Havelberg und die Verbandsgemeinde Elbe-Havel-Land fehlen auf der Karte. Der Verlag verkauft nur diese eine Belegung. Ob es daneben noch getrennte Lokalseiten für Salzwedel und Stendal gibt, war nicht zu klären."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7131,
+  "verbreitet": 7769,
+  "gedruckt": 7095,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Altmark Zeitung Gesamt, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 70, AZ Gesamt",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://az-online.de/content/az-online-de/downloads/pdf/Preisliste_AZ_Gesamt_2026_Druck_6.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.az-online.de/ueber-uns/impressum/",
+   "was": "Verlag (Stand 2. September 2026)"
+  },
+  {
+   "url": "https://epaper.az-online.de/titles/",
+   "was": "Erscheint aktuell"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Altmark_Zeitung",
+   "was": "Gründungsjahr, Lokalausgaben, Zugehörigkeit zur Ippen-Gruppe"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Eine Preisliste für 2027 war am 25.12.2026 noch nicht online.",
+ "ivw": ["3438"],
+ "ivw_notiz": "Die IVW nennt als Verlag die Altmark-Zeitung Renner & Meineke, Zweigniederlassung der C. Beckers Buchdruckerei."
+}

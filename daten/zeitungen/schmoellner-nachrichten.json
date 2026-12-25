@@ -1,0 +1,107 @@
+{
+ "id": "schmoellner-nachrichten",
+ "name": "Schmöllner Nachrichten",
+ "art": "lokalausgabe",
+ "gehoert_zu": "ostthueringer-zeitung",
+ "mantel": {
+  "von": "ostthueringer-zeitung",
+  "text": "Mantel der Ostthüringer Zeitung, überregionale Seiten von der Funke Zentralredaktion"
+ },
+ "verlag": "OTZ OSTTHÜRINGER ZEITUNG Verlag GmbH & Co. KG",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Schmölln",
+  "ags": "16077043"
+ },
+ "website": "https://www.otz.de/lokales/altenburger-land/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Ostthüringer Zeitung für den Süden des Altenburger Landes. Die Zeitschriftendatenbank führt den Titel seit 1992.",
+ "format": "Satzspiegel 315 × 440 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "01TA2045",
+   "kern": ["16077009", "16077012", "16077016", "16077017", "16077018", "16077026", "16077031", "16077039", "16077041", "16077043", "16077047", "16077049"],
+   "teile": [
+    {
+     "gemeinde": "16077036",
+     "teil": "Podelwitz, Taupadel, Zehma"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 28,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags von 2021 zeigt den früheren Kreis Schmölln als Gebiet, das Bundeskartellamt bestätigt den Süden des Landkreises um Schmölln. Die Gemeinden folgen der Liste des Kreises Schmölln von 1994. Auf der Karte in der Preisliste 2027 fehlt der Raum, dort ist er nur im Namen der Ausgabe Gera/Schmölln genannt."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 39",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 38a",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2026_FUNKEMediaSalesThueringen.pdf"
+  },
+  {
+   "titel": "BCN Preisliste 2026 Nr. 38a",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/Thueringen_Zeitungen_Preisliste_2026_BCN.pdf"
+  },
+  {
+   "titel": "Bundeskartellamt, Beschluss V-36/20 mit Verbreitungskarte des Verlags",
+   "gueltig_ab": "2021-09-28",
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.otz.de/service/impressum/",
+   "was": "Verlag, Mantel"
+  },
+  {
+   "url": "https://zdb-katalog.de/list.xhtml?t=Schm%C3%B6llner+Nachrichten&key=tst",
+   "was": "Titel seit 1992"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Schm%C3%B6lln",
+   "was": "Gemeinden des früheren Kreises Schmölln"
+  },
+  {
+   "url": "https://www.ikiosk.de/shop/epaper/schmoelln/1647951.html",
+   "was": "Titelkopf der Ausgabe vom 24. Dezember 2026"
+  }
+ ],
+ "notiz": "Der eigene Titel steht groß im Kopf der Ausgabe vom 24. Dezember 2026, darunter der Name der Ostthüringer Zeitung. Ein Gründungsjahr ist nicht belegt. Die Osterländer Volkszeitung nennt dasselbe Gebiet in ihrer Karte, beide Zeitungen überschneiden sich dort.",
+ "ivw": ["12234"],
+ "ivw_notiz": "Die IVW meldet die Auflage gemeinsam mit den Geraer Ausgaben der Ostthüringer Zeitung und der Thüringischen Landeszeitung: 9.679 verkaufte Exemplare im 3. Quartal 2026."
+}

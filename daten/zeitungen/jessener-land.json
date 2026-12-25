@@ -1,0 +1,134 @@
+{
+ "id": "jessener-land",
+ "name": "Jessener Land",
+ "weitere_namen": ["Elbe-Kurier Jessen"],
+ "art": "lokalausgabe",
+ "gehoert_zu": "mitteldeutsche-zeitung",
+ "mantel": {
+  "von": "mitteldeutsche-zeitung",
+  "text": "Mantel der Mitteldeutschen Zeitung aus Halle, Politik und Wirtschaft mit Inhalten der Neuen Berliner Redaktionsgesellschaft (NBR)"
+ },
+ "verlag": "Mediengruppe Mitteldeutsche Zeitung GmbH & Co. KG",
+ "gruppe": "Bauer Media Group / Mediengruppe Mitteldeutschland",
+ "sitz": {
+  "ort": "Jessen (Elster)",
+  "ags": "15091145"
+ },
+ "website": "https://www.mz.de/lokal/jessen",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Mitteldeutschen Zeitung, die 1990 aus der SED-Bezirkszeitung „Freiheit“ hervorging und seit 2020 zur Bauer Media Group gehört.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "104356",
+   "kern": ["15091010", "15091145"],
+   "teile": [
+    {
+     "gemeinde": "15091391",
+     "teil": "Gadegast, Zemnick, Elster (Elbe), Listerfehrda, Meltendorf"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Mediadaten 2025 Sachsen-Anhalt (wiederhergestellte Archivkopie)",
+     "url": "https://web.archive.org/web/20250709115620id_/https://www.media-mitteldeutschland.de/uploads/J0aPOUxP/Media-Daten-MM-Sachsen-Anhalt-2025.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 1c 2024",
+     "url": "https://web.archive.org/web/20240622033805id_/https://www.media-mitteldeutschland.de/uploads/fpOH8GJS/Preisliste-Nr-1c__ab08_06_2024__KLEIN.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "MZ Preisliste Nr. 27",
+     "url": "https://www.abschied-nehmen.de/data/66/editor/file/Preisliste27-MZ-web.pdf",
+     "seite": 14,
+     "art": "karte"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Kreis_Jessen",
+     "art": "text"
+    },
+    {
+     "url": "http://www.historische-kommission-fuer-sachsen-anhalt.de/images/projekte/lost_places/Artikel_MZ_comp.pdf",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Verlag zeigt auf seinen Karten nur das gemeinsame Gebiet Wittenberg, Gräfenhainichen und Jessen. Die Teilung folgt dem früheren Kreis Jessen, für den es die Ausgabe gibt; eine Seite „Jessener Land“ von 2024 berichtet aus Annaburg, Jessen und Elster."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preise für gewerbliche Firmennachrufe 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://web.archive.org/web/20260216225438id_/https://www.media-mitteldeutschland.de/uploads/6waFMaA8/Anlage1gewerblicheFirmennachrufe2026_MZ-NTB-SuSo.pdf"
+  },
+  {
+   "titel": "Mediadaten 2025 Sachsen-Anhalt (wiederhergestellte Archivkopie)",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://web.archive.org/web/20250709115620id_/https://www.media-mitteldeutschland.de/uploads/J0aPOUxP/Media-Daten-MM-Sachsen-Anhalt-2025.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 1c",
+   "gueltig_ab": "2024-06-08",
+   "url": "https://web.archive.org/web/20240622033805id_/https://www.media-mitteldeutschland.de/uploads/fpOH8GJS/Preisliste-Nr-1c__ab08_06_2024__KLEIN.pdf"
+  },
+  {
+   "titel": "MZ Preisliste Nr. 35b",
+   "gueltig_ab": "2023-10-16",
+   "url": "https://web.archive.org/web/20231024203417id_/https://www.media-mitteldeutschland.de/uploads/P2dKwEXH/Preisliste2023_MZ__ab_16_10_2023__WEB.pdf"
+  },
+  {
+   "titel": "Belegungskarte Super Sonntag Juli 2022 (Bild aus Archivkopie)",
+   "gueltig_ab": "2022-07-01",
+   "url": "https://web.archive.org/web/20230207084612id_/https://www.media-mitteldeutschland.de/uploads/pRDT6GzV/KarteWS-Sued_SuSo_ab07.2022.pdf"
+  },
+  {
+   "titel": "MZ Preisliste Nr. 27",
+   "gueltig_ab": "2015-01-01",
+   "url": "https://www.abschied-nehmen.de/data/66/editor/file/Preisliste27-MZ-web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.mz.de/dashboard.act",
+   "was": "Erscheint aktuell (Ausgabe vom 24.12.2026), Liste der Regionen"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Mitteldeutsche_Zeitung",
+   "was": "Geschichte, Eigentümer, Namen der Lokalausgaben"
+  },
+  {
+   "url": "https://kress.de/news/detail/beitrag/137258-mz-chefredakteur-hartmut-augustin-warnt-investigativ-teams-senden-das-falsche-signal.html",
+   "was": "Namen der Lokalausgaben"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Jessen",
+   "was": "Orte des früheren Kreises Jessen"
+  },
+  {
+   "url": "http://www.historische-kommission-fuer-sachsen-anhalt.de/images/projekte/lost_places/Artikel_MZ_comp.pdf",
+   "was": "Zeitungsseite „Jessener Land“ vom 26.06.2024 mit Berichten aus Annaburg, Jessen und Elster"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2024/volksstimme-und-mitteldeutsche-zeitung-sind-mantelpartner-der-neuen-berliner-redaktionsgesellschaft",
+   "was": "Politik und Wirtschaft von der NBR seit Juli 2024"
+  }
+ ],
+ "notiz": "Neuere Preislisten verschickt der Vermarkter nur auf Anfrage. Die Mediadaten 2025 stammen aus einer unvollständigen Archivkopie; die Karte dort hat dieselben Grenzen wie die der Preisliste Nr. 1c von 2024. Auf der Titelseite steht heute „Mitteldeutsche Zeitung“ mit der Region; der Name „Jessener Land“ bezeichnet die Lokalausgabe.",
+ "ivw": ["2591"],
+ "ivw_notiz": "Die IVW weist die Belegung „Mitteldeutsche Zeitung Wittenberg“ nur zusammen mit dem Elbe-Kurier aus: 11.321 verkaufte und 12.546 verbreitete Exemplare im 3. Quartal 2026, Montag bis Samstag."
+}

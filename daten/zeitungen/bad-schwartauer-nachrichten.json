@@ -1,0 +1,115 @@
+{
+ "id": "bad-schwartauer-nachrichten",
+ "name": "Bad Schwartauer Nachrichten",
+ "art": "lokalausgabe",
+ "gehoert_zu": "luebecker-nachrichten",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Lübecker Nachrichten GmbH",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Bad Schwartau",
+  "ags": "01055004"
+ },
+ "website": "https://www.ln-online.de/themen/bad-schwartau/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Dienstag bis Sonntag, montags nur als E-Paper",
+  "nur_epaper": ["Mo"]
+ },
+ "geschichte": "Lokalausgabe der Lübecker Nachrichten für Bad Schwartau und Stockelsdorf. Der Name steht unter dem Titel der Hauptzeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Bad Schwartau",
+   "belegung": "100560",
+   "kern": ["01055004", "01055040"],
+   "auflage": {
+    "verkauft": 3647,
+    "verbreitet": 3713,
+    "gedruckt": 2831,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Dienstag bis Sonntag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Lübecker Nachrichten Karte Gesamt",
+     "url": "https://ln.2027.mediadaten.online/wp-content/uploads/sites/7/2023/11/karte-ln-gesamt.svg",
+     "art": "karte"
+    },
+    {
+     "titel": "Lübecker Nachrichten Beilagen Preise und Auflagen 2027",
+     "url": "https://ln.2027.mediadaten.online/beilagen-tageszeitung/",
+     "art": "auflage"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zeigt nur Bad Schwartau und Stockelsdorf. Ratekau liegt darin bei der Ausgabe Ostholstein Süd."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3647,
+  "verbreitet": 3713,
+  "gedruckt": 2831,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Dienstag bis Sonntag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Lübecker Nachrichten Anzeigenpreise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ln.2027.mediadaten.online/angebote/luebecker-nachrichten/"
+  },
+  {
+   "titel": "Lübecker Nachrichten Beilagen, Preise und Auflagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ln.2027.mediadaten.online/beilagen-tageszeitung/"
+  },
+  {
+   "titel": "Lübecker Nachrichten Verbreitungsgebiete 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ln.2027.mediadaten.online/leistungsdaten/verbreitungsgebiete/"
+  },
+  {
+   "titel": "Lübecker Nachrichten Karte Gesamt",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ln.2027.mediadaten.online/wp-content/uploads/sites/7/2023/11/karte-ln-gesamt.svg"
+  },
+  {
+   "titel": "Lübecker Nachrichten Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ln.2027.mediadaten.online/leistungsdaten/verlagsangaben/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.ln-online.de/ausgaben/",
+   "was": "Titelkopf und Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://ln.2027.mediadaten.online/leistungsdaten/verlagsangaben/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ln.2027.mediadaten.online/leistungsdaten/formate/",
+   "was": "Format"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungstage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/L%C3%BCbecker_Nachrichten",
+   "was": "Montags als E-Paper, Beteiligung von Madsack, Mantel"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/RND_Redaktionsnetzwerk_Deutschland",
+   "was": "Mantel"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ließ sich nicht belegen.",
+ "ivw": ["2262"]
+}

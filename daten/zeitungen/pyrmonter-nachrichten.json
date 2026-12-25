@@ -1,6 +1,7 @@
 {
  "id": "pyrmonter-nachrichten",
  "name": "Pyrmonter Nachrichten",
+ "weitere_namen": ["Lügder Nachrichten"],
  "kuerzel": "PN",
  "art": "lokalausgabe",
  "gehoert_zu": "deister-und-weserzeitung",
@@ -20,7 +21,8 @@
   "text": "Montag bis Samstag",
   "nur_epaper": []
  },
- "geschichte": "Lokalausgabe der Deister- und Weserzeitung für Bad Pyrmont.",
+ "gegruendet": 1951,
+ "geschichte": "Lokalausgabe der Deister- und Weserzeitung für Bad Pyrmont und Lügde. Sie erscheint seit dem 1. Juni 1951 unter eigenem Titel, später kam der Zusatz Lügder Nachrichten für die Leser im lippischen Teil des Emmertals hinzu.",
  "format": "Berliner Format",
  "ausgaben": [
   {
@@ -51,12 +53,12 @@
      "art": "karte"
     },
     {
-     "url": "https://de.wikipedia.org/wiki/Deister-_und_Weserzeitung",
+     "url": "https://www.dewezet.de/lokales/hameln-pyrmont/bad-pyrmont/70-jahre-pyrmonter-nachrichten-ein-rueckblick-auf-die-anfaenge-ZZ2D2F7442EAF7Z6AZ533BB5E4.html",
      "art": "text"
     }
    ],
-   "sicherheit": "mittel",
-   "notiz": "Die Einzelkarte (Seite 19) zeigt nur Bad Pyrmont. Die Übersichtskarte (Seite 5) schließt Lügde in die Farbe von Dewezet und Pyrmonter Nachrichten ein, Wikipedia ordnet Lügde den Pyrmonter Nachrichten zu."
+   "sicherheit": "hoch",
+   "notiz": "Die Einzelkarte (Seite 19) zeigt nur Bad Pyrmont. Lügde liegt auf der Übersichtskarte (Seite 5) in derselben Farbe, und der Verlag nennt Lügder Nachrichten als bis heute bestehenden Zusatz im Titel."
   }
  ],
  "auflage_verlag": {
@@ -77,6 +79,10 @@
  ],
  "quellen": [
   {
+   "url": "https://www.dewezet.de/lokales/hameln-pyrmont/bad-pyrmont/70-jahre-pyrmonter-nachrichten-ein-rueckblick-auf-die-anfaenge-ZZ2D2F7442EAF7Z6AZ533BB5E4.html",
+   "was": "Gründung, Titelzusatz, Gebiet"
+  },
+  {
    "url": "https://de.wikipedia.org/wiki/Deister-_und_Weserzeitung",
    "was": "Gebiet"
   },
@@ -89,6 +95,5 @@
    "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
   }
  ],
- "notiz": "Gründungsjahr nicht gefunden.",
  "ivw": ["1661"]
 }

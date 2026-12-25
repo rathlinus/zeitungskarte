@@ -1,0 +1,163 @@
+{
+ "id": "weser-kurier",
+ "name": "Weser-Kurier",
+ "kuerzel": "WK",
+ "art": "hauptzeitung",
+ "verlag": "Bremer Tageszeitungen AG",
+ "gruppe": "Bremer Tageszeitungen",
+ "sitz": {
+  "ort": "Bremen",
+  "ags": "04011000"
+ },
+ "website": "https://www.weser-kurier.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Die erste Ausgabe erschien am 19. September 1945 mit einer Lizenz der amerikanischen Militärregierung. 1974 übernahm der Verlag die Bremer Nachrichten und Die Norddeutsche.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "bremen-west",
+   "name": "Bremen-West",
+   "belegung": "102850",
+   "teile": [
+    {
+     "gemeinde": "04011000",
+     "teil": "Findorff, Walle, Gröpelingen, Oslebshausen, Blockland, Burg-Grambke"
+    }
+   ],
+   "auflage": {
+    "verbreitet": 6962,
+    "stand": "2026-Q3",
+    "quelle": "Verlagsangabe, Preisliste Nr. 81, Seite 9"
+   },
+   "beleg": [
+    {
+     "titel": "Weser-Kurier Preisliste und Mediadaten Nr. 81",
+     "url": "https://pageeditor.weser-kurier.de/filemanager/WK_Preisliste_2027_81_A4_09_Digital.pdf",
+     "seite": 9,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Erscheint als Beilage montags und donnerstags."
+  },
+  {
+   "id": "bremen-nordost-mitte",
+   "name": "Bremen-Nordost / Mitte",
+   "belegung": "105375",
+   "teile": [
+    {
+     "gemeinde": "04011000",
+     "teil": "Schwachhausen, Horn-Lehe, Oberneuland, Borgfeld, Mitte, Östliche Vorstadt, Hastedt"
+    }
+   ],
+   "auflage": {
+    "verbreitet": 18524,
+    "stand": "2026-Q3",
+    "quelle": "Verlagsangabe, Preisliste Nr. 81, Seite 9"
+   },
+   "beleg": [
+    {
+     "titel": "Weser-Kurier Preisliste und Mediadaten Nr. 81",
+     "url": "https://pageeditor.weser-kurier.de/filemanager/WK_Preisliste_2027_81_A4_09_Digital.pdf",
+     "seite": 9,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Erscheint als Beilage montags und donnerstags. Die Liste nennt Hastedt hier, obwohl der Ortsteil zum Stadtteil Hemelingen gehört."
+  },
+  {
+   "id": "bremen-suedost",
+   "name": "Bremen-Südost",
+   "belegung": "102852",
+   "teile": [
+    {
+     "gemeinde": "04011000",
+     "teil": "Vahr, Hemelingen, Osterholz"
+    }
+   ],
+   "auflage": {
+    "verbreitet": 6904,
+    "stand": "2026-Q3",
+    "quelle": "Verlagsangabe, Preisliste Nr. 81, Seite 9"
+   },
+   "beleg": [
+    {
+     "titel": "Weser-Kurier Preisliste und Mediadaten Nr. 81",
+     "url": "https://pageeditor.weser-kurier.de/filemanager/WK_Preisliste_2027_81_A4_09_Digital.pdf",
+     "seite": 9,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Erscheint als Beilage montags und donnerstags."
+  },
+  {
+   "id": "bremen-links-der-weser",
+   "name": "Bremen-Links der Weser",
+   "belegung": "104695",
+   "teile": [
+    {
+     "gemeinde": "04011000",
+     "teil": "Neustadt, Huchting, Obervieland, Woltmershausen, Strom, Seehausen"
+    }
+   ],
+   "auflage": {
+    "verbreitet": 11002,
+    "stand": "2026-Q3",
+    "quelle": "Verlagsangabe, Preisliste Nr. 81, Seite 9"
+   },
+   "beleg": [
+    {
+     "titel": "Weser-Kurier Preisliste und Mediadaten Nr. 81",
+     "url": "https://pageeditor.weser-kurier.de/filemanager/WK_Preisliste_2027_81_A4_09_Digital.pdf",
+     "seite": 9,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Erscheint als Beilage montags und donnerstags."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 85537,
+  "verbreitet": 92970,
+  "gedruckt": 70591,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste und Mediadaten Nr. 81",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://pageeditor.weser-kurier.de/filemanager/WK_Preisliste_2027_81_A4_09_Digital.pdf"
+  },
+  {
+   "titel": "Preisliste und Mediadaten Nr. 80",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://verlag.weser-kurier.de/media/Mediadaten/weser-kurier-preisliste-und-mediadaten-nr-80.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Bremer_Tageszeitungen",
+   "was": "Geschichte und Ausgaben"
+  },
+  {
+   "url": "https://www.weser-kurier.de/doc7etv7vomww2lb80o1td",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Der Weser-Kurier erscheint mit eigenen Regionalausgaben: Die Norddeutsche (auch für Bremen-Nord), Osterholzer Kreisblatt, Wümme-Zeitung, Regionale Rundschau, Syker Kurier, Delmenhorster Kurier und Achimer Kurier. Diese Gebiete stehen bei den einzelnen Titeln. Überregionale Inhalte kommen zum Teil vom RedaktionsNetzwerk Deutschland.",
+ "ivw": ["1003"],
+ "ivw_notiz": "Die Zahl der Gesamtausgabe enthält alle Regionalausgaben, die Verdener Nachrichten und die Bremer Nachrichten."
+}

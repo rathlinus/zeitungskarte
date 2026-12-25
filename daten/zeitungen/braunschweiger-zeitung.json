@@ -1,0 +1,89 @@
+{
+ "id": "braunschweiger-zeitung",
+ "name": "Braunschweiger Zeitung",
+ "kuerzel": "BZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "funke",
+  "text": "Überregionale Seiten von der Funke Zentralredaktion in Berlin"
+ },
+ "verlag": "FUNKE Medien Niedersachsen GmbH",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Braunschweig",
+  "ags": "03101000"
+ },
+ "website": "https://www.braunschweiger-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die erste Ausgabe erschien am 8. Januar 1946. Seit Ende Januar 2007 gehört die Zeitung zur heutigen Funke Mediengruppe.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "braunschweig",
+   "name": "Braunschweig",
+   "belegung": "41TA1410",
+   "kern": ["03101000"],
+   "beleg": [
+    {
+     "titel": "FUNKE MediaSales Niedersachsen Preisliste Nr. 7",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf",
+     "seite": 16,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zeigt Braunschweig und Wolfenbüttel als eine Belegung. Der Wolfenbütteler Teil steht unter Wolfenbütteler Zeitung. Die Beilagenauflage für die Stadt Braunschweig beträgt montags bis freitags 26.795 Exemplare, davon 16.027 gedruckt (Preisliste Nr. 7, Seite 26)."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 60704,
+  "verbreitet": 61989,
+  "gedruckt": 48280,
+  "stand": "2026-Q3",
+  "mo_fr": 59954,
+  "sa": 64511,
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper, Hauptausgabe mit allen Kopfblättern"
+ },
+ "mediadaten": [
+  {
+   "titel": "FUNKE MediaSales Niedersachsen, Preisliste Nr. 7",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf"
+  },
+  {
+   "titel": "BCN Braunschweiger Zeitung und Harz Kurier, Preisliste Nr. 5",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2025/Mediadaten_Regional_2025/BCN_Tarif_Niedersachen_Zeitung_Funke_02_2025.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf",
+   "was": "Ausgaben, Verbreitungskarten, Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Braunschweiger_Zeitung",
+   "was": "Gründung, Eigentümer"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=tit%3D%22Braunschweiger+Zeitung%22&recordSchema=MARC21-xml",
+   "was": "Zuschnitt der Ausgaben seit 1. Juli 2026"
+  },
+  {
+   "url": "https://rundblick-niedersachsen.de/medienkonzentration-in-niedersachsen-wie-madsack-noz-und-funke-dominieren",
+   "was": "Mantel aus der Zentralredaktion in Berlin"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die übrigen Lokalausgaben haben eigene Einträge: Gifhorner Rundschau, Helmstedter Nachrichten, Peiner Nachrichten, Salzgitter-Zeitung, Wolfenbütteler Zeitung und Wolfsburger Nachrichten. Seit dem 1. Juli 2026 erscheinen sie in vier gemeinsamen Ausgaben: Braunschweig/Wolfenbüttel, Gifhorn-Süd/Helmstedt-West, Wolfsburg/Gifhorn/Helmstedt-Ost und Peine/Salzgitter. Hohenhameln ist auf der Karte dunkelgrau außerhalb der Gebietsgrenze gezeichnet, ohne Erklärung.",
+ "ivw": ["2178"],
+ "ivw_notiz": "Die IVW-Einheit Hauptausgabe enthält alle Kopfblätter. Eine eigene Zahl nur für die Stadt Braunschweig gibt es nicht."
+}

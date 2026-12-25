@@ -26,8 +26,7 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "4S1032",
-   "kern": ["03361002", "03361003", "03361005", "03361006", "03361012"],
-   "rand": ["03358018"],
+   "kern": ["03358018", "03361002", "03361003", "03361005", "03361006", "03361012"],
    "auflage": {
     "verbreitet": 22542,
     "stand": "2026-Q2",
@@ -45,10 +44,16 @@
      "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf",
      "seite": 15,
      "art": "liste"
+    },
+    {
+     "titel": "Mediadaten Tageszeitungen 2026, Preisliste Nr. 52",
+     "url": "https://www.mediengruppe-kreiszeitung.de/files/mediadaten/Mediadaten_MK%20Tageszeitungen%202026.pdf",
+     "seite": 16,
+     "art": "liste"
     }
    ],
-   "sicherheit": "hoch",
-   "notiz": "Die Karte stimmt mit den Gemeindegrenzen überein und schließt Blender ein. Die Liste nennt auch Rethem. Auf der Karte liegt die Stadt außerhalb der Fläche, deshalb ist sie nur als Randgebiet geführt."
+   "sicherheit": "mittel",
+   "notiz": "Die Karte stimmt mit den Gemeindegrenzen überein und schließt Blender ein. Rethem ist unsicher: Die Ortsliste des Verlags nennt die Stadt 2026 und 2027 als Teil des Verbreitungsgebiets, auf der Karte liegt sie knapp außerhalb der Fläche."
   }
  ],
  "auflage_verlag": {

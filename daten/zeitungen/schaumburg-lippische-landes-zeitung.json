@@ -7,7 +7,7 @@
   "von": "rnd",
   "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
  },
- "verlag": "Grimmesche Hofbuchdruckerei, Zweigniederlassung der C. Bösendahl GmbH & Co. KG",
+ "verlag": "C. Bösendahl GmbH & Co. KG",
  "gruppe": "Niemeyer",
  "sitz": {
   "ort": "Bückeburg",
@@ -52,7 +52,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Grenze zur Schaumburger Zeitung verläuft auf der groben Karte durch die Samtgemeinde Eilsen. Die Aufteilung ihrer Gemeinden ist aus der Karte gemessen und unsicher."
+   "notiz": "Die Karte des Verlags zieht die Grenze zur Schaumburger Zeitung grob durch die Samtgemeinde Eilsen. Ahnsen und Bad Eilsen liegen nach der Messung auf der Seite der Landes-Zeitung, Buchholz, Heeßen und Luhden auf der anderen. Sicher ist diese Aufteilung nicht."
   }
  ],
  "auflage_verlag": {
@@ -78,8 +78,12 @@
  ],
  "quellen": [
   {
+   "url": "https://www.szlz.de/impressum/",
+   "was": "Verlag"
+  },
+  {
    "url": "https://de.wikipedia.org/wiki/Schaumburg-Lippische_Landes-Zeitung",
-   "was": "Verlag, Geschichte"
+   "was": "Geschichte"
   },
   {
    "url": "https://de.wikipedia.org/wiki/RND_Redaktionsnetzwerk_Deutschland",
@@ -90,5 +94,6 @@
    "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
   }
  ],
+ "notiz": "Preisliste und Impressum nennen C. Bösendahl als Verlag. Die IVW führt die Zeitung unter der Bückeburger Niederlassung Grimmesche Hofbuchdruckerei.",
  "ivw": ["999"]
 }

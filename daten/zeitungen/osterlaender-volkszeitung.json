@@ -1,0 +1,103 @@
+{
+ "id": "osterlaender-volkszeitung",
+ "name": "Osterländer Volkszeitung",
+ "kuerzel": "OVZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "leipziger-volkszeitung",
+ "mantel": {
+  "von": "leipziger-volkszeitung",
+  "text": "Mantel der Leipziger Volkszeitung, überregionale Seiten vom RedaktionsNetzwerk Deutschland"
+ },
+ "verlag": "Leipziger Verlags- und Druckereigesellschaft mbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Altenburg",
+  "ags": "16077001"
+ },
+ "website": "https://www.lvz.de/lokales/altenburger-land/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1992,
+ "geschichte": "Der Titel erscheint seit 1992. Vorher gab es in Altenburg eine Lokalausgabe der Leipziger Volkszeitung unter deren Namen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101966",
+   "kern": ["16077001", "16077005", "16077007", "16077008", "16077009", "16077011", "16077012", "16077015", "16077016", "16077017", "16077018", "16077022", "16077023", "16077026", "16077027", "16077028", "16077031", "16077032", "16077034", "16077036", "16077039", "16077041", "16077042", "16077043", "16077044", "16077047", "16077048", "16077049", "16077052"],
+   "auflage": {
+    "verkauft": 4501,
+    "verbreitet": 6471,
+    "gedruckt": 4600,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Osterlaender Volkszeitung Karte",
+     "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2023/10/karte-lvz-osterlaender.svg",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Osterländer Volkszeitung Ausgabe und Preise 2027",
+     "url": "https://leipzig.2027.mediadaten.online/ausgaben/osterlaender-volkszeitung-ovz/",
+     "seite": 2,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte in den Mediadaten 2027 zeigt den ganzen Landkreis mit Altenburg und Schmölln. Nach einem Beschluss des Bundeskartellamts von 2021 liegt der Schwerpunkt im Norden um Altenburg, im Süden um Schmölln ist die Ostthüringer Zeitung stärker."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4501,
+  "verbreitet": 6471,
+  "gedruckt": 4600,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Karte Osterländer Volkszeitung, Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2023/10/karte-lvz-osterlaender.svg"
+  },
+  {
+   "titel": "Preisliste 2027, Osterländer Volkszeitung",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/ausgaben/osterlaender-volkszeitung-ovz/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://leipzig.2027.mediadaten.online/startseite/leistungsdaten-tz/verlagsangaben/",
+   "was": "Verlag, Erscheinungsweise"
+  },
+  {
+   "url": "https://epaper.lvz.de/ausgaben/",
+   "was": "Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017608155",
+   "was": "Titel seit 1992"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Leipziger_Volkszeitung",
+   "was": "Verbreitungsgebiet Altenburger Land"
+  },
+  {
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+   "was": "Schwerpunkt im Norden des Landkreises, Randnummer zu Altenburg und Schmölln"
+  }
+ ],
+ "ivw": ["2709"]
+}

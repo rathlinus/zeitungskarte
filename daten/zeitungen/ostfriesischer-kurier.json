@@ -1,0 +1,78 @@
+{
+ "id": "ostfriesischer-kurier",
+ "name": "Ostfriesischer Kurier",
+ "kuerzel": "OK",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "neue-osnabruecker-zeitung",
+  "text": "Mantelseiten von der Neuen Osnabrücker Zeitung"
+ },
+ "verlag": "Ostfriesischer Kurier Medien GmbH",
+ "gruppe": "OM-Mediengruppe",
+ "sitz": {
+  "ort": "Norden",
+  "ags": "03452019"
+ },
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1867,
+ "geschichte": "Die erste Ausgabe erschien am 2. Juli 1867 in Norden. 2026 kam die Zeitung zunächst zu NOZ/mh:n Medien und rückwirkend zum 1. September zur OM-Mediengruppe.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03452002", "03452003", "03452007", "03452008", "03452009", "03452010", "03452013", "03452015", "03452016", "03452017", "03452019", "03452021", "03452022", "03452024", "03452026", "03452027", "03462001", "03462004", "03462009", "03462011", "03462012", "03462013", "03462016", "03462018"],
+   "auflage": {
+    "verkauft": 7234,
+    "verbreitet": 7599,
+    "gedruckt": 6358,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "ZGO Media-Daten 2026",
+     "url": "https://www.oz-online.de/pdfs/Mediadaten-2026.pdf",
+     "seite": 18,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte steht in den Mediadaten der Zeitungsgruppe Ostfriesland und zeigt Ostfriesischen Kurier und Norderneyer Badezeitung als gemeinsame Fläche. Norderney ist der Badezeitung zugeordnet. Die Samtgemeinde Holtriem ist auf der Karte eingefärbt, fehlt aber in der Beschreibung des Hauptverbreitungsgebiets bei Wikipedia."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7234,
+  "verbreitet": 7599,
+  "gedruckt": 6358,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "ZGO Media-Daten 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.oz-online.de/pdfs/Mediadaten-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Ostfriesischer_Kurier",
+   "was": "Gründungsjahr, Geschichte, Mantel und Hauptverbreitungsgebiet"
+  },
+  {
+   "url": "https://www.om-online.de/landkreis-cloppenburg/emstek/artikel/die-om-mediengruppe-uebernimmt-zwei-weitere-titel-51484800",
+   "was": "Übernahme durch die OM-Mediengruppe 2026"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Die alte Webadresse www.skn.info leitet zum Ostfriesland-Magazin weiter. Verlagsdienste und E-Paper laufen weiter über NOZ/mh:n. Eigene Mediadaten nach 2022 waren nicht zu finden. Die IVW nennt als Verlag noch die Ostfriesischer Kurier GmbH.",
+ "ivw": ["1243"]
+}

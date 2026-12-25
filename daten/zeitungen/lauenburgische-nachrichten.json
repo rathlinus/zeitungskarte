@@ -1,0 +1,116 @@
+{
+ "id": "lauenburgische-nachrichten",
+ "name": "Lauenburgische Nachrichten",
+ "weitere_namen": ["Lauenburger Nachrichten"],
+ "art": "lokalausgabe",
+ "gehoert_zu": "luebecker-nachrichten",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Lübecker Nachrichten GmbH",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Ratzeburg",
+  "ags": "01053100"
+ },
+ "website": "https://www.ln-online.de/lokales/herzogtum-lauenburg/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Dienstag bis Sonntag, montags nur als E-Paper",
+  "nur_epaper": ["Mo"]
+ },
+ "geschichte": "Lokalausgabe der Lübecker Nachrichten für den Kreis Herzogtum Lauenburg. Der Name steht unter dem Titel der Hauptzeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Lauenburg",
+   "belegung": "100746",
+   "kern": ["01053001", "01053002", "01053004", "01053005", "01053006", "01053007", "01053008", "01053009", "01053010", "01053011", "01053013", "01053014", "01053015", "01053016", "01053017", "01053018", "01053019", "01053020", "01053021", "01053022", "01053023", "01053024", "01053025", "01053026", "01053027", "01053029", "01053030", "01053031", "01053032", "01053033", "01053034", "01053035", "01053036", "01053037", "01053038", "01053039", "01053040", "01053041", "01053042", "01053043", "01053044", "01053045", "01053046", "01053047", "01053048", "01053049", "01053050", "01053051", "01053052", "01053053", "01053054", "01053056", "01053057", "01053058", "01053059", "01053061", "01053062", "01053064", "01053066", "01053067", "01053068", "01053069", "01053070", "01053071", "01053073", "01053074", "01053075", "01053076", "01053077", "01053078", "01053079", "01053080", "01053081", "01053082", "01053083", "01053084", "01053085", "01053086", "01053087", "01053088", "01053089", "01053090", "01053091", "01053092", "01053093", "01053094", "01053095", "01053096", "01053097", "01053098", "01053099", "01053100", "01053101", "01053102", "01053103", "01053104", "01053106", "01053107", "01053108", "01053109", "01053110", "01053111", "01053112", "01053113", "01053114", "01053115", "01053116", "01053117", "01053118", "01053119", "01053120", "01053121", "01053122", "01053123", "01053124", "01053125", "01053126", "01053127", "01053128", "01053130", "01053131", "01053132", "01053134", "01053135", "01053136"],
+   "auflage": {
+    "verkauft": 5914,
+    "verbreitet": 6046,
+    "gedruckt": 4561,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Dienstag bis Sonntag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Lübecker Nachrichten Karte Gesamt",
+     "url": "https://ln.2027.mediadaten.online/wp-content/uploads/sites/7/2023/11/karte-ln-gesamt.svg",
+     "art": "karte"
+    },
+    {
+     "titel": "Lübecker Nachrichten Beilagen Preise und Auflagen 2027",
+     "url": "https://ln.2027.mediadaten.online/beilagen-tageszeitung/",
+     "art": "auflage"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Westen des Kreises um Wentorf, Aumühle und Escheburg liegt in der Karte außerhalb. Hohenhorn und Kasseburg schneidet die Linie, sie sind Grenzfälle."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 5914,
+  "verbreitet": 6046,
+  "gedruckt": 4561,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Dienstag bis Sonntag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Lübecker Nachrichten Anzeigenpreise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ln.2027.mediadaten.online/angebote/luebecker-nachrichten/"
+  },
+  {
+   "titel": "Lübecker Nachrichten Beilagen, Preise und Auflagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ln.2027.mediadaten.online/beilagen-tageszeitung/"
+  },
+  {
+   "titel": "Lübecker Nachrichten Verbreitungsgebiete 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ln.2027.mediadaten.online/leistungsdaten/verbreitungsgebiete/"
+  },
+  {
+   "titel": "Lübecker Nachrichten Karte Gesamt",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ln.2027.mediadaten.online/wp-content/uploads/sites/7/2023/11/karte-ln-gesamt.svg"
+  },
+  {
+   "titel": "Lübecker Nachrichten Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ln.2027.mediadaten.online/leistungsdaten/verlagsangaben/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.ln-online.de/ausgaben/",
+   "was": "Titelkopf und Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://ln.2027.mediadaten.online/leistungsdaten/verlagsangaben/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ln.2027.mediadaten.online/leistungsdaten/formate/",
+   "was": "Format"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungstage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/L%C3%BCbecker_Nachrichten",
+   "was": "Montags als E-Paper, Beteiligung von Madsack, Mantel"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/RND_Redaktionsnetzwerk_Deutschland",
+   "was": "Mantel"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ließ sich nicht belegen.",
+ "ivw": ["1667"]
+}

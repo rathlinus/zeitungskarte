@@ -1,0 +1,104 @@
+{
+ "id": "prignitz-kurier",
+ "name": "Prignitz-Kurier",
+ "art": "kopfblatt",
+ "gehoert_zu": "maerkische-allgemeine",
+ "mantel": {
+  "von": "maerkische-allgemeine",
+  "text": "Mantel der Märkischen Allgemeinen mit überregionalen Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Märkische Verlags- und Druck-Gesellschaft mbH Potsdam",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Pritzwalk",
+  "ags": "12070316"
+ },
+ "website": "https://www.maz-online.de/lokales/prignitz/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag, nur als E-Paper",
+  "nur_epaper": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"]
+ },
+ "gegruendet": 1993,
+ "geschichte": "„Prignitz-Kurier“ steht laut Zeitschriftendatenbank seit 1993 als Name der Lokalausgabe im Titel der Märkischen Allgemeinen. Zuvor gab es dort das Pritzwalker Tageblatt (1991 bis 1993). Seit Frühjahr 2023 erscheint die Ausgabe nur noch als E-Paper.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "105759",
+   "kern": ["12070008", "12070028", "12070052", "12070060", "12070096", "12070125", "12070145", "12070153", "12070173", "12070222", "12070236", "12070241", "12070244", "12070246", "12070266", "12070280", "12070296", "12070300", "12070302", "12070316", "12070325", "12070348", "12070393", "12070416", "12070424"],
+   "teile": [
+    {
+     "gemeinde": "12070149",
+     "teil": "Brüsenhagen, Dannenwalde, Groß Welle, Kolrep, Krams, Kunow, Schönebeck, Schrepkow, Vehlow, Wutike"
+    }
+   ],
+   "auflage": {
+    "verkauft": 1168,
+    "stand": "2026-Q3",
+    "quelle": "Mediadaten 2027, IVW 3/2026, Montag bis Samstag, nur E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Märkische Allgemeine Karte Prignitz",
+     "url": "https://maz.2027.mediadaten.online/wp-content/uploads/sites/9/2025/09/karte-maz-pgz.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gumtow ist auf der Karte geteilt: Der Süden mit dem Hauptort gehört zum Kyritzer Tageblatt. Das Gebiet gilt für die Berichterstattung und das E-Paper."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 1168,
+  "stand": "2026-Q3",
+  "beleg": "Mediadaten 2027, IVW 3/2026, Montag bis Samstag, nur E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Märkische Allgemeine Verbreitungsgebiete 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/leistungsdaten/verbreitungsgebiete/"
+  },
+  {
+   "titel": "Märkische Allgemeine Karte Prignitz",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/wp-content/uploads/sites/9/2025/09/karte-maz-pgz.svg"
+  },
+  {
+   "titel": "Märkische Allgemeine Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/leistungsdaten/verlagsangaben/"
+  },
+  {
+   "titel": "Märkische Allgemeine Prospektbeilagen, Auflagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/beilagen-tageszeitung/"
+  },
+  {
+   "titel": "Märkische Allgemeine Traueranzeigen, Ergänzung zu den Mediadaten Nr. 31",
+   "gueltig_ab": "2022-01-01",
+   "url": "https://trauer-anzeigen.de/data/212/editor/file/Preisliste-MAZ_Traueranzeigen_Nr31.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.maz-online.de/ausgaben/",
+   "was": "Titelköpfe aller Lokalausgaben vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://maz.2027.mediadaten.online/leistungsdaten/verlagsangaben/",
+   "was": "Verlag, Format, Erscheinungsweise"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2023/madsack-weitere-lokalausgaben-mit-digital-only-ansatz",
+   "was": "Umstellung auf reines E-Paper"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3D%22Prignitz-Kurier%22",
+   "was": "Zeitschriftendatenbank: Erscheinungsverlauf"
+  }
+ ],
+ "ivw_notiz": "In der IVW-Auflagenliste für das 3. Quartal 2026 nicht einzeln geführt. Die Mediadaten für 2027 nennen die Belegung 105759 und 1.168 verkaufte Exemplare mit der Quelle IVW 3/2026."
+}

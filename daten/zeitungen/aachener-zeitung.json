@@ -1,0 +1,144 @@
+{
+ "id": "aachener-zeitung",
+ "name": "Aachener Zeitung",
+ "weitere_namen": ["Dürener Zeitung", "Jülicher Zeitung", "Heinsberger Zeitung", "Geilenkirchener Zeitung", "Eifeler Zeitung", "Eschweiler Zeitung", "Stolberger Zeitung"],
+ "kuerzel": "AZ",
+ "art": "hauptzeitung",
+ "verlag": "Mediahuis Aachen GmbH",
+ "gruppe": "Mediahuis",
+ "sitz": {
+  "ort": "Aachen",
+  "ags": "05334002"
+ },
+ "website": "https://www.aachener-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erschien erstmals am 22. Februar 1946 als Aachener Volkszeitung und heißt seit 1996 Aachener Zeitung. 2023 gingen die Aachener Nachrichten in ihr auf. Seit dem 2. Januar 2026 tragen alle Lokalausgaben den Titel Aachener Zeitung.",
+ "format": "Halbes Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "staedteregion-aachen",
+   "name": "Städteregion Aachen",
+   "belegung": "AC",
+   "kern": ["05334002", "05334004", "05334008", "05334012", "05334016", "05334020", "05334024", "05334028", "05334032", "05334036"],
+   "auflage": {
+    "verkauft": 32331,
+    "verbreitet": 32728,
+    "gedruckt": 25255,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, Ausgabe A + B"
+   },
+   "beleg": [
+    {
+     "titel": "Print 2027",
+     "url": "https://www.mediahuisaachen.de/files/_aachen/files/Print%202027.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.mediahuisaachen.de/aachener-zeitung-im-neuen-format/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Unterzeilen für Aachen, Eifel, Alsdorf, Herzogenrath, Würselen, Stolberg und Eschweiler. Die Karte zeigt auch Kerkrade und Vaals in den Niederlanden und Eupen in Belgien."
+  },
+  {
+   "id": "kreis-dueren",
+   "name": "Kreis Düren",
+   "belegung": "DN",
+   "kern": ["05358004", "05358008", "05358012", "05358016", "05358020", "05358024", "05358028", "05358032", "05358036", "05358040", "05358044", "05358048", "05358052", "05358056", "05358060"],
+   "auflage": {
+    "verkauft": 12985,
+    "verbreitet": 13087,
+    "gedruckt": 11481,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, Ausgabe D + E"
+   },
+   "beleg": [
+    {
+     "titel": "Print 2027",
+     "url": "https://www.mediahuisaachen.de/files/_aachen/files/Print%202027.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.mediahuisaachen.de/aachener-zeitung-im-neuen-format/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Unterzeilen Dürener Zeitung und Jülicher Zeitung."
+  },
+  {
+   "id": "kreis-heinsberg",
+   "name": "Kreis Heinsberg",
+   "belegung": "HS",
+   "kern": ["05370004", "05370008", "05370012", "05370016", "05370020", "05370024", "05370028", "05370032", "05370036", "05370040"],
+   "auflage": {
+    "verkauft": 7612,
+    "verbreitet": 7694,
+    "gedruckt": 6933,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, Ausgabe C"
+   },
+   "beleg": [
+    {
+     "titel": "Print 2027",
+     "url": "https://www.mediahuisaachen.de/files/_aachen/files/Print%202027.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.mediahuisaachen.de/aachener-zeitung-im-neuen-format/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Unterzeilen Heinsberger Zeitung und Geilenkirchener Zeitung."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 52928,
+  "verbreitet": 53509,
+  "gedruckt": 43669,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Print 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediahuisaachen.de/files/_aachen/files/Print%202027.pdf"
+  },
+  {
+   "titel": "Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediahuisaachen.de/files/_aachen/files/Mediadaten%202027.pdf"
+  },
+  {
+   "titel": "Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediahuisaachen.de/files/_aachen/files/Verlagsangaben%202027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Aachener_Zeitung",
+   "was": "Gründung, Umbenennung, Verschmelzung mit den Aachener Nachrichten"
+  },
+  {
+   "url": "https://www.mediahuisaachen.de/aachener-zeitung-im-neuen-format/",
+   "was": "Neues Format, einheitlicher Titel und drei Ausgaben seit 2. Januar 2026"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026, erscheint montags bis samstags"
+  }
+ ],
+ "ivw": ["991"]
+}

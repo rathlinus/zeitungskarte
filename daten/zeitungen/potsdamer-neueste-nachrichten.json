@@ -1,0 +1,94 @@
+{
+ "id": "potsdamer-neueste-nachrichten",
+ "name": "Potsdamer Neueste Nachrichten",
+ "kuerzel": "PNN",
+ "art": "kopfblatt",
+ "gehoert_zu": "der-tagesspiegel",
+ "mantel": {
+  "von": "der-tagesspiegel",
+  "text": "Überregionaler Teil vom Tagesspiegel"
+ },
+ "verlag": "Potsdamer Zeitungsverlagsgesellschaft mbH & Co. KG",
+ "gruppe": "DvH Medien (Dieter von Holtzbrinck)",
+ "sitz": {
+  "ort": "Potsdam",
+  "ags": "12054000"
+ },
+ "website": "https://www.tagesspiegel.de/potsdam/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1951,
+ "geschichte": "Die Zeitung erschien ab dem 1. Mai 1951 als \"Brandenburgische Neueste Nachrichten\", ein Blatt der Blockpartei NDPD. 1990 übernahm sie der Tagesspiegel, seit dem 13. Juli 1991 trägt sie den heutigen Namen.",
+ "format": "Tabloid",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Hauptausgabe Potsdam",
+   "kern": ["12054000"],
+   "rand": ["12069017", "12069304", "12069397", "12069454", "12069590", "12069604", "12069616", "12069656"],
+   "beleg": [
+    {
+     "titel": "PNN Mediadaten 2026",
+     "url": "https://impact.tagesspiegel.de/wp-content/uploads/2026/07/PNN_Mediadaten_2026_Stand_22062026.pdf",
+     "seite": 32,
+     "art": "karte"
+    },
+    {
+     "titel": "PNN Mediadaten 2026",
+     "url": "https://impact.tagesspiegel.de/wp-content/uploads/2026/07/PNN_Mediadaten_2026_Stand_22062026.pdf",
+     "seite": 31,
+     "art": "liste"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/potsdam/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "niedrig",
+   "notiz": "Die Karte des Verlags zeigt nur Potsdam, eine Liste der Gemeinden gibt es nicht. Die Randgemeinden haben eigene Rubriken im Lokalteil der Website. Dass die gedruckte Zeitung dort regelmäßig zugestellt wird, ist nicht belegt."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "PNN Mediadaten 2026",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://impact.tagesspiegel.de/wp-content/uploads/2026/07/PNN_Mediadaten_2026_Stand_22062026.pdf"
+  },
+  {
+   "titel": "Tagesspiegel Prospektbeilagen 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://impact.tagesspiegel.de/wp-content/uploads/2026/06/Prospektbeilagen_gueltig-ab-Oktober2025_Stand11022025-1.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://impact.tagesspiegel.de/portfolio/print/pnn/",
+   "was": "Erscheinungstage, Mediadaten"
+  },
+  {
+   "url": "https://www.tagesspiegel.de/potsdam/",
+   "was": "Lokale Rubriken"
+  },
+  {
+   "url": "https://impact.tagesspiegel.de/wp-content/uploads/2026/07/PNN_Mediadaten_2026_Stand_22062026.pdf",
+   "was": "Verlag, Belegung, Karte"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2026/holtzbrinck-buendelt-handelsblatt-tagesspiegel-und-dvh-medien",
+   "was": "Eigentümer und Bündelung zu Holtzbrinck Media ab 2027"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Potsdamer_Neueste_Nachrichten",
+   "was": "Gründung, Geschichte"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["3294"],
+ "ivw_notiz": "Die IVW weist die Auflage des Tagesspiegels seit 2015 zusammen mit den Potsdamer Neuesten Nachrichten aus."
+}

@@ -1,0 +1,117 @@
+{
+ "id": "segeberger-zeitung",
+ "name": "Segeberger Zeitung",
+ "weitere_namen": ["Bramstedter Nachrichten", "Kaltenkirchener Nachrichten"],
+ "kuerzel": "SZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "kieler-nachrichten",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "C.H. Wäser KG GmbH & Co.",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Bad Segeberg",
+  "ags": "01060005"
+ },
+ "website": "https://www.kn-online.de/lokales/segeberg/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1826,
+ "geschichte": "Die Zeitung wurde 1826 als Segeberger Wochenblatt gegründet. Heute erscheint sie mit den Seiten der Kieler Nachrichten.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101501",
+   "kern": ["01056041", "01060002", "01060003", "01060004", "01060005", "01060006", "01060007", "01060008", "01060009", "01060010", "01060011", "01060012", "01060015", "01060016", "01060017", "01060018", "01060019", "01060020", "01060021", "01060022", "01060023", "01060024", "01060025", "01060026", "01060027", "01060028", "01060029", "01060030", "01060031", "01060033", "01060034", "01060035", "01060036", "01060037", "01060038", "01060039", "01060040", "01060041", "01060042", "01060043", "01060044", "01060045", "01060046", "01060047", "01060048", "01060049", "01060050", "01060051", "01060052", "01060053", "01060054", "01060056", "01060057", "01060058", "01060059", "01060060", "01060061", "01060062", "01060064", "01060065", "01060066", "01060067", "01060068", "01060069", "01060070", "01060071", "01060072", "01060073", "01060074", "01060075", "01060076", "01060077", "01060079", "01060081", "01060082", "01060084", "01060085", "01060086", "01060087", "01060088", "01060089", "01060090", "01060091", "01060092", "01060093", "01060094", "01060095", "01060096", "01060097", "01060098", "01060099", "01060100", "01060101", "01061019"],
+   "auflage": {
+    "verkauft": 4539,
+    "verbreitet": 4539,
+    "gedruckt": 3905,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Kieler Nachrichten Karte Segeberger Zeitung",
+     "url": "https://kn.2027.mediadaten.online/wp-content/uploads/sites/6/2023/11/karte-kn-segeberger-zeitung.svg",
+     "art": "karte"
+    },
+    {
+     "titel": "Kieler Nachrichten Beilagen Preise und Auflagen 2027",
+     "url": "https://kn.2027.mediadaten.online/beilagen-tageszeitung/",
+     "art": "auflage"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Eigene Karte des Verlags für 2027. Sie zeigt den Kreis Segeberg ohne Norderstedt, Stocksee und Borstel, dazu Quickborn und Brokstedt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4539,
+  "verbreitet": 4539,
+  "gedruckt": 3905,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Kieler Nachrichten Anzeigenpreise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/angebote/kieler-nachrichten/"
+  },
+  {
+   "titel": "Kieler Nachrichten Beilagen, Preise und Auflagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/beilagen-tageszeitung/"
+  },
+  {
+   "titel": "Kieler Nachrichten Verbreitungsgebiete 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/leistungsdaten/verbreitungsgebiete/"
+  },
+  {
+   "titel": "Kieler Nachrichten Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/leistungsdaten/verlagsangaben/"
+  },
+  {
+   "titel": "Kieler Nachrichten Karte Segeberger Zeitung",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/wp-content/uploads/sites/6/2023/11/karte-kn-segeberger-zeitung.svg"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.kn-online.de/ausgaben/",
+   "was": "Titelkopf und Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://kn.2027.mediadaten.online/leistungsdaten/verlagsangaben/",
+   "was": "Verlag, Sitz der Redaktionen"
+  },
+  {
+   "url": "https://kn.2027.mediadaten.online/leistungsdaten/technische-angaben/",
+   "was": "Format"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungstage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/RND_Redaktionsnetzwerk_Deutschland",
+   "was": "Mantel"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Segeberger_Zeitung",
+   "was": "Gründung"
+  }
+ ],
+ "ivw": ["1273"]
+}

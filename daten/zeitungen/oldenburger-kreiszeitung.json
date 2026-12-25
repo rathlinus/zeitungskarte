@@ -1,0 +1,98 @@
+{
+ "id": "oldenburger-kreiszeitung",
+ "name": "Oldenburger Kreiszeitung",
+ "weitere_namen": ["Kreiszeitung, Zeitung für Wildeshausen", "Zeitung für Ganderkesee"],
+ "art": "lokalausgabe",
+ "gehoert_zu": "nordwest-zeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack), seit dem Verkauf an Madsack 2026"
+ },
+ "verlag": "Nordwest-Zeitung Verlagsgesellschaft mbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Wildeshausen",
+  "ags": "03458014"
+ },
+ "website": "https://www.nwzonline.de/lokales/oldenburg-lk/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Nordwest-Zeitung für den Landkreis Oldenburg, unter diesem Namen in der Zeitschriftendatenbank ab 1982 nachgewiesen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Oldenburger Kreiszeitung",
+   "belegung": "780",
+   "kern": ["03401000", "03458001", "03458002", "03458003", "03458004", "03458005", "03458006", "03458007", "03458008", "03458009", "03458010", "03458011", "03458012", "03458013", "03458014", "03458015"],
+   "auflage": {
+    "verkauft": 10621,
+    "verbreitet": 10786,
+    "gedruckt": 7109,
+    "stand": "2026-Q3",
+    "mo_fr": 10545,
+    "sa": 11016,
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "NWZ Karte Oldenburger Kreiszeitung",
+     "url": "https://nwz.2027.mediadaten.online/wp-content/uploads/sites/24/2026/07/karte-04-nwz-oldenburger-kreiszeitung.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte schließt die Stadt Delmenhorst ein."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 10621,
+  "verbreitet": 10786,
+  "gedruckt": 7109,
+  "stand": "2026-Q3",
+  "mo_fr": 10545,
+  "sa": 11016,
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "NWZ Karte Oldenburger Kreiszeitung",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://nwz.2027.mediadaten.online/wp-content/uploads/sites/24/2026/07/karte-04-nwz-oldenburger-kreiszeitung.svg"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://nwz.2027.mediadaten.online/angebote/nordwest-zeitung/",
+   "was": "Ausgaben, Karten und Auflagen 2027"
+  },
+  {
+   "url": "https://www.nwzonline.de/services/ihr-kontakt-zur-nordwest-zeitung-nwz-4T32PYR2VJC2FMXG3IDPVOCMWI.html",
+   "was": "Gemeinden der Lokalredaktionen"
+  },
+  {
+   "url": "https://epaper.nwzonline.de/ausgaben/",
+   "was": "Ausgaben vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2025/madsack-uebernimmt-nordwest-mediengruppe",
+   "was": "Eigentümer seit 1. Januar 2026"
+  },
+  {
+   "url": "https://www.nwzonline.de/lokales/nordwest-mediengruppe-und-madsack-redaktion-baut-zusammenarbeit-mit-rnd-aus-M3RLNDMEV46AJUI7S62WHUDKVU.html",
+   "was": "Zusammenarbeit mit dem RedaktionsNetzwerk Deutschland"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=tit%3D%22Oldenburger+Kreiszeitung%22&recordSchema=MARC21-xml",
+   "was": "Titelnachweis"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1748"]
+}

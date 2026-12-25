@@ -1,0 +1,189 @@
+{
+ "id": "hamburger-abendblatt",
+ "name": "Hamburger Abendblatt",
+ "kuerzel": "HA",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "funke",
+  "text": "Überregionale Seiten von der Funke Zentralredaktion"
+ },
+ "verlag": "Funke Medien Hamburg GmbH",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Hamburg",
+  "ags": "02000000"
+ },
+ "website": "https://www.abendblatt.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1948,
+ "geschichte": "Axel Springer gründete die Zeitung, die erste Ausgabe erschien am 14. Oktober 1948. Seit dem 1. Mai 2014 gehört sie zur Funke Mediengruppe.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "stadt",
+   "name": "Stadtausgabe",
+   "kern": ["01053006", "01053007", "01053012", "01053015", "01053017", "01053019", "01053020", "01053022", "01053027", "01053028", "01053029", "01053031", "01053032", "01053035", "01053036", "01053042", "01053045", "01053047", "01053048", "01053050", "01053052", "01053053", "01053056", "01053058", "01053059", "01053064", "01053071", "01053072", "01053073", "01053074", "01053080", "01053082", "01053083", "01053087", "01053089", "01053091", "01053092", "01053104", "01053106", "01053111", "01053113", "01053115", "01053116", "01053119", "01053125", "01053126", "01053128", "01053131", "01053132", "01053134", "01053135", "01062011", "01062053", "01062071"],
+   "teile": [
+    {
+     "gemeinde": "02000000",
+     "teil": "Altona, Eimsbüttel, Hamburg-Nord, Wandsbek, Bergedorf, St. Georg, Hamm, Horn, Billstedt, Neustadt, Hamburg-Altstadt, Sankt Pauli, Veddel, Eppendorf, Winterhude, Barmbek, Bramfeld, Rahlstedt, Volksdorf, Sasel, Poppenbüttel, Duvenstedt, Niendorf, Schnelsen, Eidelstedt, Stellingen, Lurup, Osdorf, Blankenese, Rissen, Lohbrügge, Allermöhe, Neuengamme, Kirchwerder, Ochsenwerder, Altengamme, Curslack, Moorfleet, Billwerder"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "FUNKE MediaSales Hamburg Preisliste 2027",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesHamburg.pdf",
+     "seite": 14,
+     "art": "karte"
+    },
+    {
+     "titel": "Verteilgebiete Hamburger Abendblatt",
+     "url": "https://funkemediasales.de/medien/hamburger-abendblatt-werbung/",
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE MediaSales Hamburg Preisliste 2027",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesHamburg.pdf",
+     "seite": 24,
+     "art": "auflage"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte hat keine Ortsnamen. Sie wurde an die Gemeindegrenzen angepasst und folgt den Postleitzahlgebieten. Die Stadtausgabe reicht im Osten über Hamburg hinaus bis in den Süden des Kreises Herzogtum Lauenburg. Der Verlag teilt sie für Beilagen in West, Nordwest, Nord, Nordost und Bergedorf."
+  },
+  {
+   "id": "nord",
+   "name": "Regionalausgabe Nord",
+   "belegung": "105967",
+   "kern": ["01053003", "01053011", "01053021", "01053023", "01053024", "01053038", "01053039", "01053049", "01053060", "01053061", "01053070", "01053076", "01053085", "01053109", "01053112", "01053114", "01053118", "01053120", "01053122", "01053124", "01053129", "01053133", "01056001", "01056002", "01056003", "01056004", "01056005", "01056006", "01056008", "01056009", "01056010", "01056011", "01056013", "01056014", "01056015", "01056016", "01056017", "01056018", "01056019", "01056020", "01056021", "01056022", "01056023", "01056024", "01056026", "01056027", "01056028", "01056029", "01056030", "01056031", "01056032", "01056033", "01056034", "01056035", "01056036", "01056037", "01056038", "01056039", "01056040", "01056041", "01056042", "01056043", "01056044", "01056045", "01056046", "01056047", "01056048", "01056049", "01056050", "01056051", "01060002", "01060004", "01060005", "01060006", "01060007", "01060008", "01060009", "01060015", "01060018", "01060019", "01060020", "01060021", "01060022", "01060029", "01060030", "01060031", "01060034", "01060036", "01060037", "01060039", "01060040", "01060041", "01060042", "01060043", "01060044", "01060045", "01060046", "01060047", "01060048", "01060049", "01060051", "01060053", "01060054", "01060056", "01060057", "01060058", "01060059", "01060061", "01060062", "01060063", "01060064", "01060065", "01060066", "01060070", "01060071", "01060073", "01060074", "01060076", "01060077", "01060079", "01060082", "01060084", "01060085", "01060088", "01060091", "01060093", "01060094", "01060095", "01060096", "01060100", "01060101", "01061001", "01061002", "01061003", "01061004", "01061005", "01061006", "01061007", "01061008", "01061010", "01061011", "01061012", "01061014", "01061015", "01061016", "01061017", "01061018", "01061020", "01061022", "01061023", "01061024", "01061025", "01061026", "01061027", "01061029", "01061030", "01061033", "01061034", "01061035", "01061037", "01061038", "01061039", "01061040", "01061041", "01061042", "01061043", "01061044", "01061045", "01061046", "01061047", "01061048", "01061049", "01061050", "01061052", "01061053", "01061054", "01061055", "01061056", "01061057", "01061058", "01061059", "01061060", "01061061", "01061062", "01061063", "01061064", "01061065", "01061066", "01061067", "01061068", "01061070", "01061071", "01061072", "01061073", "01061074", "01061077", "01061078", "01061079", "01061080", "01061081", "01061082", "01061083", "01061084", "01061085", "01061087", "01061088", "01061092", "01061093", "01061095", "01061097", "01061098", "01061100", "01061101", "01061102", "01061103", "01061104", "01061105", "01061106", "01061108", "01061109", "01061110", "01061113", "01061114", "01061115", "01061116", "01061117", "01061118", "01061119", "01062001", "01062004", "01062005", "01062006", "01062008", "01062009", "01062014", "01062016", "01062018", "01062019", "01062020", "01062021", "01062022", "01062023", "01062026", "01062027", "01062031", "01062033", "01062035", "01062036", "01062040", "01062045", "01062046", "01062050", "01062051", "01062056", "01062058", "01062060", "01062061", "01062062", "01062065", "01062069", "01062076", "01062078", "01062081", "01062082", "01062083", "01062086", "01062088", "01062089", "01062090", "01062091", "01062092", "01062093", "01062094"],
+   "teile": [
+    {
+     "gemeinde": "02000000",
+     "teil": "Langenhorn"
+    }
+   ],
+   "auflage": {
+    "verkauft": 16102,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 7 für 2027, Seite 15, Verlagsangabe, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE MediaSales Hamburg Preisliste 2027",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesHamburg.pdf",
+     "seite": 14,
+     "art": "karte"
+    },
+    {
+     "titel": "Verteilgebiete Hamburger Abendblatt",
+     "url": "https://funkemediasales.de/medien/hamburger-abendblatt-werbung/",
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE MediaSales Hamburg Preisliste 2027",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesHamburg.pdf",
+     "seite": 24,
+     "art": "auflage"
+    },
+    {
+     "titel": "Hamburger Abendblatt Preisliste Nr. 4a August 2024",
+     "url": "https://bcn.group/fileadmin/Assets/_ALT/Mediadaten_2024/Mediadaten_Regional/Hamburger_Abendblatt_Gesamtausgabe_Objektprofil_2024_01.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte hat keine Ortsnamen. Sie wurde an die Gemeindegrenzen angepasst und folgt den Postleitzahlgebieten. Bis 2024 gab es getrennte Regionalausgaben für Pinneberg, Norderstedt und Stormarn. Heute ist nur noch die gemeinsame Ausgabe buchbar, Beilagen lassen sich weiter einzeln belegen."
+  },
+  {
+   "id": "harburg-umland",
+   "name": "Regionalausgabe Harburg & Umland",
+   "belegung": "101550",
+   "kern": ["03353001", "03353002", "03353003", "03353004", "03353005", "03353006", "03353007", "03353008", "03353009", "03353010", "03353011", "03353012", "03353013", "03353014", "03353015", "03353016", "03353017", "03353018", "03353019", "03353020", "03353021", "03353022", "03353023", "03353024", "03353025", "03353026", "03353027", "03353028", "03353029", "03353030", "03353031", "03353032", "03353033", "03353034", "03353035", "03353036", "03353037", "03353038", "03353039", "03353040", "03353041", "03353042", "03354019", "03355001", "03355002", "03355003", "03355004", "03355005", "03355006", "03355007", "03355009", "03355011", "03355014", "03355015", "03355016", "03355017", "03355018", "03355019", "03355020", "03355021", "03355022", "03355023", "03355024", "03355027", "03355028", "03355029", "03355030", "03355031", "03355032", "03355033", "03355034", "03355035", "03355038", "03355039", "03355040", "03355041", "03355042", "03359001", "03359002", "03359003", "03359004", "03359005", "03359006", "03359007", "03359008", "03359009", "03359010", "03359011", "03359012", "03359013", "03359014", "03359017", "03359018", "03359019", "03359020", "03359021", "03359022", "03359023", "03359024", "03359025", "03359026", "03359027", "03359028", "03359029", "03359030", "03359031", "03359032", "03359033", "03359034", "03359036", "03359037", "03359038", "03359039", "03359040", "03360004"],
+   "teile": [
+    {
+     "gemeinde": "02000000",
+     "teil": "Harburg, Wilhelmsburg, Finkenwerder, Neuenfelde, Cranz, Francop, Neugraben-Fischbek, Hausbruch, Moorburg, Altenwerder, Waltershof, Heimfeld, Eißendorf, Marmstorf, Wilstorf, Rönneburg, Langenbek, Sinstorf, Gut Moor, Neuland"
+    }
+   ],
+   "auflage": {
+    "verkauft": 9872,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 7 für 2027, Seite 15, Verlagsangabe, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE MediaSales Hamburg Preisliste 2027",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesHamburg.pdf",
+     "seite": 14,
+     "art": "karte"
+    },
+    {
+     "titel": "Verteilgebiete Hamburger Abendblatt",
+     "url": "https://funkemediasales.de/medien/hamburger-abendblatt-werbung/",
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE MediaSales Hamburg Preisliste 2027",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesHamburg.pdf",
+     "seite": 24,
+     "art": "auflage"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte hat keine Ortsnamen. Sie wurde an die Gemeindegrenzen angepasst und folgt den Postleitzahlgebieten. "
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 95087,
+  "verbreitet": 97695,
+  "gedruckt": 81402,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "FUNKE MediaSales Hamburg Preisliste Nr. 7",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesHamburg.pdf"
+  },
+  {
+   "titel": "FUNKE MediaSales Hamburg Preisliste 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2026_FUNKEMediaSalesHamburg.pdf"
+  },
+  {
+   "titel": "Verteilgebiete Hamburger Abendblatt",
+   "url": "https://funkemediasales.de/medien/hamburger-abendblatt-werbung/"
+  },
+  {
+   "titel": "Hamburger Abendblatt Preisliste Nr. 4a",
+   "gueltig_ab": "2024-08-01",
+   "url": "https://bcn.group/fileadmin/Assets/_ALT/Mediadaten_2024/Mediadaten_Regional/Hamburger_Abendblatt_Gesamtausgabe_Objektprofil_2024_01.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesHamburg.pdf",
+   "was": "Ausgaben, Auflagen, Verlag, digitale Sonntagsausgabe"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hamburger_Abendblatt",
+   "was": "Gründung, Eigentümer, Mantel, Format"
+  },
+  {
+   "url": "https://www.ikiosk.de/shop/epaper/hamburger-abendblatt.html",
+   "was": "Ausgaben Hamburg, Nord und Süd vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "ivw": ["10272"],
+ "ivw_notiz": "Die IVW-Zahl gilt für das Hamburger Abendblatt und die Bergedorfer Zeitung zusammen. Einzeln steht dort nur noch Stormarn (1382)."
+}

@@ -1,0 +1,82 @@
+{
+ "id": "hennigsdorfer-generalanzeiger",
+ "name": "Hennigsdorfer Generalanzeiger",
+ "kuerzel": "HGA",
+ "art": "kopfblatt",
+ "gehoert_zu": "oranienburger-generalanzeiger",
+ "mantel": {
+  "von": "maerkische-oderzeitung",
+  "text": "Überregionaler Teil von der Märkischen Oderzeitung"
+ },
+ "verlag": "Märkisches Medienhaus GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Hennigsdorf",
+  "ags": "12065136"
+ },
+ "website": "https://www.moz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 2007,
+ "geschichte": "Der Titel erscheint seit dem 1. März 2007 als Lokalausgabe des Oranienburger Generalanzeigers.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Hennigsdorfer Generalanzeiger",
+   "kern": ["12065136", "12065332"],
+   "beleg": [
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=tit%3D%22Hennigsdorfer%20Generalanzeiger%22&recordSchema=MARC21-xml",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Verlag zeigt auf seiner Karte nur das gemeinsame Gebiet mit dem Oranienburger Generalanzeiger. Hennigsdorf und Velten nennt die Zeitschriftendatenbank nach dem Untertitel der Zeitung (\"für Hennigsdorf, Velten und Umgebung\"). Eine Lokalseite von 2017 führt zusätzlich Kremmen und Oberkrämer, diese Gemeinden stehen beim Oranienburger Generalanzeiger."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.moz.de/",
+   "was": "Ausgabenliste des E-Papers, erscheint aktuell"
+  },
+  {
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+   "was": "Lokalausgaben, Verbreitungskarte, Verlag"
+  },
+  {
+   "url": "https://neue-pressegesellschaft.de/maerkisches-medienhaus/",
+   "was": "Verlag und Eigentümer"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hennigsdorfer_Generalanzeiger",
+   "was": "Gründung, Gebiet, Format"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=tit%3D%22Hennigsdorfer%20Generalanzeiger%22&recordSchema=MARC21-xml",
+   "was": "Untertitel und Verbreitungsorte"
+  },
+  {
+   "url": "https://brandenburg.vcd.org/fileadmin/user_upload/Brandenburg/Verbaende/Oberhavel/170608_Hennigsdorfer_Generalanzeiger_VCD_KG_OHV_Susanne_Henckel.pdf",
+   "was": "Lokalseite von 2017 mit den Ortsnamen"
+  }
+ ],
+ "ivw": ["2233"],
+ "ivw_notiz": "Die IVW weist die Auflage nur zusammen mit dem Oranienburger Generalanzeiger aus."
+}

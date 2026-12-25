@@ -1,0 +1,99 @@
+{
+ "id": "ostfriesen-zeitung",
+ "name": "Ostfriesen-Zeitung",
+ "kuerzel": "OZ",
+ "art": "hauptzeitung",
+ "verlag": "ZGO Zeitungsgruppe Ostfriesland GmbH",
+ "gruppe": "NOZ/mh:n Medien",
+ "sitz": {
+  "ort": "Leer (Ostfriesland)",
+  "ags": "03457013"
+ },
+ "website": "https://www.oz-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1949,
+ "geschichte": "Die Zeitung erschien erstmals am 1. September 1949, zunächst als Unterausgabe der Oldenburger Nordwest-Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101662",
+   "kern": ["03402000", "03452001", "03452002", "03452003", "03452006", "03452007", "03452008", "03452009", "03452010", "03452011", "03452012", "03452013", "03452014", "03452015", "03452016", "03452017", "03452019", "03452020", "03452021", "03452022", "03452023", "03452024", "03452025", "03452026", "03452027", "03454041", "03457002", "03457003", "03457006", "03457008", "03457009", "03457010", "03457011", "03457012", "03457013", "03457014", "03457015", "03457016", "03457017", "03457018", "03457019", "03457020", "03457021", "03457022", "03457024", "03462001", "03462002", "03462003", "03462004", "03462005", "03462006", "03462007", "03462008", "03462009", "03462010", "03462011", "03462012", "03462013", "03462014", "03462015", "03462016", "03462017", "03462018", "03462019"],
+   "auflage": {
+    "verkauft": 22982,
+    "verbreitet": 24015,
+    "gedruckt": 14131,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "ZGO Mediadaten 2026",
+     "url": "https://zgo.de/wp-content/uploads/2026/02/Mediadaten-2026.pdf",
+     "seite": 11,
+     "art": "karte"
+    },
+    {
+     "titel": "Webseite Ostfriesen-Zeitung",
+     "url": "https://zgo.de/ueber-uns/tageszeitungen/ostfriesen-zeitung/",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte färbt ganz Ostfriesland mit den Inseln und dazu Papenburg. Nur Papenburg nennt der Verlag nicht als Kerngebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 22982,
+  "verbreitet": 24015,
+  "gedruckt": 14131,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Media-Daten 2026 der Zeitungsgruppe Ostfriesland",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://zgo.de/wp-content/uploads/2026/02/Mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Zahlen, Daten, Fakten 2027, Preisliste Nr. 62",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://drive.google.com/uc?export=download&id=1ljhZAHVfXiJBmWDfoVTOOiYLTP9toIml"
+  },
+  {
+   "titel": "Verlagsseite Ostfriesen-Zeitung",
+   "url": "https://zgo.de/ueber-uns/tageszeitungen/ostfriesen-zeitung/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://zgo.de/ueber-uns/tageszeitungen/ostfriesen-zeitung/",
+   "was": "Kerngebiet, Erscheinungsweise"
+  },
+  {
+   "url": "https://zgo.de/ueber-uns/historie/",
+   "was": "Geschichte der Zeitungsgruppe"
+  },
+  {
+   "url": "https://newsroom.manda.co/uebernahme-einer-mehrheitsbeteiligung-an-der-zeitungsgruppe-ostfriesland-durch-die-neue-osnabruecker-zeitung-genehmigt/",
+   "was": "Freigabe der Mehrheitsübernahme durch das Bundeskartellamt am 21. Oktober 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ostfriesen-Zeitung",
+   "was": "Geschichte, Mantel"
+  },
+  {
+   "url": "https://www.oz-online.de/impressum",
+   "was": "Verlag"
+  }
+ ],
+ "notiz": "Die Mantelredaktion der Zeitungsgruppe stellt die überregionalen Seiten selbst zusammen und nutzt dafür Inhalte der Neuen Osnabrücker Zeitung und der dpa. Die Mediadaten 2026 nennen nur eine Gesamtausgabe, obwohl es mehrere Lokalredaktionen gibt. Das Bundeskartellamt hat die Mehrheitsübernahme der Zeitungsgruppe Ostfriesland durch NOZ/mh:n Medien am 21. Oktober 2026 freigegeben.",
+ "ivw": ["1205"]
+}

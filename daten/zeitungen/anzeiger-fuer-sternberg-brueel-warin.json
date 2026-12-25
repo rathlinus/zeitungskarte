@@ -1,0 +1,116 @@
+{
+ "id": "anzeiger-fuer-sternberg-brueel-warin",
+ "name": "Anzeiger für Sternberg-Brüel-Warin",
+ "art": "lokalausgabe",
+ "gehoert_zu": "schweriner-volkszeitung",
+ "mantel": {
+  "von": "schweriner-volkszeitung",
+  "text": "Mantel der Schweriner Volkszeitung, die mit dem Nordkurier eine publizistische Einheit bildet"
+ },
+ "verlag": "Nordkurier Mediengruppe GmbH & Co. KG",
+ "gruppe": "SV Gruppe (Schwäbischer Verlag)",
+ "sitz": {
+  "ort": "Sternberg",
+  "ags": "13076128"
+ },
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Dienstag bis Sonntag gedruckt, zugestellt am Vorabend; montags nur als E-Paper",
+  "nur_epaper": ["Mo"]
+ },
+ "gegruendet": 1991,
+ "geschichte": "Lokalausgabe der Schweriner Volkszeitung, unter diesem Namen seit dem 2. September 1991.",
+ "format": "Berliner Format (Satzspiegel 281,5 × 439 mm)",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100085",
+   "kern": ["13074006", "13074036", "13074082", "13074084", "13076011", "13076015", "13076020", "13076026", "13076062", "13076072", "13076078", "13076101", "13076128", "13076148", "13076155", "13076167"],
+   "auflage": {
+    "verkauft": 919,
+    "verbreitet": 949,
+    "gedruckt": 910,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3. Quartal 2026, Schweriner Volkszeitung Sternberg, Mo-Sa; darin 132 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
+     "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 50 Nordkurier und SVZ 2025",
+     "url": "https://www.nordkurier-mediengruppe.de/wp-content/uploads/2025/03/Preisliste-NK_SVZ_2025.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
+     "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+     "seite": 5,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet stammt aus der Karte der Preisliste 2027. Weil deren Bild klein ist, wurden die Grenzen an der größeren, inhaltsgleichen Karte der Preisliste 2025 gemessen und auf die Gemeindegrenzen eingepasst."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 919,
+  "verbreitet": 949,
+  "gedruckt": 910,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Schweriner Volkszeitung Sternberg, Mo-Sa; darin 132 E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Agenturpreisliste Nr. 52",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf"
+  },
+  {
+   "titel": "Ortspreisliste Nr. 52",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/0f58f56b5d/lokale_ortspreisliste_nordkuriermediengruppe_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 50",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://www.nordkurier-mediengruppe.de/wp-content/uploads/2025/03/Preisliste-NK_SVZ_2025.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mediasales.sv-gruppe.de/preislisten",
+   "was": "Preislisten 2027"
+  },
+  {
+   "url": "https://epaper.nordkurier.de/titles/",
+   "was": "Aktuelle E-Paper-Ausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.nordkurier.de/regional/mecklenburg-vorpommern/mit-diesem-verfahren-koennen-wir-die-gedruckte-zeitung-auch-in-zehn-jahren-noch-zustellen-4758328",
+   "was": "Umstellung auf Dienstag bis Sonntag und Zustellung am Vorabend"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Schweriner_Volkszeitung",
+   "was": "Geschichte, Eigentümer, Verbreitungsgebiet"
+  },
+  {
+   "url": "https://www.nordkurier.de/regional/schwerin/wo-die-zeitung-von-morgen-entsteht-leser-blicken-hinter-die-kulissen-der-neuen-druckerei-4891416",
+   "was": "Zustellung am Vorabend seit Ende September 2026"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1214322182",
+   "was": "Titel und Beginn der Lokalausgabe"
+  }
+ ],
+ "ivw": ["524"]
+}

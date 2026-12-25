@@ -1,0 +1,78 @@
+{
+ "id": "grafschafter-nachrichten",
+ "name": "Grafschafter Nachrichten",
+ "kuerzel": "GN",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "neue-osnabruecker-zeitung",
+  "text": "Mantelseiten von der Neuen Osnabrücker Zeitung"
+ },
+ "verlag": "Grafschafter Nachrichten GmbH",
+ "gruppe": "Grafschafter Nachrichten",
+ "sitz": {
+  "ort": "Nordhorn",
+  "ags": "03456015"
+ },
+ "website": "https://www.gn-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1949,
+ "geschichte": "Die erste Ausgabe erschien am 1. November 1949. Gegründet wurde die Zeitung von den Verlegerfamilien Kip und Hellendoorn, die zuvor eigene Zeitungen in der Grafschaft herausgaben.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03456001", "03456002", "03456003", "03456004", "03456005", "03456006", "03456007", "03456008", "03456009", "03456010", "03456011", "03456012", "03456013", "03456014", "03456015", "03456016", "03456017", "03456018", "03456019", "03456020", "03456023", "03456024", "03456025", "03456026", "03456027"],
+   "auflage": {
+    "verkauft": 16888,
+    "verbreitet": 17117,
+    "gedruckt": 11610,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Grafschafter Nachrichten Preisliste Nr. 76",
+     "url": "https://cdn.gn-online.de/pub/gn/media/mediadaten.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 16888,
+  "verbreitet": 17117,
+  "gedruckt": 11610,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 76",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://cdn.gn-online.de/pub/gn/media/mediadaten.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Grafschafter_Nachrichten",
+   "was": "Gründungsjahr, Geschichte und Mantel"
+  },
+  {
+   "url": "https://www.gn-online.de/Verlag/Impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Die IVW nennt als Verlag die Grafschafter Nachrichten Medien GmbH, das Impressum die Grafschafter Nachrichten GmbH.",
+ "ivw": ["1237"]
+}

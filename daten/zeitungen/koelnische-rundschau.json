@@ -1,0 +1,143 @@
+{
+ "id": "koelnische-rundschau",
+ "name": "Kölnische Rundschau",
+ "kuerzel": "KR",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "koelner-stadt-anzeiger",
+  "text": "Seit April 2026 entsteht die Kölnische Rundschau in der Redaktion von Kölner Stadt-Anzeiger Medien"
+ },
+ "verlag": "M. DuMont Schauberg Expedition der Kölnischen Zeitung GmbH & Co. KG",
+ "gruppe": "DuMont",
+ "sitz": {
+  "ort": "Köln",
+  "ags": "05315000"
+ },
+ "website": "https://www.rundschau-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erschien erstmals am 19. März 1946 im Heinen-Verlag. DuMont hält seit 1999 die Verlags- und Titelrechte und hat zum 1. April 2026 auch die redaktionelle Verantwortung übernommen.",
+ "ausgaben": [
+  {
+   "id": "koeln",
+   "name": "Stadt Köln",
+   "belegung": "SK",
+   "kern": ["05315000"],
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 32,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Donnerstags gibt es statt einer Ausgabe zwei Stadtteilausgaben für das linke und das rechte Rheinufer, die auch einzeln buchbar sind."
+  },
+  {
+   "id": "koeln-linksrheinisch",
+   "name": "Köln linksrheinisch (donnerstags)",
+   "belegung": "KC",
+   "teile": [
+    {
+     "gemeinde": "05315000",
+     "teil": "Innenstadt, Bayenthal, Marienburg, Raderberg, Raderthal, Zollstock, Rondorf, Hochkirchen, Hahnwald, Rodenkirchen, Weiß, Sürth, Godorf, Immendorf, Meschenich, Klettenberg, Sülz, Lindenthal, Marsdorf, Junkersdorf, Braunsfeld, Müngersdorf, Weiden, Lövenich, Widdersdorf, Ehrenfeld, Bickendorf, Ossendorf, Bocklemünd/Mengenich, Nippes, Mauenheim, Riehl, Niehl, Weidenpesch, Longerich, Bilderstöckchen, Merkenich, Fühlingen, Seeberg, Heimersdorf, Volkhoven/Weiler, Chorweiler, Blumenberg, Roggendorf/Thenhoven, Worringen, Pesch, Esch, Auweiler"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 32,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Stadtteilausgabe, erscheint nur donnerstags. Die Karte zeigt die Innenstadt als eigene Fläche auf beiden Rheinseiten, Deutz steht hier bei der rechtsrheinischen Ausgabe."
+  },
+  {
+   "id": "koeln-rechtsrheinisch",
+   "name": "Köln rechtsrheinisch (donnerstags)",
+   "belegung": "KD",
+   "teile": [
+    {
+     "gemeinde": "05315000",
+     "teil": "Deutz, Poll, Humboldt/Gremberg, Kalk, Vingst, Höhenberg, Ostheim, Merheim, Brück, Rath/Heumar, Mülheim, Buchforst, Buchheim, Holweide, Dellbrück, Höhenhaus, Dünnwald, Stammheim, Flittard, Westhoven, Ensen, Gremberghoven, Eil, Porz, Urbach, Grengel, Wahn, Lind, Libur, Zündorf, Langel"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 32,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Stadtteilausgabe, erscheint nur donnerstags. Deutz gehört zur Innenstadt, die auf der Karte eine eigene Fläche ist. Nach seiner Lage steht es hier."
+  },
+  {
+   "id": "euskirchen",
+   "name": "Kreis Euskirchen",
+   "belegung": "EN",
+   "kern": ["05366004", "05366008", "05366012", "05366016", "05366020", "05366024", "05366028", "05366032", "05366036", "05366040", "05366044"],
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.rundschau-online.de/region/euskirchen-eifel",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Weilerswist fehlt unter den Ortsnamen der Karte, der Kreis ist aber vollständig eingefärbt und die Website hat eine Rubrik für die Gemeinde."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf"
+  },
+  {
+   "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/8b7e82b7-cb7f-4b7e-ba18-88e2196cfebe/KStAM-Mediadaten-2026-final.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+   "was": "Ausgaben, Titel und Gebiete ab 1. Januar 2027"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kölnische_Rundschau",
+   "was": "Geschichte und Titel der Lokalausgaben"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2026/dumont-uebernimmt-marke-koelnische-rundschau",
+   "was": "DuMont führt die Marke seit 1. April 2026 allein"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026, erscheint montags bis samstags"
+  }
+ ],
+ "notiz": "Lokalausgaben mit eigenem Namen haben eigene Dateien: Bergische Landeszeitung, Bonner Rundschau, Oberbergische Volkszeitung, Rhein-Erft-Rundschau und Rhein-Sieg Rundschau. Für Leverkusen nennt der Verlag keinen Titel der Rundschau.",
+ "ivw": ["1192"],
+ "ivw_notiz": "Die IVW weist Kölner Stadt-Anzeiger und Kölnische Rundschau nur gemeinsam aus: 131.266 verkaufte Exemplare im 3. Quartal 2026."
+}

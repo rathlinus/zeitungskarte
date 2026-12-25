@@ -1,0 +1,102 @@
+{
+ "id": "wolfenbuetteler-zeitung",
+ "name": "Wolfenbütteler Zeitung",
+ "weitere_namen": ["Wolfenbütteler Zeitung und Anzeiger"],
+ "art": "kopfblatt",
+ "gehoert_zu": "braunschweiger-zeitung",
+ "mantel": {
+  "von": "funke",
+  "text": "Überregionale Seiten von der Funke Zentralredaktion in Berlin"
+ },
+ "verlag": "FUNKE Medien Niedersachsen GmbH",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Wolfenbüttel",
+  "ags": "03158037"
+ },
+ "website": "https://www.braunschweiger-zeitung.de/niedersachsen/wolfenbuettel/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Wolfenbütteler Zeitung geht auf ein Blatt von 1786 zurück und trug diesen Namen ab 1924. 1993 ging sie in der Braunschweiger Zeitung auf und erscheint als deren Lokalausgabe weiter.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Braunschweig/Wolfenbüttel (Teil Wolfenbüttel)",
+   "belegung": "41TA1410",
+   "kern": ["03158005", "03158006", "03158007", "03158008", "03158009", "03158010", "03158012", "03158013", "03158014", "03158017", "03158019", "03158021", "03158022", "03158023", "03158025", "03158027", "03158030", "03158031", "03158032", "03158033", "03158035", "03158036", "03158037", "03158038", "03158039", "03158040"],
+   "auflage": {
+    "verkauft": 9597,
+    "verbreitet": 9803,
+    "gedruckt": 7681,
+    "stand": "2026-Q3",
+    "mo_fr": 9481,
+    "sa": 10180,
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE MediaSales Niedersachsen Preisliste Nr. 7",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf",
+     "seite": 16,
+     "art": "karte"
+    },
+    {
+     "titel": "BCN Braunschweiger Zeitung und Harz Kurier Preisliste Nr. 5",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2025/Mediadaten_Regional_2025/BCN_Tarif_Niedersachen_Zeitung_Funke_02_2025.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Samtgemeinde Baddeckenstedt gehört laut Karte zur Ausgabe Salzgitter."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9597,
+  "verbreitet": 9803,
+  "gedruckt": 7681,
+  "stand": "2026-Q3",
+  "mo_fr": 9481,
+  "sa": 10180,
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "FUNKE MediaSales Niedersachsen, Preisliste Nr. 7",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf"
+  },
+  {
+   "titel": "BCN Braunschweiger Zeitung und Harz Kurier, Preisliste Nr. 5",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2025/Mediadaten_Regional_2025/BCN_Tarif_Niedersachen_Zeitung_Funke_02_2025.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf",
+   "was": "Ausgaben, Verbreitungskarten, Verlag"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=tit%3D%22Wolfenb%C3%BCtteler+Zeitung%22&recordSchema=MARC21-xml",
+   "was": "Titelnachweis und Änderung zum 1. Juli 2026"
+  },
+  {
+   "url": "https://rundblick-niedersachsen.de/medienkonzentration-in-niedersachsen-wie-madsack-noz-und-funke-dominieren",
+   "was": "Mantel aus der Zentralredaktion in Berlin"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Braunschweiger_Zeitung",
+   "was": "Geschichte"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1525"]
+}

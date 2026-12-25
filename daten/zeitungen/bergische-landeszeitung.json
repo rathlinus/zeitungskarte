@@ -1,0 +1,82 @@
+{
+ "id": "bergische-landeszeitung",
+ "name": "Bergische Landeszeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "koelnische-rundschau",
+ "mantel": {
+  "von": "koelnische-rundschau",
+  "text": "Mantel der Kölnischen Rundschau, die seit April 2026 bei Kölner Stadt-Anzeiger Medien entsteht"
+ },
+ "verlag": "M. DuMont Schauberg Expedition der Kölnischen Zeitung GmbH & Co. KG",
+ "gruppe": "DuMont",
+ "sitz": {
+  "ort": "Bergisch Gladbach",
+  "ags": "05378004"
+ },
+ "website": "https://www.rundschau-online.de/region/rhein-berg",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1890,
+ "geschichte": "Die Zeitung geht auf das 1890 im Heider-Verlag gegründete „Volksblatt für Bergisch Gladbach und Umgegend“ zurück und trägt ihren Namen seit 1949. Seit 1952 ist sie eine Lokalausgabe der Kölnischen Rundschau.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Rheinisch-Bergischer Kreis",
+   "belegung": "RB",
+   "kern": ["05378004", "05378012", "05378020", "05378024", "05378028"],
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.rundschau-online.de/region/rhein-berg",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Burscheid hat auf rundschau-online.de eine Rubrik unter Rhein-Berg, gehört laut Karte aber zur Ausgabe Leverkusen und ist deshalb nicht aufgenommen."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf"
+  },
+  {
+   "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/8b7e82b7-cb7f-4b7e-ba18-88e2196cfebe/KStAM-Mediadaten-2026-final.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+   "was": "Ausgaben, Titel und Gebiete ab 1. Januar 2027"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Bergische_Landeszeitung",
+   "was": "Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kölnische_Rundschau",
+   "was": "Geschichte und Titel der Lokalausgaben"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2026/dumont-uebernimmt-marke-koelnische-rundschau",
+   "was": "DuMont führt die Marke seit 1. April 2026 allein"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026, erscheint montags bis samstags"
+  }
+ ],
+ "ivw": ["1401"],
+ "ivw_notiz": "IVW-Belegung Zeitungsgruppe Köln RB Rheinisch-Bergischer Kreis: 12.170 verkaufte Exemplare im 3. Quartal 2026, zusammen mit dem Kölner Stadt-Anzeiger."
+}

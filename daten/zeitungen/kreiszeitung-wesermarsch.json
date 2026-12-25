@@ -1,0 +1,85 @@
+{
+ "id": "kreiszeitung-wesermarsch",
+ "name": "Kreiszeitung Wesermarsch",
+ "kuerzel": "KZW",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "nordsee-zeitung",
+  "text": "Überregionale Seiten von der Redaktionsgemeinschaft Nordsee bei der Nordsee-Zeitung in Bremerhaven"
+ },
+ "verlag": "Verlag Wilhelm Böning Verlag der Kreiszeitung Wesermarsch GmbH & Co. KG",
+ "gruppe": "Nordsee-Zeitung",
+ "sitz": {
+  "ort": "Nordenham",
+  "ags": "03461007"
+ },
+ "website": "https://www.kreiszeitung-wesermarsch.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1876,
+ "geschichte": "Die Zeitung wurde 1876 als Butjadinger Zeitung gegründet und erscheint seit 1949 unter dem heutigen Namen. Sie gehört zum Verbund der Nordsee-Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03461002", "03461003", "03461007", "03461009"],
+   "auflage": {
+    "verkauft": 2773,
+    "verbreitet": 3963,
+    "gedruckt": 2683,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Gesamtausgabe Nordsee-Zeitung, Kreiszeitung Wesermarsch, Zevener Zeitung, Karte aus Preisliste Nr. 71",
+     "url": "https://de.readkong.com/page/media-daten-und-preisliste-nr-71-g-ltigab1-januar2021-5055130",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die neuen Mediadaten enthalten keine Karte. Grundlage ist die letzte auffindbare Verbreitungskarte des Verlags, gespeichert bei readkong.com. Sie ist schematisch, es zählen die benannten Orte. Der Westen der Fläche reicht von Butjadingen bis Brake. Die Website hat eigene Bereiche für Butjadingen, Nordenham, Stadland und Brake. Wikipedia nennt als wesentliches Gebiet nur die ersten drei Gemeinden."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 2773,
+  "verbreitet": 3963,
+  "gedruckt": 2683,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nexus Media Nord",
+   "url": "https://www.nordsee-zeitung.de/media/mediadaten-nmn.pdf"
+  },
+  {
+   "titel": "Verbreitungskarte der Gesamtausgabe aus der Preisliste Nr. 71",
+   "gueltig_ab": "2021-01-01",
+   "url": "https://de.readkong.com/page/media-daten-und-preisliste-nr-71-g-ltigab1-januar2021-5055130"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreiszeitung_Wesermarsch",
+   "was": "Gründungsjahr, Geschichte und Mantel"
+  },
+  {
+   "url": "https://www.kreiszeitung-wesermarsch.de/",
+   "was": "Lokale Bereiche der Website"
+  },
+  {
+   "url": "https://www.kreiszeitung-wesermarsch.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "ivw": ["1239"]
+}

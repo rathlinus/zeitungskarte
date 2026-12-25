@@ -1,0 +1,96 @@
+{
+ "id": "spree-journal",
+ "name": "Spree-Journal",
+ "art": "lokalausgabe",
+ "gehoert_zu": "maerkische-oderzeitung",
+ "mantel": {
+  "von": "maerkische-oderzeitung",
+  "text": "Überregionaler Teil von der Märkischen Oderzeitung"
+ },
+ "verlag": "Märkisches Medienhaus GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Fürstenwalde/Spree",
+  "ags": "12067144"
+ },
+ "website": "https://www.moz.de/lokales/fuerstenwalde/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Lokalausgabe erscheint unter dem Titelkopf der Märkischen Oderzeitung mit eigenem Untertitel.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Spree-Journal",
+   "belegung": "101000",
+   "kern": ["12061224", "12061308", "12067024", "12067036", "12067040", "12067072", "12067112", "12067124", "12067137", "12067144", "12067173", "12067201", "12067237", "12067288", "12067397", "12067408", "12067413", "12067426", "12067440", "12067469", "12067473", "12067481", "12067493", "12067520", "12067544"],
+   "auflage": {
+    "verkauft": 8360,
+    "verbreitet": 8580,
+    "gedruckt": 8058,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 6,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags von 2026 wurde an den Gemeindegrenzen ausgerichtet, ihre Linien folgen den Grenzen der Gemeinden und Ämter. Die Ausgabe deckt die Räume Fürstenwalde, Erkner und Beeskow ab. Lieberose und Jamlitz im Landkreis Dahme-Spreewald sind auf der Karte in der Farbe der Märkischen Oderzeitung gezeichnet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 8360,
+  "verbreitet": 8580,
+  "gedruckt": 8058,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.moz.de/",
+   "was": "Ausgabenliste des E-Papers, erscheint aktuell"
+  },
+  {
+   "url": "https://media.neue-pressegesellschaft.de/brandenburg/tageszeitung-newsportal/",
+   "was": "Titelköpfe der Lokalausgaben (Abbildungen vom April 2025)"
+  },
+  {
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+   "was": "Lokalausgaben, Verbreitungskarte, Verlag"
+  },
+  {
+   "url": "https://neue-pressegesellschaft.de/maerkisches-medienhaus/",
+   "was": "Verlag und Eigentümer"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%A4rkische_Oderzeitung",
+   "was": "Name und Orte der Lokalausgabe"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Im E-Paper gibt es zwei Ausgaben, Erkner und Fürstenwalde/Beeskow. Die Preisliste verkauft sie nur zusammen. Gründungsjahr der Lokalausgabe nicht gefunden.",
+ "ivw": ["13280"]
+}

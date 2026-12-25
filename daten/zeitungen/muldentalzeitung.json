@@ -1,0 +1,116 @@
+{
+ "id": "muldentalzeitung",
+ "name": "Muldentalzeitung",
+ "weitere_namen": ["Muldentaler Kreiszeitung", "LVZ Landkreis Leipzig, Muldental"],
+ "kuerzel": "MTK",
+ "art": "lokalausgabe",
+ "gehoert_zu": "leipziger-volkszeitung",
+ "mantel": {
+  "von": "leipziger-volkszeitung",
+  "text": "Überregionaler und regionaler Teil der Leipziger Volkszeitung, mit Seiten vom RedaktionsNetzwerk Deutschland"
+ },
+ "verlag": "Leipziger Verlags- und Druckereigesellschaft mbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Grimma",
+  "ags": "14729160"
+ },
+ "website": "https://www.lvz.de/lokales/leipzig-lk/grimma/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag, sonntags als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 2002,
+ "geschichte": "Die Ausgabe entstand im August 2002 aus dem Wurzener Tageblatt und der Grimmaer Zeitung, zwei Lokalausgaben der Leipziger Volkszeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "MTK / ZIS 102924",
+   "kern": ["14729020", "14729030", "14729060", "14729070", "14729080", "14729160", "14729190", "14729245", "14729250", "14729300", "14729330", "14729340", "14729380", "14729400", "14729410"],
+   "teile": [
+    {
+     "gemeinde": "14729010",
+     "teil": "Thierbaum"
+    },
+    {
+     "gemeinde": "14730060",
+     "teil": "Börln"
+    }
+   ],
+   "auflage": {
+    "verkauft": 8114,
+    "verbreitet": 10772,
+    "gedruckt": 7743,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 102924"
+   },
+   "beleg": [
+    {
+     "titel": "Leipziger Volkszeitung Karte Muldental",
+     "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2023/10/karte-lvz-muldental.svg",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter. In Großpösna gehören der Hauptort, Seifertshain und Oberholz dazu, die südlichen Ortsteile um Störmthal liegen im Gebiet der Borna-Geithainer Zeitung."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 8114,
+  "verbreitet": 10772,
+  "gedruckt": 7743,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3/2026, ZIS 102924"
+ },
+ "mediadaten": [
+  {
+   "titel": "Karte der Ausgabe in den Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2023/10/karte-lvz-muldental.svg"
+  },
+  {
+   "titel": "Preisliste 2027, Ausgabe MTK",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/ausgaben/muldentaler-kreiszeitung-mtk/"
+  },
+  {
+   "titel": "Leipziger Volkszeitung, Ausgabenübersicht 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/angebote/leipziger-volkszeitung/"
+  },
+  {
+   "titel": "Preisliste 2027, Gesamtausgabe",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/ausgaben/leipziger-volkszeitung-gesamtausgabe/"
+  },
+  {
+   "titel": "Prospektbeilagen, Preise 2027 und Auflagen 2026",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/startseite/beilagen-tageszeitung/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://leipzig.2027.mediadaten.online/startseite/leistungsdaten-tz/verlagsangaben/",
+   "was": "Verlag, Erscheinungsweise"
+  },
+  {
+   "url": "https://epaper.lvz.de/ausgaben/",
+   "was": "Ausgabe vom 24. Dezember 2026, Sonntagsausgabe vom 20. Dezember 2026 als E-Paper"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=024339083",
+   "was": "Titelgeschichte: Vorgänger, Beginn im August 2002, neuer Untertitel ab Juli 2024"
+  }
+ ],
+ "notiz": "Die Preisliste 2027 nennt die Ausgabe Muldentaler Kreiszeitung, die IVW Muldentalzeitung, das E-Paper LVZ Landkreis Leipzig - Muldental. Seit dem 1. Juli 2024 führt der Verlag die Ausgabe als Leipziger Volkszeitung mit dem Gebietsnamen im Untertitel.",
+ "ivw": ["6062"]
+}

@@ -27,13 +27,7 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "100270",
-   "kern": ["03153002", "03153008", "03153016", "03153017", "03153018", "03153019"],
-   "teile": [
-    {
-     "gemeinde": "03158039",
-     "teil": "Schladen, Gielde"
-    }
-   ],
+   "kern": ["03153002", "03153008", "03153016", "03153017", "03153018", "03153019", "03158039"],
    "auflage": {
     "verkauft": 15226,
     "verbreitet": 15707,
@@ -49,7 +43,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Seesen liegt außerhalb des eingezeichneten Gebiets. Die Preisliste 2027 nennt keine Lokalausgaben. Clausthal-Zellerfeld und Braunlage sind nur durch den gemeindefreien Harz vom Rest getrennt."
+   "notiz": "Seesen liegt außerhalb des eingezeichneten Gebiets. Von Schladen-Werla zeigt die Karte Schladen und Gielde, Hornburg liegt außerhalb der gezeichneten Grenze. Die Preisliste 2027 nennt keine Lokalausgaben. Clausthal-Zellerfeld und Braunlage sind nur durch den gemeindefreien Harz vom Rest getrennt."
   }
  ],
  "auflage_verlag": {
@@ -82,6 +76,10 @@
   {
    "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
    "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  },
+  {
+   "url": "https://www.goslarsche.de/lokales/nordharz",
+   "was": "Rubrik Nordharz mit Berichten aus Schladen-Werla"
   }
  ],
  "notiz": "Der Mantel ist nur bei Wikipedia belegt. Wikipedia nennt außerdem Lokalausgaben für Bad Harzburg und Clausthal-Zellerfeld, die in der Preisliste 2027 nicht vorkommen.",

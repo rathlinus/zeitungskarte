@@ -1,0 +1,110 @@
+{
+ "id": "hoyerswerdaer-tageblatt",
+ "name": "Hoyerswerdaer Tageblatt",
+ "art": "kopfblatt",
+ "gehoert_zu": "saechsische-zeitung",
+ "mantel": {
+  "von": "saechsische-zeitung",
+  "text": "Überregionaler und regionaler Teil der Sächsischen Zeitung, mit Seiten vom RedaktionsNetzwerk Deutschland"
+ },
+ "verlag": "DDV Mediengruppe GmbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Hoyerswerda",
+  "ags": "14625240"
+ },
+ "website": "https://www.saechsische.de/lokales/bautzen-lk/hoyerswerda/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1992,
+ "geschichte": "Die Zeitung erschien ab August 1992 in einem eigenen Verlag in Hoyerswerda. Seit dem 1. März 1993 ist sie die Lokalausgabe der Sächsischen Zeitung. Den Lokalteil lieferte bis 2025 der örtliche Gründerverlag.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "SHOWE / ZIS 105482",
+   "kern": ["14625120", "14625240", "14625310", "14625330", "14625570", "14625640"],
+   "teile": [
+    {
+     "gemeinde": "14625030",
+     "teil": "Heide"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Saechsische Zeitung Karte Hoyerswerda-Weisswasser",
+     "url": "https://dresden.2027.mediadaten.online/wp-content/uploads/sites/23/2024/11/karte-sz-hoyerswerda-weisswasser.svg",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Saechsische Zeitung E-Paper Ausgabenliste",
+     "url": "https://epaper.saechsische.de/ausgaben/",
+     "seite": 1,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter. Die Karte zeigt Hoyerswerda und Weißwasser als eine Fläche. Getrennt wurde an der Grenze der Landkreise Bautzen und Görlitz, weil der Verlag zwei Ausgaben herausgibt und Weißwasser auf seiner Website im Landkreis Görlitz führt. Einzelne Auflage nicht ausgewiesen, die Beilagenliste 2026 nennt 2.850 Exemplare von Montag bis Freitag und 3.160 am Samstag."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste 2027, Hoyerswerda/Weißwasser",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/ausgaben/saechsische-zeitung-hoyerswerda-weisswasser/"
+  },
+  {
+   "titel": "Karte Hoyerswerda/Weißwasser, Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/wp-content/uploads/sites/23/2024/11/karte-sz-hoyerswerda-weisswasser.svg"
+  },
+  {
+   "titel": "Sächsische Zeitung, Ausgabenübersicht 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/angebote/saechsische-zeitung/"
+  },
+  {
+   "titel": "Preisliste 2027, Gesamt Plus",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/ausgaben/saechsische-zeitung-gesamt-plus/"
+  },
+  {
+   "titel": "Prospektbeilagen, Preise 2027 und Auflagen 2026",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/startseite/prospektbeilagen-tageszeitung-preise-und-auflagen/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://dresden.2027.mediadaten.online/startseite/leistungsdaten-tageszeitungen/verlagsangaben/",
+   "was": "Verlag, Erscheinungsweise"
+  },
+  {
+   "url": "https://epaper.saechsische.de/ausgaben/",
+   "was": "Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017094984",
+   "was": "Seit 1. März 1993 Ausgabe der Sächsischen Zeitung"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017095069",
+   "was": "Eigenständige Zeitung ab August 1992"
+  },
+  {
+   "url": "https://hoyte24.de/lokal-digital-unbeirrbar-hoyte24-geht-neue-wege/",
+   "was": "Ende der Zusammenarbeit mit dem Gründerverlag 2025"
+  }
+ ],
+ "ivw": ["12258"],
+ "ivw_notiz": "Die IVW meldet das Hoyerswerdaer Tageblatt zusammen mit der Ausgabe Weißwasser: 3.652 verkaufte Exemplare."
+}

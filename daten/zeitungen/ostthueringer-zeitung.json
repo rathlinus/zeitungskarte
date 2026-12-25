@@ -1,0 +1,334 @@
+{
+ "id": "ostthueringer-zeitung",
+ "name": "Ostthüringer Zeitung",
+ "kuerzel": "OTZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "funke",
+  "text": "Überregionale Seiten in Zusammenarbeit mit der Funke Zentralredaktion in Berlin"
+ },
+ "verlag": "OTZ OSTTHÜRINGER ZEITUNG Verlag GmbH & Co. KG",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Gera",
+  "ags": "16052000"
+ },
+ "website": "https://www.otz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1991,
+ "geschichte": "Die Zeitung erscheint seit dem 1. Juli 1991. Die WAZ-Gruppe gründete sie mit Mitarbeitern der Ostthüringer Nachrichten, die 1990 aus der SED-Bezirkszeitung Volkswacht hervorgegangen waren.",
+ "format": "Satzspiegel 315 × 440 mm",
+ "ausgaben": [
+  {
+   "id": "gera",
+   "name": "Gera",
+   "belegung": "01TA2045",
+   "kern": ["16052000", "16076003", "16076006", "16076007", "16076008", "16076009", "16076012", "16076014", "16076017", "16076019", "16076023", "16076027", "16076028", "16076033", "16076034", "16076036", "16076042", "16076043", "16076044", "16076049", "16076055", "16076058", "16076059", "16076061", "16076062", "16076064", "16076067", "16076068", "16076069", "16076074", "16076079", "16076086", "16076088", "16076089"],
+   "teile": [
+    {
+     "gemeinde": "16076094",
+     "teil": "Wünschendorf/Elster, Mosen"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Dazu gehört der frühere Kreis Gera-Land mit Bad Köstritz, Ronneburg und Weida. Die IVW meldet die Auflage nur gemeinsam für Ostthüringer Zeitung und Thüringische Landeszeitung: 9.679 verkaufte Exemplare im 3. Quartal 2026, einschließlich Schmölln."
+  },
+  {
+   "id": "jena",
+   "name": "Jena",
+   "belegung": "01TA2012",
+   "kern": ["16053000", "16074002", "16074004", "16074008", "16074011", "16074016", "16074019", "16074021", "16074026", "16074031", "16074032", "16074033", "16074034", "16074036", "16074042", "16074043", "16074044", "16074048", "16074051", "16074052", "16074054", "16074057", "16074063", "16074065", "16074076", "16074079", "16074087", "16074089", "16074095", "16074096", "16074112", "16074113", "16074114"],
+   "teile": [
+    {
+     "gemeinde": "16071008",
+     "teil": "Drößnitz, Wittersroda"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Dazu gehört der frühere Kreis Jena-Land mit Kahla, Dornburg, Camburg und Orlamünde. Die IVW meldet die Auflage nur gemeinsam für Ostthüringer Zeitung und Thüringische Landeszeitung: 9.989 verkaufte Exemplare im 3. Quartal 2026."
+  },
+  {
+   "id": "greiz-zeulenroda",
+   "name": "Greiz/Zeulenroda",
+   "belegung": "01TA2010",
+   "kern": ["16076022", "16076029", "16076039", "16076041", "16076081", "16076087", "16076092", "16076093", "16076094"],
+   "auflage": {
+    "verkauft": 4360,
+    "verbreitet": 4384,
+    "gedruckt": 3765,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Bad Köstritz, Ronneburg, Weida und Wünschendorf stehen bei Gera. In elf Orten rund um Greiz endete die Zustellung der gedruckten Zeitung am 1. Mai 2023, eine Ortsliste liegt nicht vor."
+  },
+  {
+   "id": "saalfeld-rudolstadt",
+   "name": "Saalfeld/Rudolstadt",
+   "belegung": "01TA2019",
+   "kern": ["16073001", "16073002", "16073005", "16073006", "16073013", "16073014", "16073017", "16073028", "16073035", "16073037", "16073038", "16073055", "16073067", "16073074", "16073076", "16073077", "16073082", "16073084", "16073094", "16073106", "16073107", "16073109", "16073111", "16073112", "16073113"],
+   "teile": [
+    {
+     "gemeinde": "16072013",
+     "teil": "Lichte, Piesau"
+    },
+    {
+     "gemeinde": "16071008",
+     "teil": "Neckeroda"
+    }
+   ],
+   "auflage": {
+    "verkauft": 8028,
+    "verbreitet": 8158,
+    "gedruckt": 7348,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Vom früheren Kreis Neuhaus am Rennweg sind nur die Orte aufgenommen, die 1994 zum Landkreis Saalfeld-Rudolstadt kamen. Das Bundeskartellamt nennt die Kreisgrenze zu Sonneberg als Grenze der Verbreitung."
+  },
+  {
+   "id": "eisenberg-stadtroda",
+   "name": "Eisenberg/Stadtroda",
+   "belegung": "01TA2004",
+   "kern": ["16074001", "16074003", "16074005", "16074007", "16074009", "16074012", "16074017", "16074018", "16074022", "16074024", "16074025", "16074028", "16074029", "16074037", "16074038", "16074039", "16074041", "16074045", "16074046", "16074047", "16074049", "16074053", "16074055", "16074056", "16074058", "16074059", "16074061", "16074064", "16074066", "16074067", "16074068", "16074071", "16074072", "16074073", "16074074", "16074075", "16074077", "16074081", "16074082", "16074084", "16074085", "16074086", "16074091", "16074092", "16074093", "16074094", "16074097", "16074098", "16074099", "16074101", "16074102", "16074103", "16074104", "16074105", "16074106", "16074107", "16074108", "16074109", "16074116"],
+   "auflage": {
+    "verkauft": 4399,
+    "verbreitet": 4450,
+    "gedruckt": 3669,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Der Westen des Saale-Holzland-Kreises gehörte zum Kreis Jena-Land und steht bei Jena."
+  },
+  {
+   "id": "poessneck-schleiz-bad-lobenstein",
+   "name": "Pößneck/Schleiz/Bad Lobenstein",
+   "belegung": "01TA2015",
+   "kern": ["16073046", "16075006", "16075014", "16075016", "16075019", "16075023", "16075029", "16075031", "16075033", "16075034", "16075035", "16075039", "16075046", "16075047", "16075048", "16075051", "16075054", "16075056", "16075057", "16075062", "16075063", "16075065", "16075066", "16075068", "16075069", "16075072", "16075073", "16075074", "16075075", "16075076", "16075077", "16075079", "16075081", "16075083", "16075084", "16075085", "16075087", "16075088", "16075093", "16075098", "16075099", "16075101", "16075102", "16075103", "16075105", "16075109", "16075114", "16075116", "16075119", "16075121", "16075124", "16075125", "16075127", "16075129", "16075131", "16075132", "16075133", "16075134", "16075135", "16075136"],
+   "teile": [
+    {
+     "gemeinde": "16073107",
+     "teil": "Lothra"
+    },
+    {
+     "gemeinde": "16073111",
+     "teil": "Lausnitz b. Pößneck"
+    }
+   ],
+   "auflage": {
+    "verkauft": 7306,
+    "verbreitet": 7365,
+    "gedruckt": 6583,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Lehesten gehörte zum Kreis Lobenstein."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 39",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 38a",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2026_FUNKEMediaSalesThueringen.pdf"
+  },
+  {
+   "titel": "BCN Preisliste 2026 Nr. 38a",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/Thueringen_Zeitungen_Preisliste_2026_BCN.pdf"
+  },
+  {
+   "titel": "Bundeskartellamt, Beschluss V-36/20 mit Verbreitungskarte des Verlags",
+   "gueltig_ab": "2021-09-28",
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.otz.de/service/impressum/",
+   "was": "Verlag, Mantel"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ostth%C3%BCringer_Zeitung",
+   "was": "Geschichte"
+  },
+  {
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+   "was": "Gründung, Verbreitungsgebiet, Eigentümer, Vorgeschichte"
+  },
+  {
+   "url": "https://www.ikiosk.de/shop/epaper/ostthueringer-zeitung.html",
+   "was": "Ausgaben vom 24. Dezember 2026 und ihre Titelköpfe"
+  },
+  {
+   "url": "https://www.wuestenradar.de/ortsbesuche/greiz/",
+   "was": "Ende der Zustellung in elf Orten rund um Greiz"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Gera-Land",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Jena-Land",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Zeulenroda",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Neuhaus_am_Rennweg",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_P%C3%B6%C3%9Fneck",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Lobenstein",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Rudolstadt",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  }
+ ],
+ "notiz": "Der Raum Schmölln steht unter dem eigenen Titel Schmöllner Nachrichten. Funke hielt 60 Prozent am Verlag. Die Rheinisch-Westfälische Verlagsgesellschaft schied zum Jahresende 2020 mit 40 Prozent aus, das Bundeskartellamt untersagte Funke 2021 die vollständige Übernahme. Der heutige Stand der Anteile ist nicht belegt.",
+ "ivw": ["2621"],
+ "ivw_notiz": "FUNKE Medien THÜ Gesamt (2621) fasst Thüringer Allgemeine, Ostthüringer Zeitung und Thüringische Landeszeitung zusammen: 120.060 verkaufte Exemplare im 3. Quartal 2026. Die Ausgabe Gera/Schmölln (12234) enthält auch die Schmöllner Nachrichten und die Thüringische Landeszeitung in Gera, die Ausgabe Jena (2633) auch die Thüringische Landeszeitung."
+}

@@ -1,0 +1,204 @@
+{
+ "id": "koelner-stadt-anzeiger",
+ "name": "Kölner Stadt-Anzeiger",
+ "kuerzel": "KStA",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Inhalte vom RedaktionsNetzwerk Deutschland (Madsack), seit Oktober 2018"
+ },
+ "verlag": "M. DuMont Schauberg Expedition der Kölnischen Zeitung GmbH & Co. KG",
+ "gruppe": "DuMont",
+ "sitz": {
+  "ort": "Köln",
+  "ags": "05315000"
+ },
+ "website": "https://www.ksta.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1876,
+ "geschichte": "Der Stadt-Anzeiger erschien erstmals am 14. November 1876 als Beilage der Kölnischen Zeitung. Nach der Einstellung am Kriegsende kam er im Oktober 1949 als Kölner Stadt-Anzeiger neu heraus.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "koeln",
+   "name": "Stadt Köln",
+   "belegung": "SK",
+   "kern": ["05315000"],
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 32,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Donnerstags gibt es statt einer Ausgabe zwei Stadtteilausgaben für das linke und das rechte Rheinufer, die auch einzeln buchbar sind."
+  },
+  {
+   "id": "koeln-linksrheinisch",
+   "name": "Köln linksrheinisch (donnerstags)",
+   "belegung": "KC",
+   "teile": [
+    {
+     "gemeinde": "05315000",
+     "teil": "Innenstadt, Bayenthal, Marienburg, Raderberg, Raderthal, Zollstock, Rondorf, Hochkirchen, Hahnwald, Rodenkirchen, Weiß, Sürth, Godorf, Immendorf, Meschenich, Klettenberg, Sülz, Lindenthal, Marsdorf, Junkersdorf, Braunsfeld, Müngersdorf, Weiden, Lövenich, Widdersdorf, Ehrenfeld, Bickendorf, Ossendorf, Bocklemünd/Mengenich, Nippes, Mauenheim, Riehl, Niehl, Weidenpesch, Longerich, Bilderstöckchen, Merkenich, Fühlingen, Seeberg, Heimersdorf, Volkhoven/Weiler, Chorweiler, Blumenberg, Roggendorf/Thenhoven, Worringen, Pesch, Esch, Auweiler"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 32,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Stadtteilausgabe, erscheint nur donnerstags. Die Karte zeigt die Innenstadt als eigene Fläche auf beiden Rheinseiten, Deutz steht hier bei der rechtsrheinischen Ausgabe."
+  },
+  {
+   "id": "koeln-rechtsrheinisch",
+   "name": "Köln rechtsrheinisch (donnerstags)",
+   "belegung": "KD",
+   "teile": [
+    {
+     "gemeinde": "05315000",
+     "teil": "Deutz, Poll, Humboldt/Gremberg, Kalk, Vingst, Höhenberg, Ostheim, Merheim, Brück, Rath/Heumar, Mülheim, Buchforst, Buchheim, Holweide, Dellbrück, Höhenhaus, Dünnwald, Stammheim, Flittard, Westhoven, Ensen, Gremberghoven, Eil, Porz, Urbach, Grengel, Wahn, Lind, Libur, Zündorf, Langel"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 32,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Stadtteilausgabe, erscheint nur donnerstags. Deutz gehört zur Innenstadt, die auf der Karte eine eigene Fläche ist. Nach seiner Lage steht es hier."
+  },
+  {
+   "id": "rhein-erft-koeln-land",
+   "name": "Rhein-Erft-Kreis/Köln-Land",
+   "belegung": "KL",
+   "kern": ["05362012", "05362020", "05362024", "05362028", "05362036", "05362040"],
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.ksta.de/region/rhein-erft",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Auflage gilt für Kölner Stadt-Anzeiger und Kölnische Rundschau zusammen und steht deshalb nicht hier: 13.666 verkaufte Exemplare (IVW, 3. Quartal 2026)."
+  },
+  {
+   "id": "rhein-erft-bergheim",
+   "name": "Rhein-Erft-Kreis/Bergheim",
+   "belegung": "BG",
+   "kern": ["05362004", "05362008", "05362016", "05362032"],
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.ksta.de/region/rhein-erft",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Auflage gilt für Kölner Stadt-Anzeiger und Kölnische Rundschau zusammen und steht deshalb nicht hier: 5.971 verkaufte Exemplare (IVW, 3. Quartal 2026)."
+  },
+  {
+   "id": "rhein-berg",
+   "name": "Rheinisch-Bergischer Kreis",
+   "belegung": "RB",
+   "kern": ["05378004", "05378012", "05378020", "05378024", "05378028"],
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.ksta.de/region/rhein-berg",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Auflage gilt für Kölner Stadt-Anzeiger und Kölnische Rundschau zusammen und steht deshalb nicht hier: 12.170 verkaufte Exemplare (IVW, 3. Quartal 2026). Leichlingen und Burscheid gehören zur Ausgabe Leverkusen, Wermelskirchen liegt außerhalb der Karte."
+  },
+  {
+   "id": "euskirchen",
+   "name": "Kreis Euskirchen",
+   "belegung": "EN",
+   "kern": ["05366004", "05366008", "05366012", "05366016", "05366020", "05366024", "05366028", "05366032", "05366036", "05366040", "05366044"],
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.ksta.de/region/euskirchen-eifel",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Weilerswist fehlt unter den Ortsnamen der Karte, der Kreis ist aber vollständig eingefärbt und die Website hat eine Rubrik für die Gemeinde."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf"
+  },
+  {
+   "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/8b7e82b7-cb7f-4b7e-ba18-88e2196cfebe/KStAM-Mediadaten-2026-final.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+   "was": "Ausgaben, Titel und Gebiete ab 1. Januar 2027"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kölner_Stadt-Anzeiger",
+   "was": "Geschichte, Format, Lokalausgaben, RND-Inhalte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/RND_Redaktionsnetzwerk_Deutschland",
+   "was": "Der Kölner Stadt-Anzeiger bezieht Inhalte vom RND"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026, erscheint montags bis samstags"
+  }
+ ],
+ "notiz": "Lokalausgaben mit eigenem Namen haben eigene Dateien: Leverkusener Anzeiger, Oberbergischer Anzeiger und Rhein-Sieg-Anzeiger. Bonn hat auf ksta.de eine Rubrik. Laut Preisliste erscheint der Kölner Stadt-Anzeiger dort nicht unter eigenem Titel.",
+ "ivw": ["1192"],
+ "ivw_notiz": "Die IVW weist Kölner Stadt-Anzeiger und Kölnische Rundschau nur gemeinsam aus: 131.266 verkaufte Exemplare im 3. Quartal 2026."
+}

@@ -1,0 +1,92 @@
+{
+ "id": "landeszeitung-fuer-die-nordheide",
+ "name": "Landeszeitung für die Nordheide",
+ "kuerzel": "LZN",
+ "art": "kopfblatt",
+ "gehoert_zu": "landeszeitung-fuer-die-lueneburger-heide",
+ "mantel": {
+  "von": "landeszeitung-fuer-die-lueneburger-heide",
+  "text": "Überregionale Seiten von der Landeszeitung für die Lüneburger Heide"
+ },
+ "verlag": "Medienhaus Lüneburg GmbH",
+ "gruppe": "Medienhaus Lüneburg",
+ "sitz": {
+  "ort": "Buchholz in der Nordheide",
+  "ags": "03353005"
+ },
+ "website": "https://www.landeszeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 2024,
+ "geschichte": "Die erste Ausgabe erschien am 2. November 2024. Das Medienhaus Lüneburg gründete die Zeitung für den westlichen Landkreis Harburg.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03353001", "03353003", "03353005", "03353006", "03353008", "03353014", "03353015", "03353017", "03353018", "03353019", "03353020", "03353021", "03353022", "03353025", "03353026", "03353027", "03353028", "03353029", "03353035", "03353038", "03353039", "03353041"],
+   "beleg": [
+    {
+     "titel": "Verbreitungsgebiet Winsener Anzeiger und Landeszeitung Nordheide",
+     "url": "https://mediadaten.lz-wa.de/2027/",
+     "art": "karte"
+    },
+    {
+     "titel": "Medienhaus Lueneburg Preisliste 2027 Seite 5",
+     "url": "https://mediadaten.lz-wa.de/2027/",
+     "seite": 1,
+     "art": "text"
+    },
+    {
+     "titel": "Pressemitteilung Landeszeitung Nordheide",
+     "url": "https://d-force-one.de/wp-content/uploads/PM_Landeszeitung_Nordheide.pdf",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags zeigt den Landkreis Harburg für den Winsener Anzeiger und die Landeszeitung für die Nordheide gemeinsam. Laut Verlag erscheint die Nordheide-Ausgabe in Buchholz und im westlichen Landkreis, der Winsener Anzeiger im übrigen Teil. Die genaue Grenze nennt er nicht. Die Aufteilung folgt den Zuständigkeiten der Redaktion von 2024: Winsen, Salzhausen/Hanstedt, Elbmarsch und Stelle/Seevetal getrennt von Buchholz/Jesteburg. "
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Verbreitungskarte 2027 Winsener Anzeiger und Landeszeitung für die Nordheide",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.lz-wa.de/2027/"
+  },
+  {
+   "titel": "Preisliste 2027, Seite 5",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.lz-wa.de/2027/"
+  },
+  {
+   "titel": "Pressemitteilung zum Start der Landeszeitung für die Nordheide",
+   "gueltig_ab": "2024-11-01",
+   "url": "https://d-force-one.de/wp-content/uploads/PM_Landeszeitung_Nordheide.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://mh-lg.de/medien/landeszeitung-fuer-die-nordheide",
+   "was": "Verbreitungsgebiet, Format, Erscheinungsweise"
+  },
+  {
+   "url": "https://d-force-one.de/wp-content/uploads/PM_Landeszeitung_Nordheide.pdf",
+   "was": "Gründung"
+  },
+  {
+   "url": "https://www.landeszeitung.de/lokales/lueneburg-lk/lueneburg/medienhaus-lueneburg-stellt-sich-neu-auf-das-sind-ihre-ansprechpartner-in-der-region-GRWKLQNYRNC3XDX76K2L66DQBY.html",
+   "was": "Zuständigkeiten der Redaktion nach Gemeinden"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Die Zeitung ist vor allem ein E-Paper. Gedruckt gibt es sie laut Verlag an Verkaufsstellen in der Region.",
+ "ivw": ["1317"],
+ "ivw_notiz": "Die IVW weist Winsener Anzeiger und Landeszeitung für die Nordheide gemeinsam aus. Zusammen verkauften sie im 3. Quartal 2026 täglich 4.884 Exemplare."
+}

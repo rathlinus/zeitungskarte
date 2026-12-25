@@ -1,0 +1,105 @@
+{
+ "id": "bad-doberaner-zeitung",
+ "name": "Bad Doberaner Zeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "ostsee-zeitung",
+ "mantel": {
+  "von": "ostsee-zeitung",
+  "text": "Mantel der Ostsee-Zeitung mit überregionalen Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Ostsee-Zeitung GmbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Bad Doberan",
+  "ags": "13072006"
+ },
+ "website": "https://www.ostsee-zeitung.de/lokales/rostock-lk/bad-doberan/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Ostsee-Zeitung, die seit dem 15. August 1952 erscheint.",
+ "format": "Berliner Format (Satzspiegel 280 × 430 mm)",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101209",
+   "kern": ["13072001", "13072002", "13072005", "13072006", "13072007", "13072008", "13072014", "13072017", "13072022", "13072047", "13072058", "13072060", "13072074", "13072075", "13072083", "13072085", "13072086", "13072093", "13072099", "13072117"],
+   "auflage": {
+    "verkauft": 4604,
+    "verbreitet": 5017,
+    "gedruckt": 4430,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3. Quartal 2026, Ostsee-Zeitung Bad Doberan, Mo-Sa; darin 995 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Ostsee-Zeitung Karte bad-doberan",
+     "url": "https://oz.2027.mediadaten.online/wp-content/uploads/sites/10/2023/11/karte-oz-bad-doberan.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet stammt aus der Karte des Verlags für 2027. Sie wurde an der Küste und an den Kreisgrenzen auf die Gemeindegrenzen eingepasst. Zwischen Nienhagen und Satow ist die Grenze zur Ausgabe Rostock auf der Karte vereinfacht. Admannshagen-Bargeshagen und Nienhagen liegen dort auf der Linie; sie gehörten zum früheren Kreis Bad Doberan und stehen deshalb hier."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4604,
+  "verbreitet": 5017,
+  "gedruckt": 4430,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Ostsee-Zeitung Bad Doberan, Mo-Sa; darin 995 E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verbreitungskarte 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/wp-content/uploads/sites/10/2023/11/karte-oz-bad-doberan.svg"
+  },
+  {
+   "titel": "Ausgaben und Auflagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/angebote/ostsee-zeitung/"
+  },
+  {
+   "titel": "Prospektbeilagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/prospekte-tageszeitung/"
+  },
+  {
+   "titel": "Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/leistungsdaten/verlagsangaben/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://oz.2027.mediadaten.online/angebote/ostsee-zeitung/",
+   "was": "Ausgaben und Auflagen 2027"
+  },
+  {
+   "url": "https://epaper.ostsee-zeitung.de/ausgaben/",
+   "was": "Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ostsee-Zeitung",
+   "was": "Geschichte und Eigentümer"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1025657993",
+   "was": "Titel und Beginn der Lokalausgabe"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Bad_Doberan",
+   "was": "Zugehörigkeit der Gemeinden an der Ausgabengrenze"
+  }
+ ],
+ "notiz": "Ein sicheres Gründungsjahr der Lokalausgabe wurde nicht gefunden.",
+ "ivw": ["2119"]
+}

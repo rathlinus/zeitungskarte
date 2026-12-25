@@ -1,0 +1,83 @@
+{
+ "id": "bremervoerder-zeitung",
+ "name": "Bremervörder Zeitung",
+ "kuerzel": "BZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "nordsee-zeitung",
+  "text": "Überregionale Seiten von der Redaktionsgemeinschaft Nordsee bei der Nordsee-Zeitung in Bremerhaven"
+ },
+ "verlag": "Bremervörder Zeitung Verlagsgesellschaft Borgardt mbH & Co. KG",
+ "gruppe": "Borgardt",
+ "sitz": {
+  "ort": "Bremervörde",
+  "ags": "03357008"
+ },
+ "website": "https://www.brv-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1853,
+ "geschichte": "Der Vorgänger erschien erstmals am 24. September 1853 als wöchentlicher Anzeiger. Den heutigen Namen erhielt die Zeitung 1911, als die Familie Borgardt den Verlag übernahm.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100424",
+   "kern": ["03357002", "03357003", "03357004", "03357008", "03357011", "03357012", "03357014", "03357016", "03357027", "03357035", "03357036", "03357038", "03357040", "03357042", "03357043"],
+   "auflage": {
+    "verkauft": 4565,
+    "verbreitet": 4758,
+    "gedruckt": 4032,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Bremervoerder Zeitung Preisliste Nr. 67",
+     "url": "https://www.brv-zeitung.de/Media/Bremervoerder-Zeitung/Mediadaten-BZ.pdf",
+     "seite": 15,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt das Gebiet der Zeitung als graue Linie und das größere Gebiet des Anzeigenblatts Rundschau in Rot. Die Linie folgt grob diesen Gemeinden. Der Titelkopf nennt Gnarrenburg und Selsingen, die Website hat Bereiche für Bremervörde, Geestequelle, Gnarrenburg und Selsingen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4565,
+  "verbreitet": 4758,
+  "gedruckt": 4032,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 67",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.brv-zeitung.de/Media/Bremervoerder-Zeitung/Mediadaten-BZ.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.brv-zeitung.de/ueber-uns/",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Bremerv%C3%B6rder_Zeitung",
+   "was": "Mantel"
+  },
+  {
+   "url": "https://www.brv-zeitung.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "ivw": ["1008"]
+}

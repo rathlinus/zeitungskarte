@@ -1,0 +1,92 @@
+{
+ "id": "dithmarscher-kurier",
+ "name": "Dithmarscher Kurier",
+ "weitere_namen": ["Burger Zeitung", "Eddelaker Nachrichten"],
+ "art": "kopfblatt",
+ "gehoert_zu": "dithmarscher-landeszeitung",
+ "mantel": {
+  "von": "dithmarscher-landeszeitung",
+  "text": "Gemeinsame Seiten mit der Dithmarscher Landeszeitung"
+ },
+ "verlag": "Boyens Medien GmbH & Co. KG",
+ "gruppe": "Boyens",
+ "sitz": {
+  "ort": "Burg (Dithmarschen)",
+  "ags": "01051016"
+ },
+ "website": "https://www.boyens-medien.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Zeitung erschien schon um 1950 in Burg. 2004 kam sie zum Verlag Boyens in Heide.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["01051003", "01051010", "01051012", "01051016", "01051022", "01051024", "01051026", "01051032", "01051037", "01051051", "01051064", "01051089", "01051097", "01051110"],
+   "beleg": [
+    {
+     "titel": "Boyens Medien Gesamtpreisliste 2027",
+     "url": "https://www.boyens-medien.de/fileadmin/inhalte/anzeigen/mediadaten/Boyens_Medien_Gesamtpreisliste_2027_01.pdf",
+     "seite": 16,
+     "art": "karte"
+    },
+    {
+     "titel": "Boyens Medien AGB Print-Abo, Ausgabe je Gemeinde",
+     "url": "https://www.boyens-medien.de/agb.html",
+     "seite": 2,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "In Averlak, Dingen, Eddelak und Kuden können Abonnenten stattdessen die Brunsbütteler Zeitung wählen."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Boyens Medien Gesamtpreisliste 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.boyens-medien.de/fileadmin/inhalte/anzeigen/mediadaten/Boyens_Medien_Gesamtpreisliste_2027_01.pdf"
+  },
+  {
+   "titel": "Boyens Medien AGB Print-Abo, Ausgabe je Gemeinde",
+   "url": "https://www.boyens-medien.de/agb.html"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.boyens-medien.de/index.php",
+   "was": "Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://www.boyens-medien.de/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.boyens-medien.de/fileadmin/inhalte/anzeigen/mediadaten/Boyens_Medien_Gesamtpreisliste_2027_01.pdf",
+   "was": "Erscheinungstage, Format, Gebiet"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Dithmarscher_Landeszeitung",
+   "was": "Geschichte, Kopfblätter"
+  },
+  {
+   "url": "https://www.wer-zu-wem.de/firma/boyens.html",
+   "was": "Übernahme 2004"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3D%22Dithmarscher%20Kurier%22",
+   "was": "Titel um 1950"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ließ sich nicht sicher belegen.",
+ "ivw": ["6661"],
+ "ivw_notiz": "Die IVW weist die vier Titel des Verlags nur zusammen aus."
+}
