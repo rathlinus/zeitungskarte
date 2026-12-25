@@ -1,0 +1,68 @@
+{
+ "id": "ostdeutsche-allgemeine-zeitung",
+ "name": "Ostdeutsche Allgemeine Zeitung",
+ "kuerzel": "OAZ",
+ "art": "ueberregional",
+ "mantel": {
+  "von": "berliner-zeitung",
+  "text": "Ein großer Teil der Inhalte wird von der Berliner Zeitung übernommen, die Chefredaktion ist gemeinsam"
+ },
+ "verlag": "Ostdeutscher Verlag GmbH",
+ "gruppe": "Berliner Verlag / Holger Friedrich",
+ "sitz": {
+  "ort": "Dresden",
+  "ags": "14612000"
+ },
+ "website": "https://ostdeutscheallgemeine.com/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr"],
+  "text": "Montag bis Freitag, gedruckt nur freitags",
+  "nur_epaper": ["Mo", "Di", "Mi", "Do"]
+ },
+ "gegruendet": 2026,
+ "geschichte": "Die erste gedruckte Ausgabe erschien am 20. Februar 2026. Gegründet hat die Zeitung der Verleger Holger Friedrich, dem auch der Berliner Verlag gehört. Ein großer Teil der Inhalte kommt von der Berliner Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "bundesweit": true,
+   "beleg": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Ostdeutsche_Allgemeine_Zeitung",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "niedrig",
+   "notiz": "Der Verlag veröffentlicht kein Verbreitungsgebiet. Laut Wikipedia nennt er rund 6.000 Verkaufsstellen in Ostdeutschland, ein kleiner Teil der Auflage geht nach Westdeutschland. Regionalausgaben waren geplant, sind aber nicht erschienen."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Berliner Verlag Mediadaten 2026",
+   "gueltig_ab": "2026-03-16",
+   "url": "https://berlinerverlag.com/wp-content/uploads/2026/11/Berliner-Verlag-Mediakit-V5.pdf"
+  },
+  {
+   "titel": "Ostdeutsche Allgemeine Zeitung Impressum",
+   "gueltig_ab": "2026-12-25",
+   "url": "https://ostdeutscheallgemeine.com/impressum"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Ostdeutsche_Allgemeine_Zeitung",
+   "was": "Start, Erscheinungsweise, Eigentümer, Vertrieb"
+  },
+  {
+   "url": "https://www.newsroom.de/news/aktuelle-meldungen/vermischtes-3/ostdeutsche-allgemeine-zeitung-gestartet-977244/",
+   "was": "Start im Februar 2026"
+  },
+  {
+   "url": "https://ostdeutscheallgemeine.com/impressum",
+   "was": "Verlag"
+  }
+ ],
+ "notiz": "Wochentags gibt es nur das E-Paper. Der Berliner Verlag vermarktet die Zeitung zusammen mit seinen Titeln, eigene Preise stehen in dessen Mediadaten nicht.",
+ "ivw_notiz": "Nicht in der IVW."
+}

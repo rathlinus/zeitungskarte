@@ -1,0 +1,89 @@
+{
+ "id": "koenigsbrunner-zeitung",
+ "name": "Königsbrunner Zeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "augsburger-allgemeine",
+ "mantel": {
+  "von": "augsburger-allgemeine",
+  "text": "Überregionale Seiten von der Augsburger Allgemeinen"
+ },
+ "verlag": "Presse-Druck- und Verlags-GmbH",
+ "gruppe": "pd media (bis November 2026 Mediengruppe Pressedruck)",
+ "sitz": {
+  "ort": "Königsbrunn",
+  "ags": "09772163"
+ },
+ "website": "https://www.augsburger-allgemeine.de/schwabmuenchen",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "format": "Satzspiegel 290 × 440 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "330",
+   "kern": ["09772163"],
+   "beleg": [
+    {
+     "titel": "Preisliste 2027 Schwabmünchner Allgemeine",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/653/SA_PL_2027_DINA4_wickelfalz_web.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten und Preise 2027",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+     "seite": 4,
+     "art": "liste"
+    },
+    {
+     "titel": "Titelseite Königsbrunner Zeitung 20261224",
+     "url": "https://epaper.augsburger-allgemeine.de/mps/download/AJHGFUOIOJHGUIRSDWE/0dfb2a78-0175-432c-83d9-9d790619ebc7/AUGSBURGER_20261224_KO_3/THUMBNAIL_1-x_75_300.webp",
+     "art": "titelseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte der Beilagengebiete zeigt Königsbrunn als eigenes Gebiet Z330-V01 mit 2.050 gedruckten Exemplaren."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste 2027 Schwabmünchner Allgemeine",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/653/SA_PL_2027_DINA4_wickelfalz_web.pdf"
+  },
+  {
+   "titel": "Mediadaten und Preise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf"
+  },
+  {
+   "titel": "Titelseite Königsbrunner Zeitung 20261224",
+   "url": "https://epaper.augsburger-allgemeine.de/mps/download/AJHGFUOIOJHGUIRSDWE/0dfb2a78-0175-432c-83d9-9d790619ebc7/AUGSBURGER_20261224_KO_3/THUMBNAIL_1-x_75_300.webp"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.augsburger-allgemeine.de/schwabmuenchen",
+   "was": "Lokalseite"
+  },
+  {
+   "url": "https://www.augsburger-allgemeine.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.augsburger-allgemeine.de/dashboard.act",
+   "was": "Erscheint im E-Paper-Angebot, Ausgabe vom 24. Dezember 2026 (Königsbrunner Zeitung)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die Ausgabe K trägt den Kopf „Augsburger Allgemeine“, der Name „Königsbrunner Zeitung“ steht im Untertitel. Ein Gründungsjahr ließ sich nicht belegen.",
+ "ivw": ["1687"],
+ "ivw_notiz": "Die IVW und die Preisliste melden die Schwabmünchner Allgemeine und die Königsbrunner Zeitung mit einer gemeinsamen Zahl."
+}

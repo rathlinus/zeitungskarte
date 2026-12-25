@@ -10,8 +10,8 @@
  "verlag": "Stuttgarter Zeitung Verlagsgesellschaft mbH",
  "gruppe": "Neue Pressegesellschaft (NPG)",
  "sitz": {
-  "ort": "Leinfelden-Echterdingen",
-  "ags": "08116078"
+  "ort": "Filderstadt",
+  "ags": "08116077"
  },
  "erscheint": {
   "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
@@ -50,10 +50,16 @@
      "url": "https://swm-network.de/wp-content/uploads/2025/06/Master-Tarif-Leonberg-2025_170625.pdf",
      "seite": 5,
      "art": "karte"
+    },
+    {
+     "titel": "Tarif Esslingen Preisliste Nr. 72",
+     "url": "https://swm-network.de/wp-content/uploads/2026/02/2026_Preisliste_Esslingen_SWM.N_Nr.72.pdf",
+     "seite": 5,
+     "art": "karte"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Auf den Karten ist das Fildergebiet als eigener Block mit diesen vier Gemeinden gezeichnet, aber nicht beschriftet. Die Stuttgarter Bezirke auf den Fildern haben die Stadtausgabe Filder."
+   "notiz": "Die Leonberger Karten von 2025 und 2026 zeichnen das Fildergebiet als eigenen Block mit diesen vier Gemeinden, ohne ihn zu beschriften. Ostfildern und Neuhausen liegen außerhalb und gehören zur Kreisausgabe Esslingen. Steinenbronn und Waldenbuch gehören zum Kreis Böblingen. Die Stuttgarter Bezirke auf den Fildern haben die Stadtausgabe Filder."
   }
  ],
  "auflage_verlag": {
@@ -104,7 +110,7 @@
    "was": "Lokalausgaben"
   }
  ],
- "notiz": "Der Sitz der Lokalredaktion stammt aus der Titelliste und ist nicht im Impressum bestätigt. Frühere Blätter mit dem Namen Filder-Zeitung sind ab 1886 nachgewiesen.",
+ "notiz": "Als Sitz steht hier Filderstadt, der Erscheinungsort laut IVW. Der Verlag sitzt in Stuttgart. Frühere Blätter mit dem Namen Filder-Zeitung sind ab 1886 nachgewiesen.",
  "ivw": ["12464"],
  "ivw_notiz": "Die IVW führt die Ausgabe als „StZ/StN FI Esslingen Filder“."
 }

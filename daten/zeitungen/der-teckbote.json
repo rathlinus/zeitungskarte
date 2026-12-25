@@ -1,0 +1,86 @@
+{
+ "id": "der-teckbote",
+ "name": "Der Teckbote",
+ "weitere_namen": ["Teckbote"],
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "suedwest-presse",
+  "text": "Überregionale Seiten von der Südwest Presse in Ulm (seit 1968)"
+ },
+ "verlag": "GO Verlag GmbH & Co. KG",
+ "gruppe": "GO Verlag",
+ "sitz": {
+  "ort": "Kirchheim unter Teck",
+  "ags": "08116033"
+ },
+ "website": "https://www.teckbote.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1832,
+ "geschichte": "Begann 1832 als „Wochenblatt für den Oberamtsbezirk Kirchheim unter Teck“ und erscheint seit 1869 täglich. Nach dem Krieg war die Zeitung verboten und startete 1949 als „Teck-Rundschau“ neu.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["08116012", "08116016", "08116018", "08116027", "08116029", "08116033", "08116043", "08116048", "08116053", "08116054", "08116070", "08116079", "08117044"],
+   "auflage": {
+    "verkauft": 10792,
+    "verbreitet": 10846,
+    "stand": "2026-Q1",
+    "quelle": "Preisliste Nr. 64, Seite 2"
+   },
+   "beleg": [
+    {
+     "titel": "Teckbote Preisliste Nr. 64",
+     "url": "https://www.teckbote.de/cms_media/module_ob/1/874_1_2027_tb_preisliste_nr64_print_rgb_kl.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Teckbote Preisliste Nr. 64",
+     "url": "https://www.teckbote.de/cms_media/module_ob/1/874_1_2027_tb_preisliste_nr64_print_rgb_kl.pdf",
+     "seite": 3,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Hochdorf und Schlierbach stehen in der Ortsliste, fehlen aber auf der Karte daneben."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 10792,
+  "verbreitet": 10846,
+  "stand": "2026-Q1",
+  "beleg": "Preisliste Nr. 64, Seite 2"
+ },
+ "mediadaten": [
+  {
+   "titel": "Teckbote Preisliste Nr. 64",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.teckbote.de/cms_media/module_ob/1/874_1_2027_tb_preisliste_nr64_print_rgb_kl.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Der_Teckbote",
+   "was": "Gründungsjahr, Geschichte, Mantel"
+  },
+  {
+   "url": "https://www.teckbote.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.teckbote.de/anzeigen/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Zeile"
+  }
+ ],
+ "ivw": ["1201"]
+}

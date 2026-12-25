@@ -1,0 +1,107 @@
+{
+ "id": "fuerstenfeldbrucker-tagblatt",
+ "name": "Fürstenfeldbrucker Tagblatt",
+ "art": "kopfblatt",
+ "gehoert_zu": "muenchner-merkur",
+ "mantel": {
+  "von": "muenchner-merkur",
+  "text": "Überregionaler Teil vom Münchner Merkur"
+ },
+ "verlag": "Münchener Zeitungs-Verlag GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Fürstenfeldbruck",
+  "ags": "09179121"
+ },
+ "website": "https://www.merkur.de/lokales/fuerstenfeldbruck/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1847,
+ "geschichte": "Das Blatt geht auf das Fürstenfeldbrucker Wochenblatt von 1847 zurück und heißt seit 1936 Tagblatt. 1972 übernahm es der Münchner Merkur und verband es mit seiner Ausgabe Brucker Nachrichten.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101874",
+   "kern": ["09179111", "09179113", "09179114", "09179117", "09179118", "09179119", "09179121", "09179125", "09179126", "09179128", "09179130", "09179131", "09179132", "09179134", "09179136", "09179137", "09179138", "09179140", "09179142", "09179145", "09179147", "09179149"],
+   "rand": ["09181122"],
+   "beleg": [
+    {
+     "titel": "Karte Fürstenfeldbrucker Tagblatt und Germeringer Zeitung",
+     "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Fuerstenfeldbruck.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet Fürstenfeldbrucker Tagblatt und Germeringer Zeitung",
+     "url": "https://merkurtz.media/fuerstenfeldbrucker-tagblatt/",
+     "seite": 1,
+     "art": "text"
+    },
+    {
+     "url": "https://www.merkur.de/ueber-uns/kontakt/",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Laut Verlag decken das Tagblatt und die Germeringer Zeitung zusammen den ganzen Landkreis ab. Eine Grenze zwischen beiden zeigt er nicht. Die Stadt Germering ist hier der Germeringer Zeitung zugeordnet. Geltendorf im Landkreis Landsberg: Der Ort steht im Ortsmenü der Lokalredaktion auf merkur.de, liegt aber außerhalb der Karte des Verlags. Deshalb Randgebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 13933,
+  "verbreitet": 15131,
+  "gedruckt": 10865,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Fürstenfeldbrucker Tagblatt, Montag bis Samstag (gemeinsam mit der Germeringer Zeitung)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Allgemeine Preisliste Nr. 83",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://merkurtz.media/wp-content/uploads/2026/12/MerkurtzMEDIA_Allgemeine-Preisliste-Nr.-83_2027.pdf"
+  },
+  {
+   "titel": "Karte des Verbreitungsgebiets",
+   "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Fuerstenfeldbruck.png"
+  },
+  {
+   "titel": "Seite zum Verbreitungsgebiet",
+   "url": "https://merkurtz.media/fuerstenfeldbrucker-tagblatt/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.merkur.de/titles/",
+   "was": "Ausgabe erscheint im Dezember 2026"
+  },
+  {
+   "url": "https://www.merkur.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%BCnchner_Merkur",
+   "was": "Lokalausgaben und Eigentümer"
+  },
+  {
+   "url": "https://produkte.merkur.de/abopreise/",
+   "was": "Erscheinungstage"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=027138089",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017732867",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "ivw": ["1494"],
+ "ivw_notiz": "Die IVW meldet eine gemeinsame Auflage für Fürstenfeldbrucker Tagblatt und Germeringer Zeitung: verkauft 13.933, verbreitet 15.131 im 3. Quartal 2026."
+}

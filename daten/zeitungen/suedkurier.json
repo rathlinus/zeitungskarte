@@ -71,7 +71,7 @@
    "id": "hegau",
    "name": "Hegau, Singen/Engen",
    "belegung": "101915",
-   "kern": ["08335001", "08335022", "08335026", "08335028", "08335035", "08335075", "08335077", "08335080", "08335081", "08335097", "08335100"],
+   "kern": ["08335001", "08335015", "08335022", "08335026", "08335028", "08335035", "08335075", "08335077", "08335080", "08335081", "08335097", "08335100"],
    "auflage": {
     "verkauft": 10568,
     "verbreitet": 10877,
@@ -90,7 +90,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Die Exklave Büsingen am Hochrhein ist auf der Karte nicht eingezeichnet."
+   "notiz": "Die Exklave Büsingen am Hochrhein ist auf der Karte als eigene Fläche ohne Namen in der Farbe dieser Ausgabe eingezeichnet."
   },
   {
    "id": "bodenseekreis",

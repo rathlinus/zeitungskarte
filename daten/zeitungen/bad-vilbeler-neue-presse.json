@@ -1,0 +1,98 @@
+{
+ "id": "bad-vilbeler-neue-presse",
+ "name": "Bad Vilbeler Neue Presse",
+ "art": "kopfblatt",
+ "gehoert_zu": "frankfurter-neue-presse",
+ "mantel": {
+  "von": "frankfurter-neue-presse",
+  "text": "Überregionale Seiten von der Mantelredaktion der Frankfurter Neuen Presse"
+ },
+ "verlag": "Frankfurter Societäts-Medien GmbH",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Bad Vilbel",
+  "ags": "06440003"
+ },
+ "website": "https://www.fnp.de/lokales/wetteraukreis/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Zeitung ist die nördliche Ausgabe der Frankfurter Neuen Presse mit dem Zusatz Bad Vilbeler Neue Presse im Titelkopf. Nachgewiesen ist sie seit 1999.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06440003", "06440012"],
+   "rand": ["06415000", "06435001", "06435002", "06435003", "06435004", "06435005", "06435006", "06435007", "06435008", "06435009", "06435010", "06435011", "06435012", "06435013", "06435015", "06435016", "06435017", "06435018", "06435019", "06435020", "06435021", "06435022", "06435023", "06435024", "06435025", "06435026", "06435027", "06435028", "06435029", "06440001", "06440002", "06440004", "06440005", "06440006", "06440007", "06440008", "06440009", "06440010", "06440011", "06440013", "06440014", "06440015", "06440016", "06440017", "06440018", "06440019", "06440020", "06440021", "06440022", "06440023", "06440024", "06440025"],
+   "beleg": [
+    {
+     "titel": "RMM Mediadaten 2027",
+     "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA",
+     "seite": 14,
+     "art": "liste"
+    },
+    {
+     "titel": "RheinMainMedia Preisliste Nr. 16 (2012)",
+     "url": "https://web.archive.org/web/20120511000805id_/http://www.rheinmainmedia.de/fileadmin/rhein-main-media/festplatte/dokumente/preislisten/Preisliste_2012/RMM_Preisliste_2012_web.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "url": "https://epaper.fnp.de/titles/",
+     "art": "text"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Frankfurter_Neue_Presse",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Titelkopf nennt Wetteraukreis und Main-Kinzig-Kreis. Eigene Ortsseiten hat das E-Paper vom 24. Dezember 2026 nur für Bad Vilbel und Karben, dazu Sammelseiten Wetterau und Main-Kinzig. Der Rest beider Kreise ist deshalb Randgebiet."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "RMM Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA"
+  },
+  {
+   "titel": "RMM Mediadaten Nr. 65",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000002kJRV/O8SXtNYNCZUhvGq5cFg5IlXdc.RQonBk4OU9jWEQPrI"
+  },
+  {
+   "titel": "RheinMainMedia Preisliste Nr. 16",
+   "gueltig_ab": "2012-01-01",
+   "url": "https://web.archive.org/web/20120511000805id_/http://www.rheinmainmedia.de/fileadmin/rhein-main-media/festplatte/dokumente/preislisten/Preisliste_2012/RMM_Preisliste_2012_web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.fnp.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.fnp.de/titles/",
+   "was": "Eigene Ausgabe im E-Paper, Titelkopf und Ortsrubriken der Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Frankfurter_Neue_Presse",
+   "was": "Kopfblätter, Geschichte"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1479809-8",
+   "was": "Nachgewiesen seit 11. Juni 1999"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ist nicht belegt.",
+ "ivw": ["9947"],
+ "ivw_notiz": "Die IVW weist die Zeitung nicht einzeln aus. Sie steckt in der Belegungseinheit RMM Wetterau/Main-Kinzig zusammen mit der Frankfurter Rundschau und der F.A.Z. Rhein-Main."
+}

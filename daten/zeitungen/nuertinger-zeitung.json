@@ -44,7 +44,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Walddorfhäslach ist auf der Karte eingezeichnet, liegt aber grau außerhalb der Gebietslinie."
+   "notiz": "Walddorfhäslach ist auf der Karte eingezeichnet, liegt aber grau außerhalb der Gebietslinie. Die Verlagsseite führt den Ort als eigene Rubrik unter Nürtinger Umland, deshalb steht er als Randgebiet."
   }
  ],
  "auflage_verlag": {
@@ -71,6 +71,10 @@
   {
    "url": "https://de.wikipedia.org/wiki/N%C3%BCrtinger_Zeitung",
    "was": "Gründung, Mantel seit 1978, Wendlinger Zeitung seit 1954"
+  },
+  {
+   "url": "https://www.ntz.de/region/nuertinger-umland/neckartal/walddorfhaeslach",
+   "was": "Ortsrubrik Walddorfhäslach"
   }
  ],
  "notiz": "Die Stadt-, Neckartal- und Neuffener-Tal-Auflage der Preisliste (Seite 14) sind Teilbelegungen für Prospekte, keine eigenen Ausgaben.",

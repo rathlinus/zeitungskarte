@@ -1,0 +1,81 @@
+{
+ "id": "berliner-kurier",
+ "name": "Berliner Kurier",
+ "art": "boulevard",
+ "verlag": "Berliner Verlag GmbH",
+ "gruppe": "Berliner Verlag / Holger Friedrich",
+ "sitz": {
+  "ort": "Berlin",
+  "ags": "11000000"
+ },
+ "website": "https://www.berliner-kurier.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1949,
+ "geschichte": "Die Zeitung erschien erstmals am 15. Juli 1949 als BZ am Abend und unterstand ab 1953 dem Zentralkomitee der SED. Nach 1990 wurde sie unter Gruner + Jahr zum Berliner Kurier. Seit September 2019 gehört der Berliner Verlag Silke und Holger Friedrich.",
+ "format": "Halbrheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["11000000"],
+   "rand": ["12054000"],
+   "beleg": [
+    {
+     "titel": "Berliner Verlag Preisliste 2021",
+     "url": "https://web.archive.org/web/20211016100305id_/https://berlinerverlag.com/wp-content/uploads/2021/10/131021-VKU-Mediadaten.pdf",
+     "seite": 35,
+     "art": "text"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss B6-120-03 Verbreitungsgebiet Berliner Zeitung",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2004/B6-120-03.pdf?__blob=publicationFile&v=1",
+     "seite": 4,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "niedrig",
+   "notiz": "Der Verlag veröffentlicht keine Karte und keine Ortsliste. Laut Bundeskartellamt gingen 2003 im Einzelverkauf rund 81.000 von 104.000 Exemplaren nach Berlin und rund 21.000 ins Berliner Umland, dazu kamen kleinere Mengen in anderen Teilen Brandenburgs. Das Umland beschreibt die Behörde als Potsdam und acht angrenzende Landkreise oder Teile von ihnen. Welche Gemeinden gemeint sind, steht dort nicht, deshalb ist nur Potsdam eingetragen."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Berliner Verlag Mediadaten 2026",
+   "gueltig_ab": "2026-03-16",
+   "url": "https://berlinerverlag.com/wp-content/uploads/2026/11/Berliner-Verlag-Mediakit-V5.pdf"
+  },
+  {
+   "titel": "Berliner Verlag Reichweiten und Auflagen Q3 2026",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://berlinerverlag.com/wp-content/uploads/2026/11/2026-Berliner-Verlag-aktuelle-Reichweiten-und-Auflagen-Q3-2026-.pdf"
+  },
+  {
+   "titel": "Berliner Verlag Preisliste 2021",
+   "gueltig_ab": "2021-09-01",
+   "url": "https://web.archive.org/web/20211016100305id_/https://berlinerverlag.com/wp-content/uploads/2021/10/131021-VKU-Mediadaten.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Berliner_Kurier",
+   "was": "Gründung, Eigentümer, IVW"
+  },
+  {
+   "url": "https://www.berliner-kurier.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://berlinerverlag.com/mediadaten/",
+   "was": "aktuelle Mediadaten, Erscheinungstage"
+  },
+  {
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2004/B6-120-03.pdf?__blob=publicationFile&v=1",
+   "was": "Absatz in Berlin und im Umland"
+  }
+ ],
+ "notiz": "Die Mediadaten für 2027 waren am 25. Dezember 2026 noch nicht online. Der Verlag sagt nicht, ob seine Auflagenzahlen verkaufte oder verbreitete Exemplare meinen. Laut Mediadaten 2026 erscheint die Zeitung montags bis samstags.",
+ "ivw_notiz": "Der Verlag meldet seit 2021 keine Zahlen mehr an die IVW."
+}

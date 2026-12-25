@@ -130,7 +130,6 @@
    "name": "Mönchengladbach (Gladbacher Zeitung, Rheydter Zeitung)",
    "belegung": "101656",
    "kern": ["05116000", "05162020"],
-   "rand": ["05162012"],
    "beleg": [
     {
      "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
@@ -149,7 +148,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Titelkopf: MG/MG-L, Untertitel „Gladbacher Zeitung“ und „Rheydter Zeitung“. Der Verlag bietet das E-Paper dieser Ausgabe auch unter dem Namen Korschenbroich an, und sie enthält Lokales aus Korschenbroich und Jüchen. Die Karte der Preisliste ordnet beide Orte der Neuß-Grevenbroicher Zeitung zu, deshalb stehen sie auch dort. Die Auflage der Bezirksausgabe MG (18.768 verkaufte Exemplare) enthält die Ausgabe Erkelenz."
+   "notiz": "Titelkopf: MG/MG-L, Untertitel „Gladbacher Zeitung“ und „Rheydter Zeitung“. Der Verlag bietet das E-Paper dieser Ausgabe auch unter dem Namen Korschenbroich an. Die Karte der Preisliste ordnet Korschenbroich der Neuß-Grevenbroicher Zeitung zu, deshalb steht die Stadt in beiden Titeln. Über Jüchen berichtet die Ausgabe auch, auf der Karte gehört es aber nur zur Neuß-Grevenbroicher Zeitung. Die Auflage der Bezirksausgabe MG (18.768 verkaufte Exemplare) enthält die Ausgabe Erkelenz."
   },
   {
    "id": "erkelenz",

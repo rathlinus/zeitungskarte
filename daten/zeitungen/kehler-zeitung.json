@@ -1,0 +1,86 @@
+{
+ "id": "kehler-zeitung",
+ "name": "Kehler Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "offenburger-tageblatt",
+ "mantel": {
+  "von": "offenburger-tageblatt",
+  "text": "Überregionale Seiten von der Redaktion der Mittelbadischen Presse (Offenburger Tageblatt)"
+ },
+ "verlag": "Reiff Verlag GmbH & Co. KG",
+ "gruppe": "Reiff Medien",
+ "sitz": {
+  "ort": "Kehl",
+  "ags": "08317057"
+ },
+ "website": "https://bo.de/tag/kehl",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1863,
+ "geschichte": "Erschien erstmals am 8. Dezember 1863 als „Kehler Grenzbote“ im Morstadt Verlag, täglich seit 1898. 1978 gingen die Verlagsrechte an Reiff in Offenburg.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "4",
+   "kern": ["08317057", "08317141"],
+   "auflage": {
+    "verkauft": 4024,
+    "verbreitet": 4027,
+    "gedruckt": 4317,
+    "stand": "2025-Q3",
+    "quelle": "Preisliste Nr. 64, Seite 2"
+   },
+   "beleg": [
+    {
+     "titel": "Mittelbadische Presse Anzeigenpreisliste Nr. 64",
+     "url": "https://reiff-multichannel.de/documents/Reiff_%20Preisliste%202026_WEB.pdf",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4024,
+  "verbreitet": 4027,
+  "gedruckt": 4317,
+  "stand": "2025-Q3",
+  "beleg": "Preisliste Nr. 64, Seite 2, nur gedruckte Auflage"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mittelbadische Presse Anzeigenpreisliste Nr. 64",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://reiff-multichannel.de/documents/Reiff_%20Preisliste%202026_WEB.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Kehler_Zeitung",
+   "was": "Gründungsjahr, Geschichte"
+  },
+  {
+   "url": "https://offenburger-tageblatt.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.mittelbadische.de/publication-selection",
+   "was": "Titel erscheint weiter"
+  },
+  {
+   "url": "https://bo.de/tag/kehl/",
+   "was": "Ortsmarken der Artikel als Gegenprobe zum Gebiet"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Zeile"
+  }
+ ],
+ "ivw": ["1547"]
+}

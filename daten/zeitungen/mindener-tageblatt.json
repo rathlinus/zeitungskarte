@@ -1,0 +1,93 @@
+{
+ "id": "mindener-tageblatt",
+ "name": "Mindener Tageblatt",
+ "kuerzel": "MT",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten der Redaktionsgemeinschaft der ostwestfälisch-lippischen Verlage (mit Neuer Westfälischer), seit Mai 2024 in Zusammenarbeit mit dem RedaktionsNetzwerk Deutschland"
+ },
+ "verlag": "Bruns Verlags-GmbH & Co. KG",
+ "gruppe": "B&G Medien (Bruns und Giesdorf)",
+ "sitz": {
+  "ort": "Minden",
+  "ags": "05770024"
+ },
+ "website": "https://www.mt.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1856,
+ "geschichte": "Am 5. Juli 1856 als Minden-Lübbecker Kreisblatt gegründet, seit 1919 unter dem heutigen Namen. 1943 wurde die Zeitung eingestellt, am 1. Dezember 1949 erschien sie wieder.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "401",
+   "kern": ["05770012", "05770024", "05770028", "05770032"],
+   "auflage": {
+    "verkauft": 19445,
+    "verbreitet": 27542,
+    "gedruckt": 16111,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, Mindener Tageblatt 401"
+   },
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 6,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 19877,
+  "mo_fr": 19172,
+  "sa": 23060,
+  "stand": "2026-Q2",
+  "beleg": "OWL Media Solutions Preisliste Nr. 5, Seite 8 (mit E-Paper)"
+ },
+ "mediadaten": [
+  {
+   "titel": "OWL Media Solutions Preisliste Nr. 5",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Mindener_Tageblatt",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://epaper.mt.de/",
+   "was": "Erscheinungstage, Ausgabe vom 24.12.2026"
+  },
+  {
+   "url": "https://www.jccbruns.de/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2024/fusion-der-verlage-jcc-bruns-und-giesdorf-gruendung-der-bg-medien-gmbh",
+   "was": "Zusammenschluss zur B&G Medien"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "notiz": "www.mt.de lässt automatische Zugriffe nicht zu, daher wurden Preisliste und E-Paper-Portal ausgewertet.",
+ "ivw": ["1225"]
+}

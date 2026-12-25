@@ -8,7 +8,7 @@
   "von": "stuttgarter-nachrichten",
   "text": "Überregionaler Teil von den Stuttgarter Nachrichten"
  },
- "verlag": "Zeitungsverlag Kornwestheim GmbH & Co. KG",
+ "verlag": "Stuttgarter Zeitung Verlagsgesellschaft mbH",
  "gruppe": "Neue Pressegesellschaft (NPG)",
  "sitz": {
   "ort": "Kornwestheim",
@@ -73,7 +73,7 @@
   },
   {
    "url": "https://www.bdzv.de/zeitungen-in-deutschland",
-   "was": "Verlag"
+   "was": "Früherer Verlag"
   },
   {
    "url": "https://epaper.stuttgarter-nachrichten.de/",
@@ -81,8 +81,9 @@
   },
   {
    "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
-   "was": "IVW-Kennung"
+   "was": "Verlag und IVW-Kennung"
   }
  ],
+ "notiz": "Verlag nach der Preisliste für den Kreis Ludwigsburg und der IVW (3. Quartal 2026). Die Liste des BDZV nennt noch die Zeitungsverlag Kornwestheim GmbH & Co. KG.",
  "ivw": ["12456"]
 }

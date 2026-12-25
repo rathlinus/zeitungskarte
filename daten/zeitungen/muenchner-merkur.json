@@ -1,0 +1,187 @@
+{
+ "id": "muenchner-merkur",
+ "name": "Münchner Merkur",
+ "kuerzel": "MM",
+ "art": "hauptzeitung",
+ "verlag": "Münchener Zeitungs-Verlag GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "München",
+  "ags": "09162000"
+ },
+ "website": "https://www.merkur.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erschien zuerst am 13. November 1946 als Münchner Mittag, mit einer Lizenz der amerikanischen Militärregierung. Seit Januar 1948 heißt sie Münchner Merkur. 1982 stieg die Verlagsgruppe Ippen ein.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "stadt",
+   "name": "München Stadt",
+   "belegung": "102448",
+   "kern": ["09162000"],
+   "beleg": [
+    {
+     "titel": "Allgemeine Preisliste Nr. 83",
+     "url": "https://merkurtz.media/wp-content/uploads/2026/12/MerkurtzMEDIA_Allgemeine-Preisliste-Nr.-83_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Allgemeine Preisliste Nr. 83",
+     "url": "https://merkurtz.media/wp-content/uploads/2026/12/MerkurtzMEDIA_Allgemeine-Preisliste-Nr.-83_2027.pdf",
+     "seite": 8,
+     "art": "liste"
+    },
+    {
+     "titel": "Karte Gesamtausgabe",
+     "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Gesamtausgabe.png",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "nord",
+   "name": "Landkreis Nord",
+   "belegung": "100022",
+   "kern": ["09184112", "09184118", "09184119", "09184130", "09184131", "09184135", "09184147", "09184149"],
+   "beleg": [
+    {
+     "titel": "Karte Münchner Merkur Landkreis München",
+     "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Landkreis-Muenchen-2.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet Münchner Merkur Landkreisausgabe",
+     "url": "https://merkurtz.media/muenchner-merkur-landkreisausgabe/",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Linie zwischen den Ausgaben stammt aus der Karte des Verlags und stimmt mit den Gemeindegrenzen überein."
+  },
+  {
+   "id": "sued",
+   "name": "Landkreis Süd",
+   "belegung": "100022",
+   "kern": ["09184113", "09184114", "09184121", "09184122", "09184123", "09184127", "09184129", "09184134", "09184136", "09184137", "09184139", "09184140", "09184141", "09184142", "09184144", "09184145", "09184146", "09184148"],
+   "beleg": [
+    {
+     "titel": "Karte Münchner Merkur Landkreis München",
+     "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Landkreis-Muenchen-2.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet Münchner Merkur Landkreisausgabe",
+     "url": "https://merkurtz.media/muenchner-merkur-landkreisausgabe/",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Linie zwischen den Ausgaben stammt aus der Karte des Verlags und stimmt mit den Gemeindegrenzen überein."
+  },
+  {
+   "id": "wuermtal",
+   "name": "Würmtal",
+   "kern": ["09184120", "09184132", "09184138"],
+   "rand": ["09188127"],
+   "beleg": [
+    {
+     "titel": "Karte Münchner Merkur Landkreis München",
+     "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Landkreis-Muenchen-2.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet Münchner Merkur Landkreisausgabe",
+     "url": "https://merkurtz.media/muenchner-merkur-landkreisausgabe/",
+     "seite": 1,
+     "art": "text"
+    },
+    {
+     "url": "https://www.merkur.de/ueber-uns/kontakt/",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Linie zwischen den Ausgaben stammt aus der Karte des Verlags und stimmt mit den Gemeindegrenzen überein. Krailling liegt auf der Karte des Starnberger Merkur, steht auf merkur.de aber auch beim Würmtal. Deshalb Randgebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 159265,
+  "verbreitet": 178170,
+  "gedruckt": 126390,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Großraumausgabe Münchner Merkur, Montag bis Samstag (alle Lokalausgaben und Heimatzeitungen ohne Oberbayerisches Volksblatt)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Allgemeine Preisliste Nr. 83",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://merkurtz.media/wp-content/uploads/2026/12/MerkurtzMEDIA_Allgemeine-Preisliste-Nr.-83_2027.pdf"
+  },
+  {
+   "titel": "Karte Landkreis München",
+   "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Landkreis-Muenchen-2.png"
+  },
+  {
+   "titel": "Landkreisausgabe",
+   "url": "https://merkurtz.media/muenchner-merkur-landkreisausgabe/"
+  },
+  {
+   "titel": "Karte Gesamtausgabe",
+   "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Gesamtausgabe.png"
+  },
+  {
+   "titel": "Großraumausgabe",
+   "url": "https://merkurtz.media/muenchner-merkur-grossraumausgabe/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.merkur.de/titles/",
+   "was": "Ausgabe erscheint im Dezember 2026"
+  },
+  {
+   "url": "https://www.merkur.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%BCnchner_Merkur",
+   "was": "Lokalausgaben und Eigentümer"
+  },
+  {
+   "url": "https://produkte.merkur.de/abopreise/",
+   "was": "Erscheinungstage"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=016147200",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1047221284",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1047220938",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1047222612",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "notiz": "Die Preisliste zählt 14 Lokalausgaben. Die Ausgabe Würmtal ist 2027 zusammen mit dem Starnberger Merkur buchbar.",
+ "ivw": ["2278"],
+ "ivw_notiz": "Die Zahl steht für die Großraumausgabe mit allen Heimatzeitungen. Die Gesamtausgabe (IVW 1219, verkauft 221.573) enthält zusätzlich das Oberbayerische Volksblatt mit seinen Ausgaben. Für die drei Ausgaben im Landkreis München meldet die IVW zusammen 12.658 verkaufte Exemplare (730)."
+}

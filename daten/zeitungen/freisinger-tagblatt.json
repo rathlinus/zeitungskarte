@@ -1,0 +1,101 @@
+{
+ "id": "freisinger-tagblatt",
+ "name": "Freisinger Tagblatt",
+ "art": "kopfblatt",
+ "gehoert_zu": "muenchner-merkur",
+ "mantel": {
+  "von": "muenchner-merkur",
+  "text": "Überregionaler Teil vom Münchner Merkur"
+ },
+ "verlag": "Münchener Zeitungs-Verlag GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Freising",
+  "ags": "09178124"
+ },
+ "website": "https://www.merkur.de/lokales/freising/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1868,
+ "geschichte": "Das Freisinger Tagblatt heißt seit 1868 so und folgte auf das Freisinger Wochenblatt von 1810. Seit Mai 1968 ist es eine Ausgabe des Münchner Merkur.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101643",
+   "kern": ["09178113", "09178115", "09178116", "09178120", "09178122", "09178123", "09178124", "09178125", "09178129", "09178130", "09178132", "09178133", "09178136", "09178137", "09178138", "09178140", "09178142", "09178143", "09178144", "09178145", "09178150", "09178155", "09178156", "09178157"],
+   "beleg": [
+    {
+     "titel": "Karte Freisinger Tagblatt",
+     "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Freising.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet Freisinger Tagblatt",
+     "url": "https://merkurtz.media/freisinger-tagblatt/",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Karte und Text des Verlags nennen den ganzen Landkreis."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 10858,
+  "verbreitet": 11678,
+  "gedruckt": 8538,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Freisinger Tagblatt, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Allgemeine Preisliste Nr. 83",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://merkurtz.media/wp-content/uploads/2026/12/MerkurtzMEDIA_Allgemeine-Preisliste-Nr.-83_2027.pdf"
+  },
+  {
+   "titel": "Karte des Verbreitungsgebiets",
+   "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Freising.png"
+  },
+  {
+   "titel": "Seite zum Verbreitungsgebiet",
+   "url": "https://merkurtz.media/freisinger-tagblatt/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.merkur.de/titles/",
+   "was": "Ausgabe erscheint im Dezember 2026"
+  },
+  {
+   "url": "https://www.merkur.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%BCnchner_Merkur",
+   "was": "Lokalausgaben und Eigentümer"
+  },
+  {
+   "url": "https://produkte.merkur.de/abopreise/",
+   "was": "Erscheinungstage"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=01037969X",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=020111495",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "ivw": ["1485"]
+}

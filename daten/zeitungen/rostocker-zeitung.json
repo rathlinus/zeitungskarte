@@ -27,15 +27,11 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "102929",
-   "kern": ["13003000", "13072011", "13072012", "13072015", "13072018", "13072019", "13072021", "13072027", "13072029", "13072030", "13072032", "13072034", "13072036", "13072037", "13072057", "13072064", "13072072", "13072076", "13072077", "13072080", "13072081", "13072087", "13072088", "13072091", "13072095", "13072097", "13072098", "13072102", "13072105", "13072107", "13072108", "13072112", "13072116", "13072118", "13072121"],
+   "kern": ["13003000", "13072011", "13072012", "13072015", "13072018", "13072019", "13072021", "13072027", "13072029", "13072030", "13072032", "13072034", "13072036", "13072037", "13072057", "13072062", "13072064", "13072072", "13072076", "13072077", "13072080", "13072081", "13072087", "13072088", "13072091", "13072095", "13072097", "13072098", "13072102", "13072105", "13072107", "13072108", "13072112", "13072116", "13072118", "13072121"],
    "teile": [
     {
      "gemeinde": "13072046",
      "teil": "Klein Sprenz, Neu Woland"
-    },
-    {
-     "gemeinde": "13072062",
-     "teil": "Laage, Kronskamp, Klein Lantow, Pinnow, Levkendorf"
     },
     {
      "gemeinde": "13072090",
@@ -62,7 +58,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Das Gebiet stammt aus der Karte des Verlags für 2027. Sie wurde an der Küste und an den Kreisgrenzen auf die Gemeindegrenzen eingepasst. Der Südrand ist auf der Karte vereinfacht. Er schneidet Hohen Sprenz, Laage und Rukieten, dort sind die Orte innerhalb der Linie genannt."
+   "notiz": "Das Gebiet stammt aus der Karte des Verlags für 2027. Sie wurde an der Küste und an den Kreisgrenzen auf die Gemeindegrenzen eingepasst. Der Südrand ist auf der Karte vereinfacht. Er schneidet Hohen Sprenz und Rukieten, dort sind die Orte innerhalb der Linie genannt. Von Laage liegen die Stadt und der Norden innerhalb, Diekhof und die übrigen südlichen Ortsteile außerhalb."
   }
  ],
  "auflage_verlag": {

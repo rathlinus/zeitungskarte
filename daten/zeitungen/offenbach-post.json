@@ -1,0 +1,140 @@
+{
+ "id": "offenbach-post",
+ "name": "Offenbach-Post",
+ "kuerzel": "OP",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "ippen",
+  "text": "Viele überregionale Seiten erscheinen gleichlautend in den Zeitungen der Ippen-Gruppe (Vergleich der E-Paper vom 24. Dezember 2026)"
+ },
+ "verlag": "Pressehaus Bintz-Verlag GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Offenbach am Main",
+  "ags": "06413000"
+ },
+ "website": "https://www.op-online.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1947,
+ "geschichte": "Die Zeitung erschien im Juni 1947 erstmals mit einer Lizenz der amerikanischen Militärregierung. Seit 1974 ist die Familie Ippen beteiligt, seit 2005 gehört ihr der Verlag ganz.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06413000", "06432002", "06432005", "06432015", "06438001", "06438002", "06438003", "06438004", "06438005", "06438006", "06438007", "06438008", "06438009", "06438010", "06438011", "06438012", "06438013"],
+   "rand": ["06432021"],
+   "teile": [
+    {
+     "gemeinde": "06415000",
+     "teil": "Steinheim, Klein-Auheim"
+    }
+   ],
+   "auflage": {
+    "verkauft": 24529,
+    "verbreitet": 24935,
+    "gedruckt": 19317,
+    "stand": "2026-Q3",
+    "quelle": "IVW",
+    "mo_fr": 24024,
+    "sa": 27092
+   },
+   "beleg": [
+    {
+     "titel": "Offenbach-Post Anzeigenpreisliste Nr. 61 (2022), Textkopie",
+     "url": "https://de.readkong.com/page/2022-mediadaten-tageszeitungen-op-die-zeitungen-1640491",
+     "seite": 17,
+     "art": "text"
+    },
+    {
+     "titel": "Offenbach-Post Anzeigenpreisliste Nr. 61 (2022), Textkopie",
+     "url": "https://de.readkong.com/page/2022-mediadaten-tageszeitungen-op-die-zeitungen-1640491",
+     "seite": 33,
+     "art": "liste"
+    },
+    {
+     "titel": "Offenbach-Post Anzeigenpreisliste Nr. 61 (2022), Textkopie",
+     "url": "https://de.readkong.com/page/2022-mediadaten-tageszeitungen-op-die-zeitungen-1640491",
+     "seite": 34,
+     "art": "liste"
+    },
+    {
+     "url": "https://epaper.op-online.de/titles/",
+     "art": "text"
+    },
+    {
+     "url": "https://www.op-online.de/region/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Titelkopf nennt Stadt und Kreis Offenbach. Die Orte stehen in der Beilagenliste der Preisliste 2022, Babenhausen und Münster in der Beschriftung ihrer Verbreitungskarte. Die Preisliste liegt nur als Textkopie vor, die Kartenfarben sind darin nicht zu sehen. Das E-Paper vom 24. Dezember 2026 hat Rubriken für alle Städte und Gemeinden des Kreises sowie für Babenhausen, Münster/Eppertshausen und Hanau. Steinheim und Klein-Auheim gehörten bis Ende 2023 zur Ausgabe Hanau-Post. Schaafheim nennt nur Wikipedia mit Verweis auf die Preisliste 2021."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 24529,
+  "verbreitet": 24935,
+  "gedruckt": 19317,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Offenbach-Post, Montag bis Samstag",
+  "mo_fr": 24024,
+  "sa": 27092
+ },
+ "mediadaten": [
+  {
+   "titel": "RMM Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA"
+  },
+  {
+   "titel": "RMM Mediadaten Nr. 65",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000002kJRV/O8SXtNYNCZUhvGq5cFg5IlXdc.RQonBk4OU9jWEQPrI"
+  },
+  {
+   "titel": "Offenbach-Post Anzeigenpreisliste Nr. 61 (Textkopie)",
+   "gueltig_ab": "2022-01-01",
+   "url": "https://de.readkong.com/page/2022-mediadaten-tageszeitungen-op-die-zeitungen-1640491"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.op-online.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.op-online.de/ueber-uns/",
+   "was": "Titel und Verbreitungsgebiet der Mediengruppe"
+  },
+  {
+   "url": "https://epaper.op-online.de/titles/",
+   "was": "Eine Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Offenbach-Post",
+   "was": "Geschichte, Eigentümer, Verbreitungsgebiet"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2887644-1",
+   "was": "Ausgabe Ostkreis bis 30. September 2023"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2887646-5",
+   "was": "Ausgabe West bis 30. September 2023"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2750529-7",
+   "was": "Hanau-Post bis Ende 2023"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Die Lokalausgaben Ostkreis und West gingen im Herbst 2023 in der Ausgabe Offenbach auf, die Hanau-Post endete zum Jahreswechsel. Seitdem gibt es eine gemeinsame Ausgabe.",
+ "ivw": ["1356"]
+}

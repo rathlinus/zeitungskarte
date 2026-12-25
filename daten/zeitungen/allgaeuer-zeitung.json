@@ -1,0 +1,190 @@
+{
+ "id": "allgaeuer-zeitung",
+ "name": "Allgäuer Zeitung",
+ "kuerzel": "AZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "augsburger-allgemeine",
+  "text": "Überregionale Seiten von der Augsburger Allgemeinen"
+ },
+ "verlag": "Allgäuer Zeitungsverlag GmbH",
+ "gruppe": "Allgäuer Zeitungsverlag",
+ "sitz": {
+  "ort": "Kempten (Allgäu)",
+  "ags": "09763000"
+ },
+ "website": "https://www.allgaeuer-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Geht auf die Zeitung „Der Allgäuer“ zurück, die am 13. Dezember 1945 mit amerikanischer Lizenz erschien. Als „Allgäuer Zeitung“ erscheint sie seit dem 1. Oktober 1968. Der Verlag gehört je zur Hälfte pd media in Augsburg und der Familie Waldburg-Zeil.",
+ "format": "Satzspiegel 327 × 480 mm",
+ "ausgaben": [
+  {
+   "id": "kempten",
+   "name": "Allgäuer Zeitung Kempten",
+   "belegung": "501",
+   "kern": ["09763000", "09780112", "09780114", "09780117", "09780119", "09780120", "09780122", "09780125", "09780128", "09780140", "09780143", "09780144", "09780146", "09780147"],
+   "auflage": {
+    "verkauft": 15583,
+    "verbreitet": 16103,
+    "gedruckt": 12579,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Allgäuer Zeitung Kempten"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten und Preise 2027",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten 2027 Allgäuer Zeitung V2",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/673/Mediadaten-2027_Allg%C3%A4uer-Zeitung_V2.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Verbreitungskarte 2027. Die Grenzen der Karte folgen den Gemeindegrenzen. Untertitel: Kempter Tagblatt, Der Allgäuer."
+  },
+  {
+   "id": "fuessen",
+   "name": "Allgäuer Zeitung Füssener Blatt",
+   "belegung": "506",
+   "kern": ["09190143", "09777125", "09777129", "09777135", "09777147", "09777153", "09777159", "09777163", "09777166", "09777168", "09777169", "09777170", "09777173"],
+   "auflage": {
+    "verkauft": 7113,
+    "verbreitet": 7368,
+    "gedruckt": 5994,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Allgäuer Zeitung Füssen"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten und Preise 2027",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten 2027 Allgäuer Zeitung V2",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/673/Mediadaten-2027_Allg%C3%A4uer-Zeitung_V2.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Verbreitungskarte 2027. Die Grenzen der Karte folgen den Gemeindegrenzen. Untertitel: Füssener Blatt, seit 1838."
+  },
+  {
+   "id": "kaufbeuren",
+   "name": "Allgäuer Zeitung Kaufbeuren",
+   "belegung": "530",
+   "kern": ["09762000", "09777114", "09777124", "09777128", "09777130", "09777139", "09777141", "09777152", "09777157", "09777158", "09777164", "09777172", "09777182"],
+   "auflage": {
+    "verkauft": 10224,
+    "verbreitet": 10616,
+    "gedruckt": 8381,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Allgäuer Zeitung Kaufbeuren mit Buchloer Zeitung (Buchloer Zeitung eingerechnet)"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten und Preise 2027",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten 2027 Allgäuer Zeitung V2",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/673/Mediadaten-2027_Allg%C3%A4uer-Zeitung_V2.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Verbreitungskarte 2027. Die Grenzen der Karte folgen den Gemeindegrenzen. Der Verlag verkauft Kaufbeuren nur zusammen mit der Buchloer Zeitung. Deren Gemeinden stehen dort. Untertitel: Kaufbeurer Tagblatt, Neugablonzer Nachrichten."
+  },
+  {
+   "id": "marktoberdorf",
+   "name": "Allgäuer Zeitung Marktoberdorf",
+   "belegung": "504",
+   "kern": ["09777111", "09777112", "09777118", "09777131", "09777138", "09777144", "09777149", "09777151", "09777154", "09777165", "09777167", "09777171", "09777175", "09777176", "09777179", "09777183"],
+   "auflage": {
+    "verkauft": 6781,
+    "verbreitet": 7006,
+    "gedruckt": 5503,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Allgäuer Zeitung Marktoberdorf"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten und Preise 2027",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten 2027 Allgäuer Zeitung V2",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/673/Mediadaten-2027_Allg%C3%A4uer-Zeitung_V2.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Verbreitungskarte 2027. Die Grenzen der Karte folgen den Gemeindegrenzen. Untertitel: Marktoberdorfer Landbote, Obergünzburger Nachrichten."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 74387,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten 2027 der Allgäuer Zeitung, Seite 5, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027 Allgäuer Zeitung V2",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/673/Mediadaten-2027_Allg%C3%A4uer-Zeitung_V2.pdf"
+  },
+  {
+   "titel": "Mediadaten und Preise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf"
+  },
+  {
+   "titel": "Mediadaten Bayernkombi 2026",
+   "gueltig_ab": "2026-06-22",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/548/Mediadaten-Bayernkombi-PDV-MP_V1_2026_einzel.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.allgaeuer-zeitung.de/unternehmen/impressum-103571169",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://pd-media.de/ueber-uns/",
+   "was": "Gesellschafter und Herkunft des überregionalen Teils"
+  },
+  {
+   "url": "https://webepaper.allgaeuer-zeitung.de/dashboard.act",
+   "was": "Liste der Ausgaben im E-Paper, Stand 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Allgäuer_Zeitung",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Ausgaben mit eigenem Zeitungskopf stehen als eigene Titel.",
+ "ivw": ["1191"],
+ "ivw_notiz": "Die Zahl der Südausgabe enthält alle Ausgaben, auch Allgäuer Anzeigeblatt, Buchloer Zeitung, Memminger Zeitung und Der Westallgäuer."
+}

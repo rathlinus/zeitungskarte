@@ -27,7 +27,7 @@
    "id": "hauptausgabe",
    "name": "Hauptausgabe",
    "belegung": "101962",
-   "kern": ["08231000", "08235073", "08236004", "08236011", "08236013", "08236019", "08236025", "08236030", "08236031", "08236039", "08236043", "08236044", "08236046", "08236062", "08236067", "08236068", "08236070", "08236071", "08236072", "08236073", "08236074", "08236075", "08236076"],
+   "kern": ["08231000", "08235073", "08236004", "08236011", "08236013", "08236019", "08236025", "08236030", "08236031", "08236039", "08236043", "08236044", "08236046", "08236062", "08236067", "08236068", "08236070", "08236071", "08236072", "08236073", "08236074", "08236076"],
    "teile": [
     {
      "gemeinde": "08215007",
@@ -36,6 +36,10 @@
     {
      "gemeinde": "08215096",
      "teil": "Ittersbach"
+    },
+    {
+     "gemeinde": "08236033",
+     "teil": "Kleinvillars"
     }
    ],
    "auflage": {
@@ -56,13 +60,13 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Schematische Karte mit Ortspunkten. Keltern ist nicht beschriftet; fünf unbeschriftete Punkte passen nach Umrechnung der Karte auf seine Ortsteile. Die IVW-Auflage gilt für alle drei Ausgaben zusammen. Ölbronn und Dürrn liegen genau auf der Grenze zur Ausgabe Mühlacker."
+   "notiz": "Schematische Karte mit Ortspunkten. Keltern ist nicht beschriftet; fünf unbeschriftete Punkte passen nach Umrechnung der Karte auf seine Ortsteile. Ölbronn-Dürrn liegt genau auf der Grenze und ist der Ausgabe Mühlacker zugeordnet. Die IVW-Auflage gilt für alle drei Ausgaben zusammen."
   },
   {
    "id": "muehlacker",
    "name": "Mühlacker",
    "belegung": "101639",
-   "kern": ["08215059", "08236028", "08236033", "08236038", "08236040", "08236050", "08236061", "08236065"],
+   "kern": ["08215059", "08236028", "08236033", "08236038", "08236040", "08236050", "08236061", "08236065", "08236075"],
    "auflage": {
     "mo_fr": 2099,
     "sa": 2287,
@@ -75,10 +79,16 @@
      "url": "https://www.pz-news.de/cms_media/module_ob/38/19479_1_Preisliste-2027-Print.pdf",
      "seite": 3,
      "art": "karte"
+    },
+    {
+     "titel": "Preisliste Pforzheimer Zeitung 2027",
+     "url": "https://www.pz-news.de/cms_media/module_ob/38/19479_1_Preisliste-2027-Print.pdf",
+     "seite": 10,
+     "art": "karte"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Kleinvillars (Knittlingen) liegt auf der Karte knapp außerhalb der Farbfläche der Ausgabe."
+   "notiz": "Ölbronn-Dürrn liegt auf der Karte (Seite 3) genau auf der Grenze zur Hauptausgabe. Auf der Karte der Prospektbeilagen (Seite 10) steht Ölbronn in der Farbe der Ausgabe Mühlacker. Der Knittlinger Stadtteil Kleinvillars liegt knapp außerhalb und gehört zur Hauptausgabe."
   },
   {
    "id": "nordschwarzwald",

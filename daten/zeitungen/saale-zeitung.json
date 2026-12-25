@@ -1,0 +1,91 @@
+{
+ "id": "saale-zeitung",
+ "name": "Saale-Zeitung",
+ "kuerzel": "SA",
+ "art": "kopfblatt",
+ "gehoert_zu": "fraenkischer-tag",
+ "mantel": {
+  "von": "fraenkischer-tag",
+  "text": "Überregionaler Teil vom Fränkischer Tag"
+ },
+ "verlag": "mgo Lokale Medien GmbH & Co. KG",
+ "gruppe": "Mediengruppe Bayern",
+ "sitz": {
+  "ort": "Bad Kissingen",
+  "ags": "09672114"
+ },
+ "website": "https://www.fraenkischertag.de/saalezeitung/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Vorläufer erschienen in Kissingen spätestens seit den 1860er Jahren, ab 1873 als Kissinger Saalezeitung. Den Namen Saale-Zeitung trägt das Blatt seit Juli 1977. 2026 übernahm die Mediengruppe Bayern den Verlag.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "SA",
+   "kern": ["09672111", "09672112", "09672113", "09672114", "09672117", "09672121", "09672122", "09672124", "09672126", "09672127", "09672131", "09672134", "09672135", "09672136", "09672138", "09672139", "09672140", "09672142", "09672143", "09672145", "09672149", "09672155", "09672157", "09672161", "09672163", "09672166", "09673162"],
+   "auflage": {
+    "verbreitet": 6577,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten Print Nr. 10, Seite 7 (IVW II/2026, Montag bis Freitag; Samstag: 7.605 Exemplare)"
+   },
+   "beleg": [
+    {
+     "titel": "Fränkischer Tag Mediadaten Nr. 10",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Mediadaten_MGO_ZRM_Nr10_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Neben dem ganzen Landkreis Bad Kissingen gehört Sandberg im Landkreis Rhön-Grabfeld zum Gebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 6577,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten Print Nr. 10, Seite 7 (IVW II/2026, Montag bis Freitag; Samstag: 7.605 Exemplare)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Print Nr. 10",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Mediadaten_MGO_ZRM_Nr10_2027.pdf"
+  },
+  {
+   "titel": "Mediadaten Print Nr. 9a",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Mediadaten_Print_MGO_Nr9a_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://webreader.fraenkischertag.de/titles/",
+   "was": "Ausgabe erscheint aktuell (Auswahl im E-Paper, 25.12.2026)"
+  },
+  {
+   "url": "https://www.mediengruppe-bayern.de/mediengruppe/konzernstruktur/fraenkischer-tag/",
+   "was": "Verlag und Konzern"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=idn%3D010217002",
+   "was": "Titelgeschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=idn%3D017746221",
+   "was": "Kissinger Saalezeitung 1873 bis 1977"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=idn%3D016865510",
+   "was": "Vorläufer Kissinger Saal-Zeitung"
+  },
+  {
+   "url": "https://www.horizont.net/medien/nachrichten/zeitungsmarkt-bayern-kartellamt-gibt-uebernahme-von-mediengruppe-oberfranken-frei-232360",
+   "was": "Übernahme der Mediengruppe Oberfranken 2026"
+  }
+ ],
+ "ivw": ["1195"]
+}

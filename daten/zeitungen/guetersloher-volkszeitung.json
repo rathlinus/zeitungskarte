@@ -1,0 +1,78 @@
+{
+ "id": "guetersloher-volkszeitung",
+ "name": "Gütersloher Volkszeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "die-glocke",
+ "mantel": {
+  "von": "die-glocke",
+  "text": "Überregionale Seiten von der Glocke in Oelde"
+ },
+ "verlag": "E. Holterdorf GmbH & Co. KG",
+ "gruppe": "Holterdorf",
+ "sitz": {
+  "ort": "Gütersloh",
+  "ags": "05754008"
+ },
+ "website": "https://www.die-glocke.de/kreis-guetersloh/guetersloh",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Gütersloher Volkszeitung ist ab 1929 nachgewiesen und ist die Gütersloher Lokalausgabe der Glocke.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gütersloh",
+   "belegung": "002",
+   "kern": ["05754008", "05754016", "05754044"],
+   "beleg": [
+    {
+     "titel": "Mediadaten 2026, Preisliste Nr. 71",
+     "url": "https://cdn2.die-glocke.de/contents/mediadaten/aktuell/pdfs/holterdorf_mediadaten.pdf",
+     "seite": 8,
+     "art": "karte"
+    },
+    {
+     "url": "https://epaper.die-glocke.de/newsstand",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Titelseiten dieser Ausgabe vom Dezember 2026 kündigen jeden Tag Themen aus genau diesen Orten an. Die Preisliste zeigt nur die Grenze der größeren Belegung Kreis Gütersloh."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2026, Preisliste Nr. 71",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://cdn2.die-glocke.de/contents/mediadaten/aktuell/pdfs/holterdorf_mediadaten.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.die-glocke.de/newsstand",
+   "was": "Ausgabenliste und Titelseiten, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Die_Glocke_(Tageszeitung)",
+   "was": "Geschichte, Redaktionen"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/3091209-X",
+   "was": "Vorgänger ab 1929"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2542233-9",
+   "was": "Titel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "notiz": "Im Titelkopf steht nur „Die Glocke“. Den Namen der Lokalausgabe führt die IVW. Das Gründungsjahr ist nicht belegt.",
+ "ivw": ["1512"],
+ "ivw_notiz": "Gemeinsame Zahl mit der Rheda-Wiedenbrücker Zeitung (13.675 verkaufte Exemplare ohne E-Paper)."
+}

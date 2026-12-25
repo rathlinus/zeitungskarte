@@ -1,0 +1,85 @@
+{
+ "id": "guetersloher-zeitung",
+ "name": "Gütersloher Zeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "neue-westfaelische",
+ "mantel": {
+  "von": "neue-westfaelische",
+  "text": "Überregionale Seiten von der Neuen Westfälischen in Bielefeld"
+ },
+ "verlag": "Zeitungsverlag Neue Westfälische GmbH & Co. KG",
+ "gruppe": "Zeitungsverlag Neue Westfälische",
+ "sitz": {
+  "ort": "Gütersloh",
+  "ags": "05754008"
+ },
+ "website": "https://www.nw.de/lokal/kreis_guetersloh",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Gütersloher Zeitung ist ab 1914 (32. Jahrgang) nachgewiesen. Seit dem 3. Juli 1967 ist sie Lokalausgabe der Neuen Westfälischen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gütersloher Zeitung",
+   "belegung": "120",
+   "kern": ["05754008", "05754016", "05754020", "05754024", "05754028", "05754032", "05754044"],
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 6,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Seite 6 und 7 der Preisliste nennen die Gemeinden der Ausgabe. Die Liste gilt für die gemeinsame Belegung mit dem Westfalen-Blatt. In Langenberg, Herzebrock-Clarholz, Rietberg und Rheda-Wiedenbrück liegt der Marktanteil laut Preisliste nur zwischen 3 und 13 Prozent, dort ist Die Glocke stärker."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "OWL Media Solutions Preisliste Nr. 5",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf"
+  },
+  {
+   "titel": "Preise Traueranzeigen Einzelbelegung",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/Preise_Trauer_Einzelbelegung-ab-Januar-2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.nw.de/",
+   "was": "Ausgabenliste und Titelkopf des E-Papers, 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_Westf%C3%A4lische",
+   "was": "Lokalausgaben und Gemeinden"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1087463-X",
+   "was": "Vorgänger bis 1967"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1060876-X",
+   "was": "Erscheinungsverlauf seit 1967"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "notiz": "Das Gründungsjahr ist nicht belegt.",
+ "ivw": ["12043"],
+ "ivw_notiz": "Die IVW weist die Ausgabe nur zusammen mit Bielefeld als „Wirtschaftsraum Bielefeld 152“ aus (56.321 verkaufte Exemplare)."
+}

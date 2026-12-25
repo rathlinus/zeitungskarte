@@ -1,0 +1,101 @@
+{
+ "id": "ebersberger-zeitung",
+ "name": "Ebersberger Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "muenchner-merkur",
+ "mantel": {
+  "von": "muenchner-merkur",
+  "text": "Überregionaler Teil vom Münchner Merkur"
+ },
+ "verlag": "Münchener Zeitungs-Verlag GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Ebersberg",
+  "ags": "09175115"
+ },
+ "website": "https://www.merkur.de/lokales/ebersberg/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1948,
+ "geschichte": "Die Ebersberger Zeitung erscheint seit August 1948. Von 1950 bis 1953 hieß sie Ebersberger Zeitung mit Grafinger Zeitung.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100720",
+   "kern": ["09175111", "09175112", "09175113", "09175114", "09175115", "09175116", "09175118", "09175119", "09175121", "09175122", "09175123", "09175124", "09175127", "09175128", "09175131", "09175132", "09175133", "09175135", "09175136", "09175137", "09175139"],
+   "beleg": [
+    {
+     "titel": "Karte Ebersberger Zeitung",
+     "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Ebersberg-2.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet Ebersberger Zeitung",
+     "url": "https://merkurtz.media/ebersberger-zeitung/",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Karte und Text des Verlags nennen den ganzen Landkreis."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9974,
+  "verbreitet": 10816,
+  "gedruckt": 7721,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Ebersberger Zeitung, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Allgemeine Preisliste Nr. 83",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://merkurtz.media/wp-content/uploads/2026/12/MerkurtzMEDIA_Allgemeine-Preisliste-Nr.-83_2027.pdf"
+  },
+  {
+   "titel": "Karte des Verbreitungsgebiets",
+   "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Ebersberg-2.png"
+  },
+  {
+   "titel": "Seite zum Verbreitungsgebiet",
+   "url": "https://merkurtz.media/ebersberger-zeitung/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.merkur.de/titles/",
+   "was": "Ausgabe erscheint im Dezember 2026"
+  },
+  {
+   "url": "https://www.merkur.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%BCnchner_Merkur",
+   "was": "Lokalausgaben und Eigentümer"
+  },
+  {
+   "url": "https://produkte.merkur.de/abopreise/",
+   "was": "Erscheinungstage"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017733022",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=01831483X",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "ivw": ["1454"]
+}

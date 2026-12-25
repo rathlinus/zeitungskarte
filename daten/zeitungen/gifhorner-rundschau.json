@@ -27,14 +27,11 @@
    "name": "Wolfsburg, Gifhorn, Helmstedt-Ost (Teil Gifhorn)",
    "belegung": "41TA1430",
    "kern": ["03151002", "03151003", "03151004", "03151005", "03151008", "03151009", "03151010", "03151014", "03151017", "03151018", "03151020", "03151021", "03151024", "03151025", "03151026", "03151030", "03151031", "03151032", "03151033", "03151035", "03151036", "03151038", "03151039"],
+   "rand": ["03151007", "03151011", "03151019", "03151028", "03151029"],
    "teile": [
     {
      "gemeinde": "03151040",
-     "teil": "Knesebeck, Vorhop, Radenbeck, Zasenbeck, Boitzenhagen, Schneflingen, Teschendorf, Plastau, Küstorf"
-    },
-    {
-     "gemeinde": "03151007",
-     "teil": "Oerrel, Langwedel, Lingwedel"
+     "teil": "Vorhop, Radenbeck, Boitzenhagen, Schneflingen, Teschendorf, Plastau"
     }
    ],
    "beleg": [
@@ -43,10 +40,15 @@
      "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf",
      "seite": 16,
      "art": "karte"
+    },
+    {
+     "titel": "gifhorner-rundschau Ortsmenü Auszug",
+     "url": "https://www.braunschweiger-zeitung.de/niedersachsen/gifhorn/",
+     "art": "liste"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Diese Ausgabe erscheint mit dem Titelkopf Wolfsburger Nachrichten. Die Grenze zu Gifhorn-Süd ist auf der Karte eine gerade Linie knapp südlich der Stadt Gifhorn, zugeordnet ist nach der Lage der Hauptorte. Im Norden endet die Karte mit einer geraden Linie: Hankensbüttel, Obernholz, Sprakensehl, Steinhorst und die Stadt Wittingen liegen außerhalb."
+   "notiz": "Diese Ausgabe erscheint mit dem Titelkopf Wolfsburger Nachrichten. Die Grenze zu Gifhorn-Süd ist auf der Karte eine gerade Linie knapp südlich der Stadt Gifhorn, zugeordnet ist nach der Lage der Hauptorte. Im Norden endet die Karte mit einer geraden Linie, die nur den Süden der Stadt Wittingen einschließt. Die Samtgemeinde Hankensbüttel liegt außerhalb und steht als Rand, weil die Website für sie ein eigenes Ressort hat. Ein Ressort gibt es auch für Wittingen. Ob die Zeitung dort regelmäßig verbreitet ist, belegt der Verlag nicht."
   },
   {
    "id": "sued",

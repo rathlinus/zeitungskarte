@@ -1,0 +1,81 @@
+{
+ "id": "paderborner-kreiszeitung",
+ "name": "Paderborner Kreiszeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "neue-westfaelische",
+ "mantel": {
+  "von": "neue-westfaelische",
+  "text": "Überregionale Seiten von der Neuen Westfälischen in Bielefeld"
+ },
+ "verlag": "Zeitungsverlag Neue Westfälische GmbH & Co. KG",
+ "gruppe": "Zeitungsverlag Neue Westfälische",
+ "sitz": {
+  "ort": "Paderborn",
+  "ags": "05774032"
+ },
+ "website": "https://www.nw.de/lokal/kreis_paderborn/paderborn",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1975,
+ "geschichte": "Unter diesem Namen erscheint die Lokalausgabe seit dem 2. Januar 1975. Sie ging aus der Paderborner Zeitung und den Bürener Nachrichten der Neuen Westfälischen hervor.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Paderborner Kreiszeitung",
+   "belegung": "142",
+   "kern": ["05774004", "05774008", "05774012", "05774016", "05774020", "05774024", "05774028", "05774032", "05774036", "05774040"],
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 7,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Seite 6 und 7 der Preisliste nennen die Gemeinden der Ausgabe. Die Liste gilt für die gemeinsame Belegung mit dem Westfalen-Blatt."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "OWL Media Solutions Preisliste Nr. 5",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf"
+  },
+  {
+   "titel": "Preise Traueranzeigen Einzelbelegung",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/Preise_Trauer_Einzelbelegung-ab-Januar-2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.nw.de/",
+   "was": "Ausgabenliste und Titelkopf des E-Papers, 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_Westf%C3%A4lische",
+   "was": "Lokalausgaben und Gemeinden"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1060703-1",
+   "was": "Erscheinungsverlauf seit 1975"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "ivw": ["13212"],
+ "ivw_notiz": "Die IVW weist den Kreis Paderborn nur gemeinsam für Neue Westfälische und Westfalen-Blatt aus (36.115 verkaufte Exemplare). Eine Zahl für die Paderborner Kreiszeitung allein gibt es nicht."
+}

@@ -1,0 +1,207 @@
+{
+ "id": "der-neue-tag",
+ "name": "Der neue Tag",
+ "kuerzel": "NT",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Herkunft der überregionalen Seiten nicht belegt"
+ },
+ "verlag": "Oberpfalz Medien GmbH",
+ "gruppe": "Oberpfalz Medien",
+ "sitz": {
+  "ort": "Weiden in der Oberpfalz",
+  "ags": "09363000"
+ },
+ "website": "https://www.onetz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erschien erstmals am 31. Mai 1946 mit amerikanischer Lizenz. Später übernahm der Verlag weitere Heimatzeitungen, 1948 die Amberger und die Sulzbach-Rosenberger Zeitung, 1969 die Eschenbach-Auerbacher Volkszeitung, 1970 die Kemnather Zeitung und 1972 die Neunburger Zeitung und die Oberviechtacher Grenz-Warte.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "weiden",
+   "name": "Weiden / Neustadt an der Waldnaab",
+   "belegung": "1",
+   "kern": ["09363000", "09374111", "09374119", "09374121", "09374122", "09374123", "09374127", "09374128", "09374131", "09374133", "09374134", "09374139", "09374144", "09374146", "09374150", "09374154", "09374156", "09374158", "09374160", "09374166", "09374168", "09374170"],
+   "beleg": [
+    {
+     "titel": "Oberpfalz Medien Tarif 2027",
+     "url": "https://oberpfalzmedien.de/wp-content/uploads/2026/11/Tarif_2027.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Oberpfalz Medien Tarif 2027",
+     "url": "https://oberpfalzmedien.de/wp-content/uploads/2026/11/Tarif_2027.pdf",
+     "seite": 30,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die IVW weist diese Ausgabe nicht einzeln aus. Die Karte des Verlags wurde auf die Gemeindegrenzen gelegt (mittlere Abweichung etwa 1 Kilometer)."
+  },
+  {
+   "id": "tirschenreuth",
+   "name": "Tirschenreuth",
+   "belegung": "2",
+   "kern": ["09377112", "09377117", "09377118", "09377119", "09377131", "09377137", "09377139", "09377141", "09377142", "09377145", "09377146", "09377154", "09377157", "09377158", "09377159"],
+   "auflage": {
+    "verkauft": 7210,
+    "verbreitet": 7550,
+    "gedruckt": 6051,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Oberpfalz Medien Tarif 2027",
+     "url": "https://oberpfalzmedien.de/wp-content/uploads/2026/11/Tarif_2027.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Oberpfalz Medien Tarif 2027",
+     "url": "https://oberpfalzmedien.de/wp-content/uploads/2026/11/Tarif_2027.pdf",
+     "seite": 30,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "vohenstrauss",
+   "name": "Vohenstrauß",
+   "belegung": "3",
+   "kern": ["09374118", "09374132", "09374137", "09374147", "09374159", "09374162", "09374164", "09374165"],
+   "auflage": {
+    "verkauft": 3573,
+    "verbreitet": 3783,
+    "gedruckt": 2950,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Oberpfalz Medien Tarif 2027",
+     "url": "https://oberpfalzmedien.de/wp-content/uploads/2026/11/Tarif_2027.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Oberpfalz Medien Tarif 2027",
+     "url": "https://oberpfalzmedien.de/wp-content/uploads/2026/11/Tarif_2027.pdf",
+     "seite": 30,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "eschenbach-kemnath-erbendorf",
+   "name": "Eschenbach/Kemnath/Erbendorf",
+   "belegung": "4",
+   "kern": ["09374117", "09374124", "09374129", "09374140", "09374148", "09374149", "09374155", "09374157", "09374163", "09377113", "09377115", "09377116", "09377127", "09377128", "09377129", "09377132", "09377133", "09377143", "09377148", "09377149", "09472164", "09472190"],
+   "rand": ["09472138", "09479138"],
+   "auflage": {
+    "verkauft": 6539,
+    "verbreitet": 7006,
+    "gedruckt": 5605,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Oberpfalz Medien Tarif 2027",
+     "url": "https://oberpfalzmedien.de/wp-content/uploads/2026/11/Tarif_2027.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Oberpfalz Medien Tarif 2027",
+     "url": "https://oberpfalzmedien.de/wp-content/uploads/2026/11/Tarif_2027.pdf",
+     "seite": 30,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Nagel und Fichtelberg liegen auf der Karte direkt auf der Außengrenze und sind deshalb als Randgebiet eingetragen. Im E-Paper erscheinen Eschenbach und Erbendorf-Kemnath getrennt."
+  },
+  {
+   "id": "schwandorf",
+   "name": "Landkreis Schwandorf",
+   "belegung": "65",
+   "kern": ["09376112", "09376122", "09376125", "09376131", "09376133", "09376144", "09376148", "09376150", "09376151", "09376153", "09376159", "09376160", "09376162", "09376163", "09376164", "09376167", "09376169", "09376171", "09376172", "09376173", "09376176", "09376178"],
+   "rand": ["09376116", "09376117", "09376119", "09376141", "09376146", "09376147", "09376149", "09376161", "09376168", "09376170", "09376175"],
+   "auflage": {
+    "verkauft": 7028,
+    "verbreitet": 7447,
+    "gedruckt": 5920,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Oberpfalz Medien Tarif 2027",
+     "url": "https://oberpfalzmedien.de/wp-content/uploads/2026/11/Tarif_2027.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Oberpfalz Medien Tarif 2027",
+     "url": "https://oberpfalzmedien.de/wp-content/uploads/2026/11/Tarif_2027.pdf",
+     "seite": 30,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Süden des Landkreises ist auf der Karte als Postauflage gekennzeichnet und deshalb Randgebiet. Die Beschriftung von Thanstein steht in der voll gefärbten Fläche, ein Teil des Gemeindegebiets reicht in die Postauflage."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 57413,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 62, Seite 30"
+ },
+ "mediadaten": [
+  {
+   "titel": "Oberpfalz Medien, Preisliste Nr. 62",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oberpfalzmedien.de/wp-content/uploads/2026/11/Tarif_2027.pdf"
+  },
+  {
+   "titel": "Oberpfalz Medien, Preisliste Nr. 61",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://oberpfalzmedien.de/wp-content/uploads/2025/10/Preisliste_Nr61_Tarif-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://oberpfalzmedien.de/oberpfalz-medien/geschichte/",
+   "was": "Gründung und Übernahmen"
+  },
+  {
+   "url": "https://oberpfalzmedien.de/geschaeftsfelder/zeitungen/",
+   "was": "Titel und Ausgaben"
+  },
+  {
+   "url": "https://oberpfalzmedien.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Der_neue_Tag_(Weiden_in_der_Oberpfalz)",
+   "was": "Titel und Verbreitungsgebiet"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Orte, die auf der Karte des Verlags auf oder vor der Außengrenze stehen (Neuhaus an der Pegnitz, Lauterhofen, Marktredwitz), dienen dort der Orientierung und fehlen hier. Die Website onetz.de untersagt automatische Zugriffe ohne Erlaubnis und wurde nicht ausgewertet.",
+ "ivw": ["1328"],
+ "ivw_notiz": "Die Gesamtzahl der IVW enthält auch Amberger Zeitung und Sulzbach-Rosenberger Zeitung."
+}

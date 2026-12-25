@@ -1,0 +1,112 @@
+{
+ "id": "neue-westfaelische",
+ "name": "Neue Westfälische",
+ "kuerzel": "NW",
+ "art": "hauptzeitung",
+ "verlag": "Zeitungsverlag Neue Westfälische GmbH & Co. KG",
+ "gruppe": "Zeitungsverlag Neue Westfälische",
+ "sitz": {
+  "ort": "Bielefeld",
+  "ags": "05711000"
+ },
+ "website": "https://www.nw.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper („NW am Sonntag“)",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1967,
+ "geschichte": "Die Neue Westfälische entstand am 3. Juli 1967 aus der Westfälischen Zeitung und der Freien Presse. Seit 2016 gehört der Verlag vollständig der SPD-Medienholding DDVG. Seit 2019 entstehen die überregionalen Seiten in einer gemeinsamen Redaktion mit der Lippischen Landes-Zeitung und dem Mindener Tageblatt.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "151",
+   "kern": ["05711000", "05754008", "05754016", "05754020", "05754024", "05754028", "05754032", "05754036", "05754040", "05754044", "05754052", "05758004", "05758008", "05758012", "05758016", "05758020", "05758024", "05758028", "05758032", "05758036", "05762004", "05762008", "05762012", "05762016", "05762020", "05762024", "05762028", "05762032", "05762036", "05762040", "05766048", "05766056", "05770004", "05770008", "05770016", "05770020", "05770036", "05770040", "05770044", "05774004", "05774008", "05774012", "05774016", "05774020", "05774024", "05774028", "05774032", "05774036", "05774040"],
+   "auflage": {
+    "verkauft": 96447,
+    "verbreitet": 103070,
+    "gedruckt": 68847,
+    "stand": "2026-Q3",
+    "mo_fr": 94970,
+    "sa": 103937,
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 6,
+     "art": "liste"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 7,
+     "art": "liste"
+    },
+    {
+     "url": "https://epaper.nw.de/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet ist die Summe der Lokalausgaben, die eigene Namen und eigene Einträge haben. Der Altkreis Halle gehört zum Haller Kreisblatt; nur für Steinhagen und Werther gibt es im E-Paper auch die Ausgabe „Bielefeld/Steinhagen/Werther“ des Bielefelder Tageblatts."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 96447,
+  "verbreitet": 103070,
+  "gedruckt": 68847,
+  "stand": "2026-Q3",
+  "mo_fr": 94970,
+  "sa": 103937,
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "OWL Media Solutions Preisliste Nr. 5",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf"
+  },
+  {
+   "titel": "Preise Traueranzeigen Einzelbelegung",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/Preise_Trauer_Einzelbelegung-ab-Januar-2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.nw.de/",
+   "was": "Ausgabenliste und Titelkopf des E-Papers, 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_Westf%C3%A4lische",
+   "was": "Lokalausgaben und Gemeinden"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2380969-3",
+   "was": "Erscheinungsverlauf"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "notiz": "nw.de lässt sich nicht automatisch abrufen (Fehler 403). Grundlage sind die Preisliste 2027 des Vermarkters und das E-Paper.",
+ "ivw": ["9788", "1021"],
+ "ivw_notiz": "Erste Kennung: Neue Westfälische Zeitung (Belegung 151) mit ihren Lokalausgaben. Zweite Kennung: Zeitungsgruppe (Belegung 501), zu der auch Partnerzeitungen gehören. Die Auflage hier ist die der Belegung 151."
+}

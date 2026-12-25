@@ -7,7 +7,7 @@
   "von": "weser-kurier",
   "text": "Mantelteil vom Weser-Kurier"
  },
- "verlag": "Osterholzer Zeitungsverlag GmbH",
+ "verlag": "Bremer Tageszeitungen AG",
  "gruppe": "Bremer Tageszeitungen",
  "sitz": {
   "ort": "Osterholz-Scharmbeck",
@@ -27,8 +27,7 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "100049",
-   "kern": ["03352060", "03356001", "03356003", "03356004", "03356006", "03356007", "03356008", "03356010", "03357016"],
-   "rand": ["03352059"],
+   "kern": ["03352059", "03352060", "03356001", "03356003", "03356004", "03356006", "03356007", "03356008", "03356010", "03357016"],
    "auflage": {
     "verkauft": 7826,
     "verbreitet": 8315,
@@ -56,7 +55,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Beverstedt steht im Titelkopf und in der Ortsliste von 2026, ist auf den Karten von 2026 und 2027 aber nicht eingefärbt. Ritterhude ordnet der Verlag auch der Norddeutschen zu."
+   "notiz": "Der Verlag nennt Beverstedt im Titelkopf und in der Ortsliste von 2026. Auf seinen Karten von 2026 und 2027 ist die Gemeinde nicht eingefärbt. Ritterhude ordnet der Verlag auch der Norddeutschen zu."
   }
  ],
  "auflage_verlag": {
@@ -96,6 +95,6 @@
    "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
   }
  ],
- "notiz": "Die IVW nennt die Bremer Tageszeitungen AG als Verlag, der BDZV die Osterholzer Zeitungsverlag GmbH.",
+ "notiz": "Als Verlag ist die Bremer Tageszeitungen AG angegeben, wie bei der IVW und auf der Website des Weser-Kuriers. Der BDZV führt die Osterholzer Zeitungsverlag GmbH, an der der Weser-Kurier seit 1971 die Mehrheit hält.",
  "ivw": ["1246"]
 }

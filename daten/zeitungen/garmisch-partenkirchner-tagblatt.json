@@ -1,0 +1,110 @@
+{
+ "id": "garmisch-partenkirchner-tagblatt",
+ "name": "Garmisch-Partenkirchner Tagblatt",
+ "art": "kopfblatt",
+ "gehoert_zu": "muenchner-merkur",
+ "mantel": {
+  "von": "muenchner-merkur",
+  "text": "Überregionaler Teil vom Münchner Merkur"
+ },
+ "verlag": "Münchener Zeitungs-Verlag GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Garmisch-Partenkirchen",
+  "ags": "09180117"
+ },
+ "website": "https://www.merkur.de/lokales/garmisch-partenkirchen/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1881,
+ "geschichte": "Das Blatt erschien ab 1881 als Loisach-Bote und trägt seit 1924 den heutigen Namen. Nach der Unterbrechung ab 1945 ist es seit 1950 wieder nachgewiesen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100729",
+   "kern": ["09180112", "09180113", "09180115", "09180116", "09180117", "09180118", "09180122", "09180123", "09180125", "09180126", "09180129", "09180135", "09180136"],
+   "beleg": [
+    {
+     "titel": "Karte Garmisch-Partenkirchner und Murnauer Tagblatt",
+     "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-GAP.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet Garmisch-Partenkirchner Tagblatt und Murnauer Tagblatt",
+     "url": "https://merkurtz.media/garmisch-partenkirchner-tagblatt/",
+     "seite": 1,
+     "art": "text"
+    },
+    {
+     "url": "https://web.archive.org/web/20130723014800/http://www.merkur-online.de/lokales/garmisch-partenkirchen/murnau",
+     "art": "webseite"
+    },
+    {
+     "url": "https://web.archive.org/web/20140914010419/http://www.merkur-online.de/lokales/garmisch-partenkirchen/oberammergau/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "niedrig",
+   "notiz": "Der Verlag zeigt nur das gemeinsame Gebiet beider Titel, den ganzen Landkreis, ohne Grenze dazwischen. Zur Aufteilung diente der Lokalteil von merkur-online.de aus den Jahren 2013 und 2014: Unter Murnau standen Nachrichten aus Murnau, Ohlstadt, Uffing, Seehausen, Großweil, Spatzenhausen und Eschenlohe, unter Oberammergau die aus dem Ammertal. Riegsee und Schwaigen gehören zu denselben Verwaltungsgemeinschaften. Eschenlohe kam in beiden Lokalteilen vor."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 12292,
+  "verbreitet": 13815,
+  "gedruckt": 9782,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Garmisch-Partenkirchner Tagblatt, Montag bis Samstag (gemeinsam mit dem Murnauer Tagblatt)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Allgemeine Preisliste Nr. 83",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://merkurtz.media/wp-content/uploads/2026/12/MerkurtzMEDIA_Allgemeine-Preisliste-Nr.-83_2027.pdf"
+  },
+  {
+   "titel": "Karte des Verbreitungsgebiets",
+   "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-GAP.png"
+  },
+  {
+   "titel": "Seite zum Verbreitungsgebiet",
+   "url": "https://merkurtz.media/garmisch-partenkirchner-tagblatt/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.merkur.de/titles/",
+   "was": "Ausgabe erscheint im Dezember 2026"
+  },
+  {
+   "url": "https://www.merkur.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%BCnchner_Merkur",
+   "was": "Lokalausgaben und Eigentümer"
+  },
+  {
+   "url": "https://produkte.merkur.de/abopreise/",
+   "was": "Erscheinungstage"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017752256",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017752396",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "ivw": ["1496"],
+ "ivw_notiz": "Die IVW meldet eine gemeinsame Auflage für Garmisch-Partenkirchner Tagblatt und Murnauer Tagblatt: verkauft 12.292, verbreitet 13.815 im 3. Quartal 2026."
+}

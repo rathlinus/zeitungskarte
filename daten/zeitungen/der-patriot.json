@@ -1,0 +1,83 @@
+{
+ "id": "der-patriot",
+ "name": "Der Patriot",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "westfaelischer-anzeiger",
+  "text": "Überregionale Seiten vom Westfälischen Anzeiger in Hamm"
+ },
+ "verlag": "Zeitungsverlag Der Patriot GmbH",
+ "gruppe": "Laumanns",
+ "sitz": {
+  "ort": "Lippstadt",
+  "ags": "05974028"
+ },
+ "website": "https://www.derpatriot.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1848,
+ "geschichte": "Die erste Ausgabe erschien 1848. 1974 übernahm der Verlag die Geseker Zeitung. Die Lokalseiten tauscht er teilweise mit dem Soester Anzeiger.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101880",
+   "kern": ["05570048", "05754024", "05754032", "05774016", "05774020", "05774036", "05974004", "05974016", "05974028", "05974036"],
+   "auflage": {
+    "verkauft": 18323,
+    "verbreitet": 18622,
+    "gedruckt": 12793,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 56",
+     "url": "https://www.derpatriot.de/fileadmin/anzeigen/preisliste-56-web.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags wurde an den Gemeindegrenzen ausgerichtet. Wadersloh und Langenberg liegen in der Fläche, sind aber nicht beschriftet. Eigene Lokalseiten hat die Website nur für Lippstadt, Geseke, Erwitte, Anröchte und Rüthen; die Karte macht keinen Unterschied zwischen diesen und den übrigen Orten. In der Stadt Geseke erscheint die Zeitung als Geseker Zeitung, deshalb ist die Stadt hier ausgespart."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 18323,
+  "verbreitet": 18622,
+  "gedruckt": 12793,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 56",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.derpatriot.de/fileadmin/anzeigen/preisliste-56-web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.derpatriot.de/",
+   "was": "Beide Titel im E-Paper, 24. Dezember 2026"
+  },
+  {
+   "url": "https://www.derpatriot.de/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Der_Patriot_(Tageszeitung)",
+   "was": "Gründung, überregionale Seiten, Geseker Zeitung"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "notiz": "Eine Preisliste für 2027 war am 25. Dezember 2026 noch nicht online.",
+ "ivw": ["1215"],
+ "ivw_notiz": "Die Zahl schließt die Geseker Zeitung ein."
+}

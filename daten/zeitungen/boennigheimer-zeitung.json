@@ -1,0 +1,70 @@
+{
+ "id": "boennigheimer-zeitung",
+ "name": "Bönnigheimer Zeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "bietigheimer-zeitung",
+ "mantel": {
+  "von": "bietigheimer-zeitung",
+  "text": "Übrige Seiten von der Bietigheimer Zeitung, überregionale Seiten aus dem Verbund der Südwest Presse"
+ },
+ "verlag": "Druck- und Verlagsgesellschaft Bietigheim mbH",
+ "gruppe": "DV Medienhaus Bietigheim",
+ "sitz": {
+  "ort": "Bönnigheim",
+  "ags": "08118010"
+ },
+ "website": "https://www.bietigheimerzeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1949,
+ "geschichte": "Erscheint seit Juni 1949 und ist laut Untertitel Amtsblatt der Stadt Bönnigheim und Zeitung für Besigheim.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["08118007", "08118010"],
+   "beleg": [
+    {
+     "titel": "Bietigheimer Zeitung 2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/30/3fb9ec25-8610-4626-b7fd-ce8c8f158272.pdf",
+     "seite": 8,
+     "art": "liste"
+    },
+    {
+     "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=tit+all+\"Bönnigheimer+Zeitung\"",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "niedrig",
+   "notiz": "Der Verlag nennt nur ein gemeinsames Verbreitungsgebiet für Bietigheimer, Sachsenheimer und Bönnigheimer Zeitung. Die Zuordnung folgt dem Untertitel in der Zeitschriftendatenbank: „Amtsblatt der Stadt Bönnigheim mit Hohenstein und Hofen; Zeitung für Besigheim“. Zwischen beiden Städten liegt Erligheim, das bei der Bietigheimer Zeitung steht. Weitere Nachbarorte können dazugehören."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Bietigheimer Zeitung 2026",
+   "gueltig_ab": "2026-03-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/30/3fb9ec25-8610-4626-b7fd-ce8c8f158272.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=tit+all+\"Bönnigheimer+Zeitung\"",
+   "was": "Beginn und Untertitel (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Bietigheimer_Zeitung",
+   "was": "Ausgabe der Bietigheimer Zeitung"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Zeile"
+  }
+ ],
+ "notiz": "Gemeinsame Auflage der drei Titel laut Preisliste Nr. 70 b: 7.945 verkauft, 8.050 verbreitet, 8.861 gedruckt (IVW 4/2024).",
+ "ivw": ["1013"],
+ "ivw_notiz": "Die IVW meldet Bietigheimer, Bönnigheimer und Sachsenheimer Zeitung zusammen."
+}

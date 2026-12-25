@@ -1,0 +1,88 @@
+{
+ "id": "neumarkter-anzeiger",
+ "name": "Neumarkter Anzeiger",
+ "art": "kopfblatt",
+ "gehoert_zu": "oberbayerisches-volksblatt",
+ "mantel": {
+  "von": "muenchner-merkur",
+  "text": "Der Mantelteil entsteht in Zusammenarbeit mit dem Münchner Merkur"
+ },
+ "verlag": "OVB GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Neumarkt-Sankt Veit",
+  "ags": "09183129"
+ },
+ "website": "https://www.ovb-online.de/muehldorf/neumarkt-st-veit/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Ein Neumarkter Anzeiger ist ab 1886 nachgewiesen. Von 1935 bis 1949 erschien er nicht unter eigenem Namen. Heute gehört der Titel zu den OVB Heimatzeitungen.",
+ "format": "Satzspiegel 324 × 474 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101337",
+   "kern": ["09183115", "09183116", "09183125", "09183129", "09183130", "09183131", "09183132", "09183143", "09183151"],
+   "beleg": [
+    {
+     "titel": "Mediadaten Nr. 78",
+     "url": "https://www.ovb-mediasales.de/wp-content/uploads/2022/11/2027_OVB_MediaSales_Mediadaten_Nr78-1.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Orte Region Neumarkt-Sankt Veit",
+     "url": "https://www.ovb-online.de/muehldorf/neumarkt-st-veit/",
+     "seite": 1,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Welche Gemeinde zu welcher Ausgabe gehört, folgt aus dem Ortsmenü der Lokalredaktion auf ovb-online.de."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nr. 78",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.ovb-mediasales.de/wp-content/uploads/2022/11/2027_OVB_MediaSales_Mediadaten_Nr78-1.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.ovb-heimatzeitungen.de/impressum",
+   "was": "Verlag, Erscheinen im Dezember 2026"
+  },
+  {
+   "url": "https://verlag.ovb-heimatzeitungen.de/%C3%BCber-uns/",
+   "was": "Sieben Regionalausgaben, Erscheinungstage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Oberbayerisches_Volksblatt",
+   "was": "Gesellschafter, Gebiete der Ausgaben, Mantel"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017871131",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1046463969",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  },
+  {
+   "url": "https://www.ovb-online.de/muehldorf/neumarkt-st-veit/",
+   "was": "Orte der Lokalredaktion"
+  }
+ ],
+ "notiz": "Die Zeitschriftendatenbank führt den alten Titel nur bis 1970. Seit wann die heutige Ausgabe erscheint, ist nicht belegt.",
+ "ivw": ["1611"],
+ "ivw_notiz": "Die IVW meldet eine gemeinsame Auflage für Mühldorfer Anzeiger, Waldkraiburger Nachrichten und Neumarkter Anzeiger: verkauft 13.078, verbreitet 13.324 im 3. Quartal 2026."
+}

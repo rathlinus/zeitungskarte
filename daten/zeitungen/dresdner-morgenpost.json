@@ -1,0 +1,79 @@
+{
+ "id": "dresdner-morgenpost",
+ "name": "Dresdner Morgenpost",
+ "weitere_namen": ["Morgenpost Sachsen", "Morgenpost für Sachsen"],
+ "art": "boulevard",
+ "verlag": "Morgenpost Sachsen GmbH",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Dresden",
+  "ags": "14612000"
+ },
+ "website": "https://www.morgenpost-abo.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1990,
+ "geschichte": "Die erste Ausgabe erschien am 11. Juni 1990. Die Zeitung gehört zur DDV Mediengruppe und mit ihr seit Mai 2024 zu Madsack. Die Sonntagsausgabe endete im September 2022.",
+ "format": "Halbrheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "ZIS 100550",
+   "kern": ["14612000", "14625010", "14625020", "14625030", "14625040", "14625060", "14625080", "14625090", "14625100", "14625110", "14625120", "14625130", "14625140", "14625150", "14625160", "14625170", "14625180", "14625190", "14625200", "14625220", "14625230", "14625240", "14625250", "14625270", "14625280", "14625290", "14625300", "14625310", "14625320", "14625330", "14625340", "14625350", "14625360", "14625370", "14625380", "14625390", "14625410", "14625420", "14625430", "14625440", "14625450", "14625460", "14625470", "14625480", "14625490", "14625500", "14625510", "14625525", "14625530", "14625550", "14625560", "14625570", "14625580", "14625590", "14625600", "14625610", "14625630", "14625640", "14626010", "14626020", "14626030", "14626050", "14626060", "14626070", "14626085", "14626100", "14626110", "14626120", "14626140", "14626150", "14626160", "14626170", "14626180", "14626190", "14626200", "14626210", "14626230", "14626240", "14626245", "14626250", "14626260", "14626270", "14626280", "14626290", "14626300", "14626310", "14626320", "14626330", "14626350", "14626370", "14626390", "14626400", "14626410", "14626420", "14626430", "14626440", "14626450", "14626460", "14626470", "14626480", "14626490", "14626500", "14626510", "14626520", "14626530", "14626560", "14626570", "14626580", "14626590", "14626600", "14626610", "14627010", "14627020", "14627030", "14627040", "14627050", "14627060", "14627070", "14627080", "14627100", "14627110", "14627130", "14627140", "14627150", "14627170", "14627180", "14627190", "14627200", "14627210", "14627220", "14627230", "14627240", "14627250", "14627260", "14627270", "14627290", "14627310", "14627340", "14627360", "14628010", "14628020", "14628030", "14628040", "14628050", "14628060", "14628070", "14628080", "14628090", "14628100", "14628110", "14628130", "14628140", "14628150", "14628160", "14628170", "14628190", "14628205", "14628210", "14628220", "14628230", "14628240", "14628250", "14628260", "14628270", "14628300", "14628310", "14628320", "14628330", "14628340", "14628360", "14628370", "14628380", "14628390", "14628400", "14628410"],
+   "beleg": [
+    {
+     "titel": "Morgenpost Sachsen Karte ausgabe-dresden",
+     "url": "https://dresden.2027.mediadaten.online/wp-content/uploads/sites/23/2024/11/karte-morgenpost-sachsen-ausgabe-dresden.svg",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags färbt ganze Landkreise. Laut Wikipedia ist die Dresdner Ausgabe auch im Raum Leipzig erhältlich, auf der Karte ist er nicht eingefärbt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 16037,
+  "verbreitet": 17173,
+  "gedruckt": 22564,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3/2026, ZIS 100550"
+ },
+ "mediadaten": [
+  {
+   "titel": "Morgenpost Sachsen ausgabe-dresden Preisliste 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/ausgaben/morgenpost-sachsen-ausgabe-dresden/"
+  },
+  {
+   "titel": "Morgenpost Sachsen Karte ausgabe-dresden",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/wp-content/uploads/sites/23/2024/11/karte-morgenpost-sachsen-ausgabe-dresden.svg"
+  },
+  {
+   "titel": "Morgenpost Sachsen Karte gesamtausgabe",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/wp-content/uploads/sites/23/2024/11/karte-morgenpost-sachsen-gesamtausgabe.svg"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Morgenpost_(Sachsen)",
+   "was": "Gründung, Format, Ausgaben"
+  },
+  {
+   "url": "https://dresden.2027.mediadaten.online/angebote/morgenpost-fuer-sachsen/",
+   "was": "Ausgaben und Preise 2027"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Verlag und Auflage"
+  }
+ ],
+ "notiz": "Die redaktionelle Website von Morgenpost und Tag24 ist tag24.de.",
+ "ivw": ["824"]
+}

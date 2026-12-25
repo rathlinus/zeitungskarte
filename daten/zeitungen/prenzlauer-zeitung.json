@@ -26,7 +26,7 @@
    "id": "gesamt",
    "name": "Prenzlauer Zeitung",
    "belegung": "101649",
-   "kern": ["12073085", "12073093", "12073216", "12073225", "12073261", "12073429", "12073430", "12073452", "12073458", "12073490", "12073520", "12073578", "12073579"],
+   "kern": ["12073085", "12073093", "12073216", "12073225", "12073261", "12073429", "12073430", "12073452", "12073458", "12073490", "12073520", "12073578", "12073579", "13075103"],
    "auflage": {
     "verkauft": 3214,
     "verbreitet": 3312,
@@ -55,7 +55,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Die Karten des Verlags wurden an den Gemeindegrenzen ausgerichtet und passen genau. Bei Gramzow verläuft der Rand des Gebiets durch die Gemeinde, der Hauptort liegt knapp innerhalb. Zichow liegt auf den Karten außerhalb."
+   "notiz": "Die Karten des Verlags wurden an den Gemeindegrenzen ausgerichtet und passen genau. Bei Gramzow verläuft der Rand des Gebiets durch die Gemeinde, der Hauptort liegt knapp innerhalb. Zichow liegt auf den Karten außerhalb. Nieden in Vorpommern liegt auf der Karte ebenfalls im Gebiet."
   }
  ],
  "auflage_verlag": {

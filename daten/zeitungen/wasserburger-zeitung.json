@@ -1,0 +1,95 @@
+{
+ "id": "wasserburger-zeitung",
+ "name": "Wasserburger Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "oberbayerisches-volksblatt",
+ "mantel": {
+  "von": "muenchner-merkur",
+  "text": "Der Mantelteil entsteht in Zusammenarbeit mit dem Münchner Merkur"
+ },
+ "verlag": "OVB GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Wasserburg am Inn",
+  "ags": "09187182"
+ },
+ "website": "https://www.ovb-online.de/rosenheim/wasserburg/index.html",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1950,
+ "geschichte": "Die Wasserburger Zeitung ging aus dem Oberbayerischen Volksblatt hervor und trägt diesen Namen seit 1950. 1958 ging der Haager Bote in ihr auf.",
+ "format": "Satzspiegel 324 × 474 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100901",
+   "kern": ["09183118", "09183119", "09183123", "09183126", "09183139", "09183140", "09183147", "09187113", "09187116", "09187124", "09187126", "09187134", "09187159", "09187164", "09187170", "09187173", "09187176", "09187182", "09187186", "09189133", "09189142"],
+   "rand": ["09177123", "09177137", "09189111", "09189126"],
+   "beleg": [
+    {
+     "titel": "Mediadaten Nr. 78",
+     "url": "https://www.ovb-mediasales.de/wp-content/uploads/2022/11/2027_OVB_MediaSales_Mediadaten_Nr78-1.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Orte Region Wasserburg",
+     "url": "https://www.ovb-online.de/rosenheim/wasserburg/",
+     "seite": 2,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Welche Gemeinde zu welcher Ausgabe gehört, folgt aus dem Ortsmenü der Lokalredaktion auf ovb-online.de. Kienberg und Altenmarkt an der Alz liegen in der farbigen Fläche der Karte, haben aber keine eigene Lokalseite. Sie sind hier der nächsten Ausgabe als Randgebiet zugeordnet. Sankt Wolfgang und Isen stehen im Ortsmenü, liegen aber außerhalb der Fläche, deshalb ebenfalls Randgebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 10290,
+  "verbreitet": 10417,
+  "gedruckt": 7421,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Wasserburger Zeitung, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nr. 78",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.ovb-mediasales.de/wp-content/uploads/2022/11/2027_OVB_MediaSales_Mediadaten_Nr78-1.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.ovb-heimatzeitungen.de/impressum",
+   "was": "Verlag, Erscheinen im Dezember 2026"
+  },
+  {
+   "url": "https://verlag.ovb-heimatzeitungen.de/%C3%BCber-uns/",
+   "was": "Sieben Regionalausgaben, Erscheinungstage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Oberbayerisches_Volksblatt",
+   "was": "Gesellschafter, Gebiete der Ausgaben, Mantel"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017773261",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=018060633",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  },
+  {
+   "url": "https://www.ovb-online.de/rosenheim/wasserburg/",
+   "was": "Orte der Lokalredaktion"
+  }
+ ],
+ "ivw": ["1737"]
+}

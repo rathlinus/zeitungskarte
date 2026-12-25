@@ -1,0 +1,107 @@
+{
+ "id": "sulzbach-rosenberger-zeitung",
+ "name": "Sulzbach-Rosenberger Zeitung",
+ "kuerzel": "SRZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "der-neue-tag",
+ "mantel": {
+  "von": "der-neue-tag",
+  "text": "Überregionaler Teil gemeinsam mit Der neue Tag"
+ },
+ "verlag": "Oberpfalz Medien GmbH",
+ "gruppe": "Oberpfalz Medien",
+ "sitz": {
+  "ort": "Sulzbach-Rosenberg",
+  "ags": "09371151"
+ },
+ "website": "https://www.onetz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1934,
+ "geschichte": "Unter diesem Namen erscheint die Zeitung seit dem 6. Juli 1934, vorher hieß sie Sulzbacher Zeitung. Ab 1939 ging sie in der Amberg-Sulzbacher Zeitung auf, seit Oktober 1948 gehört sie zum Verlag von Der neue Tag.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Sulzbach-Rosenberg mit Auerbach",
+   "belegung": "72",
+   "kern": ["09371113", "09371116", "09371119", "09371131", "09371135", "09371140", "09371141", "09371144", "09371151", "09371157"],
+   "teile": [
+    {
+     "gemeinde": "09371128",
+     "teil": "Eschenfelden, Pruppach, Riglashof, Eggenberg, Ratzenhof"
+    }
+   ],
+   "auflage": {
+    "verkauft": 4625,
+    "verbreitet": 4876,
+    "gedruckt": 4004,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Oberpfalz Medien Tarif 2027",
+     "url": "https://oberpfalzmedien.de/wp-content/uploads/2026/11/Tarif_2027.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Oberpfalz Medien Tarif 2027",
+     "url": "https://oberpfalzmedien.de/wp-content/uploads/2026/11/Tarif_2027.pdf",
+     "seite": 30,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Westen von Hirschbach mit dem Hauptort liegt auf der Karte außerhalb des Gebiets. Die genannten Ortsteile sind aus der Lage auf der Karte bestimmt."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 4985,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 62, Seite 30"
+ },
+ "mediadaten": [
+  {
+   "titel": "Oberpfalz Medien, Preisliste Nr. 62",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oberpfalzmedien.de/wp-content/uploads/2026/11/Tarif_2027.pdf"
+  },
+  {
+   "titel": "Oberpfalz Medien, Preisliste Nr. 61",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://oberpfalzmedien.de/wp-content/uploads/2025/10/Preisliste_Nr61_Tarif-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://oberpfalzmedien.de/oberpfalz-medien/geschichte/",
+   "was": "Gründung und Übernahmen"
+  },
+  {
+   "url": "https://oberpfalzmedien.de/geschaeftsfelder/zeitungen/",
+   "was": "Titel und Ausgaben"
+  },
+  {
+   "url": "https://oberpfalzmedien.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://d-nb.info/014454653",
+   "was": "Titel seit Juli 1934"
+  },
+  {
+   "url": "https://d-nb.info/019787057",
+   "was": "Titel seit Oktober 1948"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["2132"]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "junge-welt",
+ "name": "junge Welt",
+ "kuerzel": "jW",
+ "art": "ueberregional",
+ "verlag": "Verlag 8. Mai GmbH",
+ "gruppe": "Genossenschaft junge Welt",
+ "sitz": {
+  "ort": "Berlin",
+  "ags": "11000000"
+ },
+ "website": "https://www.jungewelt.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1947,
+ "geschichte": "Die Zeitung wurde am 12. Februar 1947 in Berlin gegründet und war bis 1990 das Organ der FDJ. 1995 gründete ein Teil der Belegschaft den Verlag 8. Mai und führte sie weiter. Mehrheitseigentümerin ist die Genossenschaft der Leserinnen und Leser.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "bundesweit": true,
+   "beleg": [
+    {
+     "titel": "junge Welt Mediadaten 2027",
+     "url": "https://www.jungewelt.de/werbung/Mediadaten.pdf",
+     "seite": 2,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Laut Mediadaten bundesweit, dazu in Österreich und der Schweiz."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "junge Welt Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.jungewelt.de/werbung/Mediadaten.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Junge_Welt",
+   "was": "Gründung, Geschichte, Format"
+  },
+  {
+   "url": "https://www.jungewelt.de/kontakt/impressum.php",
+   "was": "Verlag und Herausgeberin"
+  },
+  {
+   "url": "https://www.jungewelt.de/werbung/",
+   "was": "Mediadaten"
+  }
+ ],
+ "ivw_notiz": "Nicht in der IVW."
+}

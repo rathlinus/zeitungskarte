@@ -22,7 +22,12 @@
    "id": "bonn",
    "name": "Bonn und Hardtberg",
    "belegung": "BN",
-   "kern": ["05314000"],
+   "teile": [
+    {
+     "gemeinde": "05314000",
+     "teil": "Bonn-Zentrum, Bonn-Castell, Nordstadt, Weststadt, Südstadt, Gronau, Kessenich, Dottendorf, Poppelsdorf, Endenich, Venusberg, Ippendorf, Röttgen, Ückesdorf, Lessenich/Meßdorf, Dransdorf, Tannenbusch, Buschdorf, Auerberg, Graurheindorf, Duisdorf, Lengsdorf, Brüser Berg, Hardthöhe"
+    }
+   ],
    "beleg": [
     {
      "titel": "General-Anzeiger Mediadaten Prospektbeilagen 2027",
@@ -261,15 +266,15 @@
      "art": "karte"
     }
    ],
-   "sicherheit": "hoch",
-   "notiz": "Neustadt (Wied) liegt nur auf der Übersichtskarte (Seite 8) im Gebiet, auf den Karten der Ausgaben nicht, und steht deshalb als Randgebiet."
+   "sicherheit": "mittel",
+   "notiz": "Die beiden Karten der Ausgaben reichen am Rhein bis Leutesdorf und enden im Osten vor Neustadt (Wied). Nur die Übersichtskarte (Preisliste, Seite 8) zeigt die ganze Verbandsgemeinde Asbach mit Neustadt (Wied), das deshalb als Randgebiet steht."
   },
   {
    "id": "rhein-ahr",
    "name": "Rhein-Ahr-Zeitung",
    "belegung": "AH",
    "kern": ["07131003", "07131006", "07131007", "07131011", "07131017", "07131036", "07131049", "07131068", "07131070", "07131077", "07131090"],
-   "rand": ["07131002", "07131014", "07131025", "07131027", "07131039", "07131081"],
+   "rand": ["07131002", "07131014", "07131025", "07131027", "07131029", "07131039", "07131040", "07131047", "07131081"],
    "auflage": {
     "verkauft": 1898,
     "verbreitet": 1989,
@@ -297,7 +302,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte ist über die Gemeindegrenzen gelegt. Die Karten der Ausgaben enden südlich von Altenahr und Bad Breisig, die Übersichtskarte (Seite 8) reicht weiter in beide Verbandsgemeinden hinein. Die Orte, die nur dort im Gebiet liegen, stehen als Randgebiet."
+   "notiz": "Die Karten des Verlags sind sich im Süden nicht einig. Die beiden Karten der Ausgaben enden südlich von Altenahr und Bad Breisig, die Übersichtskarte (Preisliste, Seite 8) zeigt beide Verbandsgemeinden vollständig. Die Orte, die nur dort im Gebiet liegen, stehen als Randgebiet."
   }
  ],
  "auflage_verlag": {

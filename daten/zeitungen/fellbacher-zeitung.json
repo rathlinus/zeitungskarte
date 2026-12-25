@@ -8,7 +8,7 @@
   "von": "stuttgarter-nachrichten",
   "text": "Überregionaler Teil von den Stuttgarter Nachrichten"
  },
- "verlag": "Stuttgarter Nachrichten Verlagsgesellschaft mbH",
+ "verlag": "Stuttgarter Zeitung Verlagsgesellschaft mbH",
  "gruppe": "Neue Pressegesellschaft (NPG)",
  "sitz": {
   "ort": "Fellbach",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://zdb-katalog.de/title.xhtml?idn=1297579852",
-   "was": "Verlag und Untertitel mit den Orten"
+   "was": "Untertitel mit den Orten"
   },
   {
    "url": "https://zdb-katalog.de/title.xhtml?idn=010715819",
@@ -94,8 +94,13 @@
   },
   {
    "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
-   "was": "IVW-Kennung"
+   "was": "Verlag und IVW-Kennung"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Fellbach",
+   "was": "Erscheinen in Fellbach und Kernen im Remstal"
   }
  ],
+ "notiz": "Verlag nach Preisliste Nr. 10b und IVW (3. Quartal 2026). Die Zeitschriftendatenbank nennt noch die Stuttgarter Nachrichten Verlagsgesellschaft mbH.",
  "ivw": ["12455"]
 }

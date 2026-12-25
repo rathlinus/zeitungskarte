@@ -26,7 +26,6 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "kern": ["03462001", "03462002", "03462003", "03462004", "03462005", "03462006", "03462007", "03462008", "03462009", "03462010", "03462011", "03462012", "03462013", "03462014", "03462015", "03462016", "03462017", "03462018", "03462019"],
-   "rand": ["03452025"],
    "auflage": {
     "verkauft": 7906,
     "verbreitet": 8061,
@@ -35,6 +34,11 @@
     "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
    },
    "beleg": [
+    {
+     "titel": "Anzeiger für Harlingerland Karte",
+     "url": "https://nwz.2027.mediadaten.online/wp-content/uploads/sites/24/2026/09/karte-10-nww-harlinger-land-neu.svg",
+     "art": "karte"
+    },
     {
      "titel": "ZN Regio 1 Karte",
      "url": "https://nwz.2027.mediadaten.online/wp-content/uploads/sites/24/2026/10/karte-nwz-zn-regio-1.svg",
@@ -52,7 +56,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Die Inseln Langeoog und Spiekeroog sind nur auf zwei der drei Karten eingefärbt. Wiesmoor steht als Rand: Eine Karte schließt den Ort ein, und Wikipedia nennt ihn als Randgebiet."
+   "notiz": "Die Karte der Ausgabe zeigt den Kreis Wittmund ohne die Inseln. Langeoog und Spiekeroog sind auf zwei Kombinationskarten des Verlags eingefärbt. Wiesmoor liegt nur auf einer groben Kombinationskarte im Gebiet und ist deshalb nicht aufgenommen, Wikipedia nennt den Ort und Dornum als Randgebiet."
   }
  ],
  "auflage_verlag": {
@@ -63,6 +67,11 @@
   "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
  },
  "mediadaten": [
+  {
+   "titel": "Anzeiger für Harlingerland Karte",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://nwz.2027.mediadaten.online/wp-content/uploads/sites/24/2026/09/karte-10-nww-harlinger-land-neu.svg"
+  },
   {
    "titel": "ZN Regio 1 Karte",
    "gueltig_ab": "2027-01-01",
@@ -80,6 +89,10 @@
   }
  ],
  "quellen": [
+  {
+   "url": "https://nwz.2027.mediadaten.online/ausgaben/anzeiger-fuer-harlingerland/",
+   "was": "Karte der Ausgabe 2027"
+  },
   {
    "url": "https://nwz.2027.mediadaten.online/angebote/anzeiger-fuer-das-harlinger-land/",
    "was": "Ausgabe und Karten 2027"

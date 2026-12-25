@@ -29,7 +29,6 @@
    "name": "Gesamtausgabe",
    "belegung": "43TA1100",
    "kern": ["03159002", "03159003", "03159004", "03159012", "03159018", "03159019", "03159020", "03159026", "03159036", "03159039"],
-   "rand": ["03159027", "03159030", "03159038"],
    "auflage": {
     "verkauft": 7892,
     "verbreitet": 8046,
@@ -50,8 +49,8 @@
      "art": "karte"
     }
    ],
-   "sicherheit": "mittel",
-   "notiz": "Die Karte des Verlags ist im Süden stark vereinfacht. Sie entspricht dem früheren Kreis Osterode, das bestätigen die Partnerkarte des Göttinger Tageblatts und die Ortsressorts der Website. Rhumspringe, Rüdershausen und Wollershausen stehen als Rand, weil die Partnerkarte sie dem Gebiet des Harz Kurier zuschlägt."
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags zeigt den früheren Kreis Osterode, im Westen etwas gestaucht. Das bestätigen die Ortsressorts der Website. Auf der gröberen Partnerkarte des Göttinger Tageblatts reicht das Gebiet bis Rhumspringe, Rüdershausen und Wollershausen, die Verlagskarte schließt diese Orte aus."
   }
  ],
  "auflage_verlag": {

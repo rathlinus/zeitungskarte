@@ -1,0 +1,148 @@
+{
+ "id": "mittelbayerische-zeitung",
+ "name": "Mittelbayerische Zeitung",
+ "kuerzel": "MZ",
+ "art": "hauptzeitung",
+ "verlag": "Mittelbayerische Zeitung GmbH",
+ "gruppe": "Mediengruppe Bayern",
+ "sitz": {
+  "ort": "Regensburg",
+  "ags": "09362000"
+ },
+ "website": "https://www.mittelbayerische.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Die erste Ausgabe erschien am 23. Oktober 1945 mit einer Lizenz der US-Militärregierung. 2021 verkaufte die Familie Esser die Zeitung an die Verlagsgruppe Passau, heute Mediengruppe Bayern.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "regensburg",
+   "name": "Regensburg Stadt und Land",
+   "belegung": "10990",
+   "kern": ["09273116", "09362000", "09372169", "09375113", "09375114", "09375115", "09375116", "09375117", "09375118", "09375119", "09375120", "09375122", "09375127", "09375130", "09375131", "09375143", "09375148", "09375153", "09375156", "09375161", "09375162", "09375165", "09375170", "09375171", "09375174", "09375175", "09375179", "09375180", "09375181", "09375182", "09375183", "09375184", "09375190", "09375191", "09375196", "09375199", "09375201", "09375204", "09375205", "09375208", "09375209", "09375211", "09375213", "09376149"],
+   "auflage": {
+    "verbreitet": 23597,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 80, Seite 7 (IVW II/2026, Montag bis Freitag; Samstag: 26.729 Exemplare); einschließlich Wörther Anzeiger"
+   },
+   "beleg": [
+    {
+     "titel": "Mittelbayerische Zeitung Preisliste Nr. 80",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/MZ_Preisliste_Nr_80_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Nittenau, Wald und Bad Abbach sind auf der Karte schraffiert und gehören auch zur Nachbarausgabe. Wörth steht beim Wörther Anzeiger."
+  },
+  {
+   "id": "kelheim-abensberg",
+   "name": "Kelheim, Abensberg",
+   "belegung": "14000",
+   "kern": ["09176153", "09273111", "09273116", "09273119", "09273121", "09273125", "09273127", "09273133", "09273137", "09273139", "09273141", "09273152", "09273159", "09273164", "09273165", "09273166", "09273172", "09273175", "09273177", "09273181"],
+   "auflage": {
+    "verbreitet": 6923,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 80, Seite 7 (IVW II/2026, Montag bis Freitag; Samstag: 7.352 Exemplare)"
+   },
+   "beleg": [
+    {
+     "titel": "Mittelbayerische Zeitung Preisliste Nr. 80",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/MZ_Preisliste_Nr_80_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "schwandorf-vilstal",
+   "name": "Schwandorf, Vilstal",
+   "belegung": "16000",
+   "kern": ["09371118", "09371120", "09371129", "09371132", "09371146", "09371148", "09371154", "09376116", "09376117", "09376119", "09376122", "09376125", "09376141", "09376146", "09376147", "09376149", "09376161", "09376162", "09376163", "09376164", "09376168", "09376170", "09376172", "09376175"],
+   "auflage": {
+    "verbreitet": 8989,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 80, Seite 7 (IVW II/2026, Montag bis Freitag; Samstag: 9.453 Exemplare)"
+   },
+   "beleg": [
+    {
+     "titel": "Mittelbayerische Zeitung Preisliste Nr. 80",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/MZ_Preisliste_Nr_80_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Zeitungstitel Mittelbayerische Zeitung Schwandorf",
+     "url": "https://www.mittelbayerische.de/verlag/zeitungstitel/mittelbayerische-zeitung-schwandorf",
+     "seite": 1,
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Belegung umfasst laut Lokalredaktion die Ausgaben Schwandorf, Vilstal und Nittenau."
+  },
+  {
+   "id": "nittenau-bruck",
+   "name": "Nittenau und Bruck",
+   "kern": ["09376117", "09376149"],
+   "beleg": [
+    {
+     "titel": "Mittelbayerische Zeitung Preisliste Nr. 80",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/MZ_Preisliste_Nr_80_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "url": "https://epaper.mittelbayerische.de/",
+     "art": "ausgabenliste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Eigene Ausgabe im E-Paper, in der Preisliste Teil der Belegung 16000. Die beiden Orte stehen im Namen der Ausgabe, eine eigene Karte gibt es nicht."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 71254,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 80, Seite 7 (IVW II/2026, Montag bis Freitag; Samstag: 76.016 Exemplare); einschließlich der Kopfblätter und 15.508 E-Paper-Flatabos"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 80",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/MZ_Preisliste_Nr_80_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 79",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/MZ_Preisliste_Nr_79_2026.pdf"
+  },
+  {
+   "titel": "Portfolio Mediengruppe Bayern 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.mittelbayerische.de/",
+   "was": "Ausgabe erscheint aktuell (Auswahl im E-Paper, 25.12.2026)"
+  },
+  {
+   "url": "https://www.mediengruppe-bayern.de/mediengruppe/konzernstruktur/mittelbayerische-zeitung/",
+   "was": "Verlag und Konzern"
+  },
+  {
+   "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Mittelbayerische_Zeitung",
+   "was": "Gründung und Verkauf 2021"
+  }
+ ],
+ "ivw": ["1267"],
+ "ivw_notiz": "Die IVW-Meldung „Mittelbayerische Zeitung Gesamt“ enthält auch die Kopfblätter."
+}

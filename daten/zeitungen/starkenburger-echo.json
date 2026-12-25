@@ -26,8 +26,8 @@
    "id": "gesamt",
    "name": "Starkenburger Echo",
    "belegung": "468E",
-   "kern": ["06431002", "06431005", "06431006", "06431007", "06431010", "06431011", "06431013", "06431015", "06431016", "06431017", "06431019", "06431022"],
-   "rand": ["06431003", "06431014", "06431020"],
+   "kern": ["06431002", "06431005", "06431006", "06431007", "06431010", "06431011", "06431013", "06431015", "06431016", "06431019", "06431022"],
+   "rand": ["06431003", "06431004", "06431009", "06431014", "06431017", "06431020", "06431021"],
    "auflage": {
     "verkauft": 3818,
     "verbreitet": 3936,
@@ -56,7 +56,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte nennt nur größere Orte, ihre Umrisse folgen aber den Gemeindegrenzen. Sie wurde auf die Gemeindegrenzen gelegt. Biblis liegt dort bei der Wormser Zeitung, Lautertal beim Darmstädter Echo, Viernheim bei keiner Ausgabe. Die Karte der HAAS Mediengruppe rechnet alle drei Orte zum Starkenburger Echo, deshalb stehen sie als Randgebiet hier. Grasellenbach, Wald-Michelbach und Birkenau liegen außerhalb beider Umrisse und haben nur eine Rubrik auf echo-online.de."
+   "notiz": "Die Karte nennt nur größere Orte, ihre Umrisse folgen aber den Gemeindegrenzen. Sie wurde auf die Gemeindegrenzen gelegt. Biblis liegt dort bei der Wormser Zeitung, Lautertal beim Darmstädter Echo, Viernheim bei keiner Ausgabe. Die Karte der HAAS Mediengruppe rechnet alle drei Orte zum Starkenburger Echo, deshalb stehen sie als Randgebiet hier. Auch Mörlenbach, Birkenau, Grasellenbach und Wald-Michelbach liegen außerhalb des Umrisses. Sie sind Randgebiet, weil echo-online.de für sie eigene Rubriken hat."
   }
  ],
  "auflage_verlag": {

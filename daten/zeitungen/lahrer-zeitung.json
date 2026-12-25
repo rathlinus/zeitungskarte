@@ -55,7 +55,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte der Preisliste ist vereinfacht gezeichnet. Sie wurde an 45 Ortspunkten eingepasst (mittlere Abweichung etwa 1,7 km); welcher Ausgabe ein Ort am Rand gehört, entscheidet der Landkreis im Ausgabennamen. Wikipedia nennt als Gebiet den früheren Landkreis Lahr. Von Neuried liegen nur die südlichen Ortsteile auf der Karte im Gebiet."
+   "notiz": "Die Karte der Preisliste ist vereinfacht gezeichnet. Sie wurde an 45 Ortspunkten eingepasst (mittlere Abweichung etwa 1,7 km); welcher Ausgabe ein Ort am Rand gehört, entscheidet der Landkreis im Ausgabennamen. Wikipedia nennt als Gebiet den früheren Landkreis Lahr. Von Neuried gehörten Ichenheim, Dundenheim und Schutterzell dazu; auf der Karte liegt ebenfalls nur der südliche Teil im Gebiet."
   }
  ],
  "auflage_verlag": {
@@ -91,6 +91,10 @@
   {
    "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
    "was": "IVW-Kennung"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Landkreis_Lahr",
+   "was": "Gemeinden des früheren Landkreises"
   }
  ],
  "ivw": ["1351"]

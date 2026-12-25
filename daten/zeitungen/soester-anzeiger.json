@@ -1,0 +1,134 @@
+{
+ "id": "soester-anzeiger",
+ "name": "Soester Anzeiger",
+ "kuerzel": "SA",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "westfaelischer-anzeiger",
+  "text": "Überregionale Seiten des Westfälischen Anzeigers aus Hamm"
+ },
+ "verlag": "W. Jahn Verlag GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Soest",
+  "ags": "05974040"
+ },
+ "website": "https://www.soester-anzeiger.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1853,
+ "geschichte": "Erschien am 1. Juli 1853 zum ersten Mal in Soest. Vorläufer war der seit 1848 herausgegebene Westfälische Bürger- und Bauernfreund.",
+ "ausgaben": [
+  {
+   "id": "soest",
+   "name": "Soest",
+   "kern": ["05974008", "05974024", "05974032", "05974040", "05974048"],
+   "beleg": [
+    {
+     "titel": "Verbreitungsgebiet Tageszeitungen Mediengruppe Westfälischer Anzeiger",
+     "url": "https://wa-mediengruppe.de/wp-content/uploads/2022/03/Verbreitungsgebiet_TZ_Logos_22_800px.png",
+     "art": "karte"
+    },
+    {
+     "titel": "ePaper Mediengruppe Westfälischer Anzeiger: Ausgaben",
+     "url": "https://epaper.wa.de/titles/",
+     "art": "liste"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Soester_Anzeiger",
+     "art": "artikel"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet folgt der Karte der Mediengruppe von 2022, abgeglichen mit den Gemeindegrenzen. Die Verteilung auf die drei Ausgaben folgt Wikipedia."
+  },
+  {
+   "id": "werl",
+   "name": "Werl",
+   "kern": ["05974012", "05974052", "05974056"],
+   "beleg": [
+    {
+     "titel": "Verbreitungsgebiet Tageszeitungen Mediengruppe Westfälischer Anzeiger",
+     "url": "https://wa-mediengruppe.de/wp-content/uploads/2022/03/Verbreitungsgebiet_TZ_Logos_22_800px.png",
+     "art": "karte"
+    },
+    {
+     "titel": "ePaper Mediengruppe Westfälischer Anzeiger: Ausgaben",
+     "url": "https://epaper.wa.de/titles/",
+     "art": "liste"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Soester_Anzeiger",
+     "art": "artikel"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Auch als Werler Anzeiger geführt."
+  },
+  {
+   "id": "warstein",
+   "name": "Warstein",
+   "kern": ["05974044"],
+   "beleg": [
+    {
+     "titel": "Verbreitungsgebiet Tageszeitungen Mediengruppe Westfälischer Anzeiger",
+     "url": "https://wa-mediengruppe.de/wp-content/uploads/2022/03/Verbreitungsgebiet_TZ_Logos_22_800px.png",
+     "art": "karte"
+    },
+    {
+     "titel": "ePaper Mediengruppe Westfälischer Anzeiger: Ausgaben",
+     "url": "https://epaper.wa.de/titles/",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Auch als Warsteiner Anzeiger geführt."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Verbreitungsgebiet Tageszeitungen Mediengruppe Westfälischer Anzeiger",
+   "gueltig_ab": "2022-03",
+   "url": "https://wa-mediengruppe.de/wp-content/uploads/2022/03/Verbreitungsgebiet_TZ_Logos_22_800px.png"
+  },
+  {
+   "titel": "Tageszeitungen der Mediengruppe Westfälischer Anzeiger",
+   "url": "https://wa-mediengruppe.de/medien/tageszeitungen/"
+  },
+  {
+   "titel": "ePaper der Mediengruppe Westfälischer Anzeiger: Ausgaben",
+   "url": "https://epaper.wa.de/titles/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Soester_Anzeiger",
+   "was": "Gründung, Geschichte, Ausgaben, Mantel"
+  },
+  {
+   "url": "https://www.soester-anzeiger.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://wa-mediengruppe.de/medien/tageszeitungen/",
+   "was": "Verbreitungskarte und Titel"
+  },
+  {
+   "url": "https://epaper.wa.de/titles/",
+   "was": "Ausgaben"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Soester%20Anzeiger%22",
+   "was": "Ausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Eine aktuelle Preisliste ist nicht öffentlich.",
+ "ivw": ["1362"]
+}

@@ -1,0 +1,309 @@
+{
+ "id": "westfalenpost",
+ "name": "Westfalenpost",
+ "kuerzel": "WP",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "funke",
+  "text": "Überregionale Seiten in Zusammenarbeit mit der Funke Zentralredaktion"
+ },
+ "verlag": "Funke Medien NRW GmbH",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Hagen",
+  "ags": "05914000"
+ },
+ "website": "https://www.wp.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1946,
+ "geschichte": "Erschien 1946 erstmals mit britischer Lizenz in Soest, die Redaktion sitzt in Hagen. Seit den 1970er Jahren gehört sie zur WAZ-Gruppe, der heutigen Funke Mediengruppe. Die Ausgaben Soest und Werl endeten 2009, die Ausgabe Warstein 2019.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "ennepe-ruhr-sued",
+   "name": "Ennepetal/Gevelsberg/Schwelm",
+   "belegung": "11TA0168",
+   "kern": ["05954008", "05954012", "05954024"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 5,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen Westfalenpost und Westfälische Rundschau hier nur gemeinsam."
+  },
+  {
+   "id": "hagen",
+   "name": "Hagen",
+   "belegung": "11TA0173",
+   "kern": ["05914000", "05954004"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 5,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen Westfalenpost und Westfälische Rundschau hier nur gemeinsam. Die Karte zeigt Hagen, Breckerfeld, Herdecke und Wetter als ein Gebiet. Die eigene Ausgabe Hohenlimburg endete am 31. Dezember 2025."
+  },
+  {
+   "id": "herdecke-wetter",
+   "name": "Herdecke/Wetter",
+   "belegung": "11TA0176",
+   "kern": ["05954020", "05954032"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 5,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen Westfalenpost und Westfälische Rundschau hier nur gemeinsam."
+  },
+  {
+   "id": "arnsberg",
+   "name": "Arnsberg",
+   "belegung": "11TA0186",
+   "kern": ["05958004", "05958044"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 5,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen Westfalenpost und Westfälische Rundschau hier nur gemeinsam."
+  },
+  {
+   "id": "meschede",
+   "name": "Meschede",
+   "belegung": "11TA0189",
+   "kern": ["05958008", "05958016", "05958032", "05958040"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 5,
+     "art": "tabelle"
+    },
+    {
+     "url": "https://www.wp.de/lokales/meschede-und-umland/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen Westfalenpost und Westfälische Rundschau hier nur gemeinsam. Die Karte zeigt Meschede und Brilon als ein Gebiet, die Aufteilung folgt der Beschreibung der Lokalteile."
+  },
+  {
+   "id": "brilon",
+   "name": "Brilon",
+   "belegung": "11TA0190",
+   "kern": ["05958012", "05958020", "05958024", "05958028", "05958036", "05958048"],
+   "auflage": {
+    "verkauft": 7249,
+    "verbreitet": 7357,
+    "gedruckt": 5379,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, FUNKE Medien NRW Brilon 190 (WP)"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 5,
+     "art": "tabelle"
+    },
+    {
+     "url": "https://www.wp.de/lokales/altkreis-brilon/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Altkreis Brilon. Die Karte zeigt Meschede und Brilon als ein Gebiet, die Aufteilung folgt der Beschreibung der Lokalteile."
+  },
+  {
+   "id": "menden",
+   "name": "Menden/Balve",
+   "belegung": "11TA0179",
+   "kern": ["05962008", "05962040"],
+   "auflage": {
+    "verkauft": 6237,
+    "verbreitet": 6327,
+    "gedruckt": 4322,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, FUNKE Medien NRW Menden/Balve 179 (WP)"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 5,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Mendener und die Balver Ausgabe wurden zum 2. Januar 2026 zusammengelegt."
+  },
+  {
+   "id": "olpe",
+   "name": "Kreis Olpe",
+   "belegung": "11TA0183",
+   "kern": ["05966004", "05966008", "05966012", "05966016", "05966020", "05966024", "05966028"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 5,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen Westfalenpost und Westfälische Rundschau hier nur gemeinsam."
+  },
+  {
+   "id": "siegen",
+   "name": "Siegen",
+   "belegung": "11TA0182",
+   "kern": ["05970008", "05970016", "05970020", "05970024", "05970032", "05970036", "05970040", "05970044"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 5,
+     "art": "tabelle"
+    },
+    {
+     "url": "https://www.wp.de/lokales/wittgenstein/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen Westfalenpost und Westfälische Rundschau hier nur gemeinsam. Die Karte zeigt den Kreis Siegen-Wittgenstein als ein Gebiet."
+  },
+  {
+   "id": "wittgenstein",
+   "name": "Berleburg/Wittgenstein",
+   "belegung": "11TA0184",
+   "kern": ["05970004", "05970012", "05970028"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 5,
+     "art": "tabelle"
+    },
+    {
+     "url": "https://www.wp.de/lokales/wittgenstein/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen Westfalenpost und Westfälische Rundschau hier nur gemeinsam. Orte laut Beschreibung des Lokalteils."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Westfalenpost",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://www.wp.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Westfalenpost%22",
+   "was": "Ausgaben und Zusammenlegungen"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Westfalenpost%20am%20Sonntag%22",
+   "was": "Sonntagsausgabe als E-Paper seit 2024"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Hattingen, Sprockhövel und Witten im Ennepe-Ruhr-Kreis gehören zur Westdeutschen Allgemeinen Zeitung. Für 2027 lag am 25.12.2026 noch keine Preisliste vor.",
+ "ivw": ["1343"],
+ "ivw_notiz": "Die IVW weist WAZ, NRZ, WP, WR und IKZ nur in der gemeinsamen Gesamtausgabe 850 und nach örtlichen Belegungen aus, nicht nach Titeln."
+}

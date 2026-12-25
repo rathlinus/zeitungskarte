@@ -5,6 +5,23 @@
   "stand": "2026-Q3",
   "ivw": ["991"]
  },
+ "aalener-nachrichten": {
+  "verkauft": 6073,
+  "epaper": 1276,
+  "stand": "2026-Q3",
+  "ivw": ["1459"]
+ },
+ "abendzeitung": {
+  "verkauft": 25966,
+  "epaper": 1703,
+  "stand": "2026-Q3",
+  "ivw": ["11330"]
+ },
+ "acher-rench-zeitung": {
+  "verkauft": 5915,
+  "stand": "2026-Q3",
+  "ivw": ["1354"]
+ },
  "acher-und-buehler-bote": {
   "verkauft": 17423,
   "epaper": 5667,
@@ -22,11 +39,22 @@
   "stand": "2026-Q3",
   "ivw": ["1331"]
  },
+ "ahlener-tageblatt": {
+  "verkauft": 1313,
+  "stand": "2026-Q3",
+  "ivw": ["5668"]
+ },
  "ahlener-zeitung": {
   "verkauft": 3606,
   "epaper": 587,
   "stand": "2026-Q3",
   "ivw": ["990"]
+ },
+ "aichacher-nachrichten": {
+  "verkauft": 5070,
+  "epaper": 1081,
+  "stand": "2026-Q3",
+  "ivw": ["1384"]
  },
  "alb-bote-muensingen": {
   "verkauft": 3343,
@@ -52,6 +80,24 @@
   "stand": "2026-Q3",
   "ivw": ["1312"]
  },
+ "allgaeuer-anzeigeblatt": {
+  "verkauft": 11305,
+  "epaper": 2646,
+  "stand": "2026-Q3",
+  "ivw": ["1541"]
+ },
+ "allgaeuer-zeitung": {
+  "verkauft": 70970,
+  "epaper": 16338,
+  "stand": "2026-Q3",
+  "ivw": ["1191"]
+ },
+ "allgemeine-laber-zeitung": {
+  "verkauft": 5977,
+  "epaper": 1347,
+  "stand": "2026-Q3",
+  "ivw": ["1591"]
+ },
  "allgemeine-zeitung-coesfeld": {
   "verkauft": 13299,
   "epaper": 2161,
@@ -70,6 +116,29 @@
   "stand": "2026-Q3",
   "ivw": ["2530", "2532", "13052"]
  },
+ "allgemeiner-anzeiger-halver": {
+  "verkauft": 22459,
+  "epaper": 8817,
+  "stand": "2026-Q3",
+  "ivw": ["1207"]
+ },
+ "alsfelder-allgemeine": {
+  "verkauft": 19154,
+  "epaper": 2549,
+  "stand": "2026-Q3",
+  "ivw": ["1842"]
+ },
+ "alt-neuoettinger-anzeiger": {
+  "verkauft": 12248,
+  "stand": "2026-Q3",
+  "ivw": ["1387"]
+ },
+ "altenaer-kreisblatt": {
+  "verkauft": 22459,
+  "epaper": 8817,
+  "stand": "2026-Q3",
+  "ivw": ["1207"]
+ },
  "altlaender-tageblatt": {
   "verkauft": 6068,
   "epaper": 1310,
@@ -81,6 +150,17 @@
   "epaper": 1119,
   "stand": "2026-Q3",
   "ivw": ["3438"]
+ },
+ "altmuehl-bote": {
+  "verkauft": 4516,
+  "stand": "2026-Q3",
+  "ivw": ["2453"]
+ },
+ "amberger-zeitung": {
+  "verkauft": 17352,
+  "epaper": 3791,
+  "stand": "2026-Q3",
+  "ivw": ["1389"]
  },
  "ammerlaender-nachrichten": {
   "verkauft": 9677,
@@ -129,6 +209,12 @@
   "stand": "2026-Q3",
   "ivw": ["2757"]
  },
+ "augsburger-allgemeine": {
+  "verkauft": 157432,
+  "epaper": 31515,
+  "stand": "2026-Q3",
+  "ivw": ["1767"]
+ },
  "backnanger-kreiszeitung": {
   "verkauft": 10146,
   "epaper": 931,
@@ -147,17 +233,34 @@
   "stand": "2026-Q3",
   "ivw": ["1447"]
  },
+ "bad-oeynhausener-kurier": {
+  "verkauft": 9047,
+  "epaper": 3075,
+  "stand": "2026-Q3",
+  "ivw": ["1643"]
+ },
  "bad-schwartauer-nachrichten": {
   "verkauft": 3647,
   "epaper": 1135,
   "stand": "2026-Q3",
   "ivw": ["2262"]
  },
+ "bad-vilbeler-neue-presse": {
+  "verkauft": 7074,
+  "stand": "2026-Q3",
+  "ivw": ["9947"]
+ },
  "badische-neueste-nachrichten": {
   "verkauft": 123284,
   "epaper": 42783,
   "stand": "2026-Q3",
   "ivw": ["12798"]
+ },
+ "badische-zeitung": {
+  "verkauft": 98297,
+  "epaper": 25015,
+  "stand": "2026-Q3",
+  "ivw": ["1057"]
  },
  "badisches-tagblatt": {
   "verkauft": 28891,
@@ -175,6 +278,17 @@
   "epaper": 1260,
   "stand": "2026-Q3",
   "ivw": ["2666", "2668"]
+ },
+ "bayerische-rundschau": {
+  "verkauft": 8016,
+  "epaper": 1677,
+  "stand": "2026-Q3",
+  "ivw": ["1188"]
+ },
+ "bayerwald-echo": {
+  "verkauft": 5794,
+  "stand": "2026-Q3",
+  "ivw": ["1427"]
  },
  "bergedorfer-zeitung": {
   "verkauft": 95087,
@@ -217,11 +331,29 @@
   "stand": "2026-Q3",
   "ivw": ["1662"]
  },
+ "bielefelder-tageblatt": {
+  "verkauft": 56321,
+  "epaper": 20741,
+  "stand": "2026-Q3",
+  "ivw": ["12043"]
+ },
  "bielefelder-zeitung": {
   "verkauft": 11169,
   "epaper": 3835,
   "stand": "2026-Q3",
   "ivw": ["13157"]
+ },
+ "bietigheimer-zeitung": {
+  "verkauft": 7140,
+  "epaper": 929,
+  "stand": "2026-Q3",
+  "ivw": ["1013"]
+ },
+ "bild": {
+  "verkauft": 900624,
+  "epaper": 280828,
+  "stand": "2026-Q3",
+  "ivw": ["7110"]
  },
  "bitterfelder-zeitung": {
   "verkauft": 7038,
@@ -229,16 +361,40 @@
   "stand": "2026-Q3",
   "ivw": ["2577"]
  },
+ "bocholter-borkener-volksblatt": {
+  "verkauft": 19450,
+  "epaper": 7743,
+  "stand": "2026-Q3",
+  "ivw": ["1011"]
+ },
  "boehme-zeitung": {
   "verkauft": 6451,
   "epaper": 1398,
   "stand": "2026-Q3",
   "ivw": ["1268"]
  },
+ "boennigheimer-zeitung": {
+  "verkauft": 7140,
+  "epaper": 929,
+  "stand": "2026-Q3",
+  "ivw": ["1013"]
+ },
+ "bogener-zeitung": {
+  "verkauft": 23588,
+  "epaper": 6182,
+  "stand": "2026-Q3",
+  "ivw": ["2019"]
+ },
  "bonner-rundschau": {
   "verkauft": 13579,
   "stand": "2026-Q3",
   "ivw": ["12672"]
+ },
+ "borkener-zeitung": {
+  "verkauft": 12834,
+  "epaper": 4533,
+  "stand": "2026-Q3",
+  "ivw": ["1019"]
  },
  "borkumer-zeitung": {
   "verkauft": 466,
@@ -251,6 +407,17 @@
   "epaper": 1258,
   "stand": "2026-Q3",
   "ivw": ["2701"]
+ },
+ "bote-vom-hassgau": {
+  "verkauft": 4502,
+  "stand": "2026-Q3",
+  "ivw": ["11586"]
+ },
+ "bote-vom-untermain": {
+  "verkauft": 13899,
+  "epaper": 1881,
+  "stand": "2026-Q3",
+  "ivw": ["10361"]
  },
  "bramscher-nachrichten": {
   "verkauft": 4185,
@@ -288,17 +455,46 @@
   "stand": "2026-Q3",
   "ivw": ["6661"]
  },
+ "buchloer-zeitung": {
+  "verkauft": 2787,
+  "epaper": 668,
+  "stand": "2026-Q3",
+  "ivw": ["2297"]
+ },
+ "buender-tageblatt": {
+  "verkauft": 7479,
+  "epaper": 2513,
+  "stand": "2026-Q3",
+  "ivw": ["1424"]
+ },
  "burger-volksstimme": {
   "verkauft": 9244,
   "epaper": 1437,
   "stand": "2026-Q3",
   "ivw": ["12664"]
  },
+ "burghauser-anzeiger": {
+  "verkauft": 12248,
+  "stand": "2026-Q3",
+  "ivw": ["1387"]
+ },
+ "butzbacher-zeitung": {
+  "verkauft": 3983,
+  "epaper": 229,
+  "stand": "2026-Q3",
+  "ivw": ["1001"]
+ },
  "buxtehuder-tageblatt": {
   "verkauft": 6068,
   "epaper": 1310,
   "stand": "2026-Q3",
   "ivw": ["1012"]
+ },
+ "bz-berlin": {
+  "verkauft": 56957,
+  "epaper": 20507,
+  "stand": "2026-Q3",
+  "ivw": ["9891"]
  },
  "cannstatter-zeitung": {
   "verkauft": 59889,
@@ -312,11 +508,35 @@
   "stand": "2026-Q3",
   "ivw": ["1028"]
  },
+ "chamer-zeitung": {
+  "verkauft": 13041,
+  "epaper": 3560,
+  "stand": "2026-Q3",
+  "ivw": ["1426"]
+ },
+ "chemnitzer-morgenpost": {
+  "verkauft": 6880,
+  "epaper": 132,
+  "stand": "2026-Q3",
+  "ivw": ["827"]
+ },
  "chemnitzer-zeitung": {
   "verkauft": 24472,
   "epaper": 5770,
   "stand": "2026-Q3",
   "ivw": ["2731"]
+ },
+ "chiemgau-zeitung": {
+  "verkauft": 6055,
+  "epaper": 1957,
+  "stand": "2026-Q3",
+  "ivw": ["3473"]
+ },
+ "coburger-tageblatt": {
+  "verkauft": 6914,
+  "epaper": 949,
+  "stand": "2026-Q3",
+  "ivw": ["1026"]
  },
  "cuxhavener-nachrichten": {
   "verkauft": 6754,
@@ -324,11 +544,22 @@
   "stand": "2026-Q3",
   "ivw": ["1032"]
  },
+ "dachauer-nachrichten": {
+  "verkauft": 11899,
+  "epaper": 3594,
+  "stand": "2026-Q3",
+  "ivw": ["1431"]
+ },
  "darmstaedter-echo": {
   "verkauft": 25391,
   "epaper": 6416,
   "stand": "2026-Q3",
   "ivw": ["1042"]
+ },
+ "deggendorfer-zeitung": {
+  "verkauft": 12841,
+  "stand": "2026-Q3",
+  "ivw": ["6659"]
  },
  "deister-und-weserzeitung": {
   "verkauft": 10783,
@@ -359,6 +590,11 @@
   "stand": "2026-Q3",
   "ivw": ["2384"]
  },
+ "der-bayerwald-bote": {
+  "verkauft": 10616,
+  "stand": "2026-Q3",
+  "ivw": ["1670"]
+ },
  "der-gemeinnuetzige": {
   "verkauft": 7653,
   "epaper": 2645,
@@ -388,6 +624,18 @@
   "stand": "2026-Q3",
   "ivw": ["1428"]
  },
+ "der-neue-tag": {
+  "verkauft": 53367,
+  "epaper": 12230,
+  "stand": "2026-Q3",
+  "ivw": ["1328"]
+ },
+ "der-patriot": {
+  "verkauft": 18323,
+  "epaper": 6709,
+  "stand": "2026-Q3",
+  "ivw": ["1215"]
+ },
  "der-prignitzer": {
   "verkauft": 3090,
   "epaper": 367,
@@ -400,11 +648,28 @@
   "stand": "2026-Q3",
   "ivw": ["3294"]
  },
+ "der-teckbote": {
+  "verkauft": 10470,
+  "epaper": 1850,
+  "stand": "2026-Q3",
+  "ivw": ["1201"]
+ },
+ "die-glocke": {
+  "verkauft": 46159,
+  "epaper": 4891,
+  "stand": "2026-Q3",
+  "ivw": ["1251", "1397"]
+ },
  "die-harke": {
   "verkauft": 11968,
   "epaper": 3259,
   "stand": "2026-Q3",
   "ivw": ["1236"]
+ },
+ "die-kitzinger": {
+  "verkauft": 8277,
+  "stand": "2026-Q3",
+  "ivw": ["5928"]
  },
  "die-neckarquelle": {
   "verkauft": 10500,
@@ -429,6 +694,12 @@
   "stand": "2026-Q3",
   "ivw": ["7590"]
  },
+ "die-welt": {
+  "verkauft": 87576,
+  "epaper": 46148,
+  "stand": "2026-Q3",
+  "ivw": ["6751"]
+ },
  "dieburger-anzeiger": {
   "verkauft": 1341,
   "epaper": 133,
@@ -445,6 +716,12 @@
   "epaper": 3128,
   "stand": "2026-Q3",
   "ivw": ["2351"]
+ },
+ "dingolfinger-anzeiger": {
+  "verkauft": 7707,
+  "epaper": 1898,
+  "stand": "2026-Q3",
+  "ivw": ["1440"]
  },
  "dithmarscher-kurier": {
   "verkauft": 15334,
@@ -470,11 +747,53 @@
   "stand": "2026-Q3",
   "ivw": ["13099"]
  },
+ "donau-anzeiger": {
+  "verkauft": 1321,
+  "epaper": 350,
+  "stand": "2026-Q3",
+  "ivw": ["1660"]
+ },
+ "donau-post": {
+  "verkauft": 4941,
+  "epaper": 1274,
+  "stand": "2026-Q3",
+  "ivw": ["1751"]
+ },
+ "donau-zeitung": {
+  "verkauft": 10546,
+  "epaper": 2160,
+  "stand": "2026-Q3",
+  "ivw": ["1438"]
+ },
+ "donaukurier": {
+  "verkauft": 63841,
+  "epaper": 12829,
+  "stand": "2026-Q3",
+  "ivw": ["1349"]
+ },
+ "donauwoerther-zeitung": {
+  "verkauft": 11738,
+  "epaper": 2487,
+  "stand": "2026-Q3",
+  "ivw": ["1442"]
+ },
  "donnersberger-rundschau": {
   "verkauft": 7855,
   "epaper": 2154,
   "stand": "2026-Q3",
   "ivw": ["1675"]
+ },
+ "dorfener-anzeiger": {
+  "verkauft": 14661,
+  "epaper": 4482,
+  "stand": "2026-Q3",
+  "ivw": ["1463"]
+ },
+ "dorstener-zeitung": {
+  "verkauft": 9894,
+  "epaper": 3540,
+  "stand": "2026-Q3",
+  "ivw": ["5523"]
  },
  "dosse-kurier": {
   "verkauft": 5147,
@@ -482,11 +801,23 @@
   "stand": "2026-Q3",
   "ivw": ["12943"]
  },
+ "dresdner-morgenpost": {
+  "verkauft": 16037,
+  "epaper": 705,
+  "stand": "2026-Q3",
+  "ivw": ["824"]
+ },
  "dresdner-neueste-nachrichten": {
   "verkauft": 9828,
   "epaper": 1163,
   "stand": "2026-Q3",
   "ivw": ["2699"]
+ },
+ "duelmener-zeitung": {
+  "verkauft": 6589,
+  "epaper": 1961,
+  "stand": "2026-Q3",
+  "ivw": ["1758"]
  },
  "eberbacher-nachrichten": {
   "verkauft": 40015,
@@ -498,6 +829,12 @@
   "verkauft": 1041,
   "stand": "2026-Q3",
   "ivw": ["1340"]
+ },
+ "ebersberger-zeitung": {
+  "verkauft": 9974,
+  "epaper": 2863,
+  "stand": "2026-Q3",
+  "ivw": ["1454"]
  },
  "echaz-bote": {
   "verkauft": 31832,
@@ -532,6 +869,11 @@
   "epaper": 3428,
   "stand": "2026-Q3",
   "ivw": ["8263"]
+ },
+ "eichstaetter-kurier": {
+  "verkauft": 6987,
+  "stand": "2026-Q3",
+  "ivw": ["1458"]
  },
  "einbecker-morgenpost": {
   "verkauft": 5064,
@@ -573,11 +915,39 @@
   "stand": "2026-Q3",
   "ivw": ["1651"]
  },
+ "emsdettener-volkszeitung": {
+  "verkauft": 4376,
+  "epaper": 1065,
+  "stand": "2026-Q3",
+  "ivw": ["1342"]
+ },
+ "erdinger-anzeiger": {
+  "verkauft": 14661,
+  "epaper": 4482,
+  "stand": "2026-Q3",
+  "ivw": ["1463"]
+ },
+ "erlanger-nachrichten": {
+  "verkauft": 16642,
+  "stand": "2026-Q3",
+  "ivw": ["2440"]
+ },
  "esslinger-zeitung": {
   "verkauft": 16328,
   "epaper": 2998,
   "stand": "2026-Q3",
   "ivw": ["1824"]
+ },
+ "express": {
+  "verkauft": 23358,
+  "epaper": 2412,
+  "stand": "2026-Q3",
+  "ivw": ["1193"]
+ },
+ "express-duesseldorf": {
+  "verkauft": 3720,
+  "stand": "2026-Q3",
+  "ivw": ["1033"]
  },
  "fehmarnsches-tageblatt": {
   "verkauft": 1739,
@@ -606,17 +976,58 @@
   "stand": "2026-Q3",
   "ivw": ["2733"]
  },
+ "fraenkische-landeszeitung": {
+  "verkauft": 30249,
+  "stand": "2026-Q3",
+  "ivw": ["989"]
+ },
  "fraenkische-nachrichten": {
   "verkauft": 22002,
   "epaper": 6918,
   "stand": "2026-Q3",
   "ivw": ["1301"]
  },
+ "fraenkischer-tag": {
+  "verkauft": 57167,
+  "epaper": 11063,
+  "stand": "2026-Q3",
+  "ivw": ["8274"]
+ },
+ "frankenberger-allgemeine": {
+  "verkauft": 7505,
+  "epaper": 1861,
+  "stand": "2026-Q3",
+  "ivw": ["1479"]
+ },
+ "frankenpost": {
+  "verkauft": 26031,
+  "epaper": 5112,
+  "stand": "2026-Q3",
+  "ivw": ["10589"]
+ },
  "frankenthaler-zeitung": {
   "verkauft": 10515,
   "epaper": 3090,
   "stand": "2026-Q3",
   "ivw": ["1480"]
+ },
+ "frankfurter-allgemeine-zeitung": {
+  "verkauft": 163663,
+  "epaper": 72086,
+  "stand": "2026-Q3",
+  "ivw": ["1056"]
+ },
+ "frankfurter-neue-presse": {
+  "verkauft": 119407,
+  "epaper": 44618,
+  "stand": "2026-Q3",
+  "ivw": ["9945"]
+ },
+ "frankfurter-rundschau": {
+  "verkauft": 119407,
+  "epaper": 44618,
+  "stand": "2026-Q3",
+  "ivw": ["9945"]
  },
  "frankfurter-stadtbote": {
   "verkauft": 4815,
@@ -642,6 +1053,40 @@
   "stand": "2026-Q3",
   "ivw": ["571"]
  },
+ "freilassinger-anzeiger": {
+  "verkauft": 5293,
+  "stand": "2026-Q3",
+  "ivw": ["1259"]
+ },
+ "freisinger-tagblatt": {
+  "verkauft": 10858,
+  "epaper": 3017,
+  "stand": "2026-Q3",
+  "ivw": ["1485"]
+ },
+ "friedberger-allgemeine": {
+  "verkauft": 9351,
+  "epaper": 1858,
+  "stand": "2026-Q3",
+  "ivw": ["1490"]
+ },
+ "fritzlar-homberger-allgemeine": {
+  "verkauft": 9540,
+  "epaper": 2234,
+  "stand": "2026-Q3",
+  "ivw": ["1492"]
+ },
+ "fuerstenfeldbrucker-tagblatt": {
+  "verkauft": 13933,
+  "epaper": 3937,
+  "stand": "2026-Q3",
+  "ivw": ["1494"]
+ },
+ "fuerther-nachrichten": {
+  "verkauft": 15529,
+  "stand": "2026-Q3",
+  "ivw": ["2430"]
+ },
  "fuldaer-zeitung": {
   "verkauft": 17255,
   "epaper": 1178,
@@ -654,6 +1099,12 @@
   "stand": "2026-Q3",
   "ivw": ["416"]
  },
+ "gaeubote": {
+  "verkauft": 9033,
+  "epaper": 1569,
+  "stand": "2026-Q3",
+  "ivw": ["1077"]
+ },
  "gandersheimer-kreisblatt": {
   "verkauft": 2188,
   "epaper": 298,
@@ -665,6 +1116,12 @@
   "epaper": 1955,
   "stand": "2026-Q3",
   "ivw": ["12646"]
+ },
+ "garmisch-partenkirchner-tagblatt": {
+  "verkauft": 12292,
+  "epaper": 3509,
+  "stand": "2026-Q3",
+  "ivw": ["1496"]
  },
  "geislinger-zeitung": {
   "verkauft": 7293,
@@ -695,6 +1152,30 @@
   "epaper": 1437,
   "stand": "2026-Q3",
   "ivw": ["12664"]
+ },
+ "geretsrieder-merkur": {
+  "verkauft": 7052,
+  "epaper": 2130,
+  "stand": "2026-Q3",
+  "ivw": ["1754"]
+ },
+ "germeringer-zeitung": {
+  "verkauft": 13933,
+  "epaper": 3937,
+  "stand": "2026-Q3",
+  "ivw": ["1494"]
+ },
+ "giessener-allgemeine": {
+  "verkauft": 19154,
+  "epaper": 2549,
+  "stand": "2026-Q3",
+  "ivw": ["1842"]
+ },
+ "giessener-anzeiger": {
+  "verkauft": 7234,
+  "epaper": 1085,
+  "stand": "2026-Q3",
+  "ivw": ["12231"]
  },
  "gifhorner-rundschau": {
   "verkauft": 12165,
@@ -737,6 +1218,17 @@
   "stand": "2026-Q3",
   "ivw": ["2630"]
  },
+ "graenzbote": {
+  "verkauft": 12164,
+  "epaper": 3367,
+  "stand": "2026-Q3",
+  "ivw": ["1717"]
+ },
+ "grafenauer-anzeiger": {
+  "verkauft": 8720,
+  "stand": "2026-Q3",
+  "ivw": ["1487"]
+ },
  "grafschafter-nachrichten": {
   "verkauft": 16888,
   "epaper": 5965,
@@ -773,11 +1265,28 @@
   "stand": "2026-Q3",
   "ivw": ["10937"]
  },
+ "guenzburger-zeitung": {
+  "verkauft": 10670,
+  "epaper": 2206,
+  "stand": "2026-Q3",
+  "ivw": ["1511"]
+ },
  "guestrower-anzeiger": {
   "verkauft": 3865,
   "epaper": 533,
   "stand": "2026-Q3",
   "ivw": ["12757"]
+ },
+ "guetersloher-volkszeitung": {
+  "verkauft": 13675,
+  "stand": "2026-Q3",
+  "ivw": ["1512"]
+ },
+ "guetersloher-zeitung": {
+  "verkauft": 56321,
+  "epaper": 20741,
+  "stand": "2026-Q3",
+  "ivw": ["12043"]
  },
  "haff-zeitung": {
   "verkauft": 2001,
@@ -809,11 +1318,35 @@
   "stand": "2026-Q3",
   "ivw": ["1278"]
  },
+ "hallertauer-zeitung": {
+  "verkauft": 4714,
+  "epaper": 1232,
+  "stand": "2026-Q3",
+  "ivw": ["1590"]
+ },
+ "halterner-zeitung": {
+  "verkauft": 5649,
+  "epaper": 2412,
+  "stand": "2026-Q3",
+  "ivw": ["5062"]
+ },
  "hamburger-abendblatt": {
   "verkauft": 95087,
   "epaper": 31857,
   "stand": "2026-Q3",
   "ivw": ["10272"]
+ },
+ "hanauer-anzeiger": {
+  "verkauft": 11981,
+  "epaper": 3394,
+  "stand": "2026-Q3",
+  "ivw": ["1078"]
+ },
+ "handelsblatt": {
+  "verkauft": 109118,
+  "epaper": 87724,
+  "stand": "2026-Q3",
+  "ivw": ["1036"]
  },
  "hannoversche-allgemeine-zeitung": {
   "verkauft": 91461,
@@ -833,6 +1366,11 @@
   "stand": "2026-Q3",
   "ivw": ["204"]
  },
+ "hassfurter-tagblatt": {
+  "verkauft": 4502,
+  "stand": "2026-Q3",
+  "ivw": ["11586"]
+ },
  "havelberger-volksstimme": {
   "verkauft": 15869,
   "epaper": 2497,
@@ -845,6 +1383,17 @@
   "stand": "2026-Q3",
   "ivw": ["1901"]
  },
+ "heidenheimer-neue-presse": {
+  "verkauft": 963,
+  "stand": "2026-Q3",
+  "ivw": ["4982"]
+ },
+ "heidenheimer-zeitung": {
+  "verkauft": 20749,
+  "epaper": 7726,
+  "stand": "2026-Q3",
+  "ivw": ["1073"]
+ },
  "heilbronner-stimme": {
   "verkauft": 55106,
   "epaper": 10989,
@@ -856,6 +1405,12 @@
   "epaper": 177,
   "stand": "2026-Q3",
   "ivw": ["1082"]
+ },
+ "hellweger-anzeiger": {
+  "verkauft": 17864,
+  "epaper": 5394,
+  "stand": "2026-Q3",
+  "ivw": ["6828"]
  },
  "helmstedter-nachrichten": {
   "verkauft": 6777,
@@ -875,11 +1430,22 @@
   "stand": "2026-Q3",
   "ivw": ["2351"]
  },
+ "herforder-kreisanzeiger": {
+  "verkauft": 8322,
+  "epaper": 3692,
+  "stand": "2026-Q3",
+  "ivw": ["1526"]
+ },
  "herforder-kreisblatt": {
   "verkauft": 6808,
   "epaper": 1844,
   "stand": "2026-Q3",
   "ivw": ["13130", "13124"]
+ },
+ "hersbrucker-zeitung": {
+  "verkauft": 4023,
+  "stand": "2026-Q3",
+  "ivw": ["2444"]
  },
  "hersfelder-zeitung": {
   "verkauft": 8186,
@@ -887,11 +1453,28 @@
   "stand": "2026-Q3",
   "ivw": ["1085"]
  },
+ "hertener-allgemeine": {
+  "verkauft": 4815,
+  "epaper": 1028,
+  "stand": "2026-Q3",
+  "ivw": ["3538"]
+ },
+ "heuberger-bote": {
+  "verkauft": 12164,
+  "epaper": 3367,
+  "stand": "2026-Q3",
+  "ivw": ["1717"]
+ },
  "hildesheimer-allgemeine-zeitung": {
   "verkauft": 21022,
   "epaper": 4041,
   "stand": "2026-Q3",
   "ivw": ["1083"]
+ },
+ "hilpoltsteiner-kurier": {
+  "verkauft": 2419,
+  "stand": "2026-Q3",
+  "ivw": ["1528"]
  },
  "hinterlaender-anzeiger": {
   "verkauft": 5768,
@@ -899,17 +1482,34 @@
   "stand": "2026-Q3",
   "ivw": ["2352"]
  },
+ "hna": {
+  "verkauft": 123735,
+  "epaper": 25588,
+  "stand": "2026-Q3",
+  "ivw": ["1197"]
+ },
  "hockenheimer-tageszeitung": {
   "verkauft": 10063,
   "epaper": 3279,
   "stand": "2026-Q3",
   "ivw": ["1286"]
  },
+ "hoechster-kreisblatt": {
+  "verkauft": 18843,
+  "stand": "2026-Q3",
+  "ivw": ["4243"]
+ },
  "hoextersche-zeitung": {
   "verkauft": 14616,
   "epaper": 4737,
   "stand": "2026-Q3",
   "ivw": ["1531"]
+ },
+ "hofgeismarer-allgemeine": {
+  "verkauft": 10874,
+  "epaper": 2616,
+  "stand": "2026-Q3",
+  "ivw": ["1532"]
  },
  "hohenloher-tagblatt": {
   "verkauft": 10062,
@@ -945,6 +1545,12 @@
   "stand": "2026-Q3",
   "ivw": ["1238"]
  },
+ "holzkirchner-merkur": {
+  "verkauft": 13439,
+  "epaper": 3703,
+  "stand": "2026-Q3",
+  "ivw": ["1602"]
+ },
  "hoyerswerdaer-tageblatt": {
   "verkauft": 3652,
   "epaper": 781,
@@ -962,11 +1568,41 @@
   "stand": "2026-Q3",
   "ivw": ["12951"]
  },
+ "ibbenbuerener-volkszeitung": {
+  "verkauft": 13947,
+  "epaper": 3168,
+  "stand": "2026-Q3",
+  "ivw": ["1186"]
+ },
+ "illertisser-zeitung": {
+  "verkauft": 6810,
+  "epaper": 1263,
+  "stand": "2026-Q3",
+  "ivw": ["1540"]
+ },
+ "ipf-und-jagst-zeitung": {
+  "verkauft": 6073,
+  "epaper": 1276,
+  "stand": "2026-Q3",
+  "ivw": ["1459"]
+ },
+ "isar-loisachbote": {
+  "verkauft": 7052,
+  "epaper": 2130,
+  "stand": "2026-Q3",
+  "ivw": ["1754"]
+ },
  "isenhagener-kreisblatt": {
   "verkauft": 4785,
   "epaper": 1877,
   "stand": "2026-Q3",
   "ivw": ["1324"]
+ },
+ "iserlohner-kreisanzeiger-und-zeitung": {
+  "verkauft": 9592,
+  "epaper": 2440,
+  "stand": "2026-Q3",
+  "ivw": ["1912"]
  },
  "jessener-land": {
   "verkauft": 11321,
@@ -979,6 +1615,11 @@
   "epaper": 1584,
   "stand": "2026-Q3",
   "ivw": ["1187"]
+ },
+ "kehler-zeitung": {
+  "verkauft": 3591,
+  "stand": "2026-Q3",
+  "ivw": ["1547"]
  },
  "kieler-nachrichten": {
   "verkauft": 46334,
@@ -1010,11 +1651,28 @@
   "stand": "2026-Q3",
   "ivw": ["1192"]
  },
+ "koenigsbrunner-zeitung": {
+  "verkauft": 10867,
+  "epaper": 2175,
+  "stand": "2026-Q3",
+  "ivw": ["1687"]
+ },
  "koethener-zeitung": {
   "verkauft": 5302,
   "epaper": 896,
   "stand": "2026-Q3",
   "ivw": ["2584"]
+ },
+ "koetztinger-umschau": {
+  "verkauft": 5794,
+  "stand": "2026-Q3",
+  "ivw": ["1427"]
+ },
+ "koetztinger-zeitung": {
+  "verkauft": 8493,
+  "epaper": 2122,
+  "stand": "2026-Q3",
+  "ivw": ["1555"]
  },
  "kornwestheimer-zeitung": {
   "verkauft": 1614,
@@ -1028,6 +1686,12 @@
   "stand": "2026-Q3",
   "ivw": ["5502"]
  },
+ "kreis-anzeiger": {
+  "verkauft": 7139,
+  "epaper": 1094,
+  "stand": "2026-Q3",
+  "ivw": ["1421"]
+ },
  "kreisnachrichten-calw": {
   "verkauft": 7936,
   "epaper": 1588,
@@ -1039,6 +1703,12 @@
   "epaper": 1430,
   "stand": "2026-Q3",
   "ivw": ["1002"]
+ },
+ "kreiszeitung-fuer-hoexter-und-warburg": {
+  "verkauft": 17768,
+  "epaper": 5930,
+  "stand": "2026-Q3",
+  "ivw": ["13206"]
  },
  "kreiszeitung-syke": {
   "verkauft": 30140,
@@ -1058,11 +1728,27 @@
   "stand": "2026-Q3",
   "ivw": ["12943"]
  },
+ "lahrer-anzeiger": {
+  "verkauft": 10618,
+  "stand": "2026-Q3",
+  "ivw": ["1999"]
+ },
  "lahrer-zeitung": {
   "verkauft": 5865,
   "epaper": 1149,
   "stand": "2026-Q3",
   "ivw": ["1351"]
+ },
+ "landauer-neue-presse": {
+  "verkauft": 577,
+  "stand": "2026-Q3",
+  "ivw": ["1567"]
+ },
+ "landauer-zeitung": {
+  "verkauft": 6971,
+  "epaper": 1597,
+  "stand": "2026-Q3",
+  "ivw": ["1568"]
  },
  "landeszeitung-fuer-die-lueneburger-heide": {
   "verkauft": 19643,
@@ -1076,6 +1762,18 @@
   "stand": "2026-Q3",
   "ivw": ["1317"]
  },
+ "landsberger-tagblatt": {
+  "verkauft": 11181,
+  "epaper": 2137,
+  "stand": "2026-Q3",
+  "ivw": ["1570"]
+ },
+ "landshuter-zeitung": {
+  "verkauft": 30334,
+  "epaper": 8011,
+  "stand": "2026-Q3",
+  "ivw": ["1950"]
+ },
  "lauenburgische-nachrichten": {
   "verkauft": 5914,
   "epaper": 1827,
@@ -1087,6 +1785,12 @@
   "epaper": 6256,
   "stand": "2026-Q3",
   "ivw": ["2242"]
+ },
+ "lauterbacher-anzeiger": {
+  "verkauft": 4156,
+  "epaper": 677,
+  "stand": "2026-Q3",
+  "ivw": ["1575"]
  },
  "leine-deister-zeitung": {
   "verkauft": 3219,
@@ -1111,11 +1815,35 @@
   "stand": "2026-Q3",
   "ivw": ["1578"]
  },
+ "lindauer-zeitung": {
+  "verkauft": 4038,
+  "epaper": 886,
+  "stand": "2026-Q3",
+  "ivw": ["1581"]
+ },
  "lingener-tagespost": {
   "verkauft": 15037,
   "epaper": 5250,
   "stand": "2026-Q3",
   "ivw": ["1582"]
+ },
+ "lippische-landes-zeitung": {
+  "verkauft": 23058,
+  "epaper": 4404,
+  "stand": "2026-Q3",
+  "ivw": ["1038"]
+ },
+ "loehner-nachrichten": {
+  "verkauft": 9047,
+  "epaper": 3075,
+  "stand": "2026-Q3",
+  "ivw": ["1643"]
+ },
+ "lohrer-echo": {
+  "verkauft": 4823,
+  "epaper": 636,
+  "stand": "2026-Q3",
+  "ivw": ["13300"]
  },
  "ludwigsburger-kreiszeitung": {
   "verkauft": 33202,
@@ -1147,6 +1875,12 @@
   "stand": "2026-Q3",
   "ivw": ["1214"]
  },
+ "luedenscheider-nachrichten": {
+  "verkauft": 22459,
+  "epaper": 8817,
+  "stand": "2026-Q3",
+  "ivw": ["1207"]
+ },
  "maerkische-allgemeine": {
   "verkauft": 45748,
   "epaper": 13356,
@@ -1165,11 +1899,29 @@
   "stand": "2026-Q3",
   "ivw": ["2669"]
  },
+ "main-echo": {
+  "verkauft": 47768,
+  "epaper": 7597,
+  "stand": "2026-Q3",
+  "ivw": ["993"]
+ },
+ "main-post": {
+  "verkauft": 88875,
+  "epaper": 19505,
+  "stand": "2026-Q3",
+  "ivw": ["1710"]
+ },
  "main-spitze": {
   "verkauft": 6027,
   "epaper": 1380,
   "stand": "2026-Q3",
   "ivw": ["10934"]
+ },
+ "mangfall-bote": {
+  "verkauft": 10906,
+  "epaper": 3864,
+  "stand": "2026-Q3",
+  "ivw": ["1383"]
  },
  "mannheimer-morgen": {
   "verkauft": 41372,
@@ -1200,6 +1952,12 @@
   "stand": "2026-Q3",
   "ivw": ["1285"]
  },
+ "marler-zeitung": {
+  "verkauft": 6659,
+  "epaper": 1531,
+  "stand": "2026-Q3",
+  "ivw": ["3537"]
+ },
  "marner-zeitung": {
   "verkauft": 15334,
   "epaper": 4339,
@@ -1212,6 +1970,12 @@
   "stand": "2026-Q3",
   "ivw": ["2383"]
  },
+ "meinerzhagener-zeitung": {
+  "verkauft": 22459,
+  "epaper": 8817,
+  "stand": "2026-Q3",
+  "ivw": ["1207"]
+ },
  "meininger-tageblatt": {
   "verkauft": 10660,
   "epaper": 2036,
@@ -1223,6 +1987,18 @@
   "epaper": 2086,
   "stand": "2026-Q3",
   "ivw": ["1595"]
+ },
+ "melsunger-allgemeine": {
+  "verkauft": 5801,
+  "epaper": 1432,
+  "stand": "2026-Q3",
+  "ivw": ["1596"]
+ },
+ "memminger-zeitung": {
+  "verkauft": 13933,
+  "epaper": 2966,
+  "stand": "2026-Q3",
+  "ivw": ["1229"]
  },
  "meppener-tagespost": {
   "verkauft": 13904,
@@ -1242,6 +2018,30 @@
   "stand": "2026-Q3",
   "ivw": ["1266"]
  },
+ "miesbacher-merkur": {
+  "verkauft": 13439,
+  "epaper": 3703,
+  "stand": "2026-Q3",
+  "ivw": ["1602"]
+ },
+ "mindelheimer-zeitung": {
+  "verkauft": 10333,
+  "epaper": 2146,
+  "stand": "2026-Q3",
+  "ivw": ["1910"]
+ },
+ "mindener-tageblatt": {
+  "verkauft": 19445,
+  "epaper": 4478,
+  "stand": "2026-Q3",
+  "ivw": ["1225"]
+ },
+ "mittelbayerische-zeitung": {
+  "verkauft": 68860,
+  "epaper": 14061,
+  "stand": "2026-Q3",
+  "ivw": ["1267"]
+ },
  "mitteldeutsche-zeitung": {
   "verkauft": 124815,
   "epaper": 23394,
@@ -1254,11 +2054,23 @@
   "stand": "2026-Q3",
   "ivw": ["1631"]
  },
+ "mittelschwaebische-nachrichten": {
+  "verkauft": 5740,
+  "epaper": 1224,
+  "stand": "2026-Q3",
+  "ivw": ["1563"]
+ },
  "mittweidaer-zeitung": {
   "verkauft": 4785,
   "epaper": 996,
   "stand": "2026-Q3",
   "ivw": ["2737"]
+ },
+ "moosburger-zeitung": {
+  "verkauft": 30334,
+  "epaper": 8011,
+  "stand": "2026-Q3",
+  "ivw": ["1950"]
  },
  "mosbacher-nachrichten": {
   "verkauft": 9445,
@@ -1272,6 +2084,18 @@
   "stand": "2026-Q3",
   "ivw": ["1228"]
  },
+ "muehldorfer-anzeiger": {
+  "verkauft": 13078,
+  "epaper": 4719,
+  "stand": "2026-Q3",
+  "ivw": ["1611"]
+ },
+ "muenchner-merkur": {
+  "verkauft": 159265,
+  "epaper": 45881,
+  "stand": "2026-Q3",
+  "ivw": ["2278"]
+ },
  "muendener-allgemeine": {
   "verkauft": 3904,
   "epaper": 868,
@@ -1283,6 +2107,18 @@
   "epaper": 4581,
   "stand": "2026-Q3",
   "ivw": ["1027"]
+ },
+ "muensterlaendische-volkszeitung": {
+  "verkauft": 11497,
+  "epaper": 2584,
+  "stand": "2026-Q3",
+  "ivw": ["1265"]
+ },
+ "muensterland-zeitung": {
+  "verkauft": 13309,
+  "epaper": 5696,
+  "stand": "2026-Q3",
+  "ivw": ["1381"]
  },
  "muenstersche-zeitung": {
   "verkauft": 44752,
@@ -1301,6 +2137,12 @@
   "epaper": 1387,
   "stand": "2026-Q3",
   "ivw": ["6062"]
+ },
+ "murnauer-tagblatt": {
+  "verkauft": 12292,
+  "epaper": 3509,
+  "stand": "2026-Q3",
+  "ivw": ["1496"]
  },
  "murrhardter-zeitung": {
   "verkauft": 1292,
@@ -1336,11 +2178,28 @@
   "stand": "2026-Q3",
   "ivw": ["1000"]
  },
+ "neu-isenburger-neue-presse": {
+  "verkauft": 10693,
+  "stand": "2026-Q3",
+  "ivw": ["9949"]
+ },
+ "neu-ulmer-zeitung": {
+  "verkauft": 6439,
+  "epaper": 1117,
+  "stand": "2026-Q3",
+  "ivw": ["1632"]
+ },
  "neubrandenburger-zeitung": {
   "verkauft": 7996,
   "epaper": 1369,
   "stand": "2026-Q3",
   "ivw": ["1810"]
+ },
+ "neuburger-rundschau": {
+  "verkauft": 6904,
+  "epaper": 1115,
+  "stand": "2026-Q3",
+  "ivw": ["1623"]
  },
  "neue-deister-zeitung": {
   "verkauft": 4278,
@@ -1354,11 +2213,23 @@
   "stand": "2026-Q3",
   "ivw": ["2002"]
  },
+ "neue-presse-coburg": {
+  "verkauft": 11886,
+  "epaper": 2223,
+  "stand": "2026-Q3",
+  "ivw": ["1030"]
+ },
  "neue-presse-hannover": {
   "verkauft": 91461,
   "epaper": 26683,
   "stand": "2026-Q3",
   "ivw": ["1888"]
+ },
+ "neue-westfaelische": {
+  "verkauft": 235431,
+  "epaper": 81029,
+  "stand": "2026-Q3",
+  "ivw": ["9788", "1021"]
  },
  "neue-wuerttembergische-zeitung": {
   "verkauft": 18813,
@@ -1371,6 +2242,17 @@
   "epaper": 1678,
   "stand": "2026-Q3",
   "ivw": ["2585"]
+ },
+ "neumarkter-anzeiger": {
+  "verkauft": 13078,
+  "epaper": 4719,
+  "stand": "2026-Q3",
+  "ivw": ["1611"]
+ },
+ "neumarkter-tagblatt": {
+  "verkauft": 9969,
+  "stand": "2026-Q3",
+  "ivw": ["1626"]
  },
  "neuss-grevenbroicher-zeitung": {
   "verkauft": 19326,
@@ -1389,6 +2271,12 @@
   "epaper": 1917,
   "stand": "2026-Q3",
   "ivw": ["1420"]
+ },
+ "nordbayerischer-kurier": {
+  "verkauft": 19103,
+  "epaper": 3479,
+  "stand": "2026-Q3",
+  "ivw": ["1007"]
  },
  "norddeutsche-neueste-nachrichten": {
   "verkauft": 2654,
@@ -1436,11 +2324,23 @@
   "stand": "2026-Q3",
   "ivw": ["1992"]
  },
+ "nrz": {
+  "verkauft": 282448,
+  "epaper": 77658,
+  "stand": "2026-Q3",
+  "ivw": ["1343"]
+ },
  "nuertinger-zeitung": {
   "verkauft": 14590,
   "epaper": 3704,
   "stand": "2026-Q3",
   "ivw": ["1242"]
+ },
+ "oberbayerisches-volksblatt": {
+  "verkauft": 62308,
+  "epaper": 21884,
+  "stand": "2026-Q3",
+  "ivw": ["1261"]
  },
  "oberbergische-volkszeitung": {
   "verkauft": 10046,
@@ -1463,6 +2363,18 @@
   "epaper": 11407,
   "stand": "2026-Q3",
   "ivw": ["1227"]
+ },
+ "oberhessische-zeitung": {
+  "verkauft": 3827,
+  "epaper": 560,
+  "stand": "2026-Q3",
+  "ivw": ["997"]
+ },
+ "obermain-tagblatt": {
+  "verkauft": 7880,
+  "epaper": 1516,
+  "stand": "2026-Q3",
+  "ivw": ["1203"]
  },
  "odenwaelder-echo": {
   "verkauft": 6388,
@@ -1493,6 +2405,18 @@
   "epaper": 1589,
   "stand": "2026-Q3",
   "ivw": ["1560"]
+ },
+ "offenbach-post": {
+  "verkauft": 24529,
+  "epaper": 7678,
+  "stand": "2026-Q3",
+  "ivw": ["1356"]
+ },
+ "offenburger-tageblatt": {
+  "verkauft": 33188,
+  "epaper": 8923,
+  "stand": "2026-Q3",
+  "ivw": ["1357"]
  },
  "oldenburger-kreiszeitung": {
   "verkauft": 10621,
@@ -1529,6 +2453,11 @@
   "epaper": 2497,
   "stand": "2026-Q3",
   "ivw": ["12652"]
+ },
+ "osterhofener-zeitung": {
+  "verkauft": 12841,
+  "stand": "2026-Q3",
+  "ivw": ["6659"]
  },
  "osterholzer-kreisblatt": {
   "verkauft": 7826,
@@ -1588,6 +2517,12 @@
   "stand": "2026-Q3",
   "ivw": ["2621"]
  },
+ "paderborner-kreiszeitung": {
+  "verkauft": 36115,
+  "epaper": 12528,
+  "stand": "2026-Q3",
+  "ivw": ["13212"]
+ },
  "parchimer-zeitung": {
   "verkauft": 2659,
   "epaper": 404,
@@ -1600,6 +2535,12 @@
   "stand": "2026-Q3",
   "ivw": ["1817"]
  },
+ "passauer-neue-presse": {
+  "verkauft": 122967,
+  "epaper": 19563,
+  "stand": "2026-Q3",
+  "ivw": ["1254"]
+ },
  "peiner-allgemeine-zeitung": {
   "verkauft": 9386,
   "epaper": 2457,
@@ -1611,6 +2552,12 @@
   "epaper": 1207,
   "stand": "2026-Q3",
   "ivw": ["1503"]
+ },
+ "penzberger-merkur": {
+  "verkauft": 10169,
+  "epaper": 2986,
+  "stand": "2026-Q3",
+  "ivw": ["1739"]
  },
  "pfaelzer-tageblatt": {
   "verkauft": 39596,
@@ -1629,6 +2576,11 @@
   "epaper": 396,
   "stand": "2026-Q3",
   "ivw": ["1368"]
+ },
+ "pfaffenhofener-kurier": {
+  "verkauft": 9010,
+  "stand": "2026-Q3",
+  "ivw": ["1654"]
  },
  "pforzheimer-kurier": {
   "verkauft": 2839,
@@ -1657,6 +2609,17 @@
   "verkauft": 5864,
   "stand": "2026-Q3",
   "ivw": ["1256"]
+ },
+ "plattlinger-anzeiger": {
+  "verkauft": 1321,
+  "epaper": 350,
+  "stand": "2026-Q3",
+  "ivw": ["1660"]
+ },
+ "plattlinger-zeitung": {
+  "verkauft": 12841,
+  "stand": "2026-Q3",
+  "ivw": ["6659"]
  },
  "plauener-zeitung": {
   "verkauft": 10160,
@@ -1704,6 +2667,24 @@
   "stand": "2026-Q3",
   "ivw": ["1587"]
  },
+ "recklinghaeuser-zeitung": {
+  "verkauft": 29591,
+  "epaper": 7134,
+  "stand": "2026-Q3",
+  "ivw": ["1264"]
+ },
+ "recklinghaeuser-zeitung-ostvest": {
+  "verkauft": 7651,
+  "epaper": 1883,
+  "stand": "2026-Q3",
+  "ivw": ["13290"]
+ },
+ "regensburger-zeitung": {
+  "verkauft": 4941,
+  "epaper": 1274,
+  "stand": "2026-Q3",
+  "ivw": ["1751"]
+ },
  "regionale-rundschau": {
   "verkauft": 6980,
   "epaper": 1871,
@@ -1715,6 +2696,11 @@
   "epaper": 1072,
   "stand": "2026-Q3",
   "ivw": ["2759"]
+ },
+ "reichenhaller-tagblatt": {
+  "verkauft": 5293,
+  "stand": "2026-Q3",
+  "ivw": ["1259"]
  },
  "rems-zeitung": {
   "verkauft": 9357,
@@ -1739,6 +2725,11 @@
   "epaper": 959,
   "stand": "2026-Q3",
   "ivw": ["1266"]
+ },
+ "rheda-wiedenbruecker-zeitung": {
+  "verkauft": 13675,
+  "stand": "2026-Q3",
+  "ivw": ["1512"]
  },
  "rheiderland-zeitung": {
   "verkauft": 3541,
@@ -1797,11 +2788,29 @@
   "stand": "2026-Q3",
   "ivw": ["1041", "1801", "1604", "1726", "1557", "1450", "1552", "1497", "1606", "1745", "1648"]
  },
+ "rhoen-und-saalepost": {
+  "verkauft": 4663,
+  "epaper": 574,
+  "stand": "2026-Q3",
+  "ivw": ["10921"]
+ },
+ "rhoen-und-streubote": {
+  "verkauft": 4663,
+  "epaper": 574,
+  "stand": "2026-Q3",
+  "ivw": ["10921"]
+ },
  "ribnitz-damgartener-zeitung": {
   "verkauft": 5670,
   "epaper": 913,
   "stand": "2026-Q3",
   "ivw": ["2120"]
+ },
+ "rieser-nachrichten": {
+  "verkauft": 8892,
+  "epaper": 1994,
+  "stand": "2026-Q3",
+  "ivw": ["1634"]
  },
  "rochlitzer-zeitung": {
   "verkauft": 3485,
@@ -1815,11 +2824,28 @@
   "stand": "2026-Q3",
   "ivw": ["5934"]
  },
+ "rotenburg-bebraer-allgemeine": {
+  "verkauft": 4931,
+  "epaper": 939,
+  "stand": "2026-Q3",
+  "ivw": ["1676"]
+ },
  "rotenburger-kreiszeitung": {
   "verkauft": 6665,
   "epaper": 2027,
   "stand": "2026-Q3",
   "ivw": ["1257"]
+ },
+ "rottaler-anzeiger": {
+  "verkauft": 6945,
+  "stand": "2026-Q3",
+  "ivw": ["1455"]
+ },
+ "rottenburger-anzeiger": {
+  "verkauft": 30334,
+  "epaper": 8011,
+  "stand": "2026-Q3",
+  "ivw": ["1950"]
  },
  "ruegener-zeitung": {
   "verkauft": 6336,
@@ -1832,6 +2858,12 @@
   "epaper": 1380,
   "stand": "2026-Q3",
   "ivw": ["10934"]
+ },
+ "ruhr-nachrichten": {
+  "verkauft": 55887,
+  "epaper": 17435,
+  "stand": "2026-Q3",
+  "ivw": ["6827"]
  },
  "rundschau-fuer-den-schwaebischen-wald": {
   "verkauft": 3083,
@@ -1851,11 +2883,23 @@
   "stand": "2026-Q3",
   "ivw": ["12943"]
  },
+ "saale-zeitung": {
+  "verkauft": 7837,
+  "epaper": 1294,
+  "stand": "2026-Q3",
+  "ivw": ["1195"]
+ },
  "saarbruecker-zeitung": {
   "verkauft": 71149,
   "epaper": 10520,
   "stand": "2026-Q3",
   "ivw": ["12813"]
+ },
+ "sachsenheimer-zeitung": {
+  "verkauft": 7140,
+  "epaper": 929,
+  "stand": "2026-Q3",
+  "ivw": ["1013"]
  },
  "saechsische-zeitung": {
   "verkauft": 109117,
@@ -1940,10 +2984,27 @@
   "stand": "2026-Q3",
   "ivw": ["276"]
  },
+ "schongauer-nachrichten": {
+  "verkauft": 7454,
+  "epaper": 2060,
+  "stand": "2026-Q3",
+  "ivw": ["1279"]
+ },
  "schorndorfer-nachrichten": {
   "verkauft": 7836,
   "stand": "2026-Q3",
   "ivw": ["1281"]
+ },
+ "schrobenhausener-zeitung": {
+  "verkauft": 4648,
+  "stand": "2026-Q3",
+  "ivw": ["1686"]
+ },
+ "schwabmuenchner-allgemeine": {
+  "verkauft": 10867,
+  "epaper": 2175,
+  "stand": "2026-Q3",
+  "ivw": ["1687"]
  },
  "schwaebische-post": {
   "verkauft": 23845,
@@ -1951,11 +3012,23 @@
   "stand": "2026-Q3",
   "ivw": ["1330"]
  },
+ "schwaebische-zeitung": {
+  "verkauft": 113675,
+  "epaper": 33038,
+  "stand": "2026-Q3",
+  "ivw": ["1212"]
+ },
  "schwaebisches-tagblatt": {
   "verkauft": 26633,
   "epaper": 2247,
   "stand": "2026-Q3",
   "ivw": ["1299"]
+ },
+ "schwaelmer-allgemeine": {
+  "verkauft": 5421,
+  "epaper": 1252,
+  "stand": "2026-Q3",
+  "ivw": ["1690"]
  },
  "schwarzenberger-zeitung": {
   "verkauft": 4024,
@@ -1968,6 +3041,16 @@
   "epaper": 16946,
   "stand": "2026-Q3",
   "ivw": ["1245"]
+ },
+ "schwarzwald-zeitung": {
+  "verkauft": 4141,
+  "stand": "2026-Q3",
+  "ivw": ["1752"]
+ },
+ "schweinfurter-tagblatt": {
+  "verkauft": 26937,
+  "stand": "2026-Q3",
+  "ivw": ["1642"]
  },
  "schweriner-volkszeitung": {
   "verkauft": 39209,
@@ -1999,6 +3082,12 @@
   "stand": "2026-Q3",
   "ivw": ["1273"]
  },
+ "siegener-zeitung": {
+  "verkauft": 31487,
+  "epaper": 6917,
+  "stand": "2026-Q3",
+  "ivw": ["1276"]
+ },
  "sindelfinger-zeitung-boeblinger-zeitung": {
   "verkauft": 9995,
   "epaper": 3666,
@@ -2010,6 +3099,12 @@
   "epaper": 2169,
   "stand": "2026-Q3",
   "ivw": ["1701"]
+ },
+ "soester-anzeiger": {
+  "verkauft": 26374,
+  "epaper": 11111,
+  "stand": "2026-Q3",
+  "ivw": ["1362"]
  },
  "solinger-morgenpost": {
   "verkauft": 2151,
@@ -2053,6 +3148,12 @@
   "stand": "2026-Q3",
   "ivw": ["11599"]
  },
+ "starnberger-merkur": {
+  "verkauft": 8848,
+  "epaper": 2842,
+  "stand": "2026-Q3",
+  "ivw": ["1705"]
+ },
  "stassfurter-volksstimme": {
   "verkauft": 4870,
   "epaper": 698,
@@ -2088,6 +3189,12 @@
   "stand": "2026-Q3",
   "ivw": ["2121"]
  },
+ "straubinger-tagblatt": {
+  "verkauft": 23588,
+  "epaper": 6182,
+  "stand": "2026-Q3",
+  "ivw": ["2019"]
+ },
  "strelitzer-zeitung": {
   "verkauft": 3781,
   "epaper": 461,
@@ -2106,6 +3213,24 @@
   "stand": "2026-Q3",
   "ivw": ["1290"]
  },
+ "sueddeutsche-zeitung": {
+  "verkauft": 228979,
+  "epaper": 100487,
+  "stand": "2026-Q3",
+  "ivw": ["1221"]
+ },
+ "suederlaender-tageblatt": {
+  "verkauft": 22459,
+  "epaper": 8817,
+  "stand": "2026-Q3",
+  "ivw": ["1207"]
+ },
+ "suederlaender-volksfreund": {
+  "verkauft": 22459,
+  "epaper": 8817,
+  "stand": "2026-Q3",
+  "ivw": ["1207"]
+ },
  "suedhessen-morgen": {
   "verkauft": 4733,
   "epaper": 1455,
@@ -2117,6 +3242,11 @@
   "epaper": 23224,
   "stand": "2026-Q3",
   "ivw": ["2610"]
+ },
+ "suedostbayerische-rundschau": {
+  "verkauft": 3241,
+  "stand": "2026-Q3",
+  "ivw": ["10379"]
  },
  "suedthueringer-zeitung": {
   "verkauft": 17410,
@@ -2134,6 +3264,12 @@
   "verkauft": 7637,
   "stand": "2026-Q3",
   "ivw": ["1436"]
+ },
+ "sulzbach-rosenberger-zeitung": {
+  "verkauft": 4625,
+  "epaper": 987,
+  "stand": "2026-Q3",
+  "ivw": ["2132"]
  },
  "syker-kurier": {
   "verkauft": 6980,
@@ -2158,6 +3294,22 @@
   "stand": "2026-Q3",
   "ivw": ["1355"]
  },
+ "taunus-zeitung": {
+  "verkauft": 12803,
+  "stand": "2026-Q3",
+  "ivw": ["4244"]
+ },
+ "taz": {
+  "verkauft": 43696,
+  "stand": "2026-Q3",
+  "ivw": ["12572"]
+ },
+ "tegernseer-zeitung": {
+  "verkauft": 13439,
+  "epaper": 3703,
+  "stand": "2026-Q3",
+  "ivw": ["1602"]
+ },
  "templiner-zeitung": {
   "verkauft": 2166,
   "epaper": 448,
@@ -2181,17 +3333,45 @@
   "stand": "2026-Q3",
   "ivw": ["2621"]
  },
+ "toelzer-kurier": {
+  "verkauft": 8618,
+  "epaper": 2704,
+  "stand": "2026-Q3",
+  "ivw": ["1716"]
+ },
  "torgauer-zeitung": {
   "verkauft": 4287,
   "epaper": 722,
   "stand": "2026-Q3",
   "ivw": ["4916"]
  },
+ "traunreuter-anzeiger": {
+  "verkauft": 7445,
+  "stand": "2026-Q3",
+  "ivw": ["10378"]
+ },
  "trierischer-volksfreund": {
   "verkauft": 47337,
   "epaper": 8710,
   "stand": "2026-Q3",
   "ivw": ["1298"]
+ },
+ "trossinger-zeitung": {
+  "verkauft": 12164,
+  "epaper": 3367,
+  "stand": "2026-Q3",
+  "ivw": ["1717"]
+ },
+ "trostberger-tagblatt": {
+  "verkauft": 7445,
+  "stand": "2026-Q3",
+  "ivw": ["10378"]
+ },
+ "tz-muenchen": {
+  "verkauft": 64059,
+  "epaper": 4369,
+  "stand": "2026-Q3",
+  "ivw": ["1371"]
  },
  "uckermark-anzeiger": {
   "verkauft": 4008,
@@ -2222,6 +3402,17 @@
   "stand": "2026-Q3",
   "ivw": ["2125"]
  },
+ "usinger-anzeiger": {
+  "verkauft": 3078,
+  "epaper": 477,
+  "stand": "2026-Q3",
+  "ivw": ["1305"]
+ },
+ "usinger-neue-presse": {
+  "verkauft": 12803,
+  "stand": "2026-Q3",
+  "ivw": ["4244"]
+ },
  "vaihinger-kreiszeitung": {
   "verkauft": 4797,
   "epaper": 782,
@@ -2239,6 +3430,28 @@
   "stand": "2026-Q3",
   "ivw": ["1331"]
  },
+ "viechtacher-anzeiger": {
+  "verkauft": 8493,
+  "epaper": 2122,
+  "stand": "2026-Q3",
+  "ivw": ["1555"]
+ },
+ "viechtacher-bayerwald-bote": {
+  "verkauft": 10616,
+  "stand": "2026-Q3",
+  "ivw": ["1670"]
+ },
+ "vilsbiburger-zeitung": {
+  "verkauft": 7526,
+  "epaper": 2084,
+  "stand": "2026-Q3",
+  "ivw": ["1729"]
+ },
+ "vilshofener-anzeiger": {
+  "verkauft": 4864,
+  "stand": "2026-Q3",
+  "ivw": ["1730"]
+ },
  "visselhoeveder-nachrichten": {
   "verkauft": 6665,
   "epaper": 2027,
@@ -2251,11 +3464,21 @@
   "stand": "2026-Q3",
   "ivw": ["13136"]
  },
+ "volksblatt-wuerzburg": {
+  "verkauft": 42433,
+  "stand": "2026-Q3",
+  "ivw": ["2053"]
+ },
  "volksstimme": {
   "verkauft": 140444,
   "epaper": 25723,
   "stand": "2026-Q3",
   "ivw": ["137", "138"]
+ },
+ "volkszeitung-schweinfurt": {
+  "verkauft": 26937,
+  "stand": "2026-Q3",
+  "ivw": ["1642"]
  },
  "vorpommern-kurier": {
   "verkauft": 3369,
@@ -2274,6 +3497,12 @@
   "stand": "2026-Q3",
   "ivw": ["1199"]
  },
+ "waldkraiburger-nachrichten": {
+  "verkauft": 13078,
+  "epaper": 4719,
+  "stand": "2026-Q3",
+  "ivw": ["1611"]
+ },
  "walsroder-zeitung": {
   "verkauft": 9436,
   "epaper": 3525,
@@ -2285,6 +3514,17 @@
   "epaper": 1005,
   "stand": "2026-Q3",
   "ivw": ["281"]
+ },
+ "warendorfer-tageblatt": {
+  "verkauft": 5455,
+  "stand": "2026-Q3",
+  "ivw": ["1734"]
+ },
+ "wasserburger-zeitung": {
+  "verkauft": 10290,
+  "epaper": 3585,
+  "stand": "2026-Q3",
+  "ivw": ["1737"]
  },
  "wedel-schulauer-tageblatt": {
   "verkauft": 1155,
@@ -2301,6 +3541,12 @@
   "verkauft": 6434,
   "stand": "2026-Q3",
   "ivw": ["1957"]
+ },
+ "weilheimer-tagblatt": {
+  "verkauft": 10169,
+  "epaper": 2986,
+  "stand": "2026-Q3",
+  "ivw": ["1739"]
  },
  "weinheimer-nachrichten": {
   "verkauft": 15692,
@@ -2349,6 +3595,12 @@
   "stand": "2026-Q3",
   "ivw": ["13302"]
  },
+ "wertinger-zeitung": {
+  "verkauft": 3084,
+  "epaper": 634,
+  "stand": "2026-Q3",
+  "ivw": ["1744"]
+ },
  "weser-kurier": {
   "verkauft": 85537,
   "epaper": 23306,
@@ -2359,6 +3611,18 @@
   "verkauft": 5560,
   "stand": "2026-Q3",
   "ivw": ["1635"]
+ },
+ "westdeutsche-allgemeine-zeitung": {
+  "verkauft": 282448,
+  "epaper": 77658,
+  "stand": "2026-Q3",
+  "ivw": ["1343"]
+ },
+ "westdeutsche-zeitung": {
+  "verkauft": 32223,
+  "epaper": 8901,
+  "stand": "2026-Q3",
+  "ivw": ["1034"]
  },
  "westerwaelder-zeitung": {
   "verkauft": 13677,
@@ -2372,6 +3636,18 @@
   "stand": "2026-Q3",
   "ivw": ["10311", "10317", "4281", "10305", "4284", "4285", "10308", "4280", "4283", "4286", "4288"]
  },
+ "westfaelische-rundschau": {
+  "verkauft": 282448,
+  "epaper": 77658,
+  "stand": "2026-Q3",
+  "ivw": ["1343"]
+ },
+ "westfaelischer-anzeiger": {
+  "verkauft": 24428,
+  "epaper": 9939,
+  "stand": "2026-Q3",
+  "ivw": ["1873"]
+ },
  "westfaelisches-volksblatt": {
   "verkauft": 30429,
   "epaper": 10069,
@@ -2384,6 +3660,12 @@
   "stand": "2026-Q3",
   "ivw": ["1017", "13157", "13136"]
  },
+ "westfalenpost": {
+  "verkauft": 282448,
+  "epaper": 77658,
+  "stand": "2026-Q3",
+  "ivw": ["1343"]
+ },
  "westhavellaender": {
   "verkauft": 1821,
   "epaper": 1171,
@@ -2395,6 +3677,12 @@
   "epaper": 2338,
   "stand": "2026-Q3",
   "ivw": ["1565"]
+ },
+ "wetterauer-zeitung": {
+  "verkauft": 12036,
+  "epaper": 1448,
+  "stand": "2026-Q3",
+  "ivw": ["1489"]
  },
  "wetzlarer-neue-zeitung": {
   "verkauft": 12811,
@@ -2454,11 +3742,28 @@
   "stand": "2026-Q3",
   "ivw": ["1469"]
  },
+ "witzenhaeuser-allgemeine": {
+  "verkauft": 4873,
+  "epaper": 1091,
+  "stand": "2026-Q3",
+  "ivw": ["1468"]
+ },
+ "woerther-anzeiger": {
+  "verkauft": 23374,
+  "stand": "2026-Q3",
+  "ivw": ["2007"]
+ },
  "wolfenbuetteler-zeitung": {
   "verkauft": 9597,
   "epaper": 2291,
   "stand": "2026-Q3",
   "ivw": ["1525"]
+ },
+ "wolfhager-allgemeine": {
+  "verkauft": 10874,
+  "epaper": 2616,
+  "stand": "2026-Q3",
+  "ivw": ["1532"]
  },
  "wolfsburger-allgemeine-zeitung": {
   "verkauft": 17551,
@@ -2490,6 +3795,12 @@
   "stand": "2026-Q3",
   "ivw": ["1209"]
  },
+ "zeitung-fuer-das-luebbecker-land": {
+  "verkauft": 6374,
+  "epaper": 2335,
+  "stand": "2026-Q3",
+  "ivw": ["1586"]
+ },
  "zeitzer-zeitung": {
   "verkauft": 4153,
   "epaper": 707,
@@ -2507,6 +3818,12 @@
   "epaper": 479,
   "stand": "2026-Q3",
   "ivw": ["1329"]
+ },
+ "zollern-alb-kurier": {
+  "verkauft": 7708,
+  "epaper": 891,
+  "stand": "2026-Q3",
+  "ivw": ["12675"]
  },
  "zschopauer-zeitung": {
   "verkauft": 3963,

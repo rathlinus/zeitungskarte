@@ -26,8 +26,7 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "100413",
-   "kern": ["08118007", "08118010", "08118015", "08118016", "08118018", "08118028", "08118040", "08118047", "08118053", "08118074"],
-   "rand": ["08125066"],
+   "kern": ["08118007", "08118010", "08118015", "08118016", "08118018", "08118028", "08118040", "08118047", "08118053", "08118074", "08125066"],
    "auflage": {
     "verkauft": 2965,
     "verbreitet": 2984,
@@ -39,18 +38,18 @@
     {
      "titel": "Mediadaten Ludwigsburger Kreiszeitung 2026",
      "url": "https://www.lkz.de/REST/frontend/download/b2IvNS8yNjg1XzJfMjAyNl9NZWRpYWRhdGVuLUxLWi5wZGY,/2026_Mediadaten-LKZ.pdf",
-     "seite": 15,
+     "seite": 3,
      "art": "karte"
     },
     {
      "titel": "Mediadaten Ludwigsburger Kreiszeitung 2026",
      "url": "https://www.lkz.de/REST/frontend/download/b2IvNS8yNjg1XzJfMjAyNl9NZWRpYWRhdGVuLUxLWi5wZGY,/2026_Mediadaten-LKZ.pdf",
-     "seite": 3,
+     "seite": 15,
      "art": "karte"
     }
    ],
-   "sicherheit": "hoch",
-   "notiz": "Neckarwestheim liegt auf der Gesamtkarte (Seite 3) im Gebiet, ist auf der Karte der Ausgabe (Seite 15) aber nicht eingefärbt und steht deshalb als Randgebiet."
+   "sicherheit": "mittel",
+   "notiz": "Neckarwestheim liegt auf der Karte des Verbreitungsgebiets (Seite 3) in dieser Ausgabe und hat auf der Verlagsseite eine eigene Ortsrubrik. Auf der vereinfachten Karte der Anzeigenkombination (Seite 15) ist der Ort nicht eingefärbt."
   }
  ],
  "auflage_verlag": {
@@ -77,6 +76,10 @@
   {
    "url": "https://de.wikipedia.org/wiki/Ludwigsburger_Kreiszeitung",
    "was": "Gründung, Titelgeschichte, eigene Mantelredaktion, Neckar- und Enzbote"
+  },
+  {
+   "url": "https://www.lkz.de/lokales/landkreis-ludwigsburg/neckarwestheim.html",
+   "was": "Ortsrubrik Neckarwestheim"
   }
  ],
  "ivw": ["1000"],

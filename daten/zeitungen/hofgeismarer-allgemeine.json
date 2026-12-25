@@ -1,0 +1,93 @@
+{
+ "id": "hofgeismarer-allgemeine",
+ "name": "Hofgeismarer Allgemeine",
+ "art": "lokalausgabe",
+ "gehoert_zu": "hna",
+ "mantel": {
+  "von": "hna",
+  "text": "Überregionale Seiten von der HNA in Kassel"
+ },
+ "verlag": "Verlag Dierichs GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Hofgeismar",
+  "ags": "06633013"
+ },
+ "website": "https://www.hna.de/lokales/hofgeismar/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1966,
+ "geschichte": "Die Ausgabe Hofgeismar der Hessischen Allgemeinen gibt es seit dem 31. Dezember 1966. Sie ging aus der Ausgabe Nordhessischer Spiegel hervor und übernahm die Hofgeismarer Zeitung.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06633002", "06633005", "06633010", "06633013", "06633014", "06633016", "06633022", "06633025", "06633030"],
+   "beleg": [
+    {
+     "titel": "HNA Verbreitungsgebiet 2019",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "HNA Hauptpreisliste Nr. 68",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.hna.de/lokales/hofgeismar/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karten des Verlags zeigen nur die gemeinsame Ausgabe Hofgeismar/Wolfhagen (3630). Die Trennung folgt den Ortslisten der beiden Lokalteile auf hna.de, die sich nicht überschneiden und zusammen genau das Kartengebiet ergeben. Bodenfelde liegt zwischen den Ortsteilen von Wesertal, gehört aber zur Sollinger Allgemeinen."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "HNA Hauptpreisliste Nr. 68",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf"
+  },
+  {
+   "titel": "HNA Preisliste Prospekte Nr. 67",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/Preisliste_Prospekte_Nr_67_2026.pdf"
+  },
+  {
+   "titel": "HNA Verbreitungsgebiet 2019",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.hna.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.hna.de/titles/",
+   "was": "Eigene Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hessische/Nieders%C3%A4chsische_Allgemeine",
+   "was": "Lokalausgaben, Geschichte"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1064946-3",
+   "was": "Ausgabe seit 31. Dezember 1966"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Verkaufte Auflage zusammen mit der Wolfhager Allgemeinen: 10.874 (IVW, 3. Quartal 2026).",
+ "ivw": ["1532"],
+ "ivw_notiz": "Die IVW meldet Hofgeismarer Allgemeine und Wolfhager Allgemeine zusammen als HNA Hofgeismar/Wolfhagen."
+}

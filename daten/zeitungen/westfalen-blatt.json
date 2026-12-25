@@ -28,7 +28,6 @@
    "name": "Gütersloh",
    "belegung": "120",
    "kern": ["05754008", "05754016", "05754028", "05754032", "05754044"],
-   "rand": ["05754020", "05754024"],
    "beleg": [
     {
      "titel": "OWL Media Solutions Preisliste Nr. 5",
@@ -49,7 +48,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Der Titelkopf lautet „Zeitung für Gütersloh, Verl, Rheda-Wiedenbrück, Rietberg und Harsewinkel“. Die Preisliste gilt gemeinsam für Westfalen-Blatt und Neue Westfälische. Sie zählt auch Herzebrock-Clarholz und Langenberg zur Ausgabe, dort haben beide Zeitungen zusammen nur 6,8 und 2,8 Prozent Marktanteil. Beide Orte stehen deshalb als Randgebiet."
+   "notiz": "Der Titelkopf lautet „Zeitung für Gütersloh, Verl, Rheda-Wiedenbrück, Rietberg und Harsewinkel“. Die Preisliste gilt gemeinsam für Westfalen-Blatt und Neue Westfälische. Sie zählt auch Herzebrock-Clarholz und Langenberg zum Kreis Gütersloh, dort haben beide Zeitungen zusammen nur 6,8 und 2,8 Prozent Marktanteil. Für das Westfalen-Blatt sind die beiden Orte weder im Titelkopf noch als Rubrik auf der Website belegt, deshalb fehlen sie hier."
   },
   {
    "id": "halle",
@@ -198,7 +197,7 @@
    "was": "Lokalredaktionen"
   }
  ],
- "notiz": "Seit 2025 verkauft OWL Media Solutions die Anzeigen von Westfalen-Blatt und Neuer Westfälischer gemeinsam, eine eigene Verbreitungskarte des Westfalen-Blatts gibt es nicht mehr. Die Ausgaben folgen deshalb den Titelköpfen. Leopoldshöhe und Oerlinghausen gehören zur gemeinsamen Belegung Bielefeld, das Westfalen-Blatt hat dort aber weder Titelkopf noch Rubrik, sie fehlen darum hier. Für Minden, Hille, Petershagen und Porta Westfalica hat die Website Rubriken, aber es gibt keine Ausgabe mehr. Wikipedia nennt im Infokasten 1839 als Erstausgabe, ohne das zu erklären.",
+ "notiz": "Seit 2025 verkauft OWL Media Solutions die Anzeigen von Westfalen-Blatt und Neuer Westfälischer gemeinsam, eine eigene Verbreitungskarte des Westfalen-Blatts gibt es nicht mehr. Die Ausgaben folgen deshalb den Titelköpfen. Leopoldshöhe und Oerlinghausen gehören zur gemeinsamen Belegung Bielefeld, das Westfalen-Blatt hat dort aber weder Titelkopf noch Rubrik, sie fehlen darum hier. Dasselbe gilt für Herzebrock-Clarholz und Langenberg in der Belegung Kreis Gütersloh. Für Minden, Hille, Petershagen und Porta Westfalica hat die Website Rubriken, aber es gibt keine Ausgabe mehr. Wikipedia nennt im Infokasten 1839 als Erstausgabe, ohne das zu erklären.",
  "ivw": ["1017", "13157", "13136"],
  "ivw_notiz": "Erste Kennung: Gesamtauflage mit Westfälischem Volksblatt, Herforder Kreisblatt und allen anderen Lokaltiteln. Zweite Kennung: Bielefeld, Halle und Gütersloh zusammen (11.169 verkaufte Exemplare, enthält die Bielefelder Zeitung). Dritte Kennung: Bad Oeynhausen, Löhne und Vlotho."
 }

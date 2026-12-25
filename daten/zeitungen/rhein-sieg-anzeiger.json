@@ -26,8 +26,7 @@
    "id": "gesamt",
    "name": "Rhein-Sieg-Kreis rechtsrheinisch",
    "belegung": "HS",
-   "kern": ["05382016", "05382020", "05382024", "05382028", "05382036", "05382040", "05382044", "05382052", "05382056", "05382060", "05382068", "05382076"],
-   "rand": ["05382008"],
+   "kern": ["05382008", "05382016", "05382020", "05382024", "05382028", "05382036", "05382040", "05382044", "05382052", "05382056", "05382060", "05382068", "05382076"],
    "beleg": [
     {
      "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
@@ -38,10 +37,14 @@
     {
      "url": "https://www.ksta.de/region/rhein-sieg-bonn",
      "art": "webseite"
+    },
+    {
+     "url": "https://www.ksta.de/region/rhein-sieg-bonn/bad-honnef",
+     "art": "webseite"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte zeigt nur die ganze Hauptausgabe Süd, in der drei Titel erscheinen: Bonn und den gesamten Rhein-Sieg-Kreis. Die Aufteilung folgt den Ortsrubriken von ksta.de und der Beschreibung bei Wikipedia (rechtsrheinischer Rhein-Sieg-Kreis). Bad Honnef liegt in diesem Gebiet, hat auf ksta.de aber keine Rubrik und steht deshalb als Randgebiet. Bonn hat dort eine Rubrik, ein eigener Titel ist für die Stadt nicht belegt."
+   "notiz": "Die Karte zeigt nur die ganze Hauptausgabe Süd, in der drei Titel erscheinen: Bonn und den gesamten Rhein-Sieg-Kreis. Wo innerhalb dieser Ausgabe der Rhein-Sieg-Anzeiger erscheint, weist der Verlag nicht aus. Die Aufteilung folgt den Ortsseiten von ksta.de und der Beschreibung bei Wikipedia (rechtsrheinischer Rhein-Sieg-Kreis). Auch Bonn und Bornheim links des Rheins haben auf ksta.de eine Ortsseite, der Titel ist dort aber nicht belegt."
   }
  ],
  "mediadaten": [

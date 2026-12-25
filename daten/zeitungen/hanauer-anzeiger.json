@@ -1,0 +1,135 @@
+{
+ "id": "hanauer-anzeiger",
+ "name": "Hanauer Anzeiger",
+ "kuerzel": "HA",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "offenbach-post",
+  "text": "Überregionale Seiten seit 2015 von der Offenbach-Post"
+ },
+ "verlag": "Hanauer Anzeiger GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Hanau",
+  "ags": "06415000"
+ },
+ "website": "https://www.hanauer.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1725,
+ "geschichte": "Die Zeitung erschien am 27. September 1725 erstmals als Anzeigenblatt und ist seit 1872 Tageszeitung. Seit 2020 gehört sie zur Mediengruppe Offenbach-Post.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06415000", "06435006", "06435007", "06435011", "06435013", "06435017", "06435019", "06435020", "06435021", "06435022", "06435023", "06435024", "06435026"],
+   "rand": ["06435009", "06435012", "06435015"],
+   "auflage": {
+    "verkauft": 11981,
+    "verbreitet": 12255,
+    "gedruckt": 9880,
+    "stand": "2026-Q3",
+    "quelle": "IVW",
+    "mo_fr": 11624,
+    "sa": 13791
+   },
+   "beleg": [
+    {
+     "titel": "Hanauer Anzeiger Anzeigenpreisliste Nr. 49 (2021)",
+     "url": "https://www.hanauer.de/content/hanauer-anzeiger/downloads/pdf/Hanau_Tarif_A4.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Hanauer Anzeiger Anzeigenpreisliste Nr. 49 (2021)",
+     "url": "https://www.hanauer.de/content/hanauer-anzeiger/downloads/pdf/Hanau_Tarif_A4.pdf",
+     "seite": 8,
+     "art": "liste"
+    },
+    {
+     "titel": "Offenbach-Post Anzeigenpreisliste Nr. 61 (2022), Textkopie",
+     "url": "https://de.readkong.com/page/2022-mediadaten-tageszeitungen-op-die-zeitungen-1640491",
+     "seite": 34,
+     "art": "liste"
+    },
+    {
+     "url": "https://epaper.op-online.de/titles/",
+     "art": "text"
+    },
+    {
+     "url": "https://www.hanauer.de/region/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Karte des Verlags von 2021, die Ortsrubriken des E-Papers vom 24. Dezember 2026 nennen dieselben Orte. Freigericht, Gründau und Hasselroth stehen nur in der Beilagenliste und liegen auf der Karte außerhalb."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 11981,
+  "verbreitet": 12255,
+  "gedruckt": 9880,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Hanauer Anzeiger Gesamt, Montag bis Samstag",
+  "mo_fr": 11624,
+  "sa": 13791
+ },
+ "mediadaten": [
+  {
+   "titel": "RMM Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA"
+  },
+  {
+   "titel": "RMM Mediadaten Nr. 65",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000002kJRV/O8SXtNYNCZUhvGq5cFg5IlXdc.RQonBk4OU9jWEQPrI"
+  },
+  {
+   "titel": "Offenbach-Post Anzeigenpreisliste Nr. 61 (Textkopie)",
+   "gueltig_ab": "2022-01-01",
+   "url": "https://de.readkong.com/page/2022-mediadaten-tageszeitungen-op-die-zeitungen-1640491"
+  },
+  {
+   "titel": "Hanauer Anzeiger Anzeigenpreisliste Nr. 49",
+   "gueltig_ab": "2021-01-01",
+   "url": "https://www.hanauer.de/content/hanauer-anzeiger/downloads/pdf/Hanau_Tarif_A4.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.hanauer.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.hanauer.de/ueber-uns/",
+   "was": "Verbreitungsgebiet, Gründung 1725"
+  },
+  {
+   "url": "https://epaper.op-online.de/titles/",
+   "was": "Eine Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hanauer_Anzeiger",
+   "was": "Geschichte, Eigentümer, Mantel"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2862732-5",
+   "was": "Langenselbolder Zeitung bis 30. September 2023"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2862755-6",
+   "was": "Maintal Tagesanzeiger bis 30. September 2023"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Die Kopfblätter Langenselbolder Zeitung und Maintal Tagesanzeiger gingen zum 1. Oktober 2023 im Hanauer Anzeiger auf.",
+ "ivw": ["1078"]
+}

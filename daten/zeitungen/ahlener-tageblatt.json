@@ -1,0 +1,82 @@
+{
+ "id": "ahlener-tageblatt",
+ "name": "Ahlener Tageblatt",
+ "art": "kopfblatt",
+ "gehoert_zu": "die-glocke",
+ "mantel": {
+  "von": "die-glocke",
+  "text": "Überregionale Seiten von der Glocke in Oelde"
+ },
+ "verlag": "E. Holterdorf GmbH & Co. KG",
+ "gruppe": "Holterdorf",
+ "sitz": {
+  "ort": "Ahlen",
+  "ags": "05570004"
+ },
+ "website": "https://www.die-glocke.de/kreis-warendorf/ahlen",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Das Ahlener Tageblatt ist die Ahlener Ausgabe der Glocke mit eigenem Titelkopf. Seit März 2020 kommt der Ahlener Lokalteil von der Ahlener Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Ahlener Tageblatt",
+   "belegung": "008",
+   "kern": ["05570004", "05570016", "05570040"],
+   "auflage": {
+    "verkauft": 1313,
+    "verbreitet": 1355,
+    "gedruckt": 1673,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2026, Preisliste Nr. 71",
+     "url": "https://cdn2.die-glocke.de/contents/mediadaten/aktuell/pdfs/holterdorf_mediadaten.pdf",
+     "seite": 11,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 1313,
+  "verbreitet": 1355,
+  "gedruckt": 1673,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, ohne E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2026, Preisliste Nr. 71",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://cdn2.die-glocke.de/contents/mediadaten/aktuell/pdfs/holterdorf_mediadaten.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.die-glocke.de/newsstand",
+   "was": "Ausgabenliste und Titelseiten, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Die_Glocke_(Tageszeitung)",
+   "was": "Geschichte, Redaktionen"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2753192-2",
+   "was": "Titel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "notiz": "Das Gründungsjahr ist nicht belegt; als Titel der Glocke ist der Name ab 1924 nachgewiesen.",
+ "ivw": ["5668"]
+}

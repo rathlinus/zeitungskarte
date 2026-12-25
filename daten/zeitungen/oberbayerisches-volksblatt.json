@@ -1,0 +1,100 @@
+{
+ "id": "oberbayerisches-volksblatt",
+ "name": "Oberbayerisches Volksblatt",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "muenchner-merkur",
+  "text": "Der Mantelteil entsteht in Zusammenarbeit mit dem Münchner Merkur"
+ },
+ "verlag": "OVB GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Rosenheim",
+  "ags": "09163000"
+ },
+ "website": "https://www.ovb-heimatzeitungen.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Das Oberbayerische Volksblatt erschien erstmals im Oktober 1945 mit einer Lizenz der amerikanischen Militärregierung. Seit 1952 führt es die Jahrgänge des Rosenheimer Anzeigers weiter, der auf ein Wochenblatt von 1854 zurückgeht. Den Mantelteil liefert seit 1967 teilweise der Münchner Merkur.",
+ "format": "Satzspiegel 324 × 474 mm",
+ "ausgaben": [
+  {
+   "id": "rosenheim",
+   "name": "Rosenheim Stadt und Land",
+   "belegung": "100542",
+   "kern": ["09163000", "09187120", "09187131", "09187137", "09187142", "09187148", "09187154", "09187156", "09187157", "09187163", "09187165", "09187167", "09187169", "09187172", "09187174", "09187177", "09187181"],
+   "beleg": [
+    {
+     "titel": "Mediadaten Nr. 78",
+     "url": "https://www.ovb-mediasales.de/wp-content/uploads/2022/11/2027_OVB_MediaSales_Mediadaten_Nr78-1.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Orte Region Rosenheim Land",
+     "url": "https://www.ovb-online.de/rosenheim/rosenheim-land/",
+     "seite": 1,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Welche Gemeinde zu welcher Ausgabe gehört, folgt aus dem Ortsmenü der Lokalredaktion auf ovb-online.de. Bad Endorf, Eggstätt, Halfing, Höslwang und Schonstett stehen in zwei Menüs. Sie sind hier der Chiemgau-Zeitung und der Wasserburger Zeitung zugeordnet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 62308,
+  "verbreitet": 63240,
+  "gedruckt": 45575,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Oberbayerisches Volksblatt, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nr. 78",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.ovb-mediasales.de/wp-content/uploads/2022/11/2027_OVB_MediaSales_Mediadaten_Nr78-1.pdf"
+  },
+  {
+   "titel": "Mediadaten Nr. 77",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.ovb-mediasales.de/wp-content/uploads/2022/11/2026_OVB_MediaSales_Mediadaten_Nr77-1.pdf"
+  },
+  {
+   "titel": "Seite zur Tageszeitung mit Karte",
+   "url": "https://www.ovb-mediasales.de/leistungen/tageszeitung/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.ovb-heimatzeitungen.de/impressum",
+   "was": "Verlag, Erscheinen im Dezember 2026"
+  },
+  {
+   "url": "https://verlag.ovb-heimatzeitungen.de/%C3%BCber-uns/",
+   "was": "Sieben Regionalausgaben, Erscheinungstage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Oberbayerisches_Volksblatt",
+   "was": "Gesellschafter, Gebiete der Ausgaben, Mantel"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=015336999",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  },
+  {
+   "url": "https://www.ovb-online.de/rosenheim/rosenheim-land/",
+   "was": "Orte der Lokalredaktion"
+  }
+ ],
+ "notiz": "Die OVB GmbH & Co. KG gehört nur teilweise zur Ippen-Gruppe. Laut Wikipedia (Belege von 2016) hält der Zeitungsverlag Oberbayern 34,5 Prozent, an dem die Ippen-Gruppe 58,8 Prozent hält.",
+ "ivw": ["1261"],
+ "ivw_notiz": "Die IVW-Zahl gilt für alle sieben Ausgaben. Rosenheim Stadt und Land einschließlich Chiemgau-Zeitung verkauft 28.033 Exemplare (IVW 2012)."
+}

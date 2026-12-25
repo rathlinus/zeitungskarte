@@ -1,0 +1,166 @@
+{
+ "id": "siegener-zeitung",
+ "name": "Siegener Zeitung",
+ "kuerzel": "SZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Die Herkunft der überregionalen Seiten ist nicht belegt."
+ },
+ "verlag": "Vorländer & Rothmaler GmbH & Co. KG",
+ "gruppe": "Vorländer & Rothmaler",
+ "sitz": {
+  "ort": "Siegen",
+  "ags": "05970040"
+ },
+ "website": "https://www.siegener-zeitung.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper („SZ am Sonntag“)",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1823,
+ "geschichte": "Am 10. Januar 1823 erschien das Siegerländer Intelligenz-Blatt, seit 1873 heißt es Siegener Zeitung. Nach dem Zweiten Weltkrieg durfte sie zunächst nicht erscheinen.",
+ "ausgaben": [
+  {
+   "id": "siegen",
+   "name": "Siegen",
+   "kern": ["05970008", "05970016", "05970020", "05970024", "05970032", "05970036", "05970040", "05970044", "06532011"],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 68",
+     "url": "https://gostat.siegener-zeitung.de/dokumente/mediadaten-siegener-zeitung.pdf",
+     "seite": 21,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 68",
+     "url": "https://gostat.siegener-zeitung.de/dokumente/mediadaten-siegener-zeitung.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Haiger in Hessen gehört auf der Karte dazu, die östlichen Ortsteile liegen außerhalb."
+  },
+  {
+   "id": "wittgenstein",
+   "name": "Wittgenstein",
+   "belegung": "100211",
+   "kern": ["05970004", "05970012", "05970028"],
+   "auflage": {
+    "verkauft": 1962,
+    "verbreitet": 2038,
+    "gedruckt": 2305,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 68",
+     "url": "https://gostat.siegener-zeitung.de/dokumente/mediadaten-siegener-zeitung.pdf",
+     "seite": 21,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 68",
+     "url": "https://gostat.siegener-zeitung.de/dokumente/mediadaten-siegener-zeitung.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "olpe",
+   "name": "Olpe",
+   "belegung": "104337",
+   "kern": ["05966008", "05966024", "05966028"],
+   "auflage": {
+    "verkauft": 874,
+    "verbreitet": 931,
+    "gedruckt": 1180,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 68",
+     "url": "https://gostat.siegener-zeitung.de/dokumente/mediadaten-siegener-zeitung.pdf",
+     "seite": 21,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 68",
+     "url": "https://gostat.siegener-zeitung.de/dokumente/mediadaten-siegener-zeitung.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Von Drolshagen zeigt die Karte nur die Stadt und den Osten, nicht die westlichen Dörfer."
+  },
+  {
+   "id": "altenkirchen",
+   "name": "Altenkirchen",
+   "belegung": "102688",
+   "kern": ["07132002", "07132006", "07132008", "07132011", "07132012", "07132018", "07132019", "07132020", "07132024", "07132025", "07132026", "07132030", "07132036", "07132037", "07132039", "07132042", "07132045", "07132050", "07132054", "07132059", "07132063", "07132066", "07132068", "07132071", "07132072", "07132073", "07132075", "07132076", "07132079", "07132080", "07132095", "07132098", "07132101", "07132107", "07132108", "07132111", "07132113", "07132117"],
+   "auflage": {
+    "verkauft": 2915,
+    "verbreitet": 3057,
+    "gedruckt": 3572,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 68",
+     "url": "https://gostat.siegener-zeitung.de/dokumente/mediadaten-siegener-zeitung.pdf",
+     "seite": 21,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 68",
+     "url": "https://gostat.siegener-zeitung.de/dokumente/mediadaten-siegener-zeitung.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt den Osten des Kreises Altenkirchen. Ihre Ortspunkte sind nicht genau genug für eine Vermessung, deshalb entschieden die eingezeichneten Orte und der Verlauf der Außengrenze. Selbach liegt außerhalb."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 31487,
+  "verbreitet": 32171,
+  "gedruckt": 27916,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 68",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://gostat.siegener-zeitung.de/dokumente/mediadaten-siegener-zeitung.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://siegenerzeitung.e-pages.pub/titles/",
+   "was": "Ausgabenliste des E-Papers, Dezember 2026"
+  },
+  {
+   "url": "https://service.siegener-zeitung.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Siegener_Zeitung",
+   "was": "Geschichte"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "ivw": ["1276"]
+}

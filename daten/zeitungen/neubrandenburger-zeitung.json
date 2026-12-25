@@ -43,7 +43,7 @@
     },
     {
      "gemeinde": "13071090",
-     "teil": "Dewitz, Leppin, Marienhof"
+     "teil": "Dewitz, Marienhof"
     }
    ],
    "auflage": {
@@ -58,6 +58,12 @@
      "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
      "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
      "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2026",
+     "url": "https://a.storyblok.com/f/293255839257592/x/42ffec4cb6/agentur-pl-nordkurier-2026.pdf",
+     "seite": 3,
      "art": "karte"
     },
     {
@@ -99,6 +105,11 @@
    "titel": "Preisliste Nr. 50",
    "gueltig_ab": "2025-01-01",
    "url": "https://www.nordkurier-mediengruppe.de/wp-content/uploads/2025/03/Preisliste-NK_SVZ_2025.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 51",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/42ffec4cb6/agentur-pl-nordkurier-2026.pdf"
   }
  ],
  "quellen": [

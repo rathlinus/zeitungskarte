@@ -1,0 +1,100 @@
+{
+ "id": "bogener-zeitung",
+ "name": "Bogener Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "straubinger-tagblatt",
+ "mantel": {
+  "von": "straubinger-tagblatt",
+  "text": "Lokalausgabe mit dem Mantel des Straubinger Tagblatts"
+ },
+ "verlag": "Cl. Attenkofer'sche Buch- und Kunstdruckerei Verlagsbuchhandlung Straubing KG",
+ "gruppe": "Mediengruppe Attenkofer",
+ "sitz": {
+  "ort": "Bogen",
+  "ags": "09278118"
+ },
+ "website": "https://www.idowa.de/regionen/straubing-bogen/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1953,
+ "geschichte": "Die Ausgabe des Straubinger Tagblatts für den damaligen Landkreis Bogen erhielt Ende 1952 den Namen Bogener Zeitung. Als Erstausgabe nennt der Verlag den 3. Januar 1953.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "103",
+   "kern": ["09278116", "09278118", "09278120", "09278129", "09278134", "09278139", "09278143", "09278147", "09278149", "09278151", "09278154", "09278159", "09278171", "09278178", "09278179", "09278184", "09278187", "09278189", "09278197", "09278198"],
+   "beleg": [
+    {
+     "titel": "Mediadaten Region SR/LA 2027",
+     "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf",
+     "seite": 26,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelseite bogener-zeitung Verbreitungsgebiet",
+     "url": "https://www.mediengruppe-attenkofer.de/bogener-zeitung/",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte der Mediadaten 2027 wurde als Vektorgrafik mit den Gemeindegrenzen abgeglichen; maßgeblich ist, in welchem nummerierten Gebiet der Ortspunkt des Hauptorts liegt. Das Gebiet 103 gilt laut Mediadaten für „Straubinger Tagblatt mit Bogener Zeitung“. Der Verlag beschreibt die Bogener Zeitung mit „nördlicher Landkreis Straubing-Bogen (Altlandkreis Bogen)“. Eingetragen sind deshalb die Gemeinden nördlich der Donau ohne Kirchroth, Parkstetten und Steinach, die nach Straubing orientiert sind. Eine amtliche Gemeindeliste des Altlandkreises lag nicht vor."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Region SR/LA 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf"
+  },
+  {
+   "titel": "Mediadaten Region SR/LA 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://markt.idowa.de/mediadaten/download/2026/01/22/mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 66",
+   "gueltig_ab": "2016-01-01",
+   "url": "https://web.archive.org/web/20160412104741id_/http://markt.idowa.de/mediadaten/download/2015/10/02/mediadaten-2016-zeitung.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 59",
+   "gueltig_ab": "2009-01-01",
+   "url": "https://web.archive.org/web/20090717103708id_/http://www.idowa.de:80/abo/mediadaten/download/index/dow/112.html"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf",
+   "was": "Verbreitungskarte, Ausgabennummern, Verlage, Erscheinungsweise, Format"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/bogener-zeitung/",
+   "was": "Erstausgabe und Beschreibung des Verbreitungsgebiets"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.bogen.de/unsere-stadt/bogen-historisch/70-jahre-stadterhebung-bogen-2022",
+   "was": "Ausgabe für den Landkreis Bogen erscheint ab November 1952 als Bogener Zeitung"
+  },
+  {
+   "url": "https://www.landkreis-straubing-bogen.de/politik-verwaltung/der-landkreis-stellt-sich-vor/geschichte-des-landkreises/",
+   "was": "Zusammensetzung des Landkreises aus den Altlandkreisen Bogen, Straubing und Mallersdorf"
+  }
+ ],
+ "notiz": "Die Nachrichtenseite idowa.de untersagt automatisierte Zugriffe und wurde deshalb nicht ausgewertet; der Link zur Website stammt aus ihrem Menü.",
+ "ivw": ["2019"],
+ "ivw_notiz": "Die IVW und die Mediadaten weisen den Titel nur zusammen mit dem Straubinger Tagblatt aus. Die gemeldete Auflage steht dort."
+}

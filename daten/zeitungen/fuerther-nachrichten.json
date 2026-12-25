@@ -1,0 +1,93 @@
+{
+ "id": "fuerther-nachrichten",
+ "name": "Fürther Nachrichten",
+ "kuerzel": "FN",
+ "art": "kopfblatt",
+ "gehoert_zu": "nuernberger-nachrichten",
+ "mantel": {
+  "von": "nuernberger-nachrichten",
+  "text": "Mantel von den Nürnberger Nachrichten"
+ },
+ "verlag": "Verlag Nürnberger Presse Druckhaus Nürnberg GmbH & Co. KG",
+ "gruppe": "Verlag Nürnberger Presse",
+ "sitz": {
+  "ort": "Fürth",
+  "ags": "09563000"
+ },
+ "website": "https://www.nordbayern.de/region/fuerth",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1948,
+ "geschichte": "Die Zeitung erscheint seit 1948 unter diesem Namen, vorher gab es eine Fürther Ausgabe der Nürnberger Nachrichten.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Fürth Stadt und Land",
+   "belegung": "14",
+   "kern": ["09563000", "09573111", "09573114", "09573115", "09573120", "09573122", "09573123", "09573124", "09573125", "09573126", "09573127", "09573129", "09573130", "09573133", "09573134"],
+   "auflage": {
+    "verkauft": 15529,
+    "verbreitet": 15904,
+    "gedruckt": 16812,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 18601,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 69, Seite 6"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 68",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://vnp.de/wp-content/uploads/25-557_Preisliste_Gesamt_2026_IA_neu_web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/N%C3%BCrnberger_Nachrichten",
+   "was": "Mantel, Kopfblätter"
+  },
+  {
+   "url": "https://vnp.de/downloads/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://d-nb.info/017744679",
+   "was": "Titelgeschichte"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die Websites nn.de und nordbayern.de schließen KI-Programme aus und wurden nicht ausgewertet.",
+ "ivw": ["2430"],
+ "ivw_notiz": "Die IVW-Zahl enthält die Nordbayerische Zeitung, die im selben Gebiet erscheint."
+}

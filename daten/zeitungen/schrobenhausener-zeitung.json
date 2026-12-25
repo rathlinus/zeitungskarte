@@ -1,0 +1,103 @@
+{
+ "id": "schrobenhausener-zeitung",
+ "name": "Schrobenhausener Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "donaukurier",
+ "mantel": {
+  "von": "donaukurier",
+  "text": "Überregionaler Teil vom Donaukurier"
+ },
+ "verlag": "Donaukurier GmbH",
+ "gruppe": "Mediengruppe Bayern",
+ "sitz": {
+  "ort": "Schrobenhausen",
+  "ags": "09185158"
+ },
+ "website": "https://www.donaukurier.de/lokales/landkreis-neuburg-schrobenhausen",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1923,
+ "geschichte": "Der Titel erschien erstmals von 1923 bis 1934 und wieder seit dem 1. August 1949. Heute ist er eine Lokalausgabe des Donaukurier.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "03",
+   "kern": ["09185113", "09185116", "09185123", "09185131", "09185143", "09185158", "09185166", "09186125", "09186128"],
+   "auflage": {
+    "verbreitet": 4733,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 67, Seite 6 (IVW II/2026, Montag bis Samstag)"
+   },
+   "beleg": [
+    {
+     "titel": "Donaukurier Preisliste Nr. 67",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PL_DK_Nr67_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Donaukurier Preisliste Nr. 67",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PL_DK_Nr67_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Portfolio Mediengruppe Bayern 2026",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf",
+     "seite": 8,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 4733,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 67, Seite 6 (IVW II/2026, Montag bis Samstag)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 67",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PL_DK_Nr67_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 66a",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Preisliste_DK_Nr66a_2026.pdf"
+  },
+  {
+   "titel": "Portfolio Mediengruppe Bayern 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.donaukurier.de/",
+   "was": "Ausgabe erscheint aktuell (Auswahl im E-Paper, 25.12.2026)"
+  },
+  {
+   "url": "https://www.mediengruppe-bayern.de/mediengruppe/konzernstruktur/donaukurier-gruppe/",
+   "was": "Verlag und Konzern"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=idn%3D026399571",
+   "was": "Titel ab 1923"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=idn%3D017768438",
+   "was": "Titelgeschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://www.donaukurier.de/service/zeitungstitel/schrobenhausener-zeitung",
+   "was": "Berichtsgebiet nach Angabe des Verlags"
+  }
+ ],
+ "ivw": ["1686"]
+}

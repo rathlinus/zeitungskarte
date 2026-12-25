@@ -1,0 +1,148 @@
+{
+ "id": "main-echo",
+ "name": "Main-Echo",
+ "kuerzel": "ME",
+ "art": "hauptzeitung",
+ "verlag": "Verlag und Druckerei Main-Echo GmbH & Co. KG",
+ "gruppe": "Main-Echo",
+ "sitz": {
+  "ort": "Aschaffenburg",
+  "ags": "09661000"
+ },
+ "website": "https://www.main-echo.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Die erste Ausgabe erschien am 24. November 1945 mit amerikanischer Lizenz. Der Verlag ist ein Familienunternehmen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "aschaffenburg",
+   "name": "Aschaffenburg",
+   "belegung": "1",
+   "kern": ["09661000", "09671112", "09671120", "09671121", "09671122", "09671124", "09671126", "09671127", "09671128", "09671130", "09671133", "09671136", "09671139", "09671140", "09671141", "09671148", "09671150", "09671155", "09671156", "09671157", "09671160"],
+   "beleg": [
+    {
+     "titel": "Main-Echo Anzeigenpreisliste Nr. 72",
+     "url": "https://www.main-echo.de/pdf/mediadaten.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Ausgabe ist nur mit der Gesamtausgabe buchbar, die IVW weist sie nicht einzeln aus."
+  },
+  {
+   "id": "alzenau",
+   "name": "Alzenau",
+   "belegung": "2",
+   "kern": ["06435009", "06435011", "06438004", "06438007", "06438013", "09671111", "09671113", "09671114", "09671119", "09671134", "09671135", "09671138", "09671143", "09671152", "09671153", "09671159", "09671162"],
+   "auflage": {
+    "verkauft": 6996,
+    "verbreitet": 7299,
+    "gedruckt": 6427,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Main-Echo Anzeigenpreisliste Nr. 72",
+     "url": "https://www.main-echo.de/pdf/mediadaten.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Hainburg, Mainhausen und Seligenstadt sind auf der Karte in den Farben der Ausgaben Alzenau und Hessen gestreift und stehen deshalb in beiden."
+  },
+  {
+   "id": "hessen",
+   "name": "Hessen",
+   "belegung": "3",
+   "kern": ["06432002", "06432004", "06432005", "06432010", "06432015", "06432021", "06437004", "06437010", "06438004", "06438007", "06438013"],
+   "auflage": {
+    "verkauft": 502,
+    "verbreitet": 544,
+    "gedruckt": 591,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Main-Echo Anzeigenpreisliste Nr. 72",
+     "url": "https://www.main-echo.de/pdf/mediadaten.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Eine kleine Ausgabe mit rund 500 verkauften Exemplaren für ein großes Gebiet. Hainburg, Mainhausen und Seligenstadt teilt sie sich laut Karte mit der Ausgabe Alzenau."
+  },
+  {
+   "id": "obernburg",
+   "name": "Obernburg",
+   "belegung": "4",
+   "kern": ["09676121", "09676122", "09676123", "09676126", "09676128", "09676133", "09676134", "09676135", "09676136", "09676140", "09676141", "09676144", "09676145", "09676151", "09676160", "09676169"],
+   "beleg": [
+    {
+     "titel": "Main-Echo Anzeigenpreisliste Nr. 72",
+     "url": "https://www.main-echo.de/pdf/mediadaten.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Nur gemeinsam mit dem Boten vom Untermain buchbar, die IVW meldet beide zusammen als ME-Süd mit 13.899 verkauften Exemplaren im 3. Quartal 2026. Die Trennlinie steht als feine Linie in der Karte."
+  },
+  {
+   "id": "marktheidenfeld",
+   "name": "Marktheidenfeld",
+   "belegung": "7",
+   "kern": ["09677119", "09677120", "09677125", "09677126", "09677135", "09677137", "09677146", "09677151", "09677154", "09677157", "09677178", "09677181", "09677182", "09677193"],
+   "beleg": [
+    {
+     "titel": "Main-Echo Anzeigenpreisliste Nr. 72",
+     "url": "https://www.main-echo.de/pdf/mediadaten.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Nur gemeinsam mit dem Lohrer Echo buchbar, die IVW meldet beide zusammen mit 4.823 verkauften Exemplaren im 3. Quartal 2026. Die Trennlinie steht als feine Linie in der Karte."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 52823,
+  "verbreitet": 55185,
+  "gedruckt": 49567,
+  "stand": "2024-Q4",
+  "beleg": "Anzeigenpreisliste Nr. 72, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "Main-Echo, Anzeigenpreisliste Nr. 72",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.main-echo.de/pdf/mediadaten.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Main-Echo",
+   "was": "Verlag, Gründung, Ausgaben"
+  },
+  {
+   "url": "https://d-nb.info/1002924162",
+   "was": "Nachweis der Zeitung und ihrer Ausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die Website main-echo.de verbietet automatische Zugriffe und wurde deshalb nicht ausgewertet. Die Karte der Preisliste zeigt runde Farbflächen mit Ortspunkten, zugeordnet ist nach diesen Punkten. Eine Preisliste für 2027 wurde nicht gefunden. Die Auflagen der Preisliste stammen aus dem 4. Quartal 2024.",
+ "ivw": ["993"],
+ "ivw_notiz": "Die Gesamtzahl der IVW enthält auch Bote vom Untermain, Lohrer Echo und Wertheimer Zeitung."
+}

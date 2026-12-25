@@ -1,0 +1,107 @@
+{
+ "id": "starnberger-merkur",
+ "name": "Starnberger Merkur",
+ "art": "kopfblatt",
+ "gehoert_zu": "muenchner-merkur",
+ "mantel": {
+  "von": "muenchner-merkur",
+  "text": "Überregionaler Teil vom Münchner Merkur"
+ },
+ "verlag": "Münchener Zeitungs-Verlag GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Starnberg",
+  "ags": "09188139"
+ },
+ "website": "https://www.merkur.de/lokales/starnberg/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1948,
+ "geschichte": "Der Starnberger Merkur geht auf die Ausgabe Starnberger See, Ammersee, Würmtal von 1948 zurück. Ab 1954 hieß sie Ausgabe Starnberg, seit August 1983 trägt sie den heutigen Namen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100544",
+   "kern": ["09188113", "09188117", "09188118", "09188120", "09188121", "09188124", "09188126", "09188127", "09188132", "09188137", "09188139", "09188141", "09188144", "09188145"],
+   "rand": ["09181114"],
+   "beleg": [
+    {
+     "titel": "Karte Starnberger Merkur",
+     "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Starnberg.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet Starnberger Merkur",
+     "url": "https://merkurtz.media/starnberger-merkur/",
+     "seite": 1,
+     "art": "text"
+    },
+    {
+     "url": "https://www.merkur.de/ueber-uns/kontakt/",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Karte und Text des Verlags nennen den ganzen Landkreis. Dießen im Landkreis Landsberg: Der Ort steht im Ortsmenü der Lokalredaktion auf merkur.de, liegt aber außerhalb der Karte des Verlags. Deshalb Randgebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 8848,
+  "verbreitet": 9724,
+  "gedruckt": 6795,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Starnberger Merkur, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Allgemeine Preisliste Nr. 83",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://merkurtz.media/wp-content/uploads/2026/12/MerkurtzMEDIA_Allgemeine-Preisliste-Nr.-83_2027.pdf"
+  },
+  {
+   "titel": "Karte des Verbreitungsgebiets",
+   "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Starnberg.png"
+  },
+  {
+   "titel": "Seite zum Verbreitungsgebiet",
+   "url": "https://merkurtz.media/starnberger-merkur/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.merkur.de/titles/",
+   "was": "Ausgabe erscheint im Dezember 2026"
+  },
+  {
+   "url": "https://www.merkur.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%BCnchner_Merkur",
+   "was": "Lokalausgaben und Eigentümer"
+  },
+  {
+   "url": "https://produkte.merkur.de/abopreise/",
+   "was": "Erscheinungstage"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017770394",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017776392",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "notiz": "In der Preisliste 2027 sind Starnberger Merkur und die Ausgabe Würmtal des Münchner Merkur zusammen buchbar, verbreitet 11.488 Exemplare (Verlagsangabe, 2. Quartal 2026).",
+ "ivw": ["1705"]
+}

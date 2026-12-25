@@ -26,6 +26,7 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "kern": ["03452002", "03452003", "03452007", "03452008", "03452009", "03452010", "03452013", "03452015", "03452016", "03452017", "03452019", "03452021", "03452022", "03452024", "03452026", "03452027", "03462001", "03462004", "03462009", "03462011", "03462012", "03462013", "03462016", "03462018"],
+   "rand": ["03452014"],
    "auflage": {
     "verkauft": 7234,
     "verbreitet": 7599,
@@ -39,10 +40,15 @@
      "url": "https://www.oz-online.de/pdfs/Mediadaten-2026.pdf",
      "seite": 18,
      "art": "karte"
+    },
+    {
+     "titel": "Ortsrubriken des Ostfriesischen Kuriers",
+     "url": "https://www.noz.de/lokales/ostfriesland",
+     "art": "text"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte steht in den Mediadaten der Zeitungsgruppe Ostfriesland und zeigt Ostfriesischen Kurier und Norderneyer Badezeitung als gemeinsame Fläche. Norderney ist der Badezeitung zugeordnet. Die Samtgemeinde Holtriem ist auf der Karte eingefärbt, fehlt aber in der Beschreibung des Hauptverbreitungsgebiets bei Wikipedia."
+   "notiz": "Die Karte steht in den Mediadaten der Zeitungsgruppe Ostfriesland und zeigt Ostfriesischen Kurier und Norderneyer Badezeitung als gemeinsame Fläche. Norderney ist der Badezeitung zugeordnet. Die Samtgemeinde Holtriem ist auf der Karte eingefärbt, fehlt aber in der Beschreibung des Hauptverbreitungsgebiets bei Wikipedia. Krummhörn liegt außerhalb der Fläche, hat auf der Website aber eine eigene Rubrik des Kuriers und ist deshalb als Randgebiet eingetragen."
   }
  ],
  "auflage_verlag": {

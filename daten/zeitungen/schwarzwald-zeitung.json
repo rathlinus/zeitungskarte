@@ -1,0 +1,85 @@
+{
+ "id": "schwarzwald-zeitung",
+ "name": "Schwarzwald-Zeitung",
+ "weitere_namen": ["Offenburger Tageblatt – Schwarzwald-Zeitung"],
+ "kuerzel": "OTS",
+ "art": "kopfblatt",
+ "gehoert_zu": "offenburger-tageblatt",
+ "mantel": {
+  "von": "offenburger-tageblatt",
+  "text": "Überregionale Seiten von der Redaktion der Mittelbadischen Presse (Offenburger Tageblatt)"
+ },
+ "verlag": "Reiff Verlag GmbH & Co. KG",
+ "gruppe": "Reiff Medien",
+ "sitz": {
+  "ort": "Hausach",
+  "ags": "08317041"
+ },
+ "website": "https://bo.de/tag/kinzigtal",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Ausgabe des Offenburger Tageblatts für das Kinzigtal. Der volle Zeitungskopf lautet „Offenburger Tageblatt – Schwarzwald-Zeitung“.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "2",
+   "kern": ["08237075", "08317029", "08317039", "08317040", "08317041", "08317046", "08317051", "08317078", "08317093", "08317129", "08317145", "08325036", "08325050", "08325051", "08325053"],
+   "auflage": {
+    "verkauft": 4479,
+    "verbreitet": 4482,
+    "gedruckt": 4775,
+    "stand": "2025-Q3",
+    "quelle": "Preisliste Nr. 64, Seite 2"
+   },
+   "beleg": [
+    {
+     "titel": "Mittelbadische Presse Anzeigenpreisliste Nr. 64",
+     "url": "https://reiff-multichannel.de/documents/Reiff_%20Preisliste%202026_WEB.pdf",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Lauterbach ist auf der Karte nicht beschriftet, liegt aber zwischen Hornberg und Schramberg mitten im eingefärbten Gebiet. Schramberg steht als östlichster Ort direkt am Kartenrand."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4479,
+  "verbreitet": 4482,
+  "gedruckt": 4775,
+  "stand": "2025-Q3",
+  "beleg": "Preisliste Nr. 64, Seite 2, nur gedruckte Auflage"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mittelbadische Presse Anzeigenpreisliste Nr. 64",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://reiff-multichannel.de/documents/Reiff_%20Preisliste%202026_WEB.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://offenburger-tageblatt.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.mittelbadische.de/publication-selection",
+   "was": "Titel erscheint weiter"
+  },
+  {
+   "url": "https://bo.de/tag/kinzigtal/",
+   "was": "Ortsmarken der Artikel als Gegenprobe zum Gebiet"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Zeile"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ließ sich nicht belegen.",
+ "ivw": ["1752"]
+}

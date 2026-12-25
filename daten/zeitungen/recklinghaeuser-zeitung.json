@@ -1,0 +1,105 @@
+{
+ "id": "recklinghaeuser-zeitung",
+ "name": "Recklinghäuser Zeitung",
+ "kuerzel": "RZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Ob die überregionalen Seiten noch selbst entstehen oder seit der Übernahme durch Lensing geliefert werden, ist nicht belegt"
+ },
+ "verlag": "Medienhaus Bauer GmbH & Co. KG",
+ "gruppe": "Lensing Media",
+ "sitz": {
+  "ort": "Recklinghausen",
+  "ags": "05562032"
+ },
+ "website": "https://www.recklinghaeuser-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1831,
+ "geschichte": "1831 als Wochenblatt für den Kreis Recklinghausen gegründet, seit 1895 unter dem heutigen Namen. Der Verlag Lensing war ab 1976 am Medienhaus Bauer beteiligt und übernahm es 2020 ganz.",
+ "format": "Bis zur Umstellung Satzspiegel 315 x 450 mm, voraussichtlich ab Frühjahr 2027 Berliner Format",
+ "ausgaben": [
+  {
+   "id": "recklinghausen",
+   "name": "Recklinghausen",
+   "belegung": "9201",
+   "kern": ["05562032"],
+   "auflage": {
+    "verkauft": 10597,
+    "stand": "2026-Q2",
+    "quelle": "mgw Preisliste regional 2027, Seite 9"
+   },
+   "beleg": [
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 9,
+     "art": "tabelle"
+    },
+    {
+     "titel": "mgw Preisliste Tageszeitungen national 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-National-2027-final-02122026.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Marl, Herten und das Ostvest haben eigene Titel. Castrop-Rauxel nennt der Verlag auf seiner Website auch bei der Recklinghäuser Zeitung, die Preisliste ordnet es den Ruhr Nachrichten zu."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 30046,
+  "stand": "2026-Q2",
+  "beleg": "mgw Preisliste regional 2027, Seite 6"
+ },
+ "mediadaten": [
+  {
+   "titel": "mgw Preisliste Tageszeitungen regional Nr. 6a",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf"
+  },
+  {
+   "titel": "mgw Preisliste Tageszeitungen national 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-National-2027-final-02122026.pdf"
+  },
+  {
+   "titel": "mgw Tageszeitungen: Erscheinungsgebiete",
+   "url": "https://mgw.de/tageszeitungen/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Recklingh%C3%A4user_Zeitung",
+   "was": "Geschichte und Lokalausgaben"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Lensing_Media",
+   "was": "Verlagsgeschichte"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Recklingh%C3%A4user%20Zeitung%22",
+   "was": "Vorgänger und Ausgaben"
+  },
+  {
+   "url": "https://www.recklinghaeuser-zeitung.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1264"],
+ "ivw_notiz": "Die IVW-Zahl gilt für die Gesamtausgabe 9200 mit Marler Zeitung, Hertener Allgemeiner und der Ausgabe für das Ostvest."
+}

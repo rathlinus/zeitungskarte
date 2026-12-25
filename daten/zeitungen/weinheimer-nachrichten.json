@@ -43,7 +43,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Die Auflagentabelle (IVW-Verbreitungsanalyse 2024) nennt die vier Kerngemeinden mit zusammen 8.439 verkauften Exemplaren. Heddesheim und Schriesheim sind auf der Karte eingezeichnet, in der Tabelle aber nur unter den sonstigen Orten mit 136 Exemplaren enthalten."
+   "notiz": "Die Auflagentabelle (IVW-Verbreitungsanalyse 2024) nennt die vier Kerngemeinden mit zusammen 8.439 verkauften Exemplaren. Heddesheim und Schriesheim sind auf der Karte eingezeichnet, in der Tabelle aber nur unter den sonstigen Orten mit 136 Exemplaren enthalten. Auch die Ortsliste der Verlagsseite nennt beide nicht, deshalb stehen sie als Randgebiet."
   }
  ],
  "auflage_verlag": {
@@ -75,6 +75,10 @@
   {
    "url": "https://de.wikipedia.org/wiki/Mannheimer_Morgen",
    "was": "Mantel"
+  },
+  {
+   "url": "https://www.wnoz.de/themen/orte/",
+   "was": "Ortsliste der Verlagsseite"
   }
  ],
  "notiz": "Eine Preisliste für 2027 war am 25. Dezember 2026 noch nicht auf der Verlagsseite. Die Odenwälder Zeitung ist ein eigener Eintrag.",

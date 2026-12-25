@@ -1,0 +1,82 @@
+{
+ "id": "iserlohner-kreisanzeiger-und-zeitung",
+ "name": "Iserlohner Kreisanzeiger und Zeitung",
+ "kuerzel": "IKZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "westfalenpost",
+  "text": "Überregionale Seiten der Westfalenpost"
+ },
+ "verlag": "Zeitungsverlag Iserlohn Iserlohner Kreisanzeiger und Zeitung (IKZ) Wichelhoven Verlags-GmbH & Co. KG",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Iserlohn",
+  "ags": "05962024"
+ },
+ "website": "https://www.ikz-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1842,
+ "geschichte": "1842 in Iserlohn gegründet, seit 1875 Iserlohner Kreisanzeiger. 1891 kam mit den Namensrechten der Iserlohner Wochenpost der Zusatz „Zeitung“ dazu.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Iserlohn/Hemer",
+   "belegung": "11TA0177",
+   "kern": ["05962016", "05962024"],
+   "auflage": {
+    "verkauft": 9592,
+    "verbreitet": 9687,
+    "gedruckt": 7928,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, IKZ Iserl/Hemer 177 (IKZ+WR)"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 5,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Iserlohner_Kreisanzeiger_und_Zeitung",
+   "was": "Gründung, Geschichte, Mantel, Beteiligung"
+  },
+  {
+   "url": "https://www.ikz-online.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Iserlohner%20Kreisanzeiger%22",
+   "was": "Titel und Sonntagsausgabe als E-Paper seit November 2025"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die Funke Mediengruppe hält laut Wikipedia nur eine Minderheit am Verlag, vermarktet die Zeitung aber zusammen mit ihren eigenen Titeln. Für 2027 lag am 25.12.2026 noch keine Preisliste vor.",
+ "ivw": ["1912"],
+ "ivw_notiz": "Die IVW führt die Belegung als „IKZ+WR“. Die Ausgabe der Westfälischen Rundschau in Iserlohn endete Ende 2025."
+}

@@ -186,13 +186,14 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte der Preisliste ist vereinfacht gezeichnet. Sie wurde an 45 Ortspunkten eingepasst (mittlere Abweichung etwa 1,7 km); welcher Ausgabe ein Ort am Rand gehört, entscheidet der Landkreis im Ausgabennamen. Löffingen ist als Ort eingezeichnet. Weitere Gemeinden im Hochschwarzwald liegen nur auf der Karte im Gebiet, deshalb stehen sie als Rand. Gedruckt wird die Ausgabe in den Fassungen Villingen-Schwenningen, Donaueschingen/Blumberg und St. Georgen/Triberg/Furtwangen, deren Grenzen der Verlag nicht veröffentlicht. Die Auflage enthält die Neckarquelle."
+   "notiz": "Die Karte der Preisliste ist vereinfacht gezeichnet. Sie wurde an 45 Ortspunkten eingepasst (mittlere Abweichung etwa 1,7 km); welcher Ausgabe ein Ort am Rand gehört, entscheidet der Landkreis im Ausgabennamen. Löffingen ist als Ort eingezeichnet. Weitere Gemeinden im Hochschwarzwald liegen nur auf der Karte im Gebiet, deshalb stehen sie als Rand. Für Titisee-Neustadt nennt auch Wikipedia eine Regionalausgabe des Schwarzwälder Boten. Gedruckt wird die Ausgabe in den Fassungen Villingen-Schwenningen, Donaueschingen/Blumberg und St. Georgen/Triberg/Furtwangen, deren Grenzen der Verlag nicht veröffentlicht. Die Auflage enthält die Neckarquelle."
   },
   {
    "id": "b4",
    "name": "Schwarzwälder Bote Kinzigtal: Wolfach, Hausach, Haslach",
    "belegung": "B4",
-   "kern": ["08317029", "08317039", "08317040", "08317041", "08317046", "08317051", "08317078", "08317088", "08317093", "08317129", "08317145", "08317146"],
+   "kern": ["08317029", "08317039", "08317040", "08317041", "08317046", "08317051", "08317078", "08317093", "08317129", "08317145"],
+   "rand": ["08317088", "08317146"],
    "auflage": {
     "verkauft": 1562,
     "stand": "2026-Q2",
@@ -213,7 +214,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte der Preisliste ist vereinfacht gezeichnet. Sie wurde an 45 Ortspunkten eingepasst (mittlere Abweichung etwa 1,7 km); welcher Ausgabe ein Ort am Rand gehört, entscheidet der Landkreis im Ausgabennamen. Hofstetten und Steinach liegen an der Grenze zur Lahrer Zeitung und sind wegen der Nachbarschaft zu Haslach hier eingeordnet. Zell am Harmersbach liegt am Rand der Karte."
+   "notiz": "Die Karte der Preisliste ist vereinfacht gezeichnet. Sie wurde an 45 Ortspunkten eingepasst (mittlere Abweichung etwa 1,7 km); welcher Ausgabe ein Ort am Rand gehört, entscheidet der Landkreis im Ausgabennamen. Hofstetten und Steinach liegen an der Grenze zur Lahrer Zeitung und sind wegen der Nachbarschaft zu Haslach hier eingeordnet. Zell am Harmersbach liegt genau auf der Kartengrenze, Oberharmersbach knapp dahinter; der Verlag nennt beide nicht, deshalb stehen sie als Rand."
   }
  ],
  "auflage_verlag": {
@@ -266,6 +267,10 @@
   {
    "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
    "was": "IVW-Kennung"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Titisee-Neustadt",
+   "was": "Regionalausgabe in Titisee-Neustadt"
   }
  ],
  "notiz": "Der Kreis Calw steht bei den Titeln Der Gesellschafter (C1) und Kreisnachrichten (C2), der westliche Ortenaukreis bei der Lahrer Zeitung, der Kreis Lörrach bei der Oberbadischen.",

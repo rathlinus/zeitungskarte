@@ -28,6 +28,12 @@
    "name": "Gesamtausgabe",
    "belegung": "101294",
    "kern": ["13075011", "13075012", "13075016", "13075017", "13075032", "13075035", "13075038", "13075042", "13075055", "13075063", "13075067", "13075071", "13075079", "13075095", "13075104", "13075105", "13075107", "13075108", "13075109", "13075113", "13075115", "13075117", "13075119", "13075126", "13075130", "13075138", "13075149"],
+   "teile": [
+    {
+     "gemeinde": "12073579",
+     "teil": "Wismar, Wilsickow, Hansfelde, Neuhof"
+    }
+   ],
    "auflage": {
     "verkauft": 2401,
     "verbreitet": 2475,
@@ -40,6 +46,12 @@
      "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
      "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
      "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2026",
+     "url": "https://a.storyblok.com/f/293255839257592/x/42ffec4cb6/agentur-pl-nordkurier-2026.pdf",
+     "seite": 3,
      "art": "karte"
     },
     {
@@ -56,7 +68,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Das Gebiet stammt aus der Karte der Preisliste 2027. Weil deren Bild klein ist, wurden die Grenzen an der größeren, inhaltsgleichen Karte der Preisliste 2025 gemessen und auf die Gemeindegrenzen eingepasst."
+   "notiz": "Das Gebiet stammt aus der Karte der Preisliste 2027. Weil deren Bild klein ist, wurden die Grenzen an der größeren, inhaltsgleichen Karte der Preisliste 2025 gemessen und auf die Gemeindegrenzen eingepasst. Vom Uckerland liegt auf der Karte nur der Norden im Gebiet."
   }
  ],
  "auflage_verlag": {
@@ -81,6 +93,11 @@
    "titel": "Preisliste Nr. 50",
    "gueltig_ab": "2025-01-01",
    "url": "https://www.nordkurier-mediengruppe.de/wp-content/uploads/2025/03/Preisliste-NK_SVZ_2025.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 51",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/42ffec4cb6/agentur-pl-nordkurier-2026.pdf"
   }
  ],
  "quellen": [

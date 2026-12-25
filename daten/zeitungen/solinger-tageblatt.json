@@ -25,8 +25,7 @@
   {
    "id": "gesamt",
    "name": "Gesamtausgabe",
-   "kern": ["05122000"],
-   "rand": ["05378016"],
+   "kern": ["05122000", "05378016"],
    "teile": [
     {
      "gemeinde": "05158020",
@@ -49,7 +48,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Die Karte färbt auch Leichlingen und ganz Langenfeld ein. Nach der Tabelle daneben gehen 12.687 Exemplare nach Solingen, 169 nach Leichlingen und 75 nach Langenfeld-Wiescheid. Leichlingen steht deshalb als Randgebiet, in Langenfeld nur der Ortsteil Wiescheid."
+   "notiz": "Die Karte färbt Solingen, Leichlingen und ganz Langenfeld ein. Nach der Tabelle daneben gehen 12.687 Exemplare nach Solingen, 169 nach Leichlingen und 75 nach Langenfeld-Wiescheid. In Langenfeld gehört deshalb nur der Ortsteil Wiescheid zum Gebiet."
   }
  ],
  "auflage_verlag": {

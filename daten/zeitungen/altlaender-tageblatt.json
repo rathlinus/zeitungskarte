@@ -10,8 +10,8 @@
  "verlag": "Zeitungsverlag Krause GmbH & Co. KG",
  "gruppe": "Verlegerfamilie Krause",
  "sitz": {
-  "ort": "Jork",
-  "ags": "03359028"
+  "ort": "Buxtehude",
+  "ags": "03359010"
  },
  "website": "https://www.tageblatt.de/Nachrichten/Altes-Land",
  "erscheint": {
@@ -67,7 +67,7 @@
    "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
   }
  ],
- "notiz": "Der Sitz ist nach dem Verbreitungsgebiet angegeben. Die gemeinsame Redaktion mit dem Buxtehuder Tageblatt arbeitet in Buxtehude.",
+ "notiz": "Die Zeitung hat laut Preisliste dieselbe Adresse in Buxtehude wie das Buxtehuder Tageblatt. Ihr Gebiet ist das Alte Land um Jork.",
  "ivw": ["1012"],
  "ivw_notiz": "Die IVW weist Buxtehuder und Altländer Tageblatt gemeinsam aus. Zusammen verkauften sie im 3. Quartal 2026 täglich 6.068 Exemplare."
 }

@@ -1,0 +1,80 @@
+{
+ "id": "bad-oeynhausener-kurier",
+ "name": "Bad Oeynhausener Kurier",
+ "art": "lokalausgabe",
+ "gehoert_zu": "neue-westfaelische",
+ "mantel": {
+  "von": "neue-westfaelische",
+  "text": "Überregionale Seiten der Neuen Westfälischen"
+ },
+ "verlag": "Zeitungsverlag Neue Westfälische GmbH & Co. KG",
+ "gruppe": "Zeitungsverlag Neue Westfälische",
+ "sitz": {
+  "ort": "Bad Oeynhausen",
+  "ags": "05770004"
+ },
+ "website": "https://www.nw.de/lokal/kreis_minden_luebbecke/bad_oeynhausen",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1967,
+ "geschichte": "Lokalausgabe der Neuen Westfälischen, die am 3. Juli 1967 aus der Freien Presse und der Westfälischen Zeitung entstand. Davor erschien hier die Freie Presse als Tageszeitung für Bad Oeynhausen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Bad Oeynhausen",
+   "belegung": "162",
+   "kern": ["05758036", "05770004"],
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "liste"
+    },
+    {
+     "url": "https://epaper.nw.de/",
+     "art": "webseite"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 6,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Belegung 162 heißt „Bad Oeynhausen mit Löhne und Vlotho“. Löhne hat eine eigene Ausgabe (Löhner Nachrichten). Vlotho hat keine eigene Ausgabe und steht deshalb hier. Welche der beiden Ausgaben dort verteilt wird, sagt der Verlag nicht; Wikipedia ordnet Vlotho dem Herforder Kreisanzeiger zu."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "OWL Media Solutions Preisliste Nr. 5",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Bad%20Oeynhausener%20Kurier%22",
+   "was": "Titel und Vorgänger"
+  },
+  {
+   "url": "https://epaper.nw.de/",
+   "was": "Ausgaben und Erscheinungstage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_Westf%C3%A4lische",
+   "was": "Lokalausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1643"],
+ "ivw_notiz": "Die IVW weist Bad Oeynhausener Kurier und Löhner Nachrichten nur gemeinsam aus (Belegung 162)."
+}

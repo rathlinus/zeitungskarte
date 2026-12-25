@@ -27,7 +27,7 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "100767",
-   "kern": ["03355049", "13076004", "13076008", "13076009", "13076010", "13076013", "13076014", "13076016", "13076019", "13076030", "13076039", "13076041", "13076054", "13076055", "13076057", "13076060", "13076065", "13076070", "13076073", "13076079", "13076088", "13076092", "13076099", "13076102", "13076106", "13076110", "13076111", "13076116", "13076119", "13076122", "13076131", "13076136", "13076138", "13076142", "13076145", "13076152", "13076153", "13076159", "13076169"],
+   "kern": ["03355049", "13076002", "13076004", "13076008", "13076009", "13076010", "13076013", "13076014", "13076016", "13076019", "13076030", "13076039", "13076041", "13076054", "13076055", "13076057", "13076060", "13076064", "13076065", "13076070", "13076073", "13076079", "13076088", "13076092", "13076099", "13076102", "13076106", "13076110", "13076111", "13076116", "13076119", "13076122", "13076131", "13076136", "13076138", "13076142", "13076145", "13076152", "13076153", "13076159", "13076169"],
    "teile": [
     {
      "gemeinde": "03355009",
@@ -36,10 +36,6 @@
     {
      "gemeinde": "13076036",
      "teil": "Parum"
-    },
-    {
-     "gemeinde": "13076064",
-     "teil": "Neu Zachun"
     }
    ],
    "auflage": {
@@ -57,6 +53,12 @@
      "art": "karte"
     },
     {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2026",
+     "url": "https://a.storyblok.com/f/293255839257592/x/42ffec4cb6/agentur-pl-nordkurier-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
      "titel": "Preisliste Nr. 50 Nordkurier und SVZ 2025",
      "url": "https://www.nordkurier-mediengruppe.de/wp-content/uploads/2025/03/Preisliste-NK_SVZ_2025.pdf",
      "seite": 3,
@@ -70,7 +72,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Das Gebiet stammt aus der Karte der Preisliste 2027. Weil deren Bild klein ist, wurden die Grenzen an der größeren, inhaltsgleichen Karte der Preisliste 2025 gemessen und auf die Gemeindegrenzen eingepasst. Zum Gebiet gehört das Amt Neuhaus in Niedersachsen, das bis 1993 zum Kreis Hagenow gehörte. Die Lokalredaktion nennt Boizenburg, Hagenow, Lübtheen, Neuhaus, Wittenburg und Zarrentin."
+   "notiz": "Das Gebiet stammt aus der Karte der Preisliste 2027. Weil deren Bild klein ist, wurden die Grenzen an der größeren, inhaltsgleichen Karte der Preisliste 2025 gemessen und auf die Gemeindegrenzen eingepasst. Zum Gebiet gehört das Amt Neuhaus in Niedersachsen, das bis 1993 zum Kreis Hagenow gehörte. Die Lokalredaktion nennt Boizenburg, Hagenow, Lübtheen, Neuhaus, Wittenburg und Zarrentin. Bei Hoort und Alt Zachun verdeckt ein Schriftzug die Grenze. Dort gilt die Zeichnung aus der Preisliste 2026, in der die Linie darunter erhalten ist."
   }
  ],
  "auflage_verlag": {
@@ -95,6 +97,11 @@
    "titel": "Preisliste Nr. 50",
    "gueltig_ab": "2025-01-01",
    "url": "https://www.nordkurier-mediengruppe.de/wp-content/uploads/2025/03/Preisliste-NK_SVZ_2025.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 51",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/42ffec4cb6/agentur-pl-nordkurier-2026.pdf"
   }
  ],
  "quellen": [

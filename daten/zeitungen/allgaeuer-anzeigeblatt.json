@@ -1,0 +1,104 @@
+{
+ "id": "allgaeuer-anzeigeblatt",
+ "name": "Allgäuer Anzeigeblatt",
+ "art": "kopfblatt",
+ "gehoert_zu": "allgaeuer-zeitung",
+ "mantel": {
+  "von": "augsburger-allgemeine",
+  "text": "Überregionale Seiten von der Augsburger Allgemeinen"
+ },
+ "verlag": "Allgäuer Zeitungsverlag GmbH",
+ "gruppe": "Allgäuer Zeitungsverlag",
+ "sitz": {
+  "ort": "Immenstadt i.Allgäu",
+  "ags": "09780124"
+ },
+ "website": "https://www.allgaeuer-zeitung.de/immenstadt",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1859,
+ "geschichte": "Entstand 1859 als Wochenblatt für Immenstadt und Sonthofen, ruhte nach wenigen Wochen und erscheint seit 1861. In den 1870er Jahren bekam es den Namen „Algäuer Anzeigeblatt“. Seit 2022 gehört der Heimatverlag zum Allgäuer Zeitungsverlag.",
+ "format": "Satzspiegel 327 × 480 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "502",
+   "kern": ["09780113", "09780115", "09780116", "09780118", "09780121", "09780123", "09780124", "09780127", "09780131", "09780132", "09780133", "09780134", "09780137", "09780139", "09780145"],
+   "auflage": {
+    "verkauft": 11305,
+    "verbreitet": 11606,
+    "gedruckt": 9260,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Allgäuer Anzeigeblatt"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten und Preise 2027",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten 2027 Allgäuer Zeitung V2",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/673/Mediadaten-2027_Allg%C3%A4uer-Zeitung_V2.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Verbreitungskarte 2027. Die Grenzen der Karte folgen den Gemeindegrenzen. Zum Gebiet gehört auch das Kleinwalsertal in Österreich."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 11773,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten 2027 der Allgäuer Zeitung, Seite 5, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027 Allgäuer Zeitung V2",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/673/Mediadaten-2027_Allg%C3%A4uer-Zeitung_V2.pdf"
+  },
+  {
+   "titel": "Mediadaten und Preise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.allgaeuer-zeitung.de/immenstadt",
+   "was": "Internetseite"
+  },
+  {
+   "url": "https://www.allgaeuer-zeitung.de/unternehmen/impressum-103571169",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://pd-media.de/ueber-uns/",
+   "was": "Gesellschafter und Herkunft des überregionalen Teils"
+  },
+  {
+   "url": "https://webepaper.allgaeuer-zeitung.de/dashboard.act",
+   "was": "Erscheint im E-Paper-Angebot, Ausgabe vom 24. Dezember 2026 (Allgäuer Anzeigeblatt)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Allgäuer_Anzeigeblatt",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Allgäuer_Zeitung",
+   "was": "Übernahme des Heimatverlags 2022"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1541"]
+}

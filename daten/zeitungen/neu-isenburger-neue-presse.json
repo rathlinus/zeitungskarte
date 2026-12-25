@@ -1,0 +1,97 @@
+{
+ "id": "neu-isenburger-neue-presse",
+ "name": "Neu-Isenburger Neue Presse",
+ "art": "kopfblatt",
+ "gehoert_zu": "frankfurter-neue-presse",
+ "mantel": {
+  "von": "frankfurter-neue-presse",
+  "text": "Überregionale Seiten von der Mantelredaktion der Frankfurter Neuen Presse"
+ },
+ "verlag": "Frankfurter Societäts-Medien GmbH",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Neu-Isenburg",
+  "ags": "06438009"
+ },
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Zeitung ist die südliche Ausgabe der Frankfurter Neuen Presse mit dem Zusatz Neu-Isenburger Neue Presse im Titelkopf. Nachgewiesen ist sie seit 1999.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06433007", "06433008", "06438002", "06438003", "06438006", "06438009"],
+   "rand": ["06433001", "06433002", "06433003", "06433004", "06433005", "06433006", "06433009", "06433010", "06433011", "06433012", "06433013", "06433014", "06438001", "06438004", "06438005", "06438007", "06438008", "06438010", "06438011", "06438012", "06438013"],
+   "beleg": [
+    {
+     "titel": "RMM Mediadaten 2027",
+     "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA",
+     "seite": 14,
+     "art": "liste"
+    },
+    {
+     "titel": "RheinMainMedia Preisliste Nr. 16 (2012)",
+     "url": "https://web.archive.org/web/20120511000805id_/http://www.rheinmainmedia.de/fileadmin/rhein-main-media/festplatte/dokumente/preislisten/Preisliste_2012/RMM_Preisliste_2012_web.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "url": "https://epaper.fnp.de/titles/",
+     "art": "text"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Frankfurter_Neue_Presse",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Titelkopf nennt die Landkreise Offenbach und Groß-Gerau. Eigene Ortsseiten hat das E-Paper vom 24. Dezember 2026 für Langen/Egelsbach, Dreieich, Mörfelden-Walldorf und Kelsterbach, dazu Neu-Isenburg und eine Sammelseite Kreis Groß-Gerau. Der Rest beider Kreise ist deshalb Randgebiet. Darmstadt und der Kreis Darmstadt-Dieburg gehören nur zur Belegungseinheit mit den anderen Frankfurter Zeitungen."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "RMM Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA"
+  },
+  {
+   "titel": "RMM Mediadaten Nr. 65",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000002kJRV/O8SXtNYNCZUhvGq5cFg5IlXdc.RQonBk4OU9jWEQPrI"
+  },
+  {
+   "titel": "RheinMainMedia Preisliste Nr. 16",
+   "gueltig_ab": "2012-01-01",
+   "url": "https://web.archive.org/web/20120511000805id_/http://www.rheinmainmedia.de/fileadmin/rhein-main-media/festplatte/dokumente/preislisten/Preisliste_2012/RMM_Preisliste_2012_web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.fnp.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.fnp.de/titles/",
+   "was": "Eigene Ausgabe im E-Paper, Titelkopf und Ortsrubriken der Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Frankfurter_Neue_Presse",
+   "was": "Kopfblätter, Geschichte"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1479819-0",
+   "was": "Nachgewiesen seit 11. Juni 1999"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ist nicht belegt.",
+ "ivw": ["9949"],
+ "ivw_notiz": "Die IVW weist die Zeitung nicht einzeln aus. Sie steckt in der Belegungseinheit RMM Offenbach/Darmstadt zusammen mit der Frankfurter Rundschau und der F.A.Z. Rhein-Main."
+}

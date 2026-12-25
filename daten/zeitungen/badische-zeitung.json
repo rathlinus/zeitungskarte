@@ -1,0 +1,481 @@
+{
+ "id": "badische-zeitung",
+ "name": "Badische Zeitung",
+ "kuerzel": "BZ",
+ "art": "hauptzeitung",
+ "verlag": "Badischer Verlag GmbH & Co. KG",
+ "gruppe": "BZ.medien",
+ "sitz": {
+  "ort": "Freiburg im Breisgau",
+  "ags": "08311000"
+ },
+ "website": "https://www.badische-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Erschien erstmals am 1. Februar 1946 in Freiburg. Seit 1950 führt der Freiburger Lokalteil den Titel der 1784 gegründeten „Freiburger Zeitung“ fort, seit 2020 ist das Haus Poppen & Ortmann alleiniger Eigentümer.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "region-freiburg",
+   "name": "Region Freiburg",
+   "belegung": "11",
+   "kern": ["08315020", "08315041", "08315047", "08315051", "08315064", "08315084", "08315095", "08315109", "08315132", "08316009", "08316045"],
+   "auflage": {
+    "verkauft": 5327,
+    "verbreitet": 5394,
+    "stand": "2026-Q2",
+    "mo_fr": 5201,
+    "sa": 5899,
+    "quelle": "Mediadaten 2027, Seite 9, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Erscheinungsgebiet der Badischen Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/erscheinungsgebiet/Erscheinungsgebiet_2027.jpg",
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 24,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Denzlingen und Vörstetten gehören zum Landkreis Emmendingen, liegen auf der Karte aber in dieser Ausgabe. Die Linien der Karte sind grob gezeichnet und auf Gemeinden übertragen."
+  },
+  {
+   "id": "suedlicher-breisgau",
+   "name": "Südlicher Breisgau",
+   "belegung": "12",
+   "kern": ["08315006", "08315014", "08315028", "08315048", "08315089", "08315098", "08315107", "08315108", "08315125", "08315130", "08315131"],
+   "auflage": {
+    "verkauft": 6608,
+    "verbreitet": 6701,
+    "stand": "2026-Q2",
+    "mo_fr": 6460,
+    "sa": 7266,
+    "quelle": "Mediadaten 2027, Seite 9, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Erscheinungsgebiet der Badischen Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/erscheinungsgebiet/Erscheinungsgebiet_2027.jpg",
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 24,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Sölden und Wittnau liegen nahe an der Grenze zur Ausgabe Freiburg. Die Linien der Karte sind grob gezeichnet und auf Gemeinden übertragen."
+  },
+  {
+   "id": "kaiserstuhl-breisgau-west",
+   "name": "Kaiserstuhl/Breisgau West",
+   "belegung": "13",
+   "kern": ["08315013", "08315015", "08315030", "08315043", "08315059", "08315072", "08315133"],
+   "auflage": {
+    "verkauft": 4756,
+    "verbreitet": 4830,
+    "stand": "2026-Q2",
+    "mo_fr": 4660,
+    "sa": 5190,
+    "quelle": "Mediadaten 2027, Seite 9, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Erscheinungsgebiet der Badischen Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/erscheinungsgebiet/Erscheinungsgebiet_2027.jpg",
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 24,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Eichstetten liegt auf der Linie zur Ausgabe Emmendingen/Kaiserstuhl und ist nach dem Landkreis zugeordnet. Die Linien der Karte sind grob gezeichnet und auf Gemeinden übertragen."
+  },
+  {
+   "id": "freiburg",
+   "name": "Freiburg",
+   "belegung": "16",
+   "kern": ["08311000", "08315003", "08315056", "08315073", "08315115"],
+   "auflage": {
+    "verkauft": 14849,
+    "verbreitet": 15105,
+    "stand": "2026-Q2",
+    "mo_fr": 14495,
+    "sa": 16444,
+    "quelle": "Mediadaten 2027, Seite 9, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Erscheinungsgebiet der Badischen Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/erscheinungsgebiet/Erscheinungsgebiet_2027.jpg",
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 24,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Au, Horben, Merzhausen und Umkirch sind auf der Karte nicht beschriftet, liegen aber innerhalb der Linie der Ausgabe Freiburg. Die Linien der Karte sind grob gezeichnet und auf Gemeinden übertragen."
+  },
+  {
+   "id": "elztal",
+   "name": "Elztal",
+   "belegung": "22",
+   "kern": ["08316003", "08316010", "08316014", "08316042", "08316055", "08316056"],
+   "auflage": {
+    "verkauft": 3663,
+    "verbreitet": 3701,
+    "stand": "2026-Q2",
+    "mo_fr": 3599,
+    "sa": 3956,
+    "quelle": "Mediadaten 2027, Seite 9, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Erscheinungsgebiet der Badischen Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/erscheinungsgebiet/Erscheinungsgebiet_2027.jpg",
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 24,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "emmendingen-kaiserstuhl",
+   "name": "Emmendingen/Kaiserstuhl",
+   "belegung": "26",
+   "kern": ["08316002", "08316011", "08316012", "08316013", "08316017", "08316020", "08316024", "08316036", "08316037", "08316038", "08316039", "08316043", "08316049", "08316051", "08316053", "08316054"],
+   "auflage": {
+    "verkauft": 8945,
+    "verbreitet": 9059,
+    "stand": "2026-Q2",
+    "mo_fr": 8770,
+    "sa": 9734,
+    "quelle": "Mediadaten 2027, Seite 9, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Erscheinungsgebiet der Badischen Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/erscheinungsgebiet/Erscheinungsgebiet_2027.jpg",
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 24,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Reute und Sexau liegen an der Linie zu den Nachbarausgaben."
+  },
+  {
+   "id": "markgraeflerland",
+   "name": "Markgräflerland",
+   "belegung": "30",
+   "kern": ["08315004", "08315007", "08315008", "08315022", "08315033", "08315050", "08315074", "08315076", "08315111", "08336078"],
+   "auflage": {
+    "verkauft": 4683,
+    "verbreitet": 4752,
+    "stand": "2026-Q2",
+    "mo_fr": 4578,
+    "sa": 5160,
+    "quelle": "Mediadaten 2027, Seite 9, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Erscheinungsgebiet der Badischen Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/erscheinungsgebiet/Erscheinungsgebiet_2027.jpg",
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 24,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "schwarzwald",
+   "name": "Schwarzwald",
+   "belegung": "40",
+   "kern": ["08315016", "08315031", "08315037", "08315039", "08315052", "08315068", "08315070", "08315094", "08315102", "08315113", "08337013", "08337022", "08337027", "08337039", "08337045", "08337051", "08337059", "08337097", "08337106", "08337127", "08337128"],
+   "auflage": {
+    "verkauft": 5028,
+    "verbreitet": 5112,
+    "stand": "2026-Q2",
+    "mo_fr": 4955,
+    "sa": 5352,
+    "quelle": "Mediadaten 2027, Seite 9, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Erscheinungsgebiet der Badischen Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/erscheinungsgebiet/Erscheinungsgebiet_2027.jpg",
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 24,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Stühlingen und Wutach sind auf der Karte nicht beschriftet, liegen aber innerhalb der Linie. Eggingen liegt genau auf ihr und ist nicht aufgenommen."
+  },
+  {
+   "id": "ortenau",
+   "name": "Ortenau",
+   "belegung": "50",
+   "kern": ["08317009", "08317021", "08317026", "08317031", "08317034", "08317047", "08317059", "08317065", "08317073", "08317075", "08317096", "08317097", "08317100", "08317113", "08317114", "08317121", "08317122", "08317127", "08317150", "08317151", "08317152"],
+   "auflage": {
+    "verkauft": 6474,
+    "verbreitet": 6728,
+    "stand": "2026-Q2",
+    "mo_fr": 6359,
+    "sa": 7001,
+    "quelle": "Mediadaten 2027, Seite 9, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Erscheinungsgebiet der Badischen Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/erscheinungsgebiet/Erscheinungsgebiet_2027.jpg",
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 24,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Auf der Website gibt es im Lokalteil Ortenau auch Seiten für Achern, Kehl und Oberkirch. Die Karte zeigt dort keine Verbreitung."
+  },
+  {
+   "id": "loerrach-weil-am-rhein",
+   "name": "Lörrach/Weil am Rhein",
+   "belegung": "65",
+   "kern": ["08336006", "08336008", "08336014", "08336019", "08336024", "08336043", "08336045", "08336050", "08336057", "08336073", "08336075", "08336084", "08336091", "08336100", "08336104"],
+   "auflage": {
+    "verkauft": 6128,
+    "verbreitet": 6317,
+    "stand": "2026-Q2",
+    "mo_fr": 5964,
+    "sa": 6866,
+    "quelle": "Mediadaten 2027, Seite 9, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Erscheinungsgebiet der Badischen Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/erscheinungsgebiet/Erscheinungsgebiet_2027.jpg",
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 24,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Maulburg und Malsburg-Marzell liegen nahe an der Linie zur Ausgabe Rheinfelden/Wiesental."
+  },
+  {
+   "id": "rheinfelden-wiesental",
+   "name": "Rheinfelden/Wiesental",
+   "belegung": "66",
+   "kern": ["08336004", "08336010", "08336025", "08336034", "08336036", "08336069", "08336079", "08336080", "08336081", "08336082", "08336087", "08336089", "08336090", "08336094", "08336096", "08336103", "08336105", "08336106", "08336107"],
+   "auflage": {
+    "verkauft": 6605,
+    "verbreitet": 6695,
+    "stand": "2026-Q2",
+    "mo_fr": 6469,
+    "sa": 7221,
+    "quelle": "Mediadaten 2027, Seite 9, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Erscheinungsgebiet der Badischen Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/erscheinungsgebiet/Erscheinungsgebiet_2027.jpg",
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 24,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Schwörstadt liegt an der Linie zur Ausgabe Bad Säckingen/Waldshut und ist nach dem Landkreis zugeordnet."
+  },
+  {
+   "id": "bad-saeckingen-waldshut",
+   "name": "Bad Säckingen/Waldshut",
+   "belegung": "70",
+   "kern": ["08337002", "08337032", "08337038", "08337049", "08337065", "08337066", "08337076", "08337090", "08337096", "08337108", "08337116", "08337118", "08337123", "08337126"],
+   "auflage": {
+    "verkauft": 2668,
+    "verbreitet": 2717,
+    "stand": "2026-Q2",
+    "sa": 2937,
+    "quelle": "Mediadaten 2027, Seite 9, ohne E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Erscheinungsgebiet der Badischen Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/erscheinungsgebiet/Erscheinungsgebiet_2027.jpg",
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Badische Zeitung 2027",
+     "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf",
+     "seite": 24,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Wutöschingen ist nicht beschriftet, liegt aber innerhalb der Linie. Küssaberg liegt genau auf ihr und ist nicht aufgenommen. Die Montag-bis-Freitag-Zahl der Mediadaten (1.608) passt nicht zu den übrigen Werten und ist offenbar ein Druckfehler."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 100853,
+  "verbreitet": 104308,
+  "stand": "2026-Q2",
+  "mo_fr": 99237,
+  "sa": 108145,
+  "beleg": "Mediadaten 2027, Seite 9, mit E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Badische Zeitung 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/gewerbliche-anzeigen/Mediadaten_2027.pdf"
+  },
+  {
+   "titel": "Erscheinungsgebiet der Badischen Zeitung 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/erscheinungsgebiet/Erscheinungsgebiet_2027.jpg"
+  },
+  {
+   "titel": "BZ Beilagen-Bedarfsmengen 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://media.badische-zeitung.de/anzeigendaten/informationen/prospektbeilagen/BZ%20Beilagen-Bedarfsmengen%202026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Badische_Zeitung",
+   "was": "Gründung, Geschichte, Eigentümer"
+  },
+  {
+   "url": "https://www.badische-zeitung.de/anzeigen/informationen/erscheinungsgebiet",
+   "was": "Karte des Erscheinungsgebiets 2027"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Zeile"
+  }
+ ],
+ "notiz": "Die Belegungen 10, 20 und 60 fassen mehrere Lokalausgaben zusammen und sind nicht als eigene Ausgaben eingetragen.",
+ "ivw": ["1057"]
+}

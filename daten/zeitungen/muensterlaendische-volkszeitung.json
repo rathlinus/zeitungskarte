@@ -1,0 +1,95 @@
+{
+ "id": "muensterlaendische-volkszeitung",
+ "name": "Münsterländische Volkszeitung",
+ "weitere_namen": ["Rheiner Volksblatt"],
+ "kuerzel": "MV",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "westfaelische-nachrichten",
+  "text": "Überregionale Seiten von den Westfälischen Nachrichten (Aschendorff, Münster), Zeitungsgruppe Münsterland"
+ },
+ "verlag": "Altmeppen Verlag GmbH & Co. KG",
+ "gruppe": "Altmeppen",
+ "sitz": {
+  "ort": "Rheine",
+  "ags": "05566076"
+ },
+ "website": "https://www.mv-online.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1878,
+ "geschichte": "Die Zeitung wurde 1878 als Rheiner Volksblatt gegründet und ist bis heute im Besitz der Gründerfamilie.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "360",
+   "kern": ["05566060", "05566076", "05566096"],
+   "auflage": {
+    "verkauft": 11497,
+    "verbreitet": 11711,
+    "gedruckt": 9894,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Tarif 2026",
+     "url": "https://www.borkenerzeitung.de/Uploads/pdf/bz-tarif-2026.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Münsterländische Volkszeitung (Kopie, um 2020)",
+     "url": "https://de.readkong.com/page/mv-munsterlandische-volkszeitung-altmeppen-verlag-6554369",
+     "seite": 1,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte der Zeitungsgruppe Münsterland im Tarif der Borkener Zeitung wurde an den Gemeindegrenzen ausgerichtet. Die Belegung 360 umfasst dort Rheine, Neuenkirchen und Wettringen, dieselben Orte nennt eine ältere Kopie der eigenen Mediadaten. Wikipedia nennt zusätzlich Hörstel-Dreierwalde; das Dorf steht in der Ortsliste der Ibbenbürener Volkszeitung und fehlt deshalb hier."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 11497,
+  "verbreitet": 11711,
+  "gedruckt": 9894,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Tarif 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.borkenerzeitung.de/Uploads/pdf/bz-tarif-2026.pdf"
+  },
+  {
+   "titel": "Mediadaten Münsterländische Volkszeitung (Kopie, um 2020)",
+   "url": "https://de.readkong.com/page/mv-munsterlandische-volkszeitung-altmeppen-verlag-6554369"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mv-online.de/static/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.mv-online.de/collections/3/details",
+   "was": "Lokalteil der Website"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%BCnsterl%C3%A4ndische_Volkszeitung",
+   "was": "Gründung, Orte, überregionale Seiten"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "notiz": "Aktuelle eigene Mediadaten hat der Verlag nicht veröffentlicht.",
+ "ivw": ["1265"]
+}

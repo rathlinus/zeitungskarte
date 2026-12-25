@@ -27,8 +27,7 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "221E",
-   "kern": ["06533001", "06533002", "06533003", "06533004", "06533005", "06533006", "06533007", "06533008", "06533009", "06533013", "06533014", "06533015", "06533016"],
-   "rand": ["07141005", "07141029", "07141043", "07141049", "07141051", "07141061", "07141065", "07141093", "07141095", "07141102", "07143037", "07143054", "07143058"],
+   "kern": ["06533001", "06533002", "06533003", "06533004", "06533005", "06533006", "06533007", "06533008", "06533009", "06533013", "06533014", "06533015", "06533016", "07141002", "07141005", "07141014", "07141020", "07141029", "07141043", "07141049", "07141051", "07141052", "07141053", "07141061", "07141065", "07141081", "07141093", "07141095", "07141102", "07141503", "07143011", "07143023", "07143037", "07143051", "07143054", "07143058", "07143080", "07143266", "07143304"],
    "auflage": {
     "verkauft": 8298,
     "verbreitet": 8421,
@@ -51,7 +50,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte nennt nur größere Orte, ihre Umrisse folgen aber den Gemeindegrenzen. Sie wurde auf die Gemeindegrenzen gelegt. Im Westen reicht der Umriss nach Rheinland-Pfalz. Die Karte von 2023 beschriftet dort Diez, Hahnstätten und Wallmerod, die von 2027 nicht mehr, und die Website hat dafür keine Rubriken. Deshalb stehen die Orte dort, die überwiegend im Umriss liegen, als Randgebiet hier."
+   "notiz": "Die Karte nennt nur größere Orte, ihre Umrisse folgen aber den Gemeindegrenzen. Sie wurde auf die Gemeindegrenzen gelegt. Im Westen reicht der Umriss auf den Karten von 2023 und 2027 gleich weit nach Rheinland-Pfalz, in die Gegend um Diez, Hahnstätten und Wallmerod. Die Karte von 2023 beschriftet diese drei Orte, die von 2027 lässt dort wie an vielen anderen Stellen Namen weg. Eigene Rubriken für diese Orte hat die Website nicht. Im Westerwaldkreis ist die Grenze nur ungefähr ablesbar."
   }
  ],
  "auflage_verlag": {

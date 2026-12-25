@@ -1,0 +1,199 @@
+{
+ "id": "frankenpost",
+ "name": "Frankenpost",
+ "kuerzel": "FP",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Überregionaler Teil gemeinsam mit Neue Presse, Freies Wort und Südthüringer Zeitung"
+ },
+ "verlag": "Frankenpost Verlag GmbH",
+ "gruppe": "Südwestdeutsche Medienholding (SWMH), Regionalgruppe Hof/Coburg/Suhl",
+ "sitz": {
+  "ort": "Hof",
+  "ags": "09464000"
+ },
+ "website": "https://www.frankenpost.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Die Zeitung erschien erstmals am 12. Oktober 1945 mit amerikanischer Lizenz. Seit 1968 gehört der ältere Hofer Anzeiger zum Verlag, dessen Titel 2012 endete. Im April 2019 wurden die Lokalausgaben zu größeren Ausgaben zusammengelegt.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "hof-rehau",
+   "name": "Hof/Rehau",
+   "belegung": "1200",
+   "kern": ["09464000", "09475120", "09475123", "09475127", "09475141", "09475142", "09475158", "09475161", "09475162", "09475168", "09475181", "09475182"],
+   "teile": [
+    {
+     "gemeinde": "09475113",
+     "teil": "Tiefengrün, Schnarchenreuth, Gottsmannsgrün, Bug, Bruck"
+    }
+   ],
+   "auflage": {
+    "verkauft": 9525,
+    "verbreitet": 9815,
+    "gedruckt": 8434,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 53,
+     "art": "karte"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 54,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zeigt Gemeindegrenzen. Die Grenze zur Ausgabe Frankenwald folgt der Autobahn 9 und teilt die Gemeinde Berg. Die Ortsteile östlich davon sind nach ihrer Lage bestimmt."
+  },
+  {
+   "id": "frankenwald",
+   "name": "Frankenwald (Naila, Münchberg)",
+   "belegung": "M1300",
+   "kern": ["09475112", "09475113", "09475128", "09475136", "09475137", "09475145", "09475146", "09475154", "09475156", "09475165", "09475169", "09475171", "09475174", "09475175", "09475184", "09475189"],
+   "auflage": {
+    "verkauft": 7388,
+    "verbreitet": 7696,
+    "gedruckt": 6907,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 53,
+     "art": "karte"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 54,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Mediadaten rechnen Kulmbach zu dieser Ausgabe, auch in der Auflage. Hier steht Kulmbach als eigene Ausgabe, weil es einzeln buchbar ist. Von Berg liegen die Ortsteile östlich der Autobahn 9 im Gebiet Hof/Rehau."
+  },
+  {
+   "id": "kulmbach",
+   "name": "Kulmbach",
+   "belegung": "1330",
+   "kern": ["09477117", "09477118", "09477127", "09477128", "09477129", "09477135", "09477138", "09477148", "09477151", "09477156", "09477159"],
+   "auflage": {
+    "verkauft": 937,
+    "verbreitet": 1010,
+    "gedruckt": 903,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 53,
+     "art": "karte"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 73,
+     "art": "karte"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 54,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet ist der Teil des Landkreises Kulmbach, den die Karte der Frankenpost einfärbt. Der Süden des Landkreises gehört dort zum Nordbayerischen Kurier, Mainleus ist auf der Karte der Oberfranken-Kombi grau und gehört zu keiner der Zeitungen."
+  },
+  {
+   "id": "fichtelgebirge",
+   "name": "Fichtelgebirge",
+   "belegung": "1400",
+   "kern": ["09472139", "09479111", "09479112", "09479126", "09479127", "09479129", "09479135", "09479136", "09479138", "09479145", "09479147", "09479150", "09479152", "09479158", "09479159", "09479161", "09479166", "09479169"],
+   "rand": ["09377113", "09377115", "09377143", "09377145", "09377148", "09377157"],
+   "auflage": {
+    "verkauft": 9118,
+    "verbreitet": 9355,
+    "gedruckt": 8357,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 53,
+     "art": "karte"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 73,
+     "art": "karte"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 54,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Randgemeinden im Landkreis Tirschenreuth zeigt nur die Karte der Oberfranken-Kombi (Seite 73) in der Farbe der Frankenpost, die eigene Karte der Zeitung nicht."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 26636,
+  "verbreitet": 27484,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten 2027, Seite 54"
+ },
+ "mediadaten": [
+  {
+   "titel": "HCS Medienwerk, Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.hcs-medienwerk.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Frankenpost",
+   "was": "Gründung, Eigentümer, Ausgaben seit 2019"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_Presse_(Coburg)",
+   "was": "Gemeinsamer überregionaler Teil"
+  },
+  {
+   "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+   "was": "Verlag, Ausgaben, Auflage"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Der Dateiname der Mediadaten 2027 enthält das Wort Entwurf, der Verlag hat sie so veröffentlicht. Die Website der Zeitung schließt KI-Programme aus und wurde nicht ausgewertet.",
+ "ivw": ["10589"]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "giessener-allgemeine",
+ "name": "Gießener Allgemeine",
+ "weitere_namen": ["Gießener Allgemeine Zeitung"],
+ "kuerzel": "GAZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "ippen",
+  "text": "Viele überregionale Seiten erscheinen gleichlautend in den Zeitungen der Ippen-Gruppe (Vergleich der E-Paper vom 24. Dezember 2026)"
+ },
+ "verlag": "Mittelhessische Druck- und Verlagshaus GmbH & Co. KG",
+ "gruppe": "Mittelhessische Druck- und Verlagshaus (MDV), mit der Ippen-Gruppe verbunden",
+ "sitz": {
+  "ort": "Gießen",
+  "ags": "06531005"
+ },
+ "website": "https://www.giessener-allgemeine.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erschien am 8. Januar 1946 erstmals als Gießener Freie Presse und trägt seit 1966 ihren heutigen Namen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06531001", "06531002", "06531003", "06531004", "06531005", "06531006", "06531007", "06531008", "06531009", "06531010", "06531011", "06531012", "06531013", "06531014", "06531015", "06531016", "06531017", "06531018", "06532014", "06532015", "06534009", "06534013"],
+   "teile": [
+    {
+     "gemeinde": "06532023",
+     "teil": "Dutenhofen, Münchholzhausen"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Preisliste Tageszeitungen 2026 (Stand Oktober)",
+     "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Tageszeitungen 2026 (Stand Oktober)",
+     "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf",
+     "seite": 15,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zeigt Gießener und Alsfelder Allgemeine zusammen. Abgezogen ist das Gebiet der Alsfelder Allgemeinen aus der Karte der Alsfeld-Kombi, dazu zählen auch Mücke und Ulrichstein. Von Wetzlar liegt nach dem Abgleich mit den Gemeindegrenzen nur der Osten mit Dutenhofen und Münchholzhausen im Gebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 19154,
+  "verbreitet": 19708,
+  "gedruckt": 18997,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Hauptausgabe GAZ/AAZ, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Tageszeitungen 2026, Stand Oktober",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.giessener-allgemeine.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.giessener-allgemeine.de/ueber-uns/mediadaten/",
+   "was": "Aktuelle Mediadaten"
+  },
+  {
+   "url": "https://epaper.giessener-allgemeine.de/epaper/ausgaben/",
+   "was": "Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Gie%C3%9Fener_Allgemeine",
+   "was": "Gründung, Umbenennung, Lokalausgabe"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Die Auflage enthält die Alsfelder Allgemeine.",
+ "ivw": ["1842"],
+ "ivw_notiz": "Die IVW meldet Gießener Allgemeine und Alsfelder Allgemeine zusammen als Hauptausgabe GAZ/AAZ. Die Gesamtausgabe aller neun Titel des Verlags hat die Nummer 1070."
+}

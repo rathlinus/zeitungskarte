@@ -1,0 +1,74 @@
+{
+ "id": "lahrer-anzeiger",
+ "name": "Lahrer Anzeiger",
+ "art": "kopfblatt",
+ "gehoert_zu": "offenburger-tageblatt",
+ "mantel": {
+  "von": "offenburger-tageblatt",
+  "text": "Überregionale Seiten von der Redaktion der Mittelbadischen Presse (Offenburger Tageblatt)"
+ },
+ "verlag": "Reiff Verlag GmbH & Co. KG",
+ "gruppe": "Reiff Medien",
+ "sitz": {
+  "ort": "Lahr/Schwarzwald",
+  "ags": "08317065"
+ },
+ "website": "https://bo.de/tag/lahr",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 2006,
+ "geschichte": "Reiff gibt seine Lahrer Ausgabe seit März 2006 unter diesem Namen heraus, zuvor hieß sie „Offenburger Tageblatt – Zeitung für Lahr“. Ein älterer Lahrer Anzeiger erschien von 1868 bis 1974 und ging in der Badischen Zeitung auf.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["08317031", "08317065", "08317075", "08317127", "08317150"],
+   "beleg": [
+    {
+     "titel": "Mittelbadische Presse Anzeigenpreisliste Nr. 64",
+     "url": "https://reiff-multichannel.de/documents/Reiff_%20Preisliste%202026_WEB.pdf",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Preisliste zeigt den Lahrer Anzeiger als eigenes Feld in der Farbe des Offenburger Tageblatts und nennt diese fünf Orte. Kippenheim, Mahlberg und Kappel-Grafenhausen liegen am unteren Rand der schematischen Karte, sind dort aber nicht genannt und deshalb nicht aufgenommen."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mittelbadische Presse Anzeigenpreisliste Nr. 64",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://reiff-multichannel.de/documents/Reiff_%20Preisliste%202026_WEB.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=tit+all+\"Lahrer+Anzeiger\"",
+   "was": "Beginn 2006 und älterer Titel (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://offenburger-tageblatt.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.mittelbadische.de/publication-selection",
+   "was": "Titel erscheint weiter"
+  },
+  {
+   "url": "https://bo.de/tag/lahr/",
+   "was": "Ortsmarken der Artikel je Lokalredaktion als Gegenprobe zum Gebiet"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Zeile"
+  }
+ ],
+ "notiz": "Der Verlag nennt die Auflage nur zusammen mit dem Offenburger Tageblatt.",
+ "ivw": ["1999"],
+ "ivw_notiz": "Die IVW weist den Lahrer Anzeiger nicht einzeln aus. Er ist in der Ausgabe Offenburger Tageblatt 1 enthalten."
+}

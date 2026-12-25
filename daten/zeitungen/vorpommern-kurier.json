@@ -27,35 +27,15 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "100879",
-   "kern": ["13075005", "13075007", "13075009", "13075013", "13075015", "13075020", "13075021", "13075022", "13075029", "13075036", "13075043", "13075053", "13075054", "13075061", "13075068", "13075070", "13075073", "13075082", "13075088", "13075094", "13075098", "13075101", "13075110", "13075116", "13075121", "13075122", "13075123", "13075125", "13075127", "13075128", "13075134", "13075140", "13075150", "13075155"],
+   "kern": ["13075005", "13075007", "13075009", "13075013", "13075015", "13075020", "13075021", "13075022", "13075029", "13075036", "13075043", "13075053", "13075054", "13075061", "13075068", "13075070", "13075073", "13075074", "13075082", "13075088", "13075094", "13075098", "13075101", "13075110", "13075116", "13075121", "13075122", "13075123", "13075125", "13075127", "13075128", "13075134", "13075140", "13075150", "13075155"],
    "teile": [
     {
      "gemeinde": "13071076",
      "teil": "Pensin, Quitzerow, Ückeritz"
     },
     {
-     "gemeinde": "13075006",
-     "teil": "Kuntzow, Schmoldow"
-    },
-    {
      "gemeinde": "13075023",
      "teil": "Hedwigshof"
-    },
-    {
-     "gemeinde": "13075025",
-     "teil": "Alt Negentin"
-    },
-    {
-     "gemeinde": "13075027",
-     "teil": "Alt Pansow, Neu Pansow, Klein Zastrow"
-    },
-    {
-     "gemeinde": "13075044",
-     "teil": "Lüssow, Breechen, Pentin"
-    },
-    {
-     "gemeinde": "13075074",
-     "teil": "Lassan, Papendorf, Warnekow"
     }
    ],
    "auflage": {
@@ -86,7 +66,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Das Gebiet stammt aus der Karte der Preisliste 2027. Weil deren Bild klein ist, wurden die Grenzen an der größeren, inhaltsgleichen Karte der Preisliste 2025 gemessen und auf die Gemeindegrenzen eingepasst. Die Insel Usedom gehört auf der Karte nicht dazu. Der Aboshop trennt zwischen Anklam und Tutow/Jarmen/Loitz, Preisliste und Karte zeigen nur eine Ausgabe. Den Rand bei Lassan zeichnet die Karte als gerade Linie."
+   "notiz": "Das Gebiet stammt aus der Karte der Preisliste 2027. Weil deren Bild klein ist, wurden die Grenzen an der größeren, inhaltsgleichen Karte der Preisliste 2025 gemessen und auf die Gemeindegrenzen eingepasst. Die Insel Usedom gehört auf der Karte nicht dazu. Der Aboshop trennt zwischen Anklam und Tutow/Jarmen/Loitz, Preisliste und Karte zeigen nur eine Ausgabe. Den Rand bei Lassan zeichnet die Karte als gerade Linie. Die Stadt liegt knapp innerhalb, die nördlichen Ortsteile liegen außerhalb."
   }
  ],
  "auflage_verlag": {

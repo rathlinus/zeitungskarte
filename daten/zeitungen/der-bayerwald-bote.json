@@ -1,0 +1,96 @@
+{
+ "id": "der-bayerwald-bote",
+ "name": "Der Bayerwald-Bote",
+ "weitere_namen": ["Bayerwald-Bote"],
+ "art": "kopfblatt",
+ "gehoert_zu": "passauer-neue-presse",
+ "mantel": {
+  "von": "passauer-neue-presse",
+  "text": "Überregionaler Teil von der Passauer Neuen Presse"
+ },
+ "verlag": "Passauer Neue Presse GmbH",
+ "gruppe": "Mediengruppe Bayern",
+ "sitz": {
+  "ort": "Regen",
+  "ags": "09276138"
+ },
+ "website": "https://www.pnp.de/verlag/zeitungstitel/bayerwald-bote",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Lokalausgabe der Passauer Neuen Presse ist seit 1949 nachgewiesen. Der Vorgänger hieß Regen-Bote.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "09",
+   "kern": ["09276115", "09276116", "09276117", "09276121", "09276126", "09276127", "09276129", "09276130", "09276138", "09276139", "09276148"],
+   "beleg": [
+    {
+     "titel": "Portfolio Mediengruppe Bayern 2026",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Passauer Neue Presse Preisliste Nr. 71",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_71_2027.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.pnp.de/verlag/zeitungstitel/bayerwald-bote",
+     "art": "webseite"
+    },
+    {
+     "titel": "Zeitungstitel Viechtacher Bayerwald-Bote",
+     "url": "https://www.pnp.de/verlag/zeitungstitel/viechtacher-bayerwald-bote",
+     "seite": 1,
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt beide Bayerwald-Boten zusammen für den Landkreis Regen. Die 13 Gemeinden des früheren Landkreises Viechtach gehören zum Viechtacher Bayerwald-Boten, der Rest zu den Redaktionen Regen und Zwiesel."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 71",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_71_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 70",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_70_2026.pdf"
+  },
+  {
+   "titel": "Portfolio Mediengruppe Bayern 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.pnp.de/",
+   "was": "Ausgabe erscheint aktuell (Auswahl im E-Paper, 25.12.2026)"
+  },
+  {
+   "url": "https://www.mediengruppe-bayern.de/mediengruppe/geschichte/",
+   "was": "Verlag und Konzern"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=idn%3D017726034",
+   "was": "Titelgeschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://www.territorial.de/bayern/viechtac/gem1945.htm",
+   "was": "Gemeinden des früheren Landkreises Viechtach"
+  }
+ ],
+ "ivw": ["1670"],
+ "ivw_notiz": "Gemeinsame Auflagenmeldung für Bayerwald-Bote und Viechtacher Bayerwald-Bote: 10.844 verbreitete Exemplare (IVW II/2026, Preisliste Nr. 71, Seite 4)."
+}

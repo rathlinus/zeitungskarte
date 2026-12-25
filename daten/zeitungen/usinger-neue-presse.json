@@ -1,0 +1,97 @@
+{
+ "id": "usinger-neue-presse",
+ "name": "Usinger Neue Presse",
+ "art": "kopfblatt",
+ "gehoert_zu": "frankfurter-neue-presse",
+ "mantel": {
+  "von": "frankfurter-neue-presse",
+  "text": "Überregionale Seiten von der Mantelredaktion der Frankfurter Neuen Presse"
+ },
+ "verlag": "Frankfurter Societäts-Medien GmbH",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Usingen",
+  "ags": "06434011"
+ },
+ "website": "https://www.fnp.de/lokales/hochtaunus/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Zeitung erscheint im Usinger Land unter dem Titelkopf der Taunus Zeitung mit dem Zusatz Usinger Neue Presse. Seit 2021 arbeiten ihre Redaktion und die des Usinger Anzeigers zusammen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06434004", "06434007", "06434009", "06434011", "06434012", "06434013"],
+   "beleg": [
+    {
+     "titel": "RMM Mediadaten 2027",
+     "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA",
+     "seite": 14,
+     "art": "liste"
+    },
+    {
+     "titel": "RheinMainMedia Preisliste Nr. 16 (2012)",
+     "url": "https://web.archive.org/web/20120511000805id_/http://www.rheinmainmedia.de/fileadmin/rhein-main-media/festplatte/dokumente/preislisten/Preisliste_2012/RMM_Preisliste_2012_web.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "url": "https://epaper.fnp.de/titles/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Laut Verlag deckt die Belegung Hochtaunus den ganzen Hochtaunuskreis ab. Die Ortsrubriken im E-Paper vom 24. Dezember 2026 trennen das Usinger Land vom übrigen Kreis. Zum Usinger Land zählen dort Usingen, Neu-Anspach, Wehrheim, Weilrod, Schmitten und Grävenwiesbach. Der Lokalteil ist im E-Paper derselbe wie in der Taunus Zeitung."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "RMM Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA"
+  },
+  {
+   "titel": "RMM Mediadaten Nr. 65",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000002kJRV/O8SXtNYNCZUhvGq5cFg5IlXdc.RQonBk4OU9jWEQPrI"
+  },
+  {
+   "titel": "RheinMainMedia Preisliste Nr. 16",
+   "gueltig_ab": "2012-01-01",
+   "url": "https://web.archive.org/web/20120511000805id_/http://www.rheinmainmedia.de/fileadmin/rhein-main-media/festplatte/dokumente/preislisten/Preisliste_2012/RMM_Preisliste_2012_web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.fnp.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.fnp.de/titles/",
+   "was": "Eigene Ausgabe im E-Paper, Titelkopf und Ortsrubriken der Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Frankfurter_Neue_Presse",
+   "was": "Kopfblätter, Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Usinger_Anzeiger",
+   "was": "Gemeinsame Redaktion seit 2021, Gemeinden des Usinger Landes"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2897977-1",
+   "was": "Eigene Ausgabe der Taunus Zeitung"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ist nicht belegt.",
+ "ivw": ["4244"],
+ "ivw_notiz": "Die IVW weist die Zeitung nicht einzeln aus. Sie steckt in der Belegungseinheit RMM Hochtaunus zusammen mit der Frankfurter Rundschau und der F.A.Z. Rhein-Main."
+}

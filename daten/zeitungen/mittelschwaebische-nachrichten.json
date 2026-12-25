@@ -1,0 +1,98 @@
+{
+ "id": "mittelschwaebische-nachrichten",
+ "name": "Mittelschwäbische Nachrichten",
+ "weitere_namen": ["Krumbacher Bote", "Thannhauser Zeitung"],
+ "kuerzel": "MN",
+ "art": "kopfblatt",
+ "gehoert_zu": "augsburger-allgemeine",
+ "mantel": {
+  "von": "augsburger-allgemeine",
+  "text": "Überregionale Seiten von der Augsburger Allgemeinen"
+ },
+ "verlag": "Presse-Druck- und Verlags-GmbH",
+ "gruppe": "pd media (bis November 2026 Mediengruppe Pressedruck)",
+ "sitz": {
+  "ort": "Krumbach (Schwaben)",
+  "ags": "09774150"
+ },
+ "website": "https://www.augsburger-allgemeine.de/krumbach",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1841,
+ "geschichte": "Geht auf das 1841 gegründete „Wochenblatt für Krumbach und Umgegend“ zurück, das später „Krumbacher Bote“ hieß. Den heutigen Namen trägt sie seit dem 1. Oktober 1948, seither kommt der überregionale Teil aus Augsburg.",
+ "format": "Satzspiegel 290 × 440 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "422",
+   "kern": ["09774111", "09774115", "09774116", "09774117", "09774124", "09774129", "09774133", "09774150", "09774160", "09774162", "09774166", "09774185", "09774189", "09774192", "09774198"],
+   "auflage": {
+    "verkauft": 5740,
+    "verbreitet": 5835,
+    "gedruckt": 4876,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Mittelschwäbische Nachrichten"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten und Preise 2027",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste 2027 Mittelschwäbische Nachrichten",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/643/MN_PL_2027_DINA4_wickelfalz_web.pdf",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Verbreitungskarte 2027. Die Grenzen der Karte folgen den Gemeindegrenzen."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 5994,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten und Preise 2027, Seite 4, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste 2027 Mittelschwäbische Nachrichten",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/643/MN_PL_2027_DINA4_wickelfalz_web.pdf"
+  },
+  {
+   "titel": "Mediadaten und Preise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.augsburger-allgemeine.de/krumbach",
+   "was": "Internetseite"
+  },
+  {
+   "url": "https://www.augsburger-allgemeine.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.augsburger-allgemeine.de/dashboard.act",
+   "was": "Erscheint im E-Paper-Angebot, Ausgabe vom 24. Dezember 2026 (Mittelschwäbische Nachrichten)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Mittelschwäbische_Nachrichten",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1563"]
+}

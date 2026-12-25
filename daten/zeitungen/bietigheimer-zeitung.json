@@ -1,0 +1,82 @@
+{
+ "id": "bietigheimer-zeitung",
+ "name": "Bietigheimer Zeitung",
+ "kuerzel": "BZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "suedwest-presse",
+  "text": "Überregionale Seiten aus dem Verbund der Südwest Presse in Ulm"
+ },
+ "verlag": "Druck- und Verlagsgesellschaft Bietigheim mbH",
+ "gruppe": "DV Medienhaus Bietigheim",
+ "sitz": {
+  "ort": "Bietigheim-Bissingen",
+  "ags": "08118079"
+ },
+ "website": "https://www.bietigheimerzeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Den heutigen Namen trägt die Zeitung seit 1972, zuvor erschien sie als „Enz- und Metterbote“. Die Neue Pressegesellschaft war ab 2006 beteiligt, 2019 ging der Anteil an die Stuttgarter Zeitung Verlagsgesellschaft und kam mit deren Verkauf 2025 indirekt zurück.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["08118015", "08118016", "08118018", "08118028", "08118040", "08118047", "08118050", "08118053", "08118059", "08118063", "08118068", "08118071", "08118074", "08118077", "08118078", "08118079", "08125017"],
+   "teile": [
+    {
+     "gemeinde": "08125013",
+     "teil": "Botenheim, Meimsheim"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Bietigheimer Zeitung 2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/30/3fb9ec25-8610-4626-b7fd-ce8c8f158272.pdf",
+     "seite": 8,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Verlag nennt nur ein gemeinsames Verbreitungsgebiet für Bietigheimer, Sachsenheimer und Bönnigheimer Zeitung. Sachsenheim sowie Bönnigheim und Besigheim stehen bei den beiden anderen Titeln."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7945,
+  "verbreitet": 8050,
+  "gedruckt": 8861,
+  "stand": "2024-Q4",
+  "beleg": "Preisliste Nr. 70 b, Seite 8, einschließlich Bönnigheimer und Sachsenheimer Zeitung"
+ },
+ "mediadaten": [
+  {
+   "titel": "Bietigheimer Zeitung 2026",
+   "gueltig_ab": "2026-03-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/30/3fb9ec25-8610-4626-b7fd-ce8c8f158272.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Bietigheimer_Zeitung",
+   "was": "Mantel, Beteiligungen"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=tit+all+\"Bietigheimer+Zeitung\"",
+   "was": "Namenswechsel 1972 (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://www.swp.de/mediadaten/",
+   "was": "Mediadaten Bietigheim 2026"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Zeile"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr des „Enz- und Metterboten“ ließ sich nicht belegen, er ist seit 1896 nachgewiesen. Eine Preisliste für 2027 war Ende Dezember 2026 noch nicht online.",
+ "ivw": ["1013"],
+ "ivw_notiz": "Die IVW meldet Bietigheimer, Bönnigheimer und Sachsenheimer Zeitung zusammen."
+}

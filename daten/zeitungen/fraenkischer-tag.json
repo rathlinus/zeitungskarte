@@ -1,0 +1,181 @@
+{
+ "id": "fraenkischer-tag",
+ "name": "Fränkischer Tag",
+ "kuerzel": "FT",
+ "art": "hauptzeitung",
+ "verlag": "mgo Lokale Medien GmbH & Co. KG",
+ "gruppe": "Mediengruppe Bayern",
+ "sitz": {
+  "ort": "Bamberg",
+  "ags": "09461000"
+ },
+ "website": "https://www.fraenkischertag.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erscheint seit dem 8. Januar 1946. Schon von Mai bis November 1945 gab es in Bamberg ein Blatt dieses Namens. 2026 übernahm die Mediengruppe Bayern den Verlag.",
+ "ausgaben": [
+  {
+   "id": "bamberg",
+   "name": "Stadt und Landkreis Bamberg",
+   "belegung": "A",
+   "kern": ["09461000", "09471111", "09471115", "09471117", "09471119", "09471120", "09471122", "09471123", "09471128", "09471131", "09471133", "09471137", "09471140", "09471142", "09471145", "09471150", "09471151", "09471152", "09471154", "09471155", "09471159", "09471165", "09471169", "09471172", "09471173", "09471174", "09471175", "09471185", "09471186", "09471189", "09471191", "09471195", "09471207", "09471208", "09471209", "09471214", "09471220", "09472154", "09674159", "09674187"],
+   "auflage": {
+    "verbreitet": 18210,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten Print Nr. 10, Seite 7 (IVW II/2026, Montag bis Freitag; Samstag: 22.728 Exemplare)"
+   },
+   "beleg": [
+    {
+     "titel": "Fränkischer Tag Mediadaten Nr. 10",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Mediadaten_MGO_ZRM_Nr10_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Schraffierte Gemeinden auf der Karte gehören zu zwei Ausgaben: Schlüsselfeld und Pommersfelden auch zu C, Heiligenstadt auch zu B, Gerach, Oberaurach und Rauhenebrach auch zu E."
+  },
+  {
+   "id": "forchheim",
+   "name": "Landkreis Forchheim",
+   "belegung": "B",
+   "kern": ["09471142", "09472115", "09474119", "09474121", "09474122", "09474123", "09474124", "09474126", "09474129", "09474132", "09474133", "09474134", "09474135", "09474137", "09474138", "09474140", "09474143", "09474144", "09474145", "09474146", "09474147", "09474154", "09474156", "09474158", "09474160", "09474161", "09474168", "09474171", "09474173", "09474175", "09474176", "09572115"],
+   "auflage": {
+    "verbreitet": 5912,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten Print Nr. 10, Seite 7 (IVW II/2026, Montag bis Freitag; Samstag: 6.929 Exemplare)"
+   },
+   "beleg": [
+    {
+     "titel": "Fränkischer Tag Mediadaten Nr. 10",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Mediadaten_MGO_ZRM_Nr10_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "erlangen-hoechstadt",
+   "name": "Landkreis Erlangen-Höchstadt",
+   "belegung": "C",
+   "kern": ["09471172", "09471220", "09572111", "09572114", "09572126", "09572127", "09572130", "09572132", "09572133", "09572135", "09572139", "09572143", "09572147", "09572149", "09572159", "09572160", "09572164", "09575167"],
+   "auflage": {
+    "verbreitet": 2669,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten Print Nr. 10, Seite 7 (IVW II/2026, Montag bis Freitag; Samstag: 2.960 Exemplare)"
+   },
+   "beleg": [
+    {
+     "titel": "Fränkischer Tag Mediadaten Nr. 10",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Mediadaten_MGO_ZRM_Nr10_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "lichtenfels",
+   "name": "Landkreis Lichtenfels",
+   "belegung": "D",
+   "kern": ["09473138", "09478111", "09478116", "09478120", "09478127", "09478139", "09478143", "09478144", "09478145", "09478155", "09478165", "09478176"],
+   "auflage": {
+    "verbreitet": 1468,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten Print Nr. 10, Seite 7 (IVW II/2026, Montag bis Freitag; Samstag: 1.685 Exemplare)"
+   },
+   "beleg": [
+    {
+     "titel": "Fränkischer Tag Mediadaten Nr. 10",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Mediadaten_MGO_ZRM_Nr10_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Schraffierte Gemeinden auf der Karte gehören zu zwei Ausgaben: Burgkunstadt und Weismain auch zur Bayerischen Rundschau, Itzgrund auch zum Coburger Tageblatt."
+  },
+  {
+   "id": "hassberge",
+   "name": "Landkreis Haßberge",
+   "belegung": "E",
+   "kern": ["09471133", "09674118", "09674121", "09674129", "09674130", "09674133", "09674147", "09674159", "09674160", "09674163", "09674164", "09674171", "09674184", "09674187", "09674190", "09674195", "09674201", "09674210", "09674221"],
+   "auflage": {
+    "verbreitet": 2929,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten Print Nr. 10, Seite 7 (IVW II/2026, Montag bis Freitag; Samstag: 3.205 Exemplare)"
+   },
+   "beleg": [
+    {
+     "titel": "Fränkischer Tag Mediadaten Nr. 10",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Mediadaten_MGO_ZRM_Nr10_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "kronach",
+   "name": "Landkreis Kronach",
+   "belegung": "K",
+   "kern": ["09476145", "09476146", "09476152", "09476154", "09476159", "09476164", "09476166", "09476171", "09476175", "09476177", "09476178", "09476179", "09476180", "09476182", "09476183", "09476184", "09476185", "09476189"],
+   "auflage": {
+    "verbreitet": 2614,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten Print Nr. 10, Seite 7 (IVW II/2026, Montag bis Freitag; Samstag: 2.837 Exemplare)"
+   },
+   "beleg": [
+    {
+     "titel": "Fränkischer Tag Mediadaten Nr. 10",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Mediadaten_MGO_ZRM_Nr10_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 57345,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten Print Nr. 10, Seite 7 (IVW II/2026, Montag bis Freitag; Samstag: 65.777 Exemplare); Fränkischer Tag Gesamt mit Bayerischer Rundschau, Coburger Tageblatt und 11.200 E-Paper-Flatabos"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Print Nr. 10",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Mediadaten_MGO_ZRM_Nr10_2027.pdf"
+  },
+  {
+   "titel": "Mediadaten Print Nr. 9a",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Mediadaten_Print_MGO_Nr9a_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://webreader.fraenkischertag.de/titles/",
+   "was": "Ausgabe erscheint aktuell (Auswahl im E-Paper, 25.12.2026)"
+  },
+  {
+   "url": "https://www.mediengruppe-bayern.de/mediengruppe/konzernstruktur/fraenkischer-tag/",
+   "was": "Verlag und Konzern"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=idn%3D016973925",
+   "was": "Titelgeschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://www.horizont.net/medien/nachrichten/zeitungsmarkt-bayern-kartellamt-gibt-uebernahme-von-mediengruppe-oberfranken-frei-232360",
+   "was": "Übernahme der Mediengruppe Oberfranken 2026"
+  }
+ ],
+ "ivw": ["8274"],
+ "ivw_notiz": "Die IVW-Meldung „Fränkischer Tag/ZRO Gesamt“ enthält auch die Bayerische Rundschau und das Coburger Tageblatt."
+}

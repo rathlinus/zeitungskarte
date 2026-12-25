@@ -1,0 +1,110 @@
+{
+ "id": "hoechster-kreisblatt",
+ "name": "Höchster Kreisblatt",
+ "kuerzel": "HK",
+ "art": "kopfblatt",
+ "gehoert_zu": "frankfurter-neue-presse",
+ "mantel": {
+  "von": "frankfurter-neue-presse",
+  "text": "Überregionale Seiten von der Mantelredaktion der Frankfurter Neuen Presse"
+ },
+ "verlag": "Frankfurter Societäts-Medien GmbH",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Hofheim am Taunus",
+  "ags": "06436007"
+ },
+ "website": "https://www.fnp.de/lokales/main-taunus/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1849,
+ "geschichte": "Die Zeitung erschien 1849 in Höchst erstmals als Kreis-Amtsblatt, seit Oktober 1921 heißt sie Höchster Kreisblatt. 1963 übernahm sie die Zeitungsgruppe der Frankfurter Neuen Presse.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06436001", "06436002", "06436003", "06436004", "06436005", "06436006", "06436007", "06436008", "06436009", "06436010", "06436011", "06436012"],
+   "teile": [
+    {
+     "gemeinde": "06412000",
+     "teil": "Höchst, Unterliederbach, Sindlingen, Zeilsheim, Sossenheim, Nied, Griesheim, Schwanheim"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "RMM Mediadaten 2027",
+     "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA",
+     "seite": 14,
+     "art": "liste"
+    },
+    {
+     "titel": "RheinMainMedia Preisliste Nr. 16 (2012)",
+     "url": "https://web.archive.org/web/20120511000805id_/http://www.rheinmainmedia.de/fileadmin/rhein-main-media/festplatte/dokumente/preislisten/Preisliste_2012/RMM_Preisliste_2012_web.pdf",
+     "seite": 3,
+     "art": "liste"
+    },
+    {
+     "titel": "RheinMainMedia Preisliste Nr. 16 (2012)",
+     "url": "https://web.archive.org/web/20120511000805id_/http://www.rheinmainmedia.de/fileadmin/rhein-main-media/festplatte/dokumente/preislisten/Preisliste_2012/RMM_Preisliste_2012_web.pdf",
+     "seite": 8,
+     "art": "karte"
+    },
+    {
+     "url": "https://epaper.fnp.de/titles/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Verlag beschreibt das Gebiet 2012 als Main-Taunus-Kreis und westliche Frankfurter Stadtteile. Das E-Paper vom 24. Dezember 2026 hat Rubriken für alle zwölf Städte und Gemeinden des Kreises und berichtet aus den genannten Stadtteilen, Sossenheim ist aus der Lage dazwischen ergänzt. Rheingau-Taunus-Kreis und Wiesbaden gehören nur zur Belegungseinheit mit der F.A.Z. und sind hier nicht enthalten."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "RMM Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA"
+  },
+  {
+   "titel": "RMM Mediadaten Nr. 65",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000002kJRV/O8SXtNYNCZUhvGq5cFg5IlXdc.RQonBk4OU9jWEQPrI"
+  },
+  {
+   "titel": "RheinMainMedia Preisliste Nr. 16",
+   "gueltig_ab": "2012-01-01",
+   "url": "https://web.archive.org/web/20120511000805id_/http://www.rheinmainmedia.de/fileadmin/rhein-main-media/festplatte/dokumente/preislisten/Preisliste_2012/RMM_Preisliste_2012_web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.fnp.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.fnp.de/titles/",
+   "was": "Eigene Ausgabe im E-Paper, Titelkopf und Ortsrubriken der Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Frankfurter_Neue_Presse",
+   "was": "Kopfblätter, Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/H%C3%B6chster_Kreisblatt",
+   "was": "Gründung, Übernahme 1963"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/952446-0",
+   "was": "Titel seit 1. Oktober 1921"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "ivw": ["4243"],
+ "ivw_notiz": "Die IVW weist die Zeitung nicht einzeln aus. Sie steckt in der Belegungseinheit RMM Main-Taunus zusammen mit der Frankfurter Rundschau und der F.A.Z. Rhein-Main."
+}

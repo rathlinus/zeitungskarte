@@ -27,6 +27,7 @@
    "name": "Peine/Salzgitter (Teil Peine)",
    "belegung": "41TA1440",
    "kern": ["03157001", "03157005", "03157006", "03157007", "03157008", "03157009"],
+   "rand": ["03157002"],
    "auflage": {
     "verkauft": 4412,
     "verbreitet": 4558,
@@ -48,10 +49,15 @@
      "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2025/Mediadaten_Regional_2025/BCN_Tarif_Niedersachen_Zeitung_Funke_02_2025.pdf",
      "seite": 4,
      "art": "karte"
+    },
+    {
+     "titel": "peiner-nachrichten Ortsmenü Auszug",
+     "url": "https://www.braunschweiger-zeitung.de/niedersachsen/peine/",
+     "art": "liste"
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Hohenhameln ist auf den Karten dunkelgrau außerhalb der Gebietsgrenze gezeichnet, ohne Erklärung, und deshalb nicht aufgenommen."
+   "notiz": "Hohenhameln steht als Rand: Die Karten zeichnen die Gemeinde dunkelgrau außerhalb der Gebietsgrenze, ohne Erklärung, und die Website hat für sie ein eigenes Ressort."
   }
  ],
  "auflage_verlag": {

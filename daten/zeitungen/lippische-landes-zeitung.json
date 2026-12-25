@@ -1,0 +1,96 @@
+{
+ "id": "lippische-landes-zeitung",
+ "name": "Lippische Landes-Zeitung",
+ "kuerzel": "LZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten der Redaktionsgemeinschaft der ostwestfälisch-lippischen Verlage (mit Neuer Westfälischer), seit Mai 2024 in Zusammenarbeit mit dem RedaktionsNetzwerk Deutschland"
+ },
+ "verlag": "Lippischer Zeitungsverlag Giesdorf GmbH & Co. KG",
+ "gruppe": "B&G Medien (Bruns und Giesdorf)",
+ "sitz": {
+  "ort": "Detmold",
+  "ags": "05766020"
+ },
+ "website": "https://www.lz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1767,
+ "geschichte": "Führt sich auf die Lippischen Intelligenzblätter von 1767 zurück und trägt seit dem 2. Januar 1878 den heutigen Titel. 1936 ging sie in der nationalsozialistischen Lippischen Staatszeitung auf, seit dem 19. November 1949 erscheint sie wieder.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "201",
+   "kern": ["05766004", "05766008", "05766012", "05766016", "05766020", "05766024", "05766028", "05766032", "05766036", "05766040", "05766044", "05766048", "05766052", "05766056", "05766060", "05766064"],
+   "auflage": {
+    "verkauft": 23058,
+    "verbreitet": 31835,
+    "gedruckt": 20359,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, Lippische Landes-Zeitung 201"
+   },
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "liste"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 7,
+     "art": "tabelle"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Liste auf Seite 4 nennt alle 16 Städte und Gemeinden des Kreises Lippe. Leopoldshöhe und Oerlinghausen gehören zugleich zur Ausgabe Großraum Bielefeld der Neuen Westfälischen, dort liegt die Landes-Zeitung nur an zweiter Stelle. In Lügde (25,4 % Marktanteil) und Extertal (82,6 %) erscheinen auch andere Zeitungen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 23575,
+  "mo_fr": 22594,
+  "sa": 28019,
+  "stand": "2026-Q2",
+  "beleg": "OWL Media Solutions Preisliste Nr. 5, Seite 8 (mit E-Paper)"
+ },
+ "mediadaten": [
+  {
+   "titel": "OWL Media Solutions Preisliste Nr. 5",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Lippische_Landes-Zeitung",
+   "was": "Gründung, Geschichte, Mantel"
+  },
+  {
+   "url": "https://epaper.lz.de/",
+   "was": "Erscheinungstage, Ausgabe vom 24.12.2026"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2024/fusion-der-verlage-jcc-bruns-und-giesdorf-gruendung-der-bg-medien-gmbh",
+   "was": "Zusammenschluss zur B&G Medien"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "notiz": "www.lz.de lässt automatische Zugriffe nicht zu, daher wurden Preisliste und E-Paper-Portal ausgewertet.",
+ "ivw": ["1038"]
+}

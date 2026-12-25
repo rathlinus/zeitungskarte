@@ -1,0 +1,91 @@
+{
+ "id": "neuburger-rundschau",
+ "name": "Neuburger Rundschau",
+ "art": "kopfblatt",
+ "gehoert_zu": "augsburger-allgemeine",
+ "mantel": {
+  "von": "augsburger-allgemeine",
+  "text": "Überregionale Seiten von der Augsburger Allgemeinen"
+ },
+ "verlag": "Presse-Druck- und Verlags-GmbH",
+ "gruppe": "pd media (bis November 2026 Mediengruppe Pressedruck)",
+ "sitz": {
+  "ort": "Neuburg a.d.Donau",
+  "ags": "09185149"
+ },
+ "website": "https://www.augsburger-allgemeine.de/neuburg",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "format": "Satzspiegel 290 × 440 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "425",
+   "kern": ["09185118", "09185125", "09185127", "09185139", "09185149", "09185150", "09185153", "09185157", "09185163", "09185168"],
+   "auflage": {
+    "verkauft": 6904,
+    "verbreitet": 7095,
+    "gedruckt": 6209,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Neuburger Rundschau"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten und Preise 2027",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste 2027 Neuburger Rundschau",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/647/NR_PL_2027_DINA4_wickelfalz_web.pdf",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Verbreitungskarte 2027. Die Grenzen der Karte folgen den Gemeindegrenzen."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 7177,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten und Preise 2027, Seite 4, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste 2027 Neuburger Rundschau",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/647/NR_PL_2027_DINA4_wickelfalz_web.pdf"
+  },
+  {
+   "titel": "Mediadaten und Preise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.augsburger-allgemeine.de/neuburg",
+   "was": "Internetseite"
+  },
+  {
+   "url": "https://www.augsburger-allgemeine.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.augsburger-allgemeine.de/dashboard.act",
+   "was": "Erscheint im E-Paper-Angebot, Ausgabe vom 24. Dezember 2026 (Neuburger Rundschau)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ließ sich nicht belegen. Der Untertitel nennt auch „Ingolstädter Nachrichten“, die Karte des Verlags zeigt Ingolstadt aber nicht als Verbreitungsgebiet. Die Orte im Landkreis Eichstätt gehören nur zur Wochenzeitung „Neuburg extra“.",
+ "ivw": ["1623"]
+}

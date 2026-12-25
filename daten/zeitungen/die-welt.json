@@ -1,0 +1,63 @@
+{
+ "id": "die-welt",
+ "name": "Die Welt",
+ "art": "ueberregional",
+ "verlag": "Axel Springer Deutschland GmbH",
+ "gruppe": "Axel Springer",
+ "sitz": {
+  "ort": "Berlin",
+  "ags": "11000000"
+ },
+ "website": "https://www.welt.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr"],
+  "text": "Montag bis Freitag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erschien erstmals am 2. April 1946 in Hamburg in der britischen Besatzungszone. 1953 übernahm sie Axel Springer. Die Samstagsausgabe endete am 4. September 2021, seitdem erscheint die Welt am Sonntag in einer Ausgabe für Samstag und einer für Sonntag.",
+ "format": "Nordisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "ZIS 104148",
+   "bundesweit": true,
+   "beleg": [
+    {
+     "titel": "WELT Preisliste Nr. 105 2027",
+     "url": "https://www.mediaimpact.de/wp-content/uploads/WELT_Preisliste_105.pdf",
+     "seite": 4,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Verlag bietet Die Welt nur als nationale Belegungseinheit an. Für Hamburg meldet die IVW noch eine Teilbelegung (7992, 9.614 verkaufte Exemplare), die Hamburger Lokalausgabe selbst endete am 31. Dezember 2019."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 87576,
+  "verbreitet": 114389,
+  "gedruckt": 62240,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3/2026, ZIS 104148"
+ },
+ "mediadaten": [
+  {
+   "titel": "WELT Preisliste Nr. 105 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediaimpact.de/wp-content/uploads/WELT_Preisliste_105.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Die_Welt",
+   "was": "Gründung, Erscheinungstage, Ende der Lokalausgabe"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "ivw": ["6751"]
+}

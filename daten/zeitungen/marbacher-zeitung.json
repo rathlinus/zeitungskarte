@@ -8,7 +8,7 @@
   "von": "stuttgarter-nachrichten",
   "text": "Überregionale Seiten von den Stuttgarter Nachrichten"
  },
- "verlag": "Stuttgarter Nachrichten Verlagsgesellschaft mbH",
+ "verlag": "Stuttgarter Zeitung Verlagsgesellschaft mbH",
  "gruppe": "Neue Pressegesellschaft (NPG)",
  "sitz": {
   "ort": "Marbach am Neckar",
@@ -100,6 +100,6 @@
    "was": "Lokalausgaben"
   }
  ],
- "notiz": "Die IVW führt den Titel unter der Stuttgarter Zeitung Verlagsgesellschaft mbH.",
+ "notiz": "Die Marbacher Zeitung erscheint als Ausgabe der Stuttgarter Nachrichten. Als Verlag nennen Preisliste und IVW die Stuttgarter Zeitung Verlagsgesellschaft mbH.",
  "ivw": ["12458"]
 }

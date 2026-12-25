@@ -51,8 +51,8 @@
    "id": "steinfurt",
    "name": "WN/MZ Steinfurt",
    "belegung": "10175",
-   "kern": ["05566024", "05566036", "05566052", "05566084"],
-   "rand": ["05566004", "05566064"],
+   "kern": ["05566004", "05566024", "05566036", "05566052", "05566064", "05566084"],
+   "rand": ["05566068"],
    "beleg": [
     {
      "titel": "Westfälische Medien Solutions Mediadaten 2027",
@@ -69,10 +69,15 @@
     {
      "url": "https://www.muensterschezeitung.de/",
      "art": "webseite"
+    },
+    {
+     "titel": "Grevener Zeitung und Münstersche Zeitung, Titelseiten der E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.muensterschezeitung.de/titles/",
+     "art": "titelkopf"
     }
    ],
-   "sicherheit": "mittel",
-   "notiz": "Karte und Ortsverzeichnis gelten für beide Titel zusammen. Altenberge und Nordwalde gehören danach zur Ausgabe, haben auf muensterschezeitung.de aber keine Rubrik und stehen deshalb als Randgebiet."
+   "sicherheit": "hoch",
+   "notiz": "Karte und Ortsverzeichnis gelten für die Westfälischen Nachrichten und die Münstersche Zeitung zusammen. Der Titelkopf der Münsterschen Zeitung nennt dieselben Orte und dazu Ochtrup. In der Preisliste hat Ochtrup eine eigene Ausgabe der Westfälischen Nachrichten und steht deshalb hier als Randgebiet."
   }
  ],
  "mediadaten": [

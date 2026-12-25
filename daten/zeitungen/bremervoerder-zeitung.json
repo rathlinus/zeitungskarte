@@ -27,7 +27,14 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "100424",
-   "kern": ["03357002", "03357003", "03357004", "03357008", "03357011", "03357012", "03357014", "03357016", "03357027", "03357035", "03357036", "03357038", "03357040", "03357042", "03357043"],
+   "kern": ["03357002", "03357003", "03357004", "03357008", "03357011", "03357012", "03357016", "03357027", "03357035", "03357040", "03357042", "03357043"],
+   "rand": ["03357036", "03357038"],
+   "teile": [
+    {
+     "gemeinde": "03357014",
+     "teil": "Byhusen"
+    }
+   ],
    "auflage": {
     "verkauft": 4565,
     "verbreitet": 4758,
@@ -44,7 +51,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte zeigt das Gebiet der Zeitung als graue Linie und das größere Gebiet des Anzeigenblatts Rundschau in Rot. Die Linie folgt grob diesen Gemeinden. Der Titelkopf nennt Gnarrenburg und Selsingen, die Website hat Bereiche für Bremervörde, Geestequelle, Gnarrenburg und Selsingen."
+   "notiz": "Die graue Linie auf der Karte zeigt das Gebiet der Zeitung, die rote das größere Gebiet des Anzeigenblatts Rundschau. Aus der Samtgemeinde Selsingen liegen Rhade und Ostereistedt außerhalb der grauen Linie. Sie sind als Randgebiet eingetragen, weil die Zeitung einen eigenen Lokalbereich für Selsingen hat. In Farven verläuft die Linie knapp am Hauptort vorbei, nur Byhusen liegt innerhalb."
   }
  ],
  "auflage_verlag": {

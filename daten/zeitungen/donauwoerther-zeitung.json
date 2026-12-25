@@ -1,0 +1,91 @@
+{
+ "id": "donauwoerther-zeitung",
+ "name": "Donauwörther Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "augsburger-allgemeine",
+ "mantel": {
+  "von": "augsburger-allgemeine",
+  "text": "Überregionale Seiten von der Augsburger Allgemeinen"
+ },
+ "verlag": "Presse-Druck- und Verlags-GmbH",
+ "gruppe": "pd media (bis November 2026 Mediengruppe Pressedruck)",
+ "sitz": {
+  "ort": "Donauwörth",
+  "ags": "09779131"
+ },
+ "website": "https://www.augsburger-allgemeine.de/donauwoerth",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "format": "Satzspiegel 290 × 440 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "410",
+   "kern": ["09779115", "09779126", "09779129", "09779131", "09779148", "09779149", "09779155", "09779163", "09779167", "09779169", "09779178", "09779181", "09779186", "09779187", "09779192", "09779196", "09779198", "09779201", "09779206", "09779217", "09779218", "09779228", "09779231"],
+   "auflage": {
+    "verkauft": 11738,
+    "verbreitet": 11936,
+    "gedruckt": 9721,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Donauwörther Zeitung"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten und Preise 2027",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste 2027 Donauwörther Zeitung",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/631/DWZ_PL_2027_DINA4_wickelfalz_web.pdf",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Verbreitungskarte 2027. Die Grenzen der Karte folgen den Gemeindegrenzen."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 12131,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten und Preise 2027, Seite 4, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste 2027 Donauwörther Zeitung",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/631/DWZ_PL_2027_DINA4_wickelfalz_web.pdf"
+  },
+  {
+   "titel": "Mediadaten und Preise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.augsburger-allgemeine.de/donauwoerth",
+   "was": "Internetseite"
+  },
+  {
+   "url": "https://www.augsburger-allgemeine.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.augsburger-allgemeine.de/dashboard.act",
+   "was": "Erscheint im E-Paper-Angebot, Ausgabe vom 24. Dezember 2026 (Donauwörther Zeitung)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ließ sich nicht belegen.",
+ "ivw": ["1442"]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "miesbacher-merkur",
+ "name": "Miesbacher Merkur",
+ "art": "kopfblatt",
+ "gehoert_zu": "muenchner-merkur",
+ "mantel": {
+  "von": "muenchner-merkur",
+  "text": "Überregionaler Teil vom Münchner Merkur"
+ },
+ "verlag": "Münchener Zeitungs-Verlag GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Miesbach",
+  "ags": "09182125"
+ },
+ "website": "https://www.merkur.de/lokales/region-miesbach/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1950,
+ "geschichte": "Der Miesbacher Merkur erscheint seit März 1950. Er folgte auf die kurzlebigen Blätter Neuer Miesbacher und Miesbacher Zeitung von 1949.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100112",
+   "kern": ["09182112", "09182114", "09182119", "09182123", "09182125", "09182131"],
+   "beleg": [
+    {
+     "titel": "Karte Miesbacher Merkur, Holzkirchner Merkur, Tegernseer Zeitung",
+     "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Bad-Toelz.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet Miesbacher Merkur, Holzkirchner Merkur und Tegernseer Zeitung",
+     "url": "https://merkurtz.media/miesbacher-merkur-holzkirchner-merkur/",
+     "seite": 1,
+     "art": "text"
+    },
+    {
+     "url": "https://www.merkur.de/ueber-uns/kontakt/",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Grenzen zwischen den drei Titeln stammen aus der Karte des Verlags und stimmen mit den Gemeindegrenzen und dem Ortsmenü auf merkur.de überein."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 13439,
+  "verbreitet": 15225,
+  "gedruckt": 11003,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Miesbacher Merkur Gesamt, Montag bis Samstag (gemeinsam mit dem Holzkirchner Merkur und der Tegernseer Zeitung)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Allgemeine Preisliste Nr. 83",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://merkurtz.media/wp-content/uploads/2026/12/MerkurtzMEDIA_Allgemeine-Preisliste-Nr.-83_2027.pdf"
+  },
+  {
+   "titel": "Karte des Verbreitungsgebiets",
+   "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Bad-Toelz.png"
+  },
+  {
+   "titel": "Seite zum Verbreitungsgebiet",
+   "url": "https://merkurtz.media/miesbacher-merkur-holzkirchner-merkur/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.merkur.de/titles/",
+   "was": "Ausgabe erscheint im Dezember 2026"
+  },
+  {
+   "url": "https://www.merkur.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%BCnchner_Merkur",
+   "was": "Lokalausgaben und Eigentümer"
+  },
+  {
+   "url": "https://produkte.merkur.de/abopreise/",
+   "was": "Erscheinungstage"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017731321",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "ivw": ["1602"],
+ "ivw_notiz": "Die IVW meldet eine gemeinsame Auflage für Miesbacher Merkur, Holzkirchner Merkur und Tegernseer Zeitung: verkauft 13.439, verbreitet 15.225 im 3. Quartal 2026."
+}

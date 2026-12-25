@@ -23,7 +23,7 @@
    "id": "ulm",
    "name": "Südwest Presse Ulm",
    "belegung": "13",
-   "kern": ["08135027", "08421000", "08425005", "08425008", "08425011", "08425013", "08425014", "08425017", "08425019", "08425020", "08425022", "08425024", "08425028", "08425031", "08425039", "08425062", "08425064", "08425066", "08425072", "08425075", "08425079", "08425083", "08425084", "08425085", "08425092", "08425097", "08425110", "08425112", "08425130", "08425135", "08425137", "08425138", "08425140", "08425141", "08426031", "08426065", "08426108", "08426125"],
+   "kern": ["08135027", "08421000", "08425005", "08425008", "08425011", "08425013", "08425014", "08425017", "08425019", "08425020", "08425022", "08425024", "08425028", "08425031", "08425039", "08425062", "08425064", "08425066", "08425072", "08425075", "08425079", "08425083", "08425084", "08425085", "08425092", "08425097", "08425110", "08425112", "08425130", "08425135", "08425137", "08425138", "08425140", "08425141", "08426031", "08426065", "08426108", "08426125", "09775149"],
    "teile": [
     {
      "gemeinde": "08425071",
@@ -55,16 +55,28 @@
      "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/0b2b5805-fba1-4b35-bdaa-58c906ee729d.pdf",
      "seite": 5,
      "art": "karte"
+    },
+    {
+     "titel": "Südwest Presse Neu-Ulm 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/4cbe1f33-393f-4ef1-bbe7-6d7c547fdc8e.pdf",
+     "seite": 5,
+     "art": "karte"
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Karte mit Gemeindegrenzen im Kartenabgleich bestimmt (Urteil gut). Der Verlag zeigt die Ausgabe 13 zusammen mit Neu-Ulm und Ehingen; abgezogen sind die Gebiete der Karten für Neu-Ulm und Ehingen. Von Laichingen sind nur Machtolsheim und Suppingen eingefärbt, die Kernstadt ist weiß. Amstetten, Lonsee und Nellingen zeigt der Verlag zugleich für die Geislinger Zeitung."
+   "notiz": "Karte mit Gemeindegrenzen im Kartenabgleich bestimmt (Urteil gut). Der Verlag zeigt die Ausgabe 13 zusammen mit Neu-Ulm und Ehingen; abgezogen sind die Gebiete der Karten für Neu-Ulm und Ehingen. Von Laichingen sind nur Machtolsheim und Suppingen eingefärbt, die Kernstadt ist weiß. Amstetten, Lonsee und Nellingen zeigt der Verlag zugleich für die Geislinger Zeitung. Roggenburg ist nur auf der Ulmer Karte ganz eingefärbt. Auf der Neu-Ulmer Karte gehört davon nur der Ortsteil Biberach zum Gebiet, deshalb steht die Gemeinde hier."
   },
   {
    "id": "neu-ulm",
    "name": "Südwest Presse Neu-Ulm",
    "belegung": "13a",
-   "kern": ["09774119", "09774155", "09775111", "09775115", "09775126", "09775129", "09775134", "09775135", "09775139", "09775143", "09775149", "09775152", "09775162", "09775164"],
+   "kern": ["09774119", "09774155", "09775111", "09775115", "09775126", "09775129", "09775134", "09775135", "09775139", "09775143", "09775152", "09775162", "09775164"],
+   "teile": [
+    {
+     "gemeinde": "09775149",
+     "teil": "Biberach"
+    }
+   ],
    "auflage": {
     "verkauft": 7542,
     "verbreitet": 7658,
@@ -87,7 +99,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Roggenburg ist auf der Neu-Ulmer Karte nur mit dem Ortsteil Biberach gezeigt, auf der Karte der Ulmer Preisliste ganz eingefärbt."
+   "notiz": "Von Roggenburg zeigt die Neu-Ulmer Karte nur den Ortsteil Biberach. Auf der Karte der Ulmer Preisliste ist die ganze Gemeinde eingefärbt."
   },
   {
    "id": "zollernalbkreis",

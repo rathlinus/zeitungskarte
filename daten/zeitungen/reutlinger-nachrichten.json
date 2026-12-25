@@ -1,6 +1,7 @@
 {
  "id": "reutlinger-nachrichten",
  "name": "Reutlinger Nachrichten",
+ "weitere_namen": ["Pfullinger Zeitung"],
  "art": "kopfblatt",
  "gehoert_zu": "suedwest-presse",
  "mantel": {
@@ -27,7 +28,7 @@
    "id": "gesamt",
    "name": "Reutlinger Nachrichten",
    "belegung": "551",
-   "kern": ["08415019", "08415060", "08415061", "08415080", "08415087", "08415091", "08415092"],
+   "kern": ["08415019", "08415059", "08415060", "08415061", "08415080", "08415087", "08415091", "08415092"],
    "beleg": [
     {
      "titel": "Neckar-Alb 2027",
@@ -40,10 +41,16 @@
      "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf",
      "seite": 6,
      "art": "karte"
+    },
+    {
+     "titel": "Südwest Presse Gesamt und Teilausgaben 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf",
+     "seite": 6,
+     "art": "karte"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Zeitungskarte zeigt nur das gemeinsame Gebiet von Metzinger-Uracher Volksblatt und Reutlinger Nachrichten, bestimmt im Kartenabgleich (Urteil gut). Die Trennung folgt der Karte der Wochenblätter auf Seite 6. Dort liegt Eningen knapp außerhalb des Reutlinger Gebiets; es steht hier, weil es nicht zum Ermstal gehört. Lichtenstein ist dort geteilt, der Ort liegt auf der Reutlinger Seite. Pfullingen steht bei der Pfullinger Zeitung. Sonnenbühl zeigt der Verlag in anderen Listen auch für den Alb Boten."
+   "notiz": "Die Zeitungskarte zeigt nur das gemeinsame Gebiet von Metzinger-Uracher Volksblatt und Reutlinger Nachrichten. Die Trennung folgt der Karte der Wochenblätter auf Seite 6. Dort liegt Eningen knapp außerhalb des Reutlinger Gebiets; es steht hier, weil es nicht zum Ermstal gehört. Pfullingen gehört dazu, weil die Pfullinger Zeitung keine eigene Ausgabe mehr ist. Sonnenbühl zeigt der Verlag in anderen Listen auch für den Alb Boten."
   }
  ],
  "mediadaten": [

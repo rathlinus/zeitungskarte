@@ -1,0 +1,109 @@
+{
+ "id": "hna",
+ "name": "Hessische/Niedersächsische Allgemeine",
+ "weitere_namen": ["Hessische Allgemeine"],
+ "kuerzel": "HNA",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "ippen",
+  "text": "Viele überregionale Seiten erscheinen gleichlautend in den Zeitungen der Ippen-Gruppe (Vergleich der E-Paper vom 24. Dezember 2026)"
+ },
+ "verlag": "Verlag Dierichs GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Kassel",
+  "ags": "06611000"
+ },
+ "website": "https://www.hna.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Die Zeitung erschien am 26. September 1945 erstmals als Hessische Nachrichten. 1959 entstand aus der Fusion mit der Kasseler Zeitung die Hessische Allgemeine, seit 1975 heißt das Blatt Hessische/Niedersächsische Allgemeine. 2002 übernahm die Ippen-Gruppe den Verlag.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "kassel",
+   "name": "Kassel",
+   "belegung": "3400",
+   "kern": ["06611000", "06633001", "06633003", "06633007", "06633008", "06633009", "06633012", "06633015", "06633017", "06633019", "06633020", "06633023", "06633024", "06633026"],
+   "auflage": {
+    "verkauft": 34156,
+    "verbreitet": 34522,
+    "gedruckt": 28383,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "HNA Verbreitungsgebiet 2019",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "HNA Hauptpreisliste Nr. 68",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.hna.de/lokales/kreis-kassel/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Grundlage ist die genaue Karte des Verlags von 2019, mit den Gemeindegrenzen abgeglichen. Die vereinfachte Karte in der Preisliste 2027 zeigt dieselbe Aufteilung der Ausgaben. Im E-Paper ist die Ausgabe in Kassel-Mitte, Kassel-Nord, Kassel-Ost und Kassel-Süd geteilt. Welche Gemeinde zu welcher Teilausgabe gehört, veröffentlicht der Verlag nicht, verkauft wird nur die Ausgabe Kassel."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 123735,
+  "verbreitet": 124981,
+  "gedruckt": 104129,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, HNA Hauptausgabe, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "HNA Hauptpreisliste Nr. 68",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf"
+  },
+  {
+   "titel": "HNA Preisliste Prospekte Nr. 67",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/Preisliste_Prospekte_Nr_67_2026.pdf"
+  },
+  {
+   "titel": "HNA Verbreitungsgebiet 2019",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.hna.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.hna.de/titles/",
+   "was": "Ausgaben im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hessische/Nieders%C3%A4chsische_Allgemeine",
+   "was": "Geschichte, Eigentümer, Lokalausgaben"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1065534-7",
+   "was": "Titel seit 2. Januar 1975"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Zwölf Lokalausgaben mit eigenem Namen stehen als eigene Titel in der Liste. In Kassel heißt die Zeitung im Titelkopf Hessische Allgemeine.",
+ "ivw": ["1197"],
+ "ivw_notiz": "Die IVW-Zahl gilt für die Hauptausgabe mit allen Lokalausgaben und den Partnern Hersfelder Zeitung, Waldeckische Landeszeitung und Werra-Rundschau. Die Gesamtausgabe mit dem Harz Kurier hat die Nummer 1914, die Ausgabe Kassel die Nummer 13306."
+}

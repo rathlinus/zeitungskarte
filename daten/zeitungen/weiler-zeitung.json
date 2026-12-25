@@ -27,6 +27,7 @@
    "name": "Weiler Zeitung (Weil am Rhein, Rebland, Kandertal)",
    "belegung": "DO/WZ",
    "kern": ["08336006", "08336008", "08336014", "08336019", "08336024", "08336045", "08336073", "08336075", "08336078", "08336091", "08336100", "08336104"],
+   "rand": ["08315074"],
    "beleg": [
     {
      "titel": "Die Oberbadische Preisliste Nr. 72/1",
@@ -42,7 +43,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Verbreitungskarte zeigt Die Oberbadische und die Weiler Zeitung als eine Fläche. Die Orte stammen aus der Rubrik Weil am Rhein der früheren Verlagswebsite (Archivstand Januar 2023). Dort standen auch Auggen, Badenweiler, Müllheim und Neuenburg; sie liegen außerhalb der Verbreitungskarte und fehlen deshalb."
+   "notiz": "Die Verbreitungskarte zeigt Die Oberbadische und die Weiler Zeitung als eine Fläche. Die Orte stammen aus der Rubrik Weil am Rhein der früheren Verlagswebsite (Archivstand Januar 2023). Müllheim liegt außerhalb der Karte, hatte dort aber eine Ortsrubrik, und Wikipedia nennt eine tägliche Lokalseite; deshalb steht es als Rand. Ortsrubriken gab es auch für Auggen, Badenweiler und Neuenburg, weitere Belege fehlen."
   }
  ],
  "mediadaten": [
@@ -90,6 +91,10 @@
   {
    "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
    "was": "IVW-Kennung"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%BCllheim_im_Markgr%C3%A4flerland",
+   "was": "Lokalseite für Müllheim"
   }
  ],
  "notiz": "Gründungsjahr nicht belegt.",

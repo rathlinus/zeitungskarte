@@ -1,0 +1,95 @@
+{
+ "id": "lindauer-zeitung",
+ "name": "Lindauer Zeitung",
+ "kuerzel": "LZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "schwaebische-zeitung",
+ "mantel": {
+  "von": "schwaebische-zeitung",
+  "text": "Mantel der Schwäbischen Zeitung"
+ },
+ "verlag": "Schwäbischer Verlag GmbH & Co. KG Drexler, Gessler",
+ "gruppe": "SV Gruppe (Schwäbischer Verlag)",
+ "sitz": {
+  "ort": "Lindau (Bodensee)",
+  "ags": "09776116"
+ },
+ "website": "https://www.schwaebische.de/landkreis/landkreis-lindau.html",
+ "erscheint": {
+  "tage": ["Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Gedruckt Dienstag bis Sonntag, das E-Paper erscheint jeweils einen Tag früher",
+  "nur_epaper": []
+ },
+ "gegruendet": 1950,
+ "geschichte": "Seit dem 2. Juni 1950 erschien die Ausgabe der Schwäbischen Zeitung für Lindau als Lindauer Zeitung und Schwäbische Zeitung, seit Oktober 1966 heißt sie Lindauer Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Lindau",
+   "belegung": "07",
+   "kern": ["08436001", "09776111", "09776115", "09776116", "09776120", "09776126", "09776128", "09776130"],
+   "auflage": {
+    "verkauft": 4038,
+    "verbreitet": 4113,
+    "gedruckt": 3537,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte ist vereinfacht gezeichnet und wurde an zwölf Orten eingepasst (mittlere Abweichung etwa 2 Kilometer). Hergatz liegt darauf im Feld der Ausgabe Wangen. Das übrige Westallgäu ist nicht gefärbt, dort erscheint Der Westallgäuer."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4086,
+  "verbreitet": 4168,
+  "stand": "2026-Q2",
+  "beleg": "Agenturpreisliste Nr. 81, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "Schwäbische Zeitung, Agenturpreisliste Nr. 81",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf"
+  },
+  {
+   "titel": "Schwäbische Zeitung, Ortspreisliste 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/3f425b8060/lokale_ortspreisliste_schwabischmedia_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://d-nb.info/017767091",
+   "was": "Titel seit 1950"
+  },
+  {
+   "url": "https://d-nb.info/010714588",
+   "was": "Titel seit 1966"
+  },
+  {
+   "url": "https://epaper.schwaebische.de/titles/",
+   "was": "Ausgabe vom 24. Dezember 2026 laut Stammliste"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Laut Preisliste Nr. 81 erscheint die gedruckte Zeitung Dienstag bis Sonntag. Die IVW führt für das 3. Quartal 2026 noch Montag bis Samstag. Eine ältere Lindauer Zeitung ist für 1832 nachgewiesen, ein Zusammenhang ist nicht belegt.",
+ "ivw": ["1581"]
+}

@@ -26,8 +26,7 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "101651",
-   "kern": ["03251002", "03251007", "03251026", "03251033", "03251041", "03251049"],
-   "rand": ["03251042"],
+   "kern": ["03251002", "03251007", "03251026", "03251033", "03251041", "03251042", "03251049"],
    "beleg": [
     {
      "titel": "Weser-Kurier Preisliste und Mediadaten Nr. 81",
@@ -48,7 +47,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Preisliste und Karte zeigen Regionale Rundschau und Syker Kurier gemeinsam. Die Trennung folgt den Orten in den Titelköpfen vom 24. Dezember 2026. Twistringen steht im Titelkopf und in der Ortsliste von 2026, ist auf den Karten von 2026 und 2027 aber nicht eingefärbt."
+   "notiz": "Preisliste und Karte zeigen Regionale Rundschau und Syker Kurier gemeinsam. Die Trennung folgt den Orten in den Titelköpfen vom 24. Dezember 2026. Der Verlag nennt Twistringen im Titelkopf und in der Ortsliste von 2026. Auf seinen Karten von 2026 und 2027 ist die Stadt nicht eingefärbt."
   }
  ],
  "mediadaten": [

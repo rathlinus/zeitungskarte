@@ -1,0 +1,92 @@
+{
+ "id": "bocholter-borkener-volksblatt",
+ "name": "Bocholter-Borkener Volksblatt",
+ "weitere_namen": ["Bocholter Borkener Volksblatt"],
+ "kuerzel": "BBV",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rheinische-post",
+  "text": "Überregionale Seiten der Rheinischen Post, seit 2019"
+ },
+ "verlag": "Temming Verlag GmbH & Co. KG",
+ "gruppe": "Lensing Media",
+ "sitz": {
+  "ort": "Bocholt",
+  "ags": "05554008"
+ },
+ "website": "https://www.bbv-net.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1871,
+ "geschichte": "1871 als Bocholter Volksblatt gegründet. Die überregionalen Seiten kamen zehn Jahre lang von den Westfälischen Nachrichten und seit 2019 wieder von der Rheinischen Post.",
+ "format": "Satzspiegel 325 x 480 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["05170012", "05554008", "05554032", "05554048"],
+   "auflage": {
+    "verkauft": 19450,
+    "verbreitet": 20282,
+    "gedruckt": 12868,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, Bocholter-Borkener Volksblatt"
+   },
+   "beleg": [
+    {
+     "titel": "BBV Mediadaten 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/12/BBV-Mediadaten-2027-Final-22122206.pdf",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "titel": "BBV Mediadaten 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/12/BBV-Mediadaten-2027-Final-22122206.pdf",
+     "seite": 11,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Von Hamminkeln zeigt die Karte den Norden mit Dingden, Wertherbruch, Loikum, Ringenberg, Nordbrock/Berg und dem Hauptort. Brünen und Mehrhoog fehlen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 19770,
+  "stand": "2026-Q2",
+  "beleg": "BBV Mediadaten 2027, Seite 2"
+ },
+ "mediadaten": [
+  {
+   "titel": "Bocholter Borkener Volksblatt Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/12/BBV-Mediadaten-2027-Final-22122206.pdf"
+  },
+  {
+   "titel": "mgw Preisliste Tageszeitungen regional Nr. 6a",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Bocholter-Borkener_Volksblatt",
+   "was": "Gründung und Mantel"
+  },
+  {
+   "url": "https://www.bbv-net.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Bocholter%20Volksblatt%22",
+   "was": "Vorgänger"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1011"]
+}

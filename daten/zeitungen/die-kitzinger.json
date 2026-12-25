@@ -1,0 +1,93 @@
+{
+ "id": "die-kitzinger",
+ "name": "Die Kitzinger",
+ "weitere_namen": ["Kitzinger Zeitung"],
+ "art": "kopfblatt",
+ "gehoert_zu": "main-post",
+ "mantel": {
+  "von": "main-post",
+  "text": "Überregionaler und fränkischer Teil von der Main-Post"
+ },
+ "verlag": "Main-Post GmbH",
+ "gruppe": "pd media (bis November 2026 Mediengruppe Pressedruck)",
+ "sitz": {
+  "ort": "Kitzingen",
+  "ags": "09675141"
+ },
+ "website": "https://www.mainpost.de/kitzingen",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1830,
+ "geschichte": "1830 gegründet und bis in die 1980er Jahre als „Kitzinger Zeitung“ erschienen. 2001 ging sie an die WAZ-Gruppe, 2010 an die Mediengruppe Oberfranken und zum 1. Januar 2025 an die Main-Post.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "9D",
+   "kern": ["09575157", "09575161", "09675111", "09675112", "09675113", "09675114", "09675116", "09675117", "09675127", "09675131", "09675139", "09675141", "09675142", "09675144", "09675146", "09675147", "09675148", "09675149", "09675150", "09675155", "09675156", "09675158", "09675161", "09675162", "09675165", "09675166", "09675167", "09675169", "09675170", "09675174", "09675177", "09675178", "09675179"],
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027 Grundpreise",
+     "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelseite Die Kitzinger 20261224",
+     "url": "https://epaper.mainpost.de/mps/download/MAINGDRHGNIK/d3d87836-0176-4352-b553-9ca6db6c1f3e/MAINPOST_20261224_DKT_2/THUMBNAIL_1-x_75_300.webp",
+     "art": "titelseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Gebiet nach der Ausgabenkarte 2027. Die Linien der Karte folgen den Gemeindegrenzen. „Die Kitzinger“ und die Main-Post erscheinen in Kitzingen nebeneinander, die Karte zeigt ein gemeinsames Gebiet."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027 Grundpreise",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf"
+  },
+  {
+   "titel": "Mediadaten 2027 Lokalpreise",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Lokalpreise.pdf"
+  },
+  {
+   "titel": "Titelseite Die Kitzinger 20261224",
+   "url": "https://epaper.mainpost.de/mps/download/MAINGDRHGNIK/d3d87836-0176-4352-b553-9ca6db6c1f3e/MAINPOST_20261224_DKT_2/THUMBNAIL_1-x_75_300.webp"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mainpost.de/kitzingen",
+   "was": "Lokalseite"
+  },
+  {
+   "url": "https://www.mainpost.de/unternehmen/impressum-108915064",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.mainpost.de/dashboard.act",
+   "was": "Erscheint im E-Paper-Angebot, Ausgabe vom 24. Dezember 2026 (Die Kitzinger)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Die_Kitzinger",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2024/die-kitzinger-mit-neuem-eigentuemer",
+   "was": "Verkauf an die Main-Post"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["5928"],
+ "ivw_notiz": "Die IVW meldet nur eine gemeinsame Zahl für die Main-Post in Kitzingen und „Die Kitzinger“."
+}

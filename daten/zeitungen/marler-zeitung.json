@@ -1,0 +1,105 @@
+{
+ "id": "marler-zeitung",
+ "name": "Marler Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "recklinghaeuser-zeitung",
+ "mantel": {
+  "von": "recklinghaeuser-zeitung",
+  "text": "Überregionale Seiten der Recklinghäuser Zeitung"
+ },
+ "verlag": "Medienhaus Bauer GmbH & Co. KG",
+ "gruppe": "Lensing Media",
+ "sitz": {
+  "ort": "Marl",
+  "ags": "05562024"
+ },
+ "website": "https://www.marler-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Recklinghäuser Zeitung für Marl, in den 1950er und 1960er Jahren aufgebaut. Der Verlag Medienhaus Bauer gehört seit 2020 ganz zu Lensing Media.",
+ "format": "Bis zur Umstellung Satzspiegel 315 x 450 mm, voraussichtlich ab Frühjahr 2027 Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Marl",
+   "belegung": "9220",
+   "kern": ["05562024"],
+   "auflage": {
+    "verkauft": 6659,
+    "verbreitet": 9714,
+    "gedruckt": 5873,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, mgw Marler Zeitung 9220"
+   },
+   "beleg": [
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 9,
+     "art": "tabelle"
+    },
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "mgw Tageszeitungen: Erscheinungsgebiete",
+     "url": "https://mgw.de/tageszeitungen/",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zeigt nur das Gesamtgebiet der Recklinghäuser Zeitung mit ihren Lokaltiteln. Auf seiner Website nennt der Verlag auch Nachbarstädte, für die er eigene Titel hat."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6737,
+  "stand": "2026-Q2",
+  "beleg": "mgw Preisliste regional 2027, Seite 9"
+ },
+ "mediadaten": [
+  {
+   "titel": "mgw Preisliste Tageszeitungen regional Nr. 6a",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf"
+  },
+  {
+   "titel": "mgw Preisliste Tageszeitungen national 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-National-2027-final-02122026.pdf"
+  },
+  {
+   "titel": "mgw Tageszeitungen: Erscheinungsgebiete",
+   "url": "https://mgw.de/tageszeitungen/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Marler%20Zeitung%22",
+   "was": "Erscheinungsverlauf"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Recklingh%C3%A4user_Zeitung",
+   "was": "Geschichte und Lokalausgaben"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Lensing_Media",
+   "was": "Verlagsgeschichte"
+  },
+  {
+   "url": "https://www.marler-zeitung.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Das Gründungsjahr ist nicht belegt.",
+ "ivw": ["3537"]
+}
