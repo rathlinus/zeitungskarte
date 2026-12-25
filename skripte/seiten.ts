@@ -82,6 +82,7 @@ seite('/info', 'Info zur Zeitungskarte', 'Woher die Daten der Zeitungskarte stam
 seite('/impressum', 'Impressum der Zeitungskarte', 'Wer die Zeitungskarte betreibt.', '<h1>Impressum</h1><p>Linus Rath, info@linusrath.de</p>', { index: false });
 seite('/datenschutz', 'Datenschutz auf der Zeitungskarte', 'Diese Website setzt keine Cookies und lädt nichts von fremden Servern.', '<h1>Datenschutz</h1>', { index: false });
 
+writeFileSync('dist/404.html', vorlage.replace(/<title>[\s\S]*?<\/title>/, '<title>Nicht gefunden, Zeitungskarte</title><meta name="robots" content="noindex" />'));
 writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${adressen.map((p) => `<url><loc>${e(WURZEL + p)}</loc><lastmod>${d.stand}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 writeFileSync('dist/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${WURZEL}/sitemap.xml\n`);
 writeFileSync('dist/llms.txt', `# Zeitungskarte

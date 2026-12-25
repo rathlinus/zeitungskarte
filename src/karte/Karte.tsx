@@ -58,7 +58,7 @@ export function Karte({ bild, dunkel, ziel, rand, onKlick, onZeigen, steuerung }
       fitBoundsOptions: { padding: rand, ...(ziel?.maxZoom ? { maxZoom: ziel.maxZoom } : {}) },
       minZoom: 4,
       maxZoom: 17,
-      maxBounds: [[-3, 43.5], [24, 58.5]],
+      maxBounds: [[-4.5, 43], [25.5, 59]],
       dragRotate: false,
       pitchWithRotate: false,
       touchPitch: false,
