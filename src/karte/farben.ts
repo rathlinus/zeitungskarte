@@ -46,5 +46,5 @@ export const STAND_FARBE: Record<Stand, { hell: string; dunkel: string }> = {
 
 export const THEMA = {
   hell: { grund: '#ecece8', land: '#f8f8f5', wasser: '#d5dfe4', gruen: '#eef1e8', strasse: '#ffffff', strassenrand: '#d8d8d2', bahn: '#c9c9c4', linie: '#1a1a1a', leer: '#ffffff', schrift: '#1a1a1a', schriftLeise: '#6b6b66', hof: '#ffffff' },
-  dunkel: { grund: '#131416', land: '#1a1b1e', wasser: '#0d1418', gruen: '#1b1f1c', strasse: '#34363b', strassenrand: '#1a1b1e', bahn: '#3a3c41', linie: '#f2f2f0', leer: '#222327', schrift: '#f2f2f0', schriftLeise: '#a3a3a0', hof: '#131416' },
+  dunkel: { grund: '#131416', land: '#1a1b1e', wasser: '#0d1418', gruen: '#1b1f1c', strasse: '#34363b', strassenrand: '#3a3c42', bahn: '#3a3c41', linie: '#f2f2f0', leer: '#222327', schrift: '#f2f2f0', schriftLeise: '#a3a3a0', hof: '#131416' },
 } as const;

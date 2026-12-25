@@ -43,7 +43,7 @@ export function stil(b: Kartenbild, dunkel: boolean, wurzel: string): StyleSpeci
   });
   const strasse = (id: string, kinds: string[], minzoom: number, breite: ExpressionSpecification, deckkraft: number): LayerSpecification => ({
     id, type: 'line', source: 'basis', 'source-layer': 'roads', minzoom, filter: ['in', ['get', 'kind'], ['literal', kinds]],
-    paint: { 'line-color': t.strasse, 'line-width': breite, 'line-opacity': deckkraft }, layout: { 'line-cap': 'round', 'line-join': 'round' },
+    paint: { 'line-color': schulen ? t.strassenrand : t.strasse, 'line-width': breite, 'line-opacity': deckkraft }, layout: { 'line-cap': 'round', 'line-join': 'round' },
   });
   const orte = (id: string, filter: FilterSpecification, minzoom: number, maxzoom: number, groesse: ExpressionSpecification | number, schrift: string[]): LayerSpecification => ({
     id, type: 'symbol', source: 'basis', 'source-layer': 'places', minzoom, maxzoom, filter,

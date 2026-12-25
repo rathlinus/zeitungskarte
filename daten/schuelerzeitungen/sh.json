@@ -1,0 +1,12 @@
+{
+ "schulen": {
+  "x-freiherr-vom-stein-gymnasium-oldenburg-in-holstein": {"lon": 10.89089, "lat": 54.29324, "schule": "Freiherr-vom-Stein-Gymnasium", "ort": "Oldenburg in Holstein", "land": "SH", "art": "Gymnasium", "ungenau": true},
+  "x-kbs-luebeck-luebeck": {"lon": 10.68664, "lat": 53.86627, "schule": "KBS Lübeck", "ort": "Lübeck", "land": "SH", "art": "Andere", "ungenau": true},
+  "x-theodor-heuss-schule-pinneberg": {"lon": 9.79913, "lat": 53.66121, "schule": "Theodor-Heuss-Schule", "ort": "Pinneberg", "land": "SH", "art": "Andere", "ungenau": true}
+ },
+ "zeitungen": [
+  {"id": "die-unvollendete-kbs-luebeck", "schuleId": "x-kbs-luebeck-luebeck", "name": "Die Unvollendete", "schule": "KBS Lübeck", "ort": "Lübeck", "land": "SH", "art": "Andere", "stand": "historisch", "bis": 1978, "von": 1978, "medium": "print", "letzterNachweis": "1978", "ersterNachweis": "1978", "katalog": [{"titel": "Katalogeintrag Die Unvollendete Schülerzeitung der KBS-Lübeck (1978 (Okt./Nov.) [?])", "url": "https://zdb-katalog.de/title.xhtml?zdbid=2929723-0"}], "quellen": []},
+  {"id": "megaphon-freiherr-vom-stein-gymnasium", "schuleId": "x-freiherr-vom-stein-gymnasium-oldenburg-in-holstein", "name": "Megaphon", "schule": "Freiherr-vom-Stein-Gymnasium", "ort": "Oldenburg in Holstein", "land": "SH", "art": "Gymnasium", "stand": "historisch", "bis": 1975, "von": 1974, "medium": "print", "letzterNachweis": "1975", "ersterNachweis": "1974", "katalog": [{"titel": "Katalogeintrag Megaphon (1.1974 - 2.1975)", "url": "https://zdb-katalog.de/title.xhtml?zdbid=2122613-1"}], "quellen": []},
+  {"id": "pressident-theodor-heuss-schule", "schuleId": "x-theodor-heuss-schule-pinneberg", "name": "Pressident", "schule": "Theodor-Heuss-Schule", "ort": "Pinneberg", "land": "SH", "art": "Andere", "stand": "historisch", "bis": 2013, "von": 2013, "medium": null, "letzterNachweis": "2013", "ersterNachweis": "2013", "auszeichnungen": [{"wettbewerb": "SPIEGEL-Schülerzeitungswettbewerb", "jahr": 2013, "platz": "4. Platz", "kategorie": "Kategorie Online-Auftritt – Top Ten", "quelle": "https://gruppe.spiegel.de/news/pressemitteilungen/detail/wooling-aus-sachsen-gewinnt-spiegel-schuelerzeitungspreis-2013"}], "quellen": [{"url": "https://gruppe.spiegel.de/news/pressemitteilungen/detail/wooling-aus-sachsen-gewinnt-spiegel-schuelerzeitungspreis-2013", "was": "Wettbewerb"}]}
+ ]
+}

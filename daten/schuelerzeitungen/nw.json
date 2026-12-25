@@ -1,0 +1,10 @@
+{
+ "schulen": {
+  "x-grundschule-barkhausen-porta-westfalica": {"lon": 8.91715, "lat": 52.22962, "schule": "Grundschule Barkhausen", "ort": "Porta Westfalica", "land": "NW", "art": "Grundschule", "ungenau": true},
+  "x-gymnasium-sankt-michael-paderborn": {"lon": 8.75988, "lat": 51.7196, "schule": "Gymnasium St. Michael", "ort": "Paderborn", "land": "NW", "art": "Gymnasium", "ungenau": true}
+ },
+ "zeitungen": [
+  {"id": "pinguin-post-gymnasium-sankt-michael", "schuleId": "x-gymnasium-sankt-michael-paderborn", "name": "Pinguin-Post", "schule": "Gymnasium St. Michael", "ort": "Paderborn", "land": "NW", "art": "Gymnasium", "stand": "ruhend", "bis": 2019, "von": 2019, "medium": "print", "letzterNachweis": "2019", "ersterNachweis": "2019", "katalog": [{"titel": "Katalogeintrag Pinguin-Post (2019, Ausgabe 2 [?]- = Nr. 9 [?]-)", "url": "https://zdb-katalog.de/title.xhtml?zdbid=3220286-6"}], "quellen": []},
+  {"id": "wir-von-1-bis-4-grundschule-barkhausen", "schuleId": "x-grundschule-barkhausen-porta-westfalica", "name": "Wir von 1 bis 4", "schule": "Grundschule Barkhausen", "ort": "Porta Westfalica", "land": "NW", "art": "Grundschule", "stand": "historisch", "bis": 2009, "von": 2009, "medium": "print", "letzterNachweis": "2009", "ersterNachweis": "2009", "katalog": [{"titel": "Katalogeintrag Wir von 1 bis 4 (Ausgabe 1 (Dezember 2009)-)", "url": "https://zdb-katalog.de/title.xhtml?zdbid=3204868-3"}], "quellen": []}
+ ]
+}

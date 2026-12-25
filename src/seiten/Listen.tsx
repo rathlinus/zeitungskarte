@@ -98,7 +98,7 @@ export function SchulListe({ d }: { d: Schuldaten }) {
         <output>{zahl(zeilen.length)}</output>
         <a href="/daten/schuelerzeitungen.csv" download>CSV</a>
       </div>
-      <Tabelle zeilen={zeilen} start={0} spalten={[
+      <Tabelle zeilen={zeilen} start={4} spalten={[
         { titel: 'Name', zelle: (z) => <Verweis href={`/schuelerzeitungen/${z.id}`}>{z.name ?? OHNE_NAMEN}</Verweis>, wert: (z) => z.name ?? '' },
         { titel: 'Schule', zelle: (z) => z.schule, wert: (z) => z.schule },
         { titel: 'Ort', zelle: (z) => z.ort, wert: (z) => z.ort },

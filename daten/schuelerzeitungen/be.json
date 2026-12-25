@@ -1,0 +1,8 @@
+{
+ "schulen": {
+  "x-erich-hoepner-oberschule-berlin": {"lon": 13.40817, "lat": 52.51767, "schule": "Erich-Hoepner-Oberschule", "ort": "Berlin", "land": "BE", "art": "Haupt-, Real- oder Oberschule", "ungenau": true}
+ },
+ "zeitungen": [
+  {"id": "neue-augustanerpost-erich-hoepner-oberschule", "schuleId": "x-erich-hoepner-oberschule-berlin", "name": "Neue Augustanerpost", "schule": "Erich-Hoepner-Oberschule", "ort": "Berlin", "land": "BE", "art": "Haupt-, Real- oder Oberschule", "stand": "historisch", "bis": 1963, "von": 1956, "medium": "print", "letzterNachweis": "1963", "ersterNachweis": "1956", "links": {"archiv": "https://d-nb.info/1142187756"}, "quellen": [{"url": "https://d-nb.info/1142187756", "was": "Katalogsatz ZDB/DNB, ZDB-ID 2909461-6, Bestand: Jahrgang 1, Nr. 5 (Dezember 1956)-Jahrgang 7, Heft 1"}, {"url": "https://d-nb.info/58931145X", "was": "Katalogsatz ZDB/DNB, ZDB-ID 2326744-6, Bestand: 1.1956/57 - 8.1963,3[?]"}]}
+ ]
+}

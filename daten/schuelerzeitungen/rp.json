@@ -1,0 +1,8 @@
+{
+ "schulen": {
+  "x-augustiner-realschule-hillesheim": {"lon": 6.67456, "lat": 50.29137, "schule": "Augustiner-Realschule", "ort": "Hillesheim", "land": "RP", "art": "Haupt-, Real- oder Oberschule", "ungenau": true}
+ },
+ "zeitungen": [
+  {"id": "specht-augustiner-realschule", "schuleId": "x-augustiner-realschule-hillesheim", "name": "Specht", "schule": "Augustiner-Realschule", "ort": "Hillesheim", "land": "RP", "art": "Haupt-, Real- oder Oberschule", "stand": "historisch", "bis": 2014, "von": 1989, "medium": "print", "letzterNachweis": "2014", "ersterNachweis": "1989", "katalog": [{"titel": "Katalogeintrag Specht ([1.]1989 - [2.]1990; 3.1991 -)", "url": "https://zdb-katalog.de/title.xhtml?zdbid=1217129-3"}], "quellen": []}
+ ]
+}
