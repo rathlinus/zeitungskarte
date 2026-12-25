@@ -1,0 +1,81 @@
+{
+ "id": "vaihinger-kreiszeitung",
+ "name": "Vaihinger Kreiszeitung",
+ "kuerzel": "VKZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "stuttgarter-nachrichten",
+  "text": "Überregionale Seiten von den Stuttgarter Nachrichten"
+ },
+ "verlag": "SÜDWEST PRESSE Ludwigsburg-Enzkreis GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Vaihingen an der Enz",
+  "ags": "08118073"
+ },
+ "website": "https://www.vkz.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1830,
+ "geschichte": "Die Zeitung erschien ab 1830 als Grenz-Bote, später als Der Enz-Bote, und heißt seit 1968 Vaihinger Kreiszeitung. Im Mai 2026 übernahm die Neue Pressegesellschaft den Verlag Dr. Wimmershof.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Vaihinger Kreiszeitung",
+   "belegung": "01",
+   "kern": ["08118012", "08118059", "08118068", "08118073", "08118076", "08236028"],
+   "auflage": {
+    "verbreitet": 5950,
+    "stand": "2025-Q3",
+    "quelle": "Mediadaten Nr. 77, Seite 3 und 6, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Vaihinger Kreiszeitung Mediadaten 2026",
+     "url": "https://www.vkz.de/fileadmin/user_upload/Mediadaten_2026.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zeigt ganz Sachsenheim. Laut Verlagsmeldung vom Mai 2026 liegt der Schwerpunkt dort auf den Orten im Kirbachtal."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 5950,
+  "stand": "2025-Q3",
+  "beleg": "Mediadaten Nr. 77, Seite 3"
+ },
+ "mediadaten": [
+  {
+   "titel": "Vaihinger Kreiszeitung, Mediadaten Nr. 77",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.vkz.de/fileadmin/user_upload/Mediadaten_2026.pdf"
+  },
+  {
+   "titel": "Stuttgarter Zeitung Anzeigengemeinschaft, Preisliste Nr. 53a",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/2b958c5d-6d43-4b3c-822e-a9dea55c3063.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.vkz.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2026/npg-uebernimmt-vaihinger-kreiszeitung",
+   "was": "Übernahme, Mantel, Gebiet, Gründung"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Vaihinger_Kreiszeitung",
+   "was": "Geschichte"
+  }
+ ],
+ "notiz": "Der Verlag hieß bis 2026 Dr. Wimmershof GmbH & Co. KG; das Impressum nennt jetzt die Südwest Presse Ludwigsburg-Enzkreis.",
+ "ivw": ["1308"]
+}

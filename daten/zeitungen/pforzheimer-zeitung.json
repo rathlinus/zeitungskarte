@@ -1,0 +1,129 @@
+{
+ "id": "pforzheimer-zeitung",
+ "name": "Pforzheimer Zeitung",
+ "kuerzel": "PZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Wer die überregionalen Seiten zuliefert, ist nicht belegt."
+ },
+ "verlag": "J. Esslinger GmbH & Co. KG",
+ "gruppe": "PZ Media",
+ "sitz": {
+  "ort": "Pforzheim",
+  "ags": "08231000"
+ },
+ "website": "https://www.pz-news.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1949,
+ "geschichte": "Die Pforzheimer Zeitung erschien zuerst am 1. Oktober 1949. Vorläufer reichen bis zu den Wöchentlichen Nachrichten von und für Pforzheim von 1794 zurück.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "hauptausgabe",
+   "name": "Hauptausgabe",
+   "belegung": "101962",
+   "kern": ["08231000", "08235073", "08236004", "08236011", "08236013", "08236019", "08236025", "08236030", "08236031", "08236039", "08236043", "08236044", "08236046", "08236062", "08236067", "08236068", "08236070", "08236071", "08236072", "08236073", "08236074", "08236075", "08236076"],
+   "teile": [
+    {
+     "gemeinde": "08215007",
+     "teil": "Ruit"
+    },
+    {
+     "gemeinde": "08215096",
+     "teil": "Ittersbach"
+    }
+   ],
+   "auflage": {
+    "verkauft": 29776,
+    "verbreitet": 30388,
+    "gedruckt": 20842,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 101962",
+    "mo_fr": 29288,
+    "sa": 32257
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Pforzheimer Zeitung 2027",
+     "url": "https://www.pz-news.de/cms_media/module_ob/38/19479_1_Preisliste-2027-Print.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Schematische Karte mit Ortspunkten. Keltern ist nicht beschriftet; fünf unbeschriftete Punkte passen nach Umrechnung der Karte auf seine Ortsteile. Die IVW-Auflage gilt für alle drei Ausgaben zusammen. Ölbronn und Dürrn liegen genau auf der Grenze zur Ausgabe Mühlacker."
+  },
+  {
+   "id": "muehlacker",
+   "name": "Mühlacker",
+   "belegung": "101639",
+   "kern": ["08215059", "08236028", "08236033", "08236038", "08236040", "08236050", "08236061", "08236065"],
+   "auflage": {
+    "mo_fr": 2099,
+    "sa": 2287,
+    "stand": "2026-Q3",
+    "quelle": "Mediadaten Nr. 72, Seite 4"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Pforzheimer Zeitung 2027",
+     "url": "https://www.pz-news.de/cms_media/module_ob/38/19479_1_Preisliste-2027-Print.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Kleinvillars (Knittlingen) liegt auf der Karte knapp außerhalb der Farbfläche der Ausgabe."
+  },
+  {
+   "id": "nordschwarzwald",
+   "name": "Nordschwarzwald",
+   "belegung": "102872",
+   "kern": ["08235018", "08235035", "08235065", "08235079"],
+   "auflage": {
+    "mo_fr": 994,
+    "sa": 1113,
+    "stand": "2026-Q3",
+    "quelle": "Mediadaten Nr. 72, Seite 4"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Pforzheimer Zeitung 2027",
+     "url": "https://www.pz-news.de/cms_media/module_ob/38/19479_1_Preisliste-2027-Print.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Seit Oktober 2018 wieder eine eigene Ausgabe."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste Pforzheimer Zeitung 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.pz-news.de/cms_media/module_ob/38/19479_1_Preisliste-2027-Print.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.pz-news.de/mediadaten.html",
+   "was": "Preisliste 2027"
+  },
+  {
+   "url": "https://www.pz-news.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Pforzheimer_Zeitung",
+   "was": "Gründung, Eigentümer, Lokalausgaben"
+  }
+ ],
+ "notiz": "Der Verlag gehört der PZ Media GmbH & Co KG.",
+ "ivw": ["1359"]
+}

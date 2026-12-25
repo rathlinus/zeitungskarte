@@ -1,0 +1,101 @@
+{
+ "id": "fellbacher-zeitung",
+ "name": "Fellbacher Zeitung",
+ "kuerzel": "FZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "stuttgarter-nachrichten",
+ "mantel": {
+  "von": "stuttgarter-nachrichten",
+  "text": "Überregionaler Teil von den Stuttgarter Nachrichten"
+ },
+ "verlag": "Stuttgarter Nachrichten Verlagsgesellschaft mbH",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Fellbach",
+  "ags": "08119020"
+ },
+ "website": "https://www.stuttgarter-nachrichten.de/lokales/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1948,
+ "geschichte": "Erscheint seit 1948 unter diesem Namen, als Vorgänger gilt das Fellbacher Anzeigenblatt. Kopfblatt der Stuttgarter Nachrichten mit eigenem Lokalteil, mit ihnen seit 2025 bei der Neuen Pressegesellschaft.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "SZT-FEL",
+   "kern": ["08119020", "08119093"],
+   "beleg": [
+    {
+     "url": "https://zdb-katalog.de/title.xhtml?idn=1297579852",
+     "art": "liste"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Stuttgarter_Nachrichten",
+     "art": "liste"
+    },
+    {
+     "titel": "Tarif Lokal Stuttgart Preisliste Nr. 10b",
+     "url": "https://swm-network.de/wp-content/uploads/2026/11/Mediadaten_Tarif_Lokal_Ulmlayout_A4_021126.pdf",
+     "seite": 5,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Verlag druckt keine eigene Karte für die Ausgabe. Der Untertitel der Zeitung nennt Oeffinger, Schmidener, Rommelshauser und Stettener Zeitung, also Fellbach und Kernen im Remstal; Wikipedia nennt dieselben beiden Gemeinden."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 2579,
+  "stand": "2025-Q2",
+  "beleg": "Preisliste Nr. 10b, Seite 5"
+ },
+ "mediadaten": [
+  {
+   "titel": "Tarif Lokal Stuttgart Preisliste Nr. 10b",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://swm-network.de/wp-content/uploads/2026/11/Mediadaten_Tarif_Lokal_Ulmlayout_A4_021126.pdf"
+  },
+  {
+   "titel": "Tarif Lokal Stuttgart Preisliste Nr. 10",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://swm-network.de/wp-content/uploads/2026/01/2026_Preisliste_Tarif_Lokal_SWM.N_Nr_10.pdf"
+  },
+  {
+   "titel": "Stuttgarter Zeitung Anzeigengemeinschaft Preisliste Nr. 53a",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/2b958c5d-6d43-4b3c-822e-a9dea55c3063.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://swm-network.de/wp-content/uploads/2026/11/Mediadaten_Tarif_Lokal_Ulmlayout_A4_021126.pdf",
+   "was": "Titel, Auflage, Buchung"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1297579852",
+   "was": "Verlag und Untertitel mit den Orten"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=010715819",
+   "was": "Erscheinen seit 1948"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Stuttgarter_Nachrichten",
+   "was": "Kopfblatt, Orte"
+  },
+  {
+   "url": "https://epaper.stuttgarter-nachrichten.de/",
+   "was": "Ausgabenliste E-Paper"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Kennung"
+  }
+ ],
+ "ivw": ["12455"]
+}

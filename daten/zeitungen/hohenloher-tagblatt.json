@@ -1,0 +1,89 @@
+{
+ "id": "hohenloher-tagblatt",
+ "name": "Hohenloher Tagblatt",
+ "art": "kopfblatt",
+ "gehoert_zu": "suedwest-presse",
+ "mantel": {
+  "von": "suedwest-presse",
+  "text": "Überregionale Seiten von der Südwest Presse in Ulm"
+ },
+ "verlag": "SÜDWEST PRESSE Hohenlohe GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Crailsheim",
+  "ags": "08127014"
+ },
+ "website": "https://www.swp.de/lokales/crailsheim/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1949,
+ "geschichte": "Die Zeitschriftendatenbank verzeichnet das Hohenloher Tagblatt für den Bezirk Crailsheim ab 1949. Es erscheint als Ausgabe der Südwest Presse.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Hohenloher Tagblatt",
+   "belegung": "27",
+   "kern": ["08127008", "08127014", "08127032", "08127046", "08127047", "08127071", "08127073", "08127075", "08127091", "08127101", "08127102", "08127103", "08127104"],
+   "auflage": {
+    "verkauft": 10112,
+    "verbreitet": 10254,
+    "gedruckt": 9787,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 65, Seite 5"
+   },
+   "beleg": [
+    {
+     "titel": "Südwest Presse Hohenlohe 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/b9b537f1-dd8a-4efd-bc8f-428f53e62e8b.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Karte mit Orten und Gebietsgrenzen im Kartenabgleich bestimmt (Urteil gut)."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 10112,
+  "verbreitet": 10254,
+  "gedruckt": 9787,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 65, Seite 5"
+ },
+ "mediadaten": [
+  {
+   "titel": "Südwest Presse Hohenlohe, Preisliste Nr. 13",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/b9b537f1-dd8a-4efd-bc8f-428f53e62e8b.pdf"
+  },
+  {
+   "titel": "Partnerverbund Gesamt- und Teilbelegung, Preisliste Nr. 65",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.swp.de/",
+   "was": "aktuelle Ausgabenliste"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCdwest_Presse",
+   "was": "Eigentümer, Geschichte, Verbund"
+  },
+  {
+   "url": "https://www.swp.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3Dhohenloher+and+tit%3Dtagblatt",
+   "was": "Titelgeschichte (Zeitschriftendatenbank)"
+  }
+ ],
+ "notiz": "Von 1895 bis 1914 gab es in Öhringen eine andere Zeitung mit demselben Namen.",
+ "ivw": ["1345"]
+}

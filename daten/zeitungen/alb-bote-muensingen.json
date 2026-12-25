@@ -1,0 +1,117 @@
+{
+ "id": "alb-bote-muensingen",
+ "name": "Alb Bote",
+ "art": "kopfblatt",
+ "gehoert_zu": "suedwest-presse",
+ "mantel": {
+  "von": "suedwest-presse",
+  "text": "Überregionale Seiten von der Südwest Presse in Ulm"
+ },
+ "verlag": "SÜDWEST PRESSE Neckar-Alb GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Münsingen",
+  "ags": "08415053"
+ },
+ "website": "https://www.swp.de/lokales/muensingen/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1862,
+ "geschichte": "Die Zeitschriftendatenbank verzeichnet den Alb-Boten aus dem Münsinger Verlag Baader ab 1862. Heute erscheint er als Ausgabe der Südwest Presse.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Alb Bote",
+   "belegung": "10",
+   "kern": ["08415027", "08415034", "08415048", "08415053", "08415058", "08415073", "08415078", "08415085", "08415088", "08415089", "08415090", "08415091", "08415093", "08425139"],
+   "teile": [
+    {
+     "gemeinde": "08425071",
+     "teil": "Feldstetten"
+    }
+   ],
+   "auflage": {
+    "verkauft": 3417,
+    "verbreitet": 3561,
+    "gedruckt": 3455,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 65, Seite 5"
+   },
+   "beleg": [
+    {
+     "titel": "Südwest Presse Ehingen 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5758e532-9a45-4bb6-b0d9-6ac3e426dba0.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Südwest Presse Ulm 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/d5eabf2e-eede-4f3e-bd1c-dade2216473b.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Neckar-Alb 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Listen für Ulm und Ehingen (beide 2027) zeigen das Gebiet mit genauen Gemeindegrenzen. Die gröbere Karte der Liste Neckar-Alb ordnet Bad Urach, Römerstein, Sonnenbühl und St. Johann nur dem Metzinger-Uracher Volksblatt und den Reutlinger Nachrichten zu. Diese vier Gemeinden stehen deshalb bei beiden."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3417,
+  "verbreitet": 3561,
+  "gedruckt": 3455,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 65, Seite 5"
+ },
+ "mediadaten": [
+  {
+   "titel": "Südwest Presse Neckar-Alb, Preisliste Nr. 77",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf"
+  },
+  {
+   "titel": "Südwest Presse Ehingen, Preisliste Nr. 79",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5758e532-9a45-4bb6-b0d9-6ac3e426dba0.pdf"
+  },
+  {
+   "titel": "Südwest Presse Ulm, Preisliste Nr. 82",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/d5eabf2e-eede-4f3e-bd1c-dade2216473b.pdf"
+  },
+  {
+   "titel": "Partnerverbund Gesamt- und Teilbelegung, Preisliste Nr. 65",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.swp.de/",
+   "was": "aktuelle Ausgabenliste"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCdwest_Presse",
+   "was": "Eigentümer, Geschichte, Verbund"
+  },
+  {
+   "url": "https://www.swp.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3Dalb-bote",
+   "was": "Titelgeschichte (Zeitschriftendatenbank)"
+  }
+ ],
+ "notiz": "Nicht zu verwechseln mit dem Alb-Boten in Waldshut.",
+ "ivw": ["1234"]
+}

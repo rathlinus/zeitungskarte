@@ -1,0 +1,89 @@
+{
+ "id": "alb-bote-waldshut",
+ "name": "Alb-Bote",
+ "kuerzel": "AB",
+ "art": "lokalausgabe",
+ "gehoert_zu": "suedkurier",
+ "mantel": {
+  "von": "suedkurier",
+  "text": "Überregionale Seiten des Südkuriers"
+ },
+ "verlag": "SÜDKURIER GmbH Medienhaus",
+ "gruppe": "pd media (bis November 2026 Mediengruppe Pressedruck)",
+ "sitz": {
+  "ort": "Waldshut-Tiengen",
+  "ags": "08337126"
+ },
+ "website": "https://www.suedkurier.de/region/hochrhein/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1850,
+ "geschichte": "Der Alb-Bote erschien zuerst am 1. Januar 1850 in Waldshut und war seit 1861 eine selbstständige Zeitung. 1972 ging der Verlag an den Südkurier.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["08337002", "08337022", "08337027", "08337030", "08337032", "08337039", "08337045", "08337051", "08337053", "08337059", "08337060", "08337062", "08337065", "08337070", "08337097", "08337106", "08337118", "08337123", "08337124", "08337125", "08337126", "08337127", "08337128"],
+   "auflage": {
+    "stand": "2027-01",
+    "quelle": "Preisliste Nr. 96, Seite 12: 3.330 Prospekte Montag bis Freitag, 3.440 am Samstag, davon 640 digital (Belegung, keine Auflagenmeldung)"
+   },
+   "beleg": [
+    {
+     "titel": "SK ONE Gesamtmediadaten 2027",
+     "url": "https://sk-one.de/wp-content/uploads/2026/11/SK_ONE_Mediadaten-2027.pdf",
+     "seite": 12,
+     "art": "tabelle"
+    },
+    {
+     "titel": "SK ONE Gesamtmediadaten 2027",
+     "url": "https://sk-one.de/wp-content/uploads/2026/11/SK_ONE_Mediadaten-2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Verlag nennt kein eigenes Gebiet. Er belegt den Alb-Boten getrennt von der Ausgabe Waldshut (W); beide ergeben zusammen die Ausgabe WAB, deren Gebiet auf der Karte steht. Wikipedia nennt den Landkreis Waldshut."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "SK ONE Gesamtmediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://sk-one.de/wp-content/uploads/2026/11/SK_ONE_Mediadaten-2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://sk-one.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://www.suedkurier-medienhaus.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.suedkurier-medienhaus.de/unternehmen/ueber-uns/",
+   "was": "Gründung 1945"
+  },
+  {
+   "url": "https://zeitung.suedkurier.de/dashboard.act",
+   "was": "Liste der zwölf Lokalausgaben im E-Paper, darunter Alb-Bote"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCdkurier",
+   "was": "Eigentümer, Redaktion"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Alb-Bote",
+   "was": "Gründung, Übernahme 1972, Format, Landkreis Waldshut"
+  }
+ ],
+ "notiz": "Im E-Paper des Südkuriers am 25. Dezember 2026 als eigene Ausgabe geführt. Nicht zu verwechseln mit dem Alb Bote aus Münsingen.",
+ "ivw": ["1732"],
+ "ivw_notiz": "Die IVW weist den Alb-Boten nur zusammen mit der Südkurier-Ausgabe Waldshut-Tiengen/Bonndorf/St. Blasien aus."
+}

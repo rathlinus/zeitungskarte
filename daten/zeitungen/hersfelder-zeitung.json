@@ -1,0 +1,99 @@
+{
+ "id": "hersfelder-zeitung",
+ "name": "Hersfelder Zeitung",
+ "kuerzel": "HZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "hna",
+  "text": "Überregionale Seiten von der HNA in Kassel"
+ },
+ "verlag": "Hoehl-Druck GmbH + Co. Hersfelder Zeitung KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Bad Hersfeld",
+  "ags": "06632002"
+ },
+ "website": "https://www.hersfelder-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1763,
+ "geschichte": "Die Zeitung geht auf das Intelligenz- und Zeitungsblatt von Hessen zurück, das am 2. März 1763 erschien. Seit 1885 heißt sie Hersfelder Zeitung. Nach dem Krieg kam sie im Sommer 1949 wieder heraus.",
+ "format": "Satzspiegel 431 x 282,5 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "3666",
+   "kern": ["06632002", "06632004", "06632006", "06632007", "06632008", "06632009", "06632010", "06632011", "06632012", "06632014", "06632015", "06632016", "06632019"],
+   "auflage": {
+    "verkauft": 8186,
+    "verbreitet": 8317,
+    "gedruckt": 7608,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "HNA Verbreitungsgebiet 2019",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "HNA Hauptpreisliste Nr. 68",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Grundlage ist die genaue Karte des HNA-Verlags von 2019. Ludwigsau ist dort schraffiert, weil auch die Ausgabe Rotenburg/Bebra der HNA dort erscheint. Die vereinfachte Karte von 2027 zeigt dieselbe Aufteilung."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 8186,
+  "verbreitet": 8317,
+  "gedruckt": 7608,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Hersfelder Zeitung"
+ },
+ "mediadaten": [
+  {
+   "titel": "Hersfelder Zeitung, Preisliste Nr. 55b",
+   "gueltig_ab": "2026-08-01",
+   "url": "https://www.hersfelder-zeitung.de/content/hersfelder-zeitung-de/downloads/pdf/Mediadaten_HZ__08_2026.pdf"
+  },
+  {
+   "titel": "HNA Hauptpreisliste Nr. 68",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf"
+  },
+  {
+   "titel": "HNA Verbreitungsgebiet 2019",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.hersfelder-zeitung.de/content/hersfelder-zeitung-de/downloads/pdf/Mediadaten_HZ__08_2026.pdf",
+   "was": "Verlag, Erscheinungsweise, Partnerverlage"
+  },
+  {
+   "url": "https://www.hersfelder-zeitung.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hersfelder_Zeitung",
+   "was": "Gründung, Mantel von der HNA"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Laut Preisliste erscheint mehrmals im Jahr der „Werra-Bote“ für alle Haushalte in Heringen, Philippsthal, Hohenroda, Schenklengsfeld, Friedewald und Vacha in Thüringen. Das ist kein Beleg für die tägliche Verbreitung in Vacha. Die Preisliste zählt die Zeitung zum Ippen-Netzwerk. Laut Wikipedia gehört der Verlag Ippen nicht selbst.",
+ "ivw": ["1085"]
+}

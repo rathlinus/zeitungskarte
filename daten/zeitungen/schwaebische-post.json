@@ -1,0 +1,78 @@
+{
+ "id": "schwaebische-post",
+ "name": "Schwäbische Post",
+ "kuerzel": "SP",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "suedwest-presse",
+  "text": "Überregionale Seiten der Südwest Presse in Ulm"
+ },
+ "verlag": "SDZ Druck und Medien GmbH",
+ "gruppe": "SDZ Mediengruppe",
+ "sitz": {
+  "ort": "Aalen",
+  "ags": "08136088"
+ },
+ "website": "https://www.schwaebische-post.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1948,
+ "geschichte": "Die Schwäbische Post wurde 1948 mit einer Lizenz der US-Militärregierung in Aalen gegründet. 1954 übernahm der Verlag die Rechte an der früheren Kocherzeitung.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101051",
+   "kern": ["08136002", "08136003", "08136010", "08136018", "08136019", "08136021", "08136033", "08136035", "08136037", "08136038", "08136045", "08136046", "08136049", "08136050", "08136060", "08136068", "08136071", "08136075", "08136082", "08136084", "08136087", "08136088", "08136089"],
+   "auflage": {
+    "verkauft": 23845,
+    "verbreitet": 23871,
+    "gedruckt": 14502,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 101051"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Nr. 72 Schwäbische Post/Gmünder Tagespost 2027",
+     "url": "https://www.sdz-medien.de/wp-content/uploads/2026/12/SPGT_Mediadaten_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Rainau ist auf der Karte nicht beschriftet, liegt aber im Gebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 24138,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten Nr. 72, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nr. 72 Schwäbische Post/Gmünder Tagespost 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.sdz-medien.de/wp-content/uploads/2026/12/SPGT_Mediadaten_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.sdz-medien.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://www.sdz-medien.de/historie/",
+   "was": "Gründung 1948 und 1959"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Schw%C3%A4bische_Post",
+   "was": "Geschichte, Mantel der Südwest Presse"
+  }
+ ],
+ "notiz": "Der Verlag ist Mitglied der Südwest Presse.",
+ "ivw": ["1330"]
+}

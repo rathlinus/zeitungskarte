@@ -1,0 +1,83 @@
+{
+ "id": "welzheimer-zeitung",
+ "name": "Welzheimer Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "waiblinger-kreiszeitung",
+ "mantel": {
+  "von": "stuttgarter-nachrichten",
+  "text": "Überregionaler Teil von den Stuttgarter Nachrichten"
+ },
+ "verlag": "Zeitungsverlag GmbH & Co Waiblingen KG",
+ "gruppe": "Zeitungsverlag Waiblingen",
+ "sitz": {
+  "ort": "Welzheim",
+  "ags": "08119084"
+ },
+ "website": "https://www.zvw.de/lokales/welzheim/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1845,
+ "geschichte": "Die erste Ausgabe erschien am 2. Januar 1845. Die vier Verleger in Waiblingen, Schorndorf, Winnenden und Welzheim schlossen sich 1971 zum Zeitungsverlag Waiblingen zusammen.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "04",
+   "kern": ["08119001", "08119037", "08119084"],
+   "rand": ["08119004"],
+   "auflage": {
+    "verkauft": 1666,
+    "verbreitet": 1759,
+    "gedruckt": 1811,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Crossmedia Preisliste Nr. 60",
+     "url": "https://red.zvw.de/REST/frontend/download/b2IvMi8xMDI0XzFfTWVkaWFkYXRlbl8yMDI3LnBkZg,,/Mediadaten_2027.pdf",
+     "seite": 29,
+     "art": "karte"
+    },
+    {
+     "titel": "Crossmedia Preisliste Nr. 60",
+     "url": "https://red.zvw.de/REST/frontend/download/b2IvMi8xMDI0XzFfTWVkaWFkYXRlbl8yMDI3LnBkZg,,/Mediadaten_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Althütte liegt auf der schematischen Karte am Rand dieser Ausgabe. Die Karte der Backnanger Kreiszeitung rechnet die Gemeinde zu ihrem Gebiet, und auf zvw.de fehlt eine Ortsseite."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 1717,
+  "stand": "2026",
+  "beleg": "Preisliste Nr. 60, Seite 29 (IVW, 2. und 3. Quartal 2026)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Crossmedia Preisliste Nr. 60",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://red.zvw.de/REST/frontend/download/b2IvMi8xMDI0XzFfTWVkaWFkYXRlbl8yMDI3LnBkZg,,/Mediadaten_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.zvw.de/wir-%C3%BCber-uns/der-zeitungsverlag-waiblingen-stellt-sich-vor_arid-126919",
+   "was": "Geschichte der Titel, Mantel"
+  },
+  {
+   "url": "https://zeitung.zvw.de/",
+   "was": "Titel im E-Paper, 25.12.2026"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1315"]
+}

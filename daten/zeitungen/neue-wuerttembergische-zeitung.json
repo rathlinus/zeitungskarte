@@ -1,0 +1,111 @@
+{
+ "id": "neue-wuerttembergische-zeitung",
+ "name": "Neue Württembergische Zeitung",
+ "weitere_namen": ["NWZ Göppinger Kreisnachrichten"],
+ "kuerzel": "NWZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "suedwest-presse",
+ "mantel": {
+  "von": "suedwest-presse",
+  "text": "Überregionale Seiten von der Südwest Presse in Ulm"
+ },
+ "verlag": "Neue Pressegesellschaft mbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Göppingen",
+  "ags": "08117026"
+ },
+ "website": "https://www.swp.de/lokales/goeppingen/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die erste Ausgabe erschien am 2. August 1946 mit Lizenz der amerikanischen Militärregierung. Seit 1974 gehört die Zeitung zum Verbund der Südwest Presse.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "NWZ Göppingen",
+   "belegung": "19",
+   "kern": ["08116027", "08116058", "08117001", "08117002", "08117003", "08117009", "08117011", "08117012", "08117015", "08117017", "08117018", "08117019", "08117020", "08117023", "08117026", "08117028", "08117029", "08117030", "08117037", "08117038", "08117042", "08117043", "08117044", "08117049", "08117051", "08117053", "08117055", "08117060", "08117061"],
+   "teile": [
+    {
+     "gemeinde": "08117006",
+     "teil": "Auendorf"
+    },
+    {
+     "gemeinde": "08136079",
+     "teil": "Wißgoldingen"
+    }
+   ],
+   "auflage": {
+    "verkauft": 19190,
+    "verbreitet": 19392,
+    "gedruckt": 17800,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 65, Seite 5"
+   },
+   "beleg": [
+    {
+     "titel": "NWZ Göppingen 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/28aad3d4-36bf-4611-8945-d22977ef8655.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Geislinger Zeitung 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/d9ea2c36-43ed-4b83-b518-fd3a52984fd7.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Karte mit Gemeindegrenzen im Kartenabgleich bestimmt (Urteil gut)."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 19190,
+  "verbreitet": 19392,
+  "gedruckt": 17800,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 65, Seite 5"
+ },
+ "mediadaten": [
+  {
+   "titel": "NWZ Göppingen, Preisliste Nr. 83",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/28aad3d4-36bf-4611-8945-d22977ef8655.pdf"
+  },
+  {
+   "titel": "Partnerverbund Gesamt- und Teilbelegung, Preisliste Nr. 65",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf"
+  },
+  {
+   "titel": "Stuttgarter Zeitung Anzeigengemeinschaft, Preisliste Nr. 53a",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/2b958c5d-6d43-4b3c-822e-a9dea55c3063.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.swp.de/",
+   "was": "aktuelle Ausgabenliste"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCdwest_Presse",
+   "was": "Eigentümer, Geschichte, Verbund"
+  },
+  {
+   "url": "https://www.swp.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_W%C3%BCrttembergische_Zeitung",
+   "was": "Gründung, Geschichte"
+  }
+ ],
+ "ivw": ["1346"]
+}

@@ -26,8 +26,7 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "101763",
-   "kern": ["01058003", "01058004", "01058008", "01058012", "01058024", "01058030", "01058032", "01058035", "01058037", "01058039", "01058040", "01058042", "01058043", "01058051", "01058052", "01058057", "01058058", "01058066", "01058067", "01058069", "01058080", "01058081", "01058082", "01058083", "01058084", "01058087", "01058088", "01058090", "01058096", "01058099", "01058102", "01058110", "01058111", "01058112", "01058116", "01058121", "01058123", "01058127", "01058136", "01058137", "01058142", "01058150", "01058152", "01058157", "01058162", "01058165", "01058166", "01058173", "01058174", "01058175", "01059012", "01059026", "01059045", "01059075"],
-   "rand": ["01059009", "01059035", "01059053", "01059096"],
+   "kern": ["01058003", "01058004", "01058008", "01058012", "01058024", "01058030", "01058032", "01058035", "01058037", "01058039", "01058040", "01058042", "01058043", "01058051", "01058052", "01058057", "01058058", "01058066", "01058067", "01058069", "01058080", "01058081", "01058082", "01058083", "01058084", "01058087", "01058088", "01058090", "01058096", "01058099", "01058102", "01058110", "01058111", "01058112", "01058116", "01058121", "01058123", "01058127", "01058136", "01058137", "01058142", "01058150", "01058152", "01058157", "01058162", "01058165", "01058166", "01058173", "01058174", "01058175", "01059009", "01059012", "01059026", "01059035", "01059045", "01059053", "01059075", "01059096"],
    "auflage": {
     "verkauft": 3426,
     "verbreitet": 3482,
@@ -36,6 +35,12 @@
     "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, E-Paper nicht einzeln ausgewiesen"
    },
    "beleg": [
+    {
+     "titel": "Kieler Nachrichten Anzeigenpreise 2027",
+     "url": "https://kn.2027.mediadaten.online/angebote/kieler-nachrichten/",
+     "seite": 3,
+     "art": "karte"
+    },
     {
      "titel": "Kieler Nachrichten Karte Gesamtausgabe",
      "url": "https://kn.2027.mediadaten.online/wp-content/uploads/sites/6/2023/11/karte-kn-gesamtausgabe.svg",
@@ -47,8 +52,8 @@
      "art": "auflage"
     }
    ],
-   "sicherheit": "mittel",
-   "notiz": "Die Karte des Verlags für 2027 zeigt nur das Gesamtgebiet. Die Trennlinien darin entsprechen den Ausgaben, sind aber nicht beschriftet. Kropp, Groß Rheide, Börm und Wohlde sind als einzelne Flecken eingefärbt. Sie grenzen an das Gebiet dieser Ausgabe, eine Zuordnung nennt der Verlag nicht. Schleswig, Fahrdorf, Borgwedel und Kappeln sind nach der Lage zugeordnet."
+   "sicherheit": "hoch",
+   "notiz": "Eigene Karte des Verlags für 2027. Neben dem Gebiet um die Eckernförder Bucht sind im Kreis Schleswig-Flensburg nur einzelne Orte eingefärbt: Schleswig, Fahrdorf, Borgwedel, Kappeln, Kropp, Groß Rheide, Börm und Wohlde."
   }
  ],
  "auflage_verlag": {

@@ -1,0 +1,113 @@
+{
+ "id": "weilburger-tageblatt",
+ "name": "Weilburger Tageblatt",
+ "kuerzel": "WT",
+ "art": "kopfblatt",
+ "gehoert_zu": "wetzlarer-neue-zeitung",
+ "mantel": {
+  "von": "allgemeine-zeitung-mainz",
+  "text": "Überregionale Seiten aus der Zentralredaktion der VRM"
+ },
+ "verlag": "NNP GmbH & Co. KG",
+ "gruppe": "VRM",
+ "sitz": {
+  "ort": "Weilburg",
+  "ags": "06533017"
+ },
+ "website": "https://www.mittelhessen.de/lokales/kreis-limburg-weilburg/weilburg/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1861,
+ "geschichte": "Die Zeitschriftendatenbank weist die Zeitung ab 1861 nach. Sie gehörte lange zur Zeitungsgruppe Lahn-Dill in Wetzlar. Seit 2022 gibt die NNP GmbH & Co. KG sie zusammen mit der Nassauischen Neuen Presse heraus.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "206KE",
+   "kern": ["06533010", "06533011", "06533012", "06533017", "06533018", "06533019"],
+   "auflage": {
+    "verkauft": 4288,
+    "verbreitet": 4363,
+    "gedruckt": 3532,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "VRM Mediadaten 2027",
+     "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "titel": "VRM Preisliste Nr. 2 2023",
+     "url": "https://anzeigenblatt-kompakt.de/wp-content/uploads/2007_5720_7021_7080_7520_Tarif_2023_A5.pdf",
+     "seite": 19,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte nennt nur größere Orte, ihre Umrisse folgen aber den Gemeindegrenzen. Sie wurde auf die Gemeindegrenzen gelegt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4288,
+  "verbreitet": 4363,
+  "gedruckt": 3532,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Weilburger Tageblatt (206KE)"
+ },
+ "mediadaten": [
+  {
+   "titel": "VRM Mediadaten 2027, Preisliste Nr. 6",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf"
+  },
+  {
+   "titel": "VRM Mediadaten 2026, Preisliste Nr. 5a",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2026.pdf"
+  },
+  {
+   "titel": "VRM Preisliste Nr. 2 von 2023",
+   "gueltig_ab": "2023-01-01",
+   "url": "https://anzeigenblatt-kompakt.de/wp-content/uploads/2007_5720_7021_7080_7520_Tarif_2023_A5.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+   "was": "Ausgaben, Karte, Belegungsnummern"
+  },
+  {
+   "url": "https://www.vrm-abo.de/",
+   "was": "Titel im Abo-Shop im Dezember 2026"
+  },
+  {
+   "url": "https://www.mittelhessen.de/service/impressum-48036",
+   "was": "NNP GmbH & Co. KG als Anbieter von NNP und Weilburger Tageblatt"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Nassauische_Neue_Presse",
+   "was": "Geschichte, Übernahme 2022"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=010139443",
+   "was": "Titel ab 1861"
+  },
+  {
+   "url": "https://epaper.mittelhessen.de/multishelf.act?region=E206",
+   "was": "Titel im E-Paper"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Eigentümer wie bei der Nassauischen Neuen Presse.",
+ "ivw": ["2353"]
+}

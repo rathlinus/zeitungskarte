@@ -1,0 +1,67 @@
+{
+ "id": "wendlinger-zeitung",
+ "name": "Wendlinger Zeitung",
+ "kuerzel": "WZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "nuertinger-zeitung",
+ "mantel": {
+  "von": "stuttgarter-nachrichten",
+  "text": "Überregionale Seiten der Stuttgarter Nachrichten"
+ },
+ "verlag": "Senner Verlag GmbH",
+ "gruppe": "Senner",
+ "sitz": {
+  "ort": "Wendlingen am Neckar",
+  "ags": "08116071"
+ },
+ "website": "https://www.ntz.de/wendlingen",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1954,
+ "geschichte": "Die Wendlinger Zeitung wurde 1954 gegründet. Sie erscheint im selben Verlag wie die Nürtinger Zeitung.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100206",
+   "kern": ["08116071"],
+   "rand": ["08116035"],
+   "beleg": [
+    {
+     "titel": "Mediadaten Nürtinger Zeitung/Wendlinger Zeitung, Preisliste Nr. 68",
+     "url": "https://www.ntz.de/fileadmin/files/anzeigen/mediadaten/2026/Mediadaten_2026.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Köngen ist auf der Karte eingezeichnet, liegt aber grau außerhalb der Gebietslinie. Die Verlagsseite führt den Ort unter Wendlinger Umland."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nürtinger Zeitung/Wendlinger Zeitung, Preisliste Nr. 68",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://www.ntz.de/fileadmin/files/anzeigen/mediadaten/2026/Mediadaten_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.ntz.de/service/anzeigenservice",
+   "was": "Mediadaten"
+  },
+  {
+   "url": "https://www.ntz.de/impressum",
+   "was": "Verlag, Stuttgarter Nachrichten als Lieferant überregionaler Inhalte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/N%C3%BCrtinger_Zeitung",
+   "was": "Gründung, Mantel seit 1978, Wendlinger Zeitung seit 1954"
+  }
+ ],
+ "ivw": ["1242"],
+ "ivw_notiz": "Die IVW weist Nürtinger Zeitung und Wendlinger Zeitung gemeinsam aus."
+}

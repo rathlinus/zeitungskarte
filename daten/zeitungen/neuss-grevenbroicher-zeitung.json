@@ -1,0 +1,99 @@
+{
+ "id": "neuss-grevenbroicher-zeitung",
+ "name": "Neuß-Grevenbroicher Zeitung",
+ "weitere_namen": ["Neuss-Grevenbroicher Zeitung"],
+ "kuerzel": "NGZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "rheinische-post",
+ "mantel": {
+  "von": "rheinische-post",
+  "text": "Überregionale Seiten der Rheinischen Post aus Düsseldorf"
+ },
+ "verlag": "Rheinische Post Verlagsgesellschaft mbH",
+ "gruppe": "Rheinische Post Mediengruppe",
+ "sitz": {
+  "ort": "Neuss",
+  "ags": "05162024"
+ },
+ "website": "https://rp-online.de/nrw/staedte/neuss/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1874,
+ "geschichte": "Die Zeitung nennt im Titelkopf 1874 als Gründungsjahr. Heute ist sie die Ausgabe der Rheinischen Post für den Rhein-Kreis Neuss.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100506",
+   "kern": ["05162004", "05162008", "05162012", "05162016", "05162020", "05162024", "05162028"],
+   "auflage": {
+    "verkauft": 19326,
+    "verbreitet": 19887,
+    "gedruckt": 17166,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Im E-Paper unter den Namen Neuss, Grevenbroich und Dormagen, alle mit demselben Titelkopf und Inhalt. Meerbusch gehört zur Rheinischen Post Düsseldorf."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 19326,
+  "verbreitet": 19887,
+  "gedruckt": 17166,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027, Preisliste Nr. 91",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf"
+  },
+  {
+   "titel": "Reichweite und Auflagen (Webseite)",
+   "url": "https://rp-media.de/mediadaten/auflagen-und-leser"
+  },
+  {
+   "titel": "Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+   "gueltig_ab": "2026-12-24",
+   "url": "https://epaper.rp-online.de/titles/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.rp-online.de/titles/neussgrevenbroicherzeitung/14731",
+   "was": "Erscheint aktuell, Titelkopf mit Gründungsjahr 1874"
+  },
+  {
+   "url": "https://rp-online.de/info/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Rheinische_Post",
+   "was": "Ausgabe der Rheinischen Post für den Rhein-Kreis Neuss, Format"
+  }
+ ],
+ "ivw": ["1628"]
+}

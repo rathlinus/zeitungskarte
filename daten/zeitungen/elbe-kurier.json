@@ -27,13 +27,7 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "104356",
-   "kern": ["15091020", "15091060", "15091110", "15091160", "15091241", "15091375"],
-   "teile": [
-    {
-     "gemeinde": "15091391",
-     "teil": "Zahna, Bülzig, Dietrichsdorf, Gallin, Gielsdorf, Hohndorf, Iserbegka, Klebitz, Külso, Leetza, Mühlanger, Ottmannsdorf, Prühlitz, Rahnsdorf, Wolfswinkel, Woltersdorf, Zallmsdorf, Zörnigall"
-    }
-   ],
+   "kern": ["15091020", "15091060", "15091110", "15091160", "15091241", "15091375", "15091391"],
    "beleg": [
     {
      "titel": "Mediadaten 2025 Sachsen-Anhalt (wiederhergestellte Archivkopie)",
@@ -65,7 +59,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Außengrenze aus den Karten des Verlags. Der Verlag zeigt die Ausgaben Wittenberg und Jessen nur gemeinsam; die Orte des früheren Kreises Jessen stehen bei der Ausgabe Jessener Land. Die Übersichtskarte von 2024 rechnet den Westen von Coswig zu Dessau, auf der Einzelkarte von 2015 und der gemeindegenauen Karte von 2022 gehört ganz Coswig zu Wittenberg."
+   "notiz": "Außengrenze aus den Karten des Verlags. Der Verlag zeigt die Ausgaben Wittenberg und Jessen nur gemeinsam; die Orte des früheren Kreises Jessen stehen bei der Ausgabe Jessener Land. In Zahna-Elster gehören Zahna und die meisten Ortsteile zu Wittenberg, Elster und einige Dörfer im Osten zum Jessener Land. Die Übersichtskarte von 2024 rechnet den Westen von Coswig zu Dessau, auf der Einzelkarte von 2015 und der gemeindegenauen Karte von 2022 gehört ganz Coswig zu Wittenberg."
   }
  ],
  "mediadaten": [

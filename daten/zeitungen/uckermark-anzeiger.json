@@ -20,12 +20,19 @@
   "nur_epaper": []
  },
  "geschichte": "Die Lokalausgabe erscheint unter dem Titelkopf der Märkischen Oderzeitung mit eigenem Untertitel.",
+ "format": "Rheinisches Format",
  "ausgaben": [
   {
    "id": "gesamt",
    "name": "Uckermark-Anzeiger",
    "belegung": "101993",
    "kern": ["12073008", "12073097", "12073189", "12073309", "12073393", "12073440", "12073532", "12073565"],
+   "teile": [
+    {
+     "gemeinde": "12073645",
+     "teil": "Golm, Fredersdorf"
+    }
+   ],
    "auflage": {
     "verkauft": 4008,
     "verbreitet": 4067,
@@ -48,7 +55,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Die Karte des Verlags von 2026 wurde an den Gemeindegrenzen ausgerichtet, ihre Linien folgen den Grenzen der Gemeinden und Ämter. Der Nordwesten von Angermünde um Greiffenberg liegt auf der Karte außerhalb. Zichow zeigen weder dieser Verlag noch der Nordkurier in seinem Gebiet."
+   "notiz": "Die Karte des Verlags von 2026 wurde an den Gemeindegrenzen ausgerichtet. Der Nordwesten von Angermünde um Wilmersdorf und Steinhöfel liegt auf der Karte außerhalb. Die Grenze läuft durch die Gemeinde Zichow: Golm und Fredersdorf liegen im Gebiet, der Hauptort knapp außerhalb. Auch der Nordkurier zeigt Zichow nicht in seinem Gebiet."
   }
  ],
  "auflage_verlag": {

@@ -1,0 +1,87 @@
+{
+ "id": "metzinger-uracher-volksblatt",
+ "name": "Metzinger-Uracher Volksblatt",
+ "weitere_namen": ["Der Ermstalbote"],
+ "art": "kopfblatt",
+ "gehoert_zu": "suedwest-presse",
+ "mantel": {
+  "von": "suedwest-presse",
+  "text": "Überregionale Seiten von der Südwest Presse in Ulm"
+ },
+ "verlag": "SÜDWEST PRESSE Neckar-Alb GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Metzingen",
+  "ags": "08415050"
+ },
+ "website": "https://www.swp.de/lokales/metzingen/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1949,
+ "geschichte": "Das Metzinger-Uracher Volksblatt erschien 1949 zunächst als Ausgabe des Schwäbischen Tagblatts. Der Untertitel Der Ermstalbote geht auf eine Uracher Zeitung zurück, die ab 1874 nachgewiesen ist.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Metzinger-Uracher Volksblatt / Der Ermstalbote",
+   "belegung": "551",
+   "kern": ["08415014", "08415028", "08415029", "08415039", "08415050", "08415062", "08415078", "08415088", "08415093"],
+   "beleg": [
+    {
+     "titel": "Neckar-Alb 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Neckar-Alb 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Zeitungskarte zeigt nur das gemeinsame Gebiet von Metzinger-Uracher Volksblatt und Reutlinger Nachrichten, bestimmt im Kartenabgleich (Urteil gut). Die Trennung folgt der Karte der Wochenblätter auf Seite 6 (Wochenblatt Reutlingen und Wochenzeitung Ermstal) und dem Untertitel „für Erms- und Neckartal und die Uracher Alb“. Bad Urach, Römerstein und St. Johann zeigt der Verlag in anderen Listen auch für den Alb Boten."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Südwest Presse Neckar-Alb, Preisliste Nr. 77",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf"
+  },
+  {
+   "titel": "Partnerverbund Gesamt- und Teilbelegung, Preisliste Nr. 65",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.swp.de/",
+   "was": "aktuelle Ausgabenliste"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCdwest_Presse",
+   "was": "Eigentümer, Geschichte, Verbund"
+  },
+  {
+   "url": "https://www.swp.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3Dmetzinger-uracher",
+   "was": "Titelgeschichte und Untertitel (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3Dermstalbote",
+   "was": "Vorgänger Der Ermstalbote (Zeitschriftendatenbank)"
+  }
+ ],
+ "notiz": "Gemeinsame Auflage mit den Reutlinger Nachrichten: 8.306 verkaufte Exemplare (IVW II/2026, Preisliste Nr. 65, Seite 5).",
+ "ivw": ["1266"],
+ "ivw_notiz": "Die IVW meldet die Zeitung nur zusammen mit den Reutlinger Nachrichten und der Pfullinger Zeitung."
+}

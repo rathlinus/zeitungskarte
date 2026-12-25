@@ -29,11 +29,12 @@
    "id": "gesamt",
    "name": "Bergedorfer Zeitung / Lauenburgische Landeszeitung",
    "belegung": "100884",
-   "kern": ["01053003", "01053006", "01053007", "01053012", "01053015", "01053017", "01053019", "01053020", "01053022", "01053023", "01053027", "01053028", "01053029", "01053031", "01053032", "01053035", "01053036", "01053042", "01053045", "01053047", "01053048", "01053050", "01053052", "01053053", "01053056", "01053058", "01053059", "01053064", "01053071", "01053072", "01053073", "01053074", "01053080", "01053082", "01053083", "01053087", "01053089", "01053091", "01053092", "01053104", "01053106", "01053111", "01053113", "01053115", "01053116", "01053119", "01053125", "01053126", "01053128", "01053129", "01053131", "01053132", "01053133", "01053134", "01053135", "01062018", "01062053", "01062060"],
+   "kern": ["01053006", "01053007", "01053012", "01053015", "01053017", "01053019", "01053020", "01053022", "01053027", "01053028", "01053029", "01053031", "01053032", "01053035", "01053036", "01053042", "01053045", "01053047", "01053048", "01053050", "01053052", "01053053", "01053056", "01053058", "01053059", "01053064", "01053071", "01053072", "01053073", "01053074", "01053080", "01053082", "01053083", "01053087", "01053089", "01053091", "01053092", "01053104", "01053106", "01053111", "01053113", "01053115", "01053116", "01053119", "01053125", "01053126", "01053128", "01053131", "01053132", "01053134", "01053135", "01062053"],
+   "rand": ["01053129", "01062018", "01062060"],
    "teile": [
     {
      "gemeinde": "02000000",
-     "teil": "Bergedorf, Lohbrügge, Allermöhe, Neuallermöhe, Billwerder, Moorfleet, Tatenberg, Spadenland, Ochsenwerder, Reitbrook, Kirchwerder, Neuengamme, Altengamme, Curslack"
+     "teil": "Bergedorf, Lohbrügge, Allermöhe, Neuallermöhe, Billwerder, Moorfleet, Tatenberg, Spadenland, Ochsenwerder, Reitbrook, Kirchwerder, Neuengamme, Altengamme, Curslack, Billbrook"
     }
    ],
    "auflage": {
@@ -42,6 +43,12 @@
     "quelle": "Preisliste Nr. 7 für 2027, Seite 15, Verlagsangabe, einschließlich E-Paper"
    },
    "beleg": [
+    {
+     "titel": "FUNKE MediaSales Hamburg Preisliste 2026",
+     "url": "https://funkemediasales.de/pdfs/PL_2026_FUNKEMediaSalesHamburg.pdf",
+     "seite": 15,
+     "art": "karte"
+    },
     {
      "titel": "FUNKE MediaSales Hamburg Preisliste 2027",
      "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesHamburg.pdf",
@@ -56,7 +63,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte für 2027 zeigt kein eigenes Gebiet dieser Zeitung, die weiße Fläche im Osten teilt sie sich mit der Stadtausgabe des Abendblatts. Reinbek, Glinde, Oststeinbek, Wentorf, Wohltorf, Aumühle und Dassendorf stützen sich auf die grobe Karte von 2024, Reinbek und Glinde nennt auch Wikipedia."
+   "notiz": "Das Gebiet folgt der Karte in der Preisliste ab September 2026, die es eigens schraffiert. Die Karte für 2027 trennt es nicht mehr von der Stadtausgabe des Hamburger Abendblatts, die dort ebenfalls erscheint. Reinbek, Glinde und Wentorf ordnet der Verlag dem Abendblatt zu, Ausgabe Nord. Sie sind als Randgebiet eingetragen, weil die Zeitung auch über diese Orte berichtet."
   }
  ],
  "auflage_verlag": {

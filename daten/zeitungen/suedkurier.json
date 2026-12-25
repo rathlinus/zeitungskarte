@@ -1,0 +1,285 @@
+{
+ "id": "suedkurier",
+ "name": "Südkurier",
+ "kuerzel": "SK",
+ "art": "hauptzeitung",
+ "verlag": "SÜDKURIER GmbH Medienhaus",
+ "gruppe": "pd media (bis November 2026 Mediengruppe Pressedruck)",
+ "sitz": {
+  "ort": "Konstanz",
+  "ags": "08335043"
+ },
+ "website": "https://www.suedkurier.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Der Südkurier erschien zuerst im September 1945 mit französischer Lizenz. Ab 1990 gehörte er ganz zu Holtzbrinck, 2011 übernahm die Mediengruppe Pressedruck aus Augsburg die Mehrheit und Ende 2013 den Rest.",
+ "ausgaben": [
+  {
+   "id": "konstanz",
+   "name": "Konstanz",
+   "belegung": "101834",
+   "kern": ["08335002", "08335043", "08335066"],
+   "auflage": {
+    "verkauft": 11861,
+    "verbreitet": 12290,
+    "gedruckt": 8559,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 101834",
+    "mo_fr": 11673,
+    "sa": 12819
+   },
+   "beleg": [
+    {
+     "titel": "SK ONE Gesamtmediadaten 2027",
+     "url": "https://sk-one.de/wp-content/uploads/2026/11/SK_ONE_Mediadaten-2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "radolfzell-stockach",
+   "name": "Radolfzell/Stockach",
+   "belegung": "100629",
+   "kern": ["08327057", "08335021", "08335025", "08335055", "08335057", "08335061", "08335063", "08335079", "08335096", "08335098", "08335099"],
+   "auflage": {
+    "verkauft": 9260,
+    "verbreitet": 9593,
+    "gedruckt": 7023,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 100629",
+    "mo_fr": 9126,
+    "sa": 9932
+   },
+   "beleg": [
+    {
+     "titel": "SK ONE Gesamtmediadaten 2027",
+     "url": "https://sk-one.de/wp-content/uploads/2026/11/SK_ONE_Mediadaten-2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Im E-Paper und bei Prospekten in Radolfzell (R) und Stockach (RS) geteilt; eine Ortsaufteilung ist nicht veröffentlicht."
+  },
+  {
+   "id": "hegau",
+   "name": "Hegau, Singen/Engen",
+   "belegung": "101915",
+   "kern": ["08335001", "08335022", "08335026", "08335028", "08335035", "08335075", "08335077", "08335080", "08335081", "08335097", "08335100"],
+   "auflage": {
+    "verkauft": 10568,
+    "verbreitet": 10877,
+    "gedruckt": 8327,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 101915",
+    "mo_fr": 10422,
+    "sa": 11319
+   },
+   "beleg": [
+    {
+     "titel": "SK ONE Gesamtmediadaten 2027",
+     "url": "https://sk-one.de/wp-content/uploads/2026/11/SK_ONE_Mediadaten-2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Exklave Büsingen am Hochrhein ist auf der Karte nicht eingezeichnet."
+  },
+  {
+   "id": "bodenseekreis",
+   "name": "Bodenseekreis",
+   "belegung": "101902",
+   "kern": ["08435005", "08435010", "08435015", "08435016", "08435018", "08435020", "08435024", "08435034", "08435036", "08435045", "08435047", "08435052", "08435053", "08435054", "08435059", "08435066", "08435067"],
+   "auflage": {
+    "verkauft": 12764,
+    "verbreitet": 13155,
+    "gedruckt": 8948,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 101902",
+    "mo_fr": 12589,
+    "sa": 13652
+   },
+   "beleg": [
+    {
+     "titel": "SK ONE Gesamtmediadaten 2027",
+     "url": "https://sk-one.de/wp-content/uploads/2026/11/SK_ONE_Mediadaten-2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Im E-Paper und bei Prospekten in Überlingen (UE) und Markdorf/Friedrichshafen (FNS) geteilt; eine Ortsaufteilung ist nicht veröffentlicht."
+  },
+  {
+   "id": "messkirch-pfullendorf",
+   "name": "Meßkirch/Pfullendorf",
+   "belegung": "101724",
+   "kern": ["08327008", "08327038", "08437005", "08437056", "08437059", "08437065", "08437072", "08437078", "08437086", "08437088", "08437102", "08437107", "08437118", "08437123", "08437124"],
+   "auflage": {
+    "verkauft": 5097,
+    "verbreitet": 5250,
+    "gedruckt": 3544,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 101724",
+    "mo_fr": 5063,
+    "sa": 5271
+   },
+   "beleg": [
+    {
+     "titel": "SK ONE Gesamtmediadaten 2027",
+     "url": "https://sk-one.de/wp-content/uploads/2026/11/SK_ONE_Mediadaten-2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "donaueschingen-titisee-neustadt",
+   "name": "Donaueschingen/Titisee-Neustadt",
+   "belegung": "101420",
+   "kern": ["08315031", "08315039", "08315068", "08315070", "08315102", "08315113", "08326005", "08326006", "08326012", "08326027", "08327018", "08327025"],
+   "auflage": {
+    "verkauft": 5963,
+    "verbreitet": 6144,
+    "gedruckt": 4437,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 101420",
+    "mo_fr": 5905,
+    "sa": 6256
+   },
+   "beleg": [
+    {
+     "titel": "SK ONE Gesamtmediadaten 2027",
+     "url": "https://sk-one.de/wp-content/uploads/2026/11/SK_ONE_Mediadaten-2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "villingen-schwenningen",
+   "name": "Villingen-Schwenningen/St. Georgen/Furtwangen/Bad Dürrheim",
+   "belegung": "101585",
+   "kern": ["08326003", "08326017", "08326020", "08326031", "08326037", "08326041", "08326052", "08326054", "08326055", "08326060", "08326065", "08326068", "08326074", "08326075"],
+   "teile": [
+    {
+     "gemeinde": "08325053",
+     "teil": "Tennenbronn"
+    }
+   ],
+   "auflage": {
+    "verkauft": 9618,
+    "verbreitet": 9951,
+    "gedruckt": 7515,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 101585",
+    "mo_fr": 9511,
+    "sa": 10162
+   },
+   "beleg": [
+    {
+     "titel": "SK ONE Gesamtmediadaten 2027",
+     "url": "https://sk-one.de/wp-content/uploads/2026/11/SK_ONE_Mediadaten-2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "waldshut-bonndorf-st-blasien",
+   "name": "Waldshut-Tiengen/Bonndorf/St. Blasien",
+   "belegung": "100900",
+   "kern": ["08337002", "08337022", "08337027", "08337030", "08337032", "08337039", "08337045", "08337051", "08337053", "08337059", "08337060", "08337062", "08337065", "08337070", "08337097", "08337106", "08337118", "08337123", "08337124", "08337125", "08337126", "08337127", "08337128"],
+   "auflage": {
+    "verkauft": 12280,
+    "verbreitet": 12642,
+    "gedruckt": 9190,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 100900",
+    "mo_fr": 12153,
+    "sa": 12931
+   },
+   "beleg": [
+    {
+     "titel": "SK ONE Gesamtmediadaten 2027",
+     "url": "https://sk-one.de/wp-content/uploads/2026/11/SK_ONE_Mediadaten-2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Im selben Gebiet erscheint als eigene Ausgabe der Alb-Bote. Die Auflage gilt für beide zusammen."
+  },
+  {
+   "id": "bad-saeckingen-wehr-rheinfelden",
+   "name": "Bad Säckingen/Wehr/Rheinfelden",
+   "belegung": "101930",
+   "kern": ["08336034", "08336069", "08336082", "08336105", "08337038", "08337049", "08337066", "08337076", "08337090", "08337096", "08337108", "08337116"],
+   "auflage": {
+    "verkauft": 4165,
+    "verbreitet": 4380,
+    "gedruckt": 3439,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 101930",
+    "mo_fr": 4122,
+    "sa": 4381
+   },
+   "beleg": [
+    {
+     "titel": "SK ONE Gesamtmediadaten 2027",
+     "url": "https://sk-one.de/wp-content/uploads/2026/11/SK_ONE_Mediadaten-2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 85921,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 96, Seite 6 (mit Alb-Bote)"
+ },
+ "mediadaten": [
+  {
+   "titel": "SK ONE Gesamtmediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://sk-one.de/wp-content/uploads/2026/11/SK_ONE_Mediadaten-2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://sk-one.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://www.suedkurier-medienhaus.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.suedkurier-medienhaus.de/unternehmen/ueber-uns/",
+   "was": "Gründung 1945"
+  },
+  {
+   "url": "https://zeitung.suedkurier.de/dashboard.act",
+   "was": "Liste der zwölf Lokalausgaben im E-Paper, darunter Alb-Bote"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCdkurier",
+   "was": "Eigentümer, Redaktion"
+  }
+ ],
+ "notiz": "Die Karte der Preisliste ist mit den Gemeindegrenzen abgeglichen. Der Verlag zählt zwölf Lokalausgaben; für Anzeigen fasst er sie zu den neun Ausgaben dieser Liste zusammen.",
+ "ivw": ["2610"],
+ "ivw_notiz": "Die Gesamtauflage enthält den Alb-Boten."
+}

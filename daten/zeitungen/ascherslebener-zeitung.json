@@ -27,6 +27,12 @@
    "name": "Gesamtausgabe",
    "belegung": "105232",
    "kern": ["15089015", "15089130", "15089307"],
+   "teile": [
+    {
+     "gemeinde": "15089175",
+     "teil": "Cochstedt"
+    }
+   ],
    "auflage": {
     "gedruckt": 2850,
     "stand": "2025",
@@ -59,7 +65,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Gebiet aus den Karten des Verlags: Einzelkarte der Lokalausgabe (Preisliste 2015) und gemeindegenaue Karte des Anzeigenblatts Super Sonntag, das dieselben Belegungen hat (Juli 2022). Giersleben liegt auf der gröberen Übersichtskarte von 2024 im Gebiet Staßfurt der Volksstimme und steht deshalb bei beiden Zeitungen. Falkenstein liegt auf derselben Karte im Gebiet Aschersleben, auf den genaueren Karten bei der Ausgabe Quedlinburg. Cochstedt (Stadt Hecklingen) ist nur auf der Karte von 2015 genannt und fehlt hier."
+   "notiz": "Gebiet aus den Karten des Verlags: Einzelkarte der Lokalausgabe (Preisliste 2015) und gemeindegenaue Karte des Anzeigenblatts Super Sonntag, das dieselben Belegungen hat (Juli 2022). Giersleben liegt auf der gröberen Übersichtskarte von 2024 im Gebiet Staßfurt der Volksstimme und steht deshalb bei beiden Zeitungen. Falkenstein liegt auf derselben Karte im Gebiet Aschersleben, auf den genaueren Karten bei der Ausgabe Quedlinburg. Cochstedt (Stadt Hecklingen) ist auf der Einzelkarte von 2015 ausdrücklich genannt. Auf der Karte von 2022 fehlt es, auf der von 2024 liegt es genau an der Grenze zum Gebiet Staßfurt. Ob die Ausgabe dort noch regelmäßig zugestellt wird, ist offen."
   }
  ],
  "mediadaten": [

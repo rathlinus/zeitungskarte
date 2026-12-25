@@ -1,0 +1,58 @@
+{
+ "id": "schwarzwaelder-post",
+ "name": "Schwarzwälder Post",
+ "art": "hauptzeitung",
+ "verlag": "Druckerei Fuchs, Verlag Schwarzwälder Post",
+ "gruppe": "Druckerei Fuchs",
+ "sitz": {
+  "ort": "Zell am Harmersbach",
+  "ags": "08317146"
+ },
+ "website": "https://schwarzwaelder-post.de",
+ "erscheint": {
+  "tage": ["Mo", "Mi", "Fr"],
+  "text": "Montag, Mittwoch und Freitag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1897,
+ "geschichte": "Die Schwarzwälder Post erscheint seit 1897 als Lokalzeitung für Zell am Harmersbach und die Nachbargemeinden.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["08317011", "08317085", "08317088", "08317146"],
+   "beleg": [
+    {
+     "titel": "Abonnement und Erscheinungsgebiet der Schwarzwälder Post",
+     "url": "https://schwarzwaelder-post.de/abo/",
+     "seite": 1,
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Verlag nennt diese vier Gemeinden als sein Gebiet, eine Karte gibt es nicht."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Abonnement und Erscheinungsgebiet der Schwarzwälder Post",
+   "url": "https://schwarzwaelder-post.de/abo/"
+  },
+  {
+   "titel": "Werbeanzeige in der Schwarzwälder Post",
+   "url": "https://schwarzwaelder-post.de/werbeanzeige-in-der-schwarzwaelder-post/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://schwarzwaelder-post.de/abo/",
+   "was": "Gebiet, Gründungsjahr, Erscheinungstage"
+  },
+  {
+   "url": "https://schwarzwaelder-post.de/impressum/",
+   "was": "Verlag"
+  }
+ ],
+ "notiz": "Lokalzeitung ohne überregionalen Teil, drei Ausgaben pro Woche. Die Verlagsseite kündigt Mediadaten als PDF an, der Verweis führte am 25. Dezember 2026 zu keiner Datei. Eine Auflage ist nicht veröffentlicht.",
+ "ivw_notiz": "Nicht bei der IVW gemeldet."
+}

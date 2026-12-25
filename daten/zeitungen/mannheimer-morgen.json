@@ -1,0 +1,88 @@
+{
+ "id": "mannheimer-morgen",
+ "name": "Mannheimer Morgen",
+ "kuerzel": "MM",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "funke",
+  "text": "Politik, Wirtschaft und Vermischtes liefert seit 2021 die Funke Zentralredaktion, die eigene Mantelredaktion stellt den überregionalen Teil zusammen"
+ },
+ "verlag": "Mannheimer Morgen GmbH",
+ "gruppe": "HAAS Mediengruppe",
+ "sitz": {
+  "ort": "Mannheim",
+  "ags": "08222000"
+ },
+ "website": "https://www.mannheimer-morgen.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung wurde 1946 mit einer amerikanischen Lizenz gegründet und hieß anfangs Der Morgen. Aus ihrem überregionalen Teil werden auch die anderen Zeitungen der HAAS Mediengruppe beliefert.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["08222000", "08226028", "08226036", "08226038", "08226105"],
+   "auflage": {
+    "verkauft": 28238,
+    "verbreitet": 28548,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 78, Seite 3 (IVW, Montag bis Samstag)"
+   },
+   "beleg": [
+    {
+     "titel": "Mannheimer Morgen Preisliste Nr. 78",
+     "url": "https://www.haas.media/mediadaten/mm_mediadaten/",
+     "seite": 18,
+     "art": "karte"
+    },
+    {
+     "titel": "Mannheimer Morgen Preisliste Nr. 78",
+     "url": "https://www.haas.media/mediadaten/mm_mediadaten/",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Seite 18 zeigt das gemeinsame Gebiet mit dem Südhessen Morgen, eine Linie trennt beide Zeitungen. Beschriftet sind Mannheim, Heddesheim, Ladenburg und Edingen-Neckarhausen. Ilvesheim liegt zwischen diesen Orten innerhalb der Fläche. Die Karte ist grob, ob Randgemeinden wie Schriesheim dazugehören, ist nicht zu erkennen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 28238,
+  "verbreitet": 28548,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 78, Seite 3"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mannheimer Morgen, Preisliste Nr. 78",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.haas.media/mediadaten/mm_mediadaten/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Mannheimer_Morgen",
+   "was": "Gründung, Mantel, Ausgaben"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2020/mannheimer-morgen-funke-zentralredaktion-liefert-mantelinhalte",
+   "was": "Mantelinhalte der Funke Zentralredaktion ab 2021 "
+  },
+  {
+   "url": "https://www.haas.media/marke/mannheimer-morgen/",
+   "was": "Marke der HAAS Mediengruppe"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Wikipedia nennt die Lokalausgaben Stadtausgabe und Neckar-Bergstraße. Die Preisliste 2027 führt sie nicht getrennt auf, deshalb steht hier eine Gesamtausgabe. Der Südhessen Morgen hat eine eigene Datei. Die Website sperrt automatische Abrufe.",
+ "ivw": ["1230"],
+ "ivw_notiz": "Die IVW weist nur die Ausgabe A aus: Mannheimer Morgen, Südhessen Morgen und Bergsträßer Anzeiger zusammen."
+}

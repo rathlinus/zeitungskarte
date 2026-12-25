@@ -36,6 +36,12 @@
    },
    "beleg": [
     {
+     "titel": "Kieler Nachrichten Anzeigenpreise 2027",
+     "url": "https://kn.2027.mediadaten.online/angebote/kieler-nachrichten/",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
      "titel": "Kieler Nachrichten Karte Gesamtausgabe",
      "url": "https://kn.2027.mediadaten.online/wp-content/uploads/sites/6/2023/11/karte-kn-gesamtausgabe.svg",
      "art": "karte"
@@ -46,8 +52,8 @@
      "art": "auflage"
     }
    ],
-   "sicherheit": "mittel",
-   "notiz": "Die Karte des Verlags für 2027 zeigt nur das Gesamtgebiet. Die Trennlinien darin entsprechen den Ausgaben, sind aber nicht beschriftet. In Ostholstein sind nur Malente, Eutin, Bosau, Süsel, Neustadt, Oldenburg und Heiligenhafen eingefärbt, daher die getrennten Teile. Stocksee gehört zum Kreis Segeberg, liegt aber nicht im Gebiet der Segeberger Zeitung."
+   "sicherheit": "hoch",
+   "notiz": "Eigene Karte des Verlags für 2027. In Ostholstein sind nur Malente, Eutin, Bosau, Süsel, Neustadt, Oldenburg und Heiligenhafen eingefärbt, daher die getrennten Teile. Stocksee gehört zum Kreis Segeberg, liegt aber im Gebiet dieser Ausgabe."
   }
  ],
  "auflage_verlag": {

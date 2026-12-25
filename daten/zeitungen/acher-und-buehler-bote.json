@@ -1,0 +1,103 @@
+{
+ "id": "acher-und-buehler-bote",
+ "name": "Acher- und Bühler Bote",
+ "art": "kopfblatt",
+ "gehoert_zu": "badische-neueste-nachrichten",
+ "mantel": {
+  "von": "badische-neueste-nachrichten",
+  "text": "Überregionaler Teil der Badischen Neuesten Nachrichten"
+ },
+ "verlag": "Badische Neueste Nachrichten Badendruck GmbH",
+ "gruppe": "Badische Neueste Nachrichten Badendruck",
+ "sitz": {
+  "ort": "Bühl",
+  "ags": "08216007"
+ },
+ "website": "https://bnn.de/mittelbaden/buehl",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1899,
+ "geschichte": "Der Titel ist seit April 1899 nachgewiesen und folgte auf den Acherboten. Er erscheint als Lokalausgabe der Badischen Neuesten Nachrichten für Bühl und Achern.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "190",
+   "kern": ["08216007", "08216008", "08216028", "08216041", "08216063", "08317001", "08317005", "08317056", "08317068", "08317102", "08317110", "08317116", "08317118", "08317126", "08317153"],
+   "teile": [
+    {
+     "gemeinde": "08216049",
+     "teil": "Leiberstung"
+    },
+    {
+     "gemeinde": "08216013",
+     "teil": "Herrenwies, Hundsbach, Raumünzach, Kirschbaumwasen"
+    }
+   ],
+   "auflage": {
+    "verkauft": 17423,
+    "verbreitet": 17548,
+    "gedruckt": 12935,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet BNN mit Auflage",
+     "url": "https://service.bnn.de/wp-content/uploads/2023/12/Verbreitungsgebiet_BNN_mit_Auflage.pdf",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Kehl liegt auf der Karte außerhalb der farbigen Fläche."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 15149,
+  "verbreitet": 15222,
+  "stand": "2025-Q2",
+  "beleg": "Preisliste Nr. 78b, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 78b, Print und Digital 2027",
+   "gueltig_ab": "2027-02-01",
+   "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 78, Print und Digital 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://service.bnn.de/wp-content/uploads/2025/09/BNN_Preisliste_78_2026_Print_und_Digital.pdf"
+  },
+  {
+   "titel": "Verbreitungsgebiet BNN mit Auflage",
+   "url": "https://service.bnn.de/wp-content/uploads/2023/12/Verbreitungsgebiet_BNN_mit_Auflage.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ld.zdb-services.de/resource/1162523-5",
+   "was": "Beginn und Vorgänger"
+  },
+  {
+   "url": "https://service.bnn.de/geschaeftsstellen",
+   "was": "Titelname an der Geschäftsstelle, abgerufen am 25.12.2026"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["12806"]
+}

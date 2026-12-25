@@ -1,0 +1,99 @@
+{
+ "id": "bruchsaler-rundschau",
+ "name": "Bruchsaler Rundschau",
+ "art": "kopfblatt",
+ "gehoert_zu": "badische-neueste-nachrichten",
+ "mantel": {
+  "von": "badische-neueste-nachrichten",
+  "text": "Überregionaler Teil der Badischen Neuesten Nachrichten"
+ },
+ "verlag": "Badische Neueste Nachrichten Badendruck GmbH",
+ "gruppe": "Badische Neueste Nachrichten Badendruck",
+ "sitz": {
+  "ort": "Bruchsal",
+  "ags": "08215009"
+ },
+ "website": "https://bnn.de/kraichgau/bruchsal",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1948,
+ "geschichte": "Der Titel erscheint seit August 1948 und löste die Bruchsaler Ausgabe der Badischen Neuesten Nachrichten ab.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "160",
+   "kern": ["08215009", "08215021", "08215029", "08215039", "08215064", "08215066", "08215084", "08215097", "08215100", "08215103", "08215106", "08215107"],
+   "teile": [
+    {
+     "gemeinde": "08215099",
+     "teil": "Neudorf"
+    }
+   ],
+   "auflage": {
+    "verkauft": 17354,
+    "verbreitet": 17478,
+    "gedruckt": 12407,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet BNN mit Auflage",
+     "url": "https://service.bnn.de/wp-content/uploads/2023/12/Verbreitungsgebiet_BNN_mit_Auflage.pdf",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Neudorf liegt auf der Karte im Gebiet der Bruchsaler Rundschau, Graben in dem der Ausgabe Bretten/Nördliche Hardt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 14608,
+  "verbreitet": 14648,
+  "stand": "2025-Q2",
+  "beleg": "Preisliste Nr. 78b, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 78b, Print und Digital 2027",
+   "gueltig_ab": "2027-02-01",
+   "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 78, Print und Digital 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://service.bnn.de/wp-content/uploads/2025/09/BNN_Preisliste_78_2026_Print_und_Digital.pdf"
+  },
+  {
+   "titel": "Verbreitungsgebiet BNN mit Auflage",
+   "url": "https://service.bnn.de/wp-content/uploads/2023/12/Verbreitungsgebiet_BNN_mit_Auflage.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ld.zdb-services.de/resource/2449478-1",
+   "was": "Beginn und Vorgänger"
+  },
+  {
+   "url": "https://service.bnn.de/geschaeftsstellen",
+   "was": "Titelname an der Geschäftsstelle, abgerufen am 25.12.2026"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1418"]
+}

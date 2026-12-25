@@ -1,0 +1,104 @@
+{
+ "id": "backnanger-kreiszeitung",
+ "name": "Backnanger Kreiszeitung",
+ "kuerzel": "BKZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "stuttgarter-nachrichten",
+  "text": "Überregionaler Teil von den Stuttgarter Nachrichten"
+ },
+ "verlag": "Stroh. Druck und Medien GmbH Backnang",
+ "gruppe": "Zeitungsverlag Waiblingen",
+ "sitz": {
+  "ort": "Backnang",
+  "ags": "08119008"
+ },
+ "website": "https://www.bkz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1832,
+ "geschichte": "Die Zeitung erschien erstmals am 19. März 1832 als Intelligenz-Blatt und hieß später Murrtal-Bote. Den heutigen Namen trägt sie seit 1951. Im August 2026 kündigte der Zeitungsverlag Waiblingen die Übernahme an. Sie soll bis spätestens 31. Januar 2027 abgeschlossen sein.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "14",
+   "kern": ["08119003", "08119004", "08119006", "08119008", "08119018", "08119024", "08119038", "08119053", "08119069", "08119075", "08119083", "08119087"],
+   "auflage": {
+    "verkauft": 10146,
+    "verbreitet": 10323,
+    "gedruckt": 9974,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Backnanger Kreiszeitung Anzeigenpreisliste Nr. 63",
+     "url": "https://www.bkz.de/CustomImages/downloads/bkz-mediadaten-2026.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Crossmedia Preisliste Nr. 60",
+     "url": "https://red.zvw.de/REST/frontend/download/b2IvMi8xMDI0XzFfTWVkaWFkYXRlbl8yMDI3LnBkZg,,/Mediadaten_2027.pdf",
+     "seite": 29,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die eigene Karte zeigt das Gebiet zusammen mit der Murrhardter Zeitung, die Karte des Zeitungsverlags Waiblingen trennt Murrhardt ab."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 11126,
+  "verbreitet": 11483,
+  "gedruckt": 11282,
+  "stand": "2025-Q2",
+  "beleg": "Anzeigenpreisliste Nr. 63, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "Backnanger Kreiszeitung, Anzeigenpreisliste Nr. 63",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.bkz.de/CustomImages/downloads/bkz-mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Crossmedia Preisliste Nr. 60",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://red.zvw.de/REST/frontend/download/b2IvMi8xMDI0XzFfTWVkaWFkYXRlbl8yMDI3LnBkZg,,/Mediadaten_2027.pdf"
+  },
+  {
+   "titel": "Murrhardter Zeitung, Anzeigenpreisliste Nr. 56",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.murrhardter-zeitung.de/CustomImages/muz/downloads/muz-mediadaten-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Backnanger_Kreiszeitung",
+   "was": "Gründung, Namen, Mantel"
+  },
+  {
+   "url": "https://www.bkz.de/verlag/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://vszv.de/2026/09/01/die-verlage-in-waiblingen-backnang-und-murrhardt-werden-vereint/",
+   "was": "Übernahme durch den Zeitungsverlag Waiblingen"
+  },
+  {
+   "url": "https://www.bkz.de/nachrichten/in-eigener-sache-drei-verlage-werden-vereint-345149.html",
+   "was": "Übernahme und Zusammenarbeit der Verlage"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Im Impressum steht am 25. Dezember 2026 noch der bisherige Verlag. In der Preisliste 2027 des Zeitungsverlags Waiblingen ist die Zeitung schon enthalten.",
+ "ivw": ["1018"]
+}

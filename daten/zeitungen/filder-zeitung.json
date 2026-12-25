@@ -1,0 +1,110 @@
+{
+ "id": "filder-zeitung",
+ "name": "Filder-Zeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "stuttgarter-zeitung",
+ "mantel": {
+  "von": "stuttgarter-zeitung",
+  "text": "Lokalausgabe der Stuttgarter Zeitung und der Stuttgarter Nachrichten"
+ },
+ "verlag": "Stuttgarter Zeitung Verlagsgesellschaft mbH",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Leinfelden-Echterdingen",
+  "ags": "08116078"
+ },
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1949,
+ "geschichte": "Die Zeitschriftendatenbank verzeichnet die Filder-Zeitung aus dem Vaihinger Verlag Scharr von 1949 bis 1998. Danach führte die Zeitungsgruppe Stuttgart sie als gemeinsamen Lokalteil von Stuttgarter Zeitung und Stuttgarter Nachrichten weiter.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Filder-Zeitung",
+   "belegung": "SZT-ESF",
+   "kern": ["08115046", "08115048", "08116077", "08116078"],
+   "auflage": {
+    "verkauft": 9399,
+    "stand": "2025-Q2",
+    "quelle": "Tarif Kreis Esslingen mit Fildergebiet, Seite 5"
+   },
+   "beleg": [
+    {
+     "titel": "Leonberg und Strohgäu",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/c48c7f53-4b2d-4de8-a5d0-c6812c99c803.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Kreis Esslingen mit Fildergebiet",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/c765b313-b174-4f12-9d69-9c1454e50dc8.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Tarif Leonberg Preisliste Nr. 21",
+     "url": "https://swm-network.de/wp-content/uploads/2025/06/Master-Tarif-Leonberg-2025_170625.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Auf den Karten ist das Fildergebiet als eigener Block mit diesen vier Gemeinden gezeichnet, aber nicht beschriftet. Die Stuttgarter Bezirke auf den Fildern haben die Stadtausgabe Filder."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9399,
+  "stand": "2025-Q2",
+  "beleg": "Tarif Kreis Esslingen mit Fildergebiet, Seite 5"
+ },
+ "mediadaten": [
+  {
+   "titel": "Kreis Esslingen mit Fildergebiet",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/c765b313-b174-4f12-9d69-9c1454e50dc8.pdf"
+  },
+  {
+   "titel": "Leonberger Kreiszeitung, Preisliste Nr. 22b",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/c48c7f53-4b2d-4de8-a5d0-c6812c99c803.pdf"
+  },
+  {
+   "titel": "Tarif Lokal Stuttgart Preisliste Nr. 09a",
+   "gueltig_ab": "2025-04-01",
+   "url": "https://swm-network.de/wp-content/uploads/2025/06/Master-Tarif-Stuttgart-2025_170625.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.stuttgarter-zeitung.de/",
+   "was": "aktuelle Ausgabenliste"
+  },
+  {
+   "url": "https://epaper.stuttgarter-nachrichten.de/",
+   "was": "aktuelle Ausgabenliste"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3Dfilder-zeitung",
+   "was": "Titelgeschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://neue-pressegesellschaft.de/zeitungsgruppe-stuttgart/",
+   "was": "Eigentümer seit 2025"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_Pressegesellschaft",
+   "was": "Beteiligung an der Medienholding Süd"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Zeitungsgruppe_Stuttgart",
+   "was": "Lokalausgaben"
+  }
+ ],
+ "notiz": "Der Sitz der Lokalredaktion stammt aus der Titelliste und ist nicht im Impressum bestätigt. Frühere Blätter mit dem Namen Filder-Zeitung sind ab 1886 nachgewiesen.",
+ "ivw": ["12464"],
+ "ivw_notiz": "Die IVW führt die Ausgabe als „StZ/StN FI Esslingen Filder“."
+}

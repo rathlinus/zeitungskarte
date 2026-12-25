@@ -1,0 +1,79 @@
+{
+ "id": "nuertinger-zeitung",
+ "name": "Nürtinger Zeitung",
+ "kuerzel": "NTZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "stuttgarter-nachrichten",
+  "text": "Überregionale Seiten der Stuttgarter Nachrichten"
+ },
+ "verlag": "Senner Verlag GmbH",
+ "gruppe": "Senner",
+ "sitz": {
+  "ort": "Nürtingen",
+  "ags": "08116049"
+ },
+ "website": "https://www.ntz.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1831,
+ "geschichte": "Die Zeitung erschien zuerst am 12. Mai 1831 als Wochenblatt für das Oberamt Nürtingen, ab 1893 als Nürtinger Tagblatt. Den heutigen Namen trägt sie seit dem 12. Februar 1949.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100206",
+   "kern": ["08116005", "08116006", "08116008", "08116011", "08116018", "08116020", "08116022", "08116036", "08116041", "08116042", "08116046", "08116049", "08116050", "08116063", "08116068", "08116073", "08116081", "08415029"],
+   "rand": ["08415087"],
+   "auflage": {
+    "verkauft": 14590,
+    "verbreitet": 15166,
+    "gedruckt": 12017,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 100206"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Nürtinger Zeitung/Wendlinger Zeitung, Preisliste Nr. 68",
+     "url": "https://www.ntz.de/fileadmin/files/anzeigen/mediadaten/2026/Mediadaten_2026.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Walddorfhäslach ist auf der Karte eingezeichnet, liegt aber grau außerhalb der Gebietslinie."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 16354,
+  "stand": "2024-Q4",
+  "beleg": "Preisliste Nr. 68, Seite 4 (mit Wendlinger Zeitung)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nürtinger Zeitung/Wendlinger Zeitung, Preisliste Nr. 68",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://www.ntz.de/fileadmin/files/anzeigen/mediadaten/2026/Mediadaten_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.ntz.de/service/anzeigenservice",
+   "was": "Mediadaten"
+  },
+  {
+   "url": "https://www.ntz.de/impressum",
+   "was": "Verlag, Stuttgarter Nachrichten als Lieferant überregionaler Inhalte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/N%C3%BCrtinger_Zeitung",
+   "was": "Gründung, Mantel seit 1978, Wendlinger Zeitung seit 1954"
+  }
+ ],
+ "notiz": "Die Stadt-, Neckartal- und Neuffener-Tal-Auflage der Preisliste (Seite 14) sind Teilbelegungen für Prospekte, keine eigenen Ausgaben.",
+ "ivw": ["1242"],
+ "ivw_notiz": "Die IVW weist Nürtinger Zeitung und Wendlinger Zeitung gemeinsam aus."
+}

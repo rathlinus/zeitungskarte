@@ -1,0 +1,113 @@
+{
+ "id": "nassauische-neue-presse",
+ "name": "Nassauische Neue Presse",
+ "kuerzel": "NNP",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "allgemeine-zeitung-mainz",
+  "text": "Überregionale Seiten aus der Zentralredaktion der VRM"
+ },
+ "verlag": "NNP GmbH & Co. KG",
+ "gruppe": "VRM",
+ "sitz": {
+  "ort": "Limburg a.d. Lahn",
+  "ags": "06533009"
+ },
+ "website": "https://www.mittelhessen.de/lokales/kreis-limburg-weilburg/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1948,
+ "geschichte": "Die Zeitung erschien am 15. September 1948 als Limburger Neue Presse, eine Ausgabe der Frankfurter Neuen Presse. 1963 ging der Nassauer Bote in ihr auf, seit 1985 trägt sie den heutigen Namen. 2022 übernahm die NNP GmbH & Co. KG den Titel zusammen mit dem Weilburger Tageblatt.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "221E",
+   "kern": ["06533001", "06533002", "06533003", "06533004", "06533005", "06533006", "06533007", "06533008", "06533009", "06533013", "06533014", "06533015", "06533016"],
+   "rand": ["07141005", "07141029", "07141043", "07141049", "07141051", "07141061", "07141065", "07141093", "07141095", "07141102", "07143037", "07143054", "07143058"],
+   "auflage": {
+    "verkauft": 8298,
+    "verbreitet": 8421,
+    "gedruckt": 7097,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "VRM Mediadaten 2027",
+     "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "titel": "VRM Preisliste Nr. 2 2023",
+     "url": "https://anzeigenblatt-kompakt.de/wp-content/uploads/2007_5720_7021_7080_7520_Tarif_2023_A5.pdf",
+     "seite": 19,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte nennt nur größere Orte, ihre Umrisse folgen aber den Gemeindegrenzen. Sie wurde auf die Gemeindegrenzen gelegt. Im Westen reicht der Umriss nach Rheinland-Pfalz. Die Karte von 2023 beschriftet dort Diez, Hahnstätten und Wallmerod, die von 2027 nicht mehr, und die Website hat dafür keine Rubriken. Deshalb stehen die Orte dort, die überwiegend im Umriss liegen, als Randgebiet hier."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 8298,
+  "verbreitet": 8421,
+  "gedruckt": 7097,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Nassauische Neue Presse (221E)"
+ },
+ "mediadaten": [
+  {
+   "titel": "VRM Mediadaten 2027, Preisliste Nr. 6",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf"
+  },
+  {
+   "titel": "VRM Mediadaten 2026, Preisliste Nr. 5a",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2026.pdf"
+  },
+  {
+   "titel": "VRM Preisliste Nr. 2 von 2023",
+   "gueltig_ab": "2023-01-01",
+   "url": "https://anzeigenblatt-kompakt.de/wp-content/uploads/2007_5720_7021_7080_7520_Tarif_2023_A5.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+   "was": "Ausgaben, Karte, Belegungsnummern"
+  },
+  {
+   "url": "https://www.vrm-abo.de/",
+   "was": "Titel im Abo-Shop im Dezember 2026"
+  },
+  {
+   "url": "https://www.mittelhessen.de/service/impressum-48036",
+   "was": "NNP GmbH & Co. KG als Anbieter von NNP und Weilburger Tageblatt"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Nassauische_Neue_Presse",
+   "was": "Geschichte, Übernahme 2022"
+  },
+  {
+   "url": "https://www.mittelhessen.de/lokales/kreis-limburg-weilburg/",
+   "was": "Lokale Rubriken der Gemeinden"
+  },
+  {
+   "url": "https://epaper.mittelhessen.de/multishelf.act?region=E221",
+   "was": "Titel im E-Paper"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die Gesellschaft gehört laut Wikipedia der Schnitzler Verlags- und Kinne-Beteiligungsgesellschaft aus Wetzlar, die auch an der VRM Wetzlar beteiligt ist. Die VRM vermarktet den Titel und liefert den Mantel. Eine direkte Übernahme durch die VRM hatte das Bundeskartellamt untersagt.",
+ "ivw": ["1956"]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "werra-rundschau",
+ "name": "Werra-Rundschau",
+ "kuerzel": "WR",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "hna",
+  "text": "Überregionale Seiten von der HNA in Kassel"
+ },
+ "verlag": "Werra Verlag Kluthe GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Eschwege",
+  "ags": "06636003"
+ },
+ "website": "https://www.werra-rundschau.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1948,
+ "geschichte": "Die Zeitung erscheint seit dem 1. Januar 1948 und ist die Nachfolgerin des 1826 gegründeten Eschweger Tageblatts. Die Mehrheit am Verlag hat die Medien-Beteiligungsgesellschaft MBG.",
+ "format": "Satzspiegel 431 x 282,5 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "3680",
+   "kern": ["06636002", "06636003", "06636005", "06636007", "06636008", "06636010", "06636011", "06636012", "06636013", "06636014", "06636015"],
+   "auflage": {
+    "verkauft": 6492,
+    "verbreitet": 6599,
+    "gedruckt": 6295,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Werra-Rundschau Nr. 40b",
+     "url": "https://www.werra-rundschau.de/content/werra-rundschau-de/downloads/pdf/Mediadaten_WR_08_2026.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "HNA Verbreitungsgebiet 2019",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "HNA Hauptpreisliste Nr. 68",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte der Preisliste nennt die Gemeinden mit ihren Ortsteilen, die Karte des HNA-Verlags von 2019 zeigt dieselben Grenzen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6492,
+  "verbreitet": 6599,
+  "gedruckt": 6295,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Werra-Rundschau"
+ },
+ "mediadaten": [
+  {
+   "titel": "Werra-Rundschau, Preisliste Nr. 40b",
+   "gueltig_ab": "2026-08-01",
+   "url": "https://www.werra-rundschau.de/content/werra-rundschau-de/downloads/pdf/Mediadaten_WR_08_2026.pdf"
+  },
+  {
+   "titel": "HNA Hauptpreisliste Nr. 68",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf"
+  },
+  {
+   "titel": "HNA Verbreitungsgebiet 2019",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.werra-rundschau.de/content/werra-rundschau-de/downloads/pdf/Mediadaten_WR_08_2026.pdf",
+   "was": "Verlag, Erscheinungsweise, Karte"
+  },
+  {
+   "url": "https://www.werra-rundschau.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Werra-Rundschau",
+   "was": "Gemeinden, Gründung, Gesellschafterin, Mantel"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Waldeckische_Landeszeitung",
+   "was": "Medien-Beteiligungsgesellschaft MBG und Verbindung zu Ippen"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1048"]
+}

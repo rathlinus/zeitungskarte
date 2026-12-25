@@ -1,0 +1,274 @@
+{
+ "id": "schwarzwaelder-bote",
+ "name": "Schwarzwälder Bote",
+ "kuerzel": "SB",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "stuttgarter-nachrichten",
+  "text": "Mantelredaktion in Oberndorf, überregionale Inhalte seit 2001 von den Stuttgarter Nachrichten"
+ },
+ "verlag": "Schwarzwälder Bote Mediengesellschaft mbH",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Oberndorf am Neckar",
+  "ags": "08325045"
+ },
+ "website": "https://www.schwarzwaelder-bote.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1835,
+ "geschichte": "Erste Ausgabe am 2. Januar 1835 in Sulz am Neckar, seit 1837 in Oberndorf. 2003 kam der „Enztäler“ dazu, dessen Ausgabe Ende 2024 in der Calwer Ausgabe aufging. Seit 2025 gehört der Verlag zur Neuen Pressegesellschaft.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "r1",
+   "name": "Kreis Rottweil (Nord): Oberndorf, Sulz, Schramberg",
+   "belegung": "R1",
+   "kern": ["08325001", "08325012", "08325015", "08325024", "08325036", "08325045", "08325050", "08325051", "08325053", "08325057", "08325061", "08325070", "08325071"],
+   "auflage": {
+    "verkauft": 11631,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 82/1, Seite 4 (IVW II/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 4,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte der Preisliste ist vereinfacht gezeichnet. Sie wurde an 45 Ortspunkten eingepasst (mittlere Abweichung etwa 1,7 km); welcher Ausgabe ein Ort am Rand gehört, entscheidet der Landkreis im Ausgabennamen. Gedruckt wird die Ausgabe in zwei Fassungen, Oberndorf/Sulz und Schramberg; deren Grenze veröffentlicht der Verlag nicht."
+  },
+  {
+   "id": "r2",
+   "name": "Kreis Rottweil (Süd): Rottweil",
+   "belegung": "R2",
+   "kern": ["08325009", "08325011", "08325014", "08325049", "08325060", "08325064", "08325069", "08325072"],
+   "auflage": {
+    "verkauft": 7424,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 82/1, Seite 4 (IVW II/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 4,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte der Preisliste ist vereinfacht gezeichnet. Sie wurde an 45 Ortspunkten eingepasst (mittlere Abweichung etwa 1,7 km); welcher Ausgabe ein Ort am Rand gehört, entscheidet der Landkreis im Ausgabennamen."
+  },
+  {
+   "id": "f1",
+   "name": "Kreis Freudenstadt (West): Freudenstadt",
+   "belegung": "F1",
+   "kern": ["08237002", "08237004", "08237019", "08237028", "08237030", "08237032", "08237045", "08237054", "08237061", "08237072", "08237073", "08237074", "08237075"],
+   "auflage": {
+    "verkauft": 10159,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 82/1, Seite 4 (IVW II/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 4,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte der Preisliste ist vereinfacht gezeichnet. Sie wurde an 45 Ortspunkten eingepasst (mittlere Abweichung etwa 1,7 km); welcher Ausgabe ein Ort am Rand gehört, entscheidet der Landkreis im Ausgabennamen."
+  },
+  {
+   "id": "f2",
+   "name": "Kreis Freudenstadt (Ost) und Tübingen (West): Horb, Rottenburg",
+   "belegung": "F2",
+   "kern": ["08237024", "08237027", "08237040", "08416018", "08416036", "08416049", "08416050"],
+   "rand": ["08115004"],
+   "auflage": {
+    "verkauft": 3057,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 82/1, Seite 4 (IVW II/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 4,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte der Preisliste ist vereinfacht gezeichnet. Sie wurde an 45 Ortspunkten eingepasst (mittlere Abweichung etwa 1,7 km); welcher Ausgabe ein Ort am Rand gehört, entscheidet der Landkreis im Ausgabennamen. Bondorf im Kreis Böblingen liegt nur auf der Karte im Gebiet."
+  },
+  {
+   "id": "a",
+   "name": "Zollernalbkreis: Balingen, Albstadt, Hechingen",
+   "belegung": "A",
+   "kern": ["08417002", "08417008", "08417010", "08417013", "08417014", "08417015", "08417016", "08417022", "08417023", "08417025", "08417029", "08417031", "08417036", "08417044", "08417045", "08417047", "08417051", "08417052", "08417054", "08417057", "08417063", "08417071", "08417075", "08417078", "08417079"],
+   "beleg": [
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 4,
+     "art": "liste"
+    },
+    {
+     "titel": "Neckar-Alb 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte der Mediadaten 2027 Neckar-Alb zeigt für die gemeinsame Kreisausgabe von Schwarzwälder Bote, Hohenzollerischer Zeitung und Südwest Presse genau den Zollernalbkreis. Die ungenaue Karte des Schwarzwälder Boten reicht im Osten weiter in den Kreis Sigmaringen. Die Auflage der Kreisausgabe (15.612) enthält alle drei Titel."
+  },
+  {
+   "id": "b1",
+   "name": "Schwarzwald-Baar-Kreis: Villingen-Schwenningen, Donaueschingen, St. Georgen",
+   "belegung": "B1",
+   "kern": ["08315070", "08326003", "08326005", "08326006", "08326010", "08326012", "08326017", "08326020", "08326027", "08326031", "08326037", "08326041", "08326052", "08326054", "08326055", "08326060", "08326061", "08326065", "08326068", "08326074", "08326075"],
+   "rand": ["08315031", "08315037", "08315039", "08315052", "08315068", "08315113"],
+   "auflage": {
+    "verkauft": 10870,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 82/1, Seite 4 (IVW II/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 4,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte der Preisliste ist vereinfacht gezeichnet. Sie wurde an 45 Ortspunkten eingepasst (mittlere Abweichung etwa 1,7 km); welcher Ausgabe ein Ort am Rand gehört, entscheidet der Landkreis im Ausgabennamen. Löffingen ist als Ort eingezeichnet. Weitere Gemeinden im Hochschwarzwald liegen nur auf der Karte im Gebiet, deshalb stehen sie als Rand. Gedruckt wird die Ausgabe in den Fassungen Villingen-Schwenningen, Donaueschingen/Blumberg und St. Georgen/Triberg/Furtwangen, deren Grenzen der Verlag nicht veröffentlicht. Die Auflage enthält die Neckarquelle."
+  },
+  {
+   "id": "b4",
+   "name": "Schwarzwälder Bote Kinzigtal: Wolfach, Hausach, Haslach",
+   "belegung": "B4",
+   "kern": ["08317029", "08317039", "08317040", "08317041", "08317046", "08317051", "08317078", "08317088", "08317093", "08317129", "08317145", "08317146"],
+   "auflage": {
+    "verkauft": 1562,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 82/1, Seite 4 (IVW II/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 4,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte der Preisliste ist vereinfacht gezeichnet. Sie wurde an 45 Ortspunkten eingepasst (mittlere Abweichung etwa 1,7 km); welcher Ausgabe ein Ort am Rand gehört, entscheidet der Landkreis im Ausgabennamen. Hofstetten und Steinach liegen an der Grenze zur Lahrer Zeitung und sind wegen der Nachbarschaft zu Haslach hier eingeordnet. Zell am Harmersbach liegt am Rand der Karte."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 82674,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 82/1, Seite 4: Gesamtausgabe mit Oberbadischer, Lahrer Zeitung und Neckarquelle, ohne Hohenzollerische Zeitung, Südwest Presse Zollernalbkreis und Neckar-Chronik"
+ },
+ "mediadaten": [
+  {
+   "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf"
+  },
+  {
+   "titel": "Schwarzwälder Bote Preisliste Nr. 81/1",
+   "gueltig_ab": "2026-06-01",
+   "url": "https://swm-network.de/wp-content/uploads/2026/06/SB_Preisliste_Nr81_1_2026.pdf"
+  },
+  {
+   "titel": "Mediadaten 2027 Südwest Presse Neckar-Alb, Preisliste Nr. 77",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+   "was": "Karte, Ausgaben, Auflagen, Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Schwarzw%C3%A4lder_Bote",
+   "was": "Gründung, Mantel, Eigentümer"
+  },
+  {
+   "url": "https://epaper.schwarzwaelder-bote.de/",
+   "was": "Ausgabenliste E-Paper"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=015878538",
+   "was": "Laufende Ausgaben R1O und R1S"
+  },
+  {
+   "url": "https://neue-pressegesellschaft.de/schwarzwaelder-bote-mediengruppe/",
+   "was": "Teil der NPG seit 2025, 18 Ausgaben"
+  },
+  {
+   "url": "https://wuestenradar.netlify.app/",
+   "was": "Erscheinen im Kreis Breisgau-Hochschwarzwald"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Kennung"
+  }
+ ],
+ "notiz": "Der Kreis Calw steht bei den Titeln Der Gesellschafter (C1) und Kreisnachrichten (C2), der westliche Ortenaukreis bei der Lahrer Zeitung, der Kreis Lörrach bei der Oberbadischen.",
+ "ivw": ["1245"],
+ "ivw_notiz": "IVW-Gesamtausgabe einschließlich Die Oberbadische, Markgräfler Tagblatt, Lahrer Zeitung und Die Neckarquelle, ohne Hohenzollerische Zeitung und Südwest Presse Zollernalbkreis."
+}

@@ -1,0 +1,82 @@
+{
+ "id": "winnender-zeitung",
+ "name": "Winnender Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "waiblinger-kreiszeitung",
+ "mantel": {
+  "von": "stuttgarter-nachrichten",
+  "text": "Überregionaler Teil von den Stuttgarter Nachrichten"
+ },
+ "verlag": "Zeitungsverlag GmbH & Co Waiblingen KG",
+ "gruppe": "Zeitungsverlag Waiblingen",
+ "sitz": {
+  "ort": "Winnenden",
+  "ags": "08119085"
+ },
+ "website": "https://www.zvw.de/lokales/winnenden/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1849,
+ "geschichte": "Die Winnender Ausgabe folgte 1849, ein Jahr nach der Schorndorfer Zeitung. Die vier Verleger in Waiblingen, Schorndorf, Winnenden und Welzheim schlossen sich 1971 zum Zeitungsverlag Waiblingen zusammen.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "03",
+   "kern": ["08119042", "08119068", "08119085", "08119089"],
+   "auflage": {
+    "verkauft": 4114,
+    "verbreitet": 4230,
+    "gedruckt": 4430,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Crossmedia Preisliste Nr. 60",
+     "url": "https://red.zvw.de/REST/frontend/download/b2IvMi8xMDI0XzFfTWVkaWFkYXRlbl8yMDI3LnBkZg,,/Mediadaten_2027.pdf",
+     "seite": 29,
+     "art": "karte"
+    },
+    {
+     "titel": "Crossmedia Preisliste Nr. 60",
+     "url": "https://red.zvw.de/REST/frontend/download/b2IvMi8xMDI0XzFfTWVkaWFkYXRlbl8yMDI3LnBkZg,,/Mediadaten_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Punkt für Schwaikheim liegt auf der Grenze zur Waiblinger Kreiszeitung. Die Zuordnung zu Winnenden passt zur Auflage des Wochenblatts für Winnenden und Umgebung auf derselben Seite. Burgstetten liegt ebenfalls auf der Grenze und gehört nach deren Karte zur Backnanger Kreiszeitung."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4226,
+  "stand": "2026",
+  "beleg": "Preisliste Nr. 60, Seite 29 (IVW, 2. und 3. Quartal 2026)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Crossmedia Preisliste Nr. 60",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://red.zvw.de/REST/frontend/download/b2IvMi8xMDI0XzFfTWVkaWFkYXRlbl8yMDI3LnBkZg,,/Mediadaten_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.zvw.de/wir-%C3%BCber-uns/der-zeitungsverlag-waiblingen-stellt-sich-vor_arid-126919",
+   "was": "Geschichte der Titel, Mantel"
+  },
+  {
+   "url": "https://zeitung.zvw.de/",
+   "was": "Titel im E-Paper, 25.12.2026"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1314"]
+}

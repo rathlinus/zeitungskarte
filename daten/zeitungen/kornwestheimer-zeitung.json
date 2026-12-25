@@ -1,0 +1,88 @@
+{
+ "id": "kornwestheimer-zeitung",
+ "name": "Kornwestheimer Zeitung",
+ "kuerzel": "KO",
+ "art": "kopfblatt",
+ "gehoert_zu": "stuttgarter-nachrichten",
+ "mantel": {
+  "von": "stuttgarter-nachrichten",
+  "text": "Überregionaler Teil von den Stuttgarter Nachrichten"
+ },
+ "verlag": "Zeitungsverlag Kornwestheim GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Kornwestheim",
+  "ags": "08118046"
+ },
+ "website": "https://www.stuttgarter-nachrichten.de/lokales/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1908,
+ "geschichte": "Erscheint seit 1908 in Kornwestheim. Kopfblatt der Stuttgarter Nachrichten mit eigenem Lokalteil, mit ihnen seit 2025 bei der Neuen Pressegesellschaft.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "STN-KWZ",
+   "kern": ["08118046"],
+   "beleg": [
+    {
+     "titel": "Tarif Kreis Ludwigsburg",
+     "url": "https://swm-network.de/wp-content/uploads/2026/11/Mediadaten_Tarif_Ludwigsburg_A4_021126.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Auf der Karte ist Kornwestheim als eigenes Gebiet abgegrenzt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 1808,
+  "stand": "2025-Q2",
+  "beleg": "Preisliste Nr. 5b, Seite 5"
+ },
+ "mediadaten": [
+  {
+   "titel": "Tarif Kornwestheimer und Marbacher Zeitung, Preisliste Nr. 5b",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://swm-network.de/wp-content/uploads/2026/11/Mediadaten_Tarif_Ludwigsburg_A4_021126.pdf"
+  },
+  {
+   "titel": "Stuttgarter Zeitung Anzeigengemeinschaft Preisliste Nr. 53a",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/2b958c5d-6d43-4b3c-822e-a9dea55c3063.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://swm-network.de/wp-content/uploads/2026/11/Mediadaten_Tarif_Ludwigsburg_A4_021126.pdf",
+   "was": "Karte, Auflage"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=010717986",
+   "was": "Erscheinen seit 1908"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Stuttgarter_Nachrichten",
+   "was": "Kopfblatt"
+  },
+  {
+   "url": "https://www.bdzv.de/zeitungen-in-deutschland",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.stuttgarter-nachrichten.de/",
+   "was": "Ausgabenliste E-Paper"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Kennung"
+  }
+ ],
+ "ivw": ["12456"]
+}

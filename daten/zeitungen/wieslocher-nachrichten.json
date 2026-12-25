@@ -1,0 +1,84 @@
+{
+ "id": "wieslocher-nachrichten",
+ "name": "Wieslocher Nachrichten",
+ "weitere_namen": ["Walldorfer Rundschau"],
+ "art": "lokalausgabe",
+ "gehoert_zu": "rhein-neckar-zeitung",
+ "mantel": {
+  "von": "rhein-neckar-zeitung",
+  "text": "Überregionaler Teil der Rhein-Neckar-Zeitung"
+ },
+ "verlag": "Rhein-Neckar-Zeitung GmbH",
+ "gruppe": "Rhein-Neckar-Zeitung",
+ "sitz": {
+  "ort": "Wiesloch",
+  "ags": "08226098"
+ },
+ "website": "https://www.rnz.de/region/rhein-neckar/wiesloch.html",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Rhein-Neckar-Zeitung, seit 1964 nachgewiesen. Im Zeitungskopf stehen die Namen Wieslocher Nachrichten und Walldorfer Rundschau.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Wiesloch",
+   "belegung": "WI",
+   "kern": ["08215064", "08215100", "08226010", "08226046", "08226054", "08226065", "08226095", "08226098", "08226103"],
+   "beleg": [
+    {
+     "titel": "Mediadaten 2026, Preisliste Nr. 78",
+     "url": "https://www.rnz.de/rnzPdf/Mediadaten.pdf",
+     "seite": 19,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten 2026, Preisliste Nr. 78",
+     "url": "https://www.rnz.de/rnzPdf/Mediadaten.pdf",
+     "seite": 9,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Von Östringen gehört die Kernstadt zu dieser Ausgabe, die Ortsteile Odenheim, Tiefenbach und Eichelberg liegen auf der Karte bei den Sinsheimer Nachrichten. Bad Schönborn ist nicht beschriftet, liegt aber vollständig in der farbigen Fläche."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2026, Preisliste Nr. 78",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.rnz.de/rnzPdf/Mediadaten.pdf"
+  },
+  {
+   "titel": "Verbreitungsgebiet und Auflagen (Gesamt-, Haupt- und Landausgabe)",
+   "url": "https://www.rnz.de/rnzPdf/StellenanzeigenPreiseAusgaben.pdf"
+  },
+  {
+   "titel": "E-Paper: Liste der Ausgaben",
+   "url": "https://epaper.rnz.de/epaper/ausgaben/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.rnz.de/epaper/ausgaben/",
+   "was": "Ausgabe vom 24.12.2026 mit diesem Namen im Zeitungskopf"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2243597-9",
+   "was": "Nachweis der Ausgabe"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Rhein-Neckar-Zeitung",
+   "was": "Liste der Ausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1901"],
+ "ivw_notiz": "Die IVW weist nur die Hauptausgabe Heidelberg aus. Sie enthält Heidelberger Nachrichten, Region Heidelberg, Wieslocher Nachrichten, Eberbacher Nachrichten und Bergstraße/Mannheim, Weinheimer Rundschau."
+}

@@ -1,0 +1,96 @@
+{
+ "id": "mosbacher-nachrichten",
+ "name": "Mosbacher Nachrichten",
+ "art": "lokalausgabe",
+ "gehoert_zu": "rhein-neckar-zeitung",
+ "mantel": {
+  "von": "rhein-neckar-zeitung",
+  "text": "Überregionaler Teil der Rhein-Neckar-Zeitung"
+ },
+ "verlag": "Rhein-Neckar-Zeitung GmbH",
+ "gruppe": "Rhein-Neckar-Zeitung",
+ "sitz": {
+  "ort": "Mosbach",
+  "ags": "08225058"
+ },
+ "website": "https://www.rnz.de/region/neckartal-odenwald/mosbach.html",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Rhein-Neckar-Zeitung, seit 1963 nachgewiesen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Mosbach",
+   "belegung": "MO",
+   "kern": ["08125068", "08225002", "08225009", "08225010", "08225024", "08225033", "08225042", "08225052", "08225058", "08225064", "08225067", "08225068", "08225074", "08225113", "08225115", "08225116", "08225117", "08225118"],
+   "auflage": {
+    "verkauft": 9445,
+    "verbreitet": 9601,
+    "gedruckt": 7425,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag",
+    "mo_fr": 9194,
+    "sa": 10722
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2026, Preisliste Nr. 78",
+     "url": "https://www.rnz.de/rnzPdf/Mediadaten.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet und Auflagen Gesamt-, Haupt- und Landausgabe",
+     "url": "https://www.rnz.de/rnzPdf/StellenanzeigenPreiseAusgaben.pdf",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9596,
+  "verbreitet": 9770,
+  "stand": "2025-Q2",
+  "beleg": "Preisliste Nr. 78, Seite 5"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2026, Preisliste Nr. 78",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.rnz.de/rnzPdf/Mediadaten.pdf"
+  },
+  {
+   "titel": "Verbreitungsgebiet und Auflagen (Gesamt-, Haupt- und Landausgabe)",
+   "url": "https://www.rnz.de/rnzPdf/StellenanzeigenPreiseAusgaben.pdf"
+  },
+  {
+   "titel": "E-Paper: Liste der Ausgaben",
+   "url": "https://epaper.rnz.de/epaper/ausgaben/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.rnz.de/epaper/ausgaben/",
+   "was": "Ausgabe vom 24.12.2026 mit diesem Namen im Zeitungskopf"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2205308-6",
+   "was": "Nachweis der Ausgabe"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Rhein-Neckar-Zeitung",
+   "was": "Liste der Ausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1609"]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "wetzlarer-neue-zeitung",
+ "name": "Wetzlarer Neue Zeitung",
+ "kuerzel": "WNZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "allgemeine-zeitung-mainz",
+  "text": "Überregionale Seiten aus der Zentralredaktion der VRM"
+ },
+ "verlag": "VRM Wetzlar GmbH",
+ "gruppe": "VRM",
+ "sitz": {
+  "ort": "Wetzlar",
+  "ags": "06532023"
+ },
+ "website": "https://www.mittelhessen.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die erste Ausgabe erschien am 1. Januar 1946 mit amerikanischer Lizenz. 1952 schloss sich der Verlag mit der Familie Schnitzler zusammen, die den Wetzlarer Anzeiger herausgegeben hatte. Seit 2018 hat die VRM die Mehrheit.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Wetzlarer Neue Zeitung (Stammausgabe)",
+   "belegung": "201E",
+   "kern": ["06531002", "06531009", "06532001", "06532002", "06532003", "06532008", "06532013", "06532014", "06532015", "06532016", "06532018", "06532021", "06532022", "06532023"],
+   "auflage": {
+    "verkauft": 12811,
+    "verbreitet": 12972,
+    "gedruckt": 9835,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "VRM Mediadaten 2027",
+     "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "titel": "VRM Preisliste Nr. 2 2023",
+     "url": "https://anzeigenblatt-kompakt.de/wp-content/uploads/2007_5720_7021_7080_7520_Tarif_2023_A5.pdf",
+     "seite": 19,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte nennt nur größere Orte, ihre Umrisse folgen aber den Gemeindegrenzen. Sie wurde auf die Gemeindegrenzen gelegt. Biebertal und Langgöns im Kreis Gießen liegen im Umriss, Biebertal ist auf der Karte von 2023 beschriftet. Beide haben eine Rubrik auf mittelhessen.de."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 12811,
+  "verbreitet": 12972,
+  "gedruckt": 9835,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Wetzlarer Neue Zeitung (201E)"
+ },
+ "mediadaten": [
+  {
+   "titel": "VRM Mediadaten 2027, Preisliste Nr. 6",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf"
+  },
+  {
+   "titel": "VRM Mediadaten 2026, Preisliste Nr. 5a",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2026.pdf"
+  },
+  {
+   "titel": "VRM Preisliste Nr. 2 von 2023",
+   "gueltig_ab": "2023-01-01",
+   "url": "https://anzeigenblatt-kompakt.de/wp-content/uploads/2007_5720_7021_7080_7520_Tarif_2023_A5.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+   "was": "Ausgaben, Karte, Belegungsnummern"
+  },
+  {
+   "url": "https://www.vrm-abo.de/",
+   "was": "Titel im Abo-Shop im Dezember 2026"
+  },
+  {
+   "url": "https://www.mittelhessen.de/lokales/lahn-dill-kreis/",
+   "was": "Lokale Rubriken der Gemeinden"
+  },
+  {
+   "url": "https://www.mittelhessen.de/lokales/kreis-giessen/",
+   "was": "Rubriken Biebertal und Langgöns"
+  },
+  {
+   "url": "https://epaper.mittelhessen.de/multishelf.act?region=E201",
+   "was": "Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Wetzlarer_Neue_Zeitung",
+   "was": "Gründung, Verleger"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/VRM_Wetzlar",
+   "was": "Titel und Geschichte der Zeitungsgruppe"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["2350"]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "muehlacker-tagblatt",
+ "name": "Mühlacker Tagblatt",
+ "kuerzel": "MT",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "stuttgarter-nachrichten",
+  "text": "Überregionaler Teil von den Stuttgarter Nachrichten (laut Wikipedia; ob das nach dem Verkauf 2026 so bleibt, ist nicht belegt)"
+ },
+ "verlag": "Elser Medien GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Mühlacker",
+  "ags": "08236040"
+ },
+ "website": "https://www.muehlacker-tagblatt.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1890,
+ "geschichte": "1890 als „Dürrmenz-Mühlacker Bote“ gegründet, seit 1911 Tageszeitung im Verlag Elser. Seit Juni 2026 gehört der Verlag über die Südwest Presse Neckar-Alb zur Neuen Pressegesellschaft.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["08236028", "08236033", "08236038", "08236040", "08236050", "08236061", "08236065"],
+   "teile": [
+    {
+     "gemeinde": "08236075",
+     "teil": "Ölbronn, Kleinvillars"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Mühlacker Tagblatt Mediadaten Nr. 69",
+     "url": "https://www.muehlacker-tagblatt.de/MediaImages/Mediadaten/Mediadaten-print-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Karte mit allen Orten. Dürrn, Kieselbronn, Niefern-Öschelbronn, Wurmberg und Gündelbach gehören nur zum Anzeigenblatt „Rundschau“."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 5427,
+  "verbreitet": 6083,
+  "stand": "2025-Q2",
+  "beleg": "Mediadaten Nr. 69, Seite 3"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mühlacker Tagblatt Mediadaten Nr. 69",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.muehlacker-tagblatt.de/MediaImages/Mediadaten/Mediadaten-print-2026.pdf"
+  },
+  {
+   "titel": "Stuttgarter Zeitung Anzeigengemeinschaft Preisliste Nr. 53a",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/2b958c5d-6d43-4b3c-822e-a9dea55c3063.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.muehlacker-tagblatt.de/MediaImages/Mediadaten/Mediadaten-print-2026.pdf",
+   "was": "Karte, Auflage"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2026/npg-kauft-muehlacker-tagblatt",
+   "was": "Übernahme zum 1. Juni 2026"
+  },
+  {
+   "url": "https://www.muehlacker-tagblatt.de/Verlag/Impressum",
+   "was": "Verlag heute"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%BChlacker_Tagblatt",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Stuttgarter_Nachrichten",
+   "was": "Mantel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Kennung"
+  }
+ ],
+ "notiz": "Mediadaten für 2027 waren am 25. Dezember 2026 noch nicht online.",
+ "ivw": ["1228"]
+}

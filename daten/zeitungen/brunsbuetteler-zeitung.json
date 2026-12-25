@@ -26,8 +26,7 @@
   {
    "id": "gesamt",
    "name": "Gesamtausgabe",
-   "kern": ["01051011"],
-   "rand": ["01051003", "01051022", "01051024", "01051064"],
+   "kern": ["01051003", "01051011", "01051022", "01051024", "01051064"],
    "beleg": [
     {
      "titel": "Boyens Medien Gesamtpreisliste 2027",
@@ -43,7 +42,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "In Averlak, Dingen, Eddelak und Kuden liefert der Verlag den Dithmarscher Kurier, auf Wunsch die Brunsbütteler Zeitung. Die Karte nennt das ein Mischgebiet."
+   "notiz": "Averlak, Dingen, Eddelak und Kuden sind auf der Karte ein Mischgebiet mit dem Dithmarscher Kurier. Dort liefert der Verlag die Brunsbütteler Zeitung auf Wunsch, sonst den Kurier."
   }
  ],
  "mediadaten": [

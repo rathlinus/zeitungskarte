@@ -1,0 +1,448 @@
+{
+ "id": "rheinische-post",
+ "name": "Rheinische Post",
+ "weitere_namen": ["Erkelenzer Zeitung", "Hildener Zeitung", "Haaner Zeitung", "Niederbergische Zeitung", "Gladbacher Zeitung", "Rheydter Zeitung", "Grenzland-Kurier", "Der Grafschafter", "Bote für Stadt und Land"],
+ "kuerzel": "RP",
+ "art": "hauptzeitung",
+ "verlag": "Rheinische Post Verlagsgesellschaft mbH",
+ "gruppe": "Rheinische Post Mediengruppe",
+ "sitz": {
+  "ort": "Düsseldorf",
+  "ags": "05111000"
+ },
+ "website": "https://rp-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erschien erstmals am 2. März 1946 mit britischer Lizenz und kam anfangs zweimal in der Woche heraus. Seit 1970 gehört auch die Familie Droste zu den Gesellschaftern.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "duesseldorf",
+   "name": "Düsseldorf",
+   "belegung": "101381",
+   "kern": ["05111000"],
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Preisliste verkauft die Teilausgaben Düsseldorf, Meerbusch, Ratingen, Mettmann und Hilden nur gemeinsam als Bezirksausgabe D (50.994 verkaufte Exemplare im 3. Quartal 2026). Die gestrichelten Grenzen auf ihrer Karte und die Kürzel im Titelkopf zeigen die Teilausgaben. Titelkopf: D/D-S. Im E-Paper gibt es für Mitte/West, Nord und Benrath eigene Fassungen mit derselben Kennung."
+  },
+  {
+   "id": "meerbusch",
+   "name": "Meerbusch",
+   "belegung": "101381",
+   "kern": ["05162022"],
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Preisliste verkauft die Teilausgaben Düsseldorf, Meerbusch, Ratingen, Mettmann und Hilden nur gemeinsam als Bezirksausgabe D (50.994 verkaufte Exemplare im 3. Quartal 2026). Die gestrichelten Grenzen auf ihrer Karte und die Kürzel im Titelkopf zeigen die Teilausgaben. Titelkopf: D-MB. Das übrige Kreisgebiet Neuss gehört zur Neuß-Grevenbroicher Zeitung."
+  },
+  {
+   "id": "ratingen",
+   "name": "Ratingen",
+   "belegung": "101381",
+   "kern": ["05158012", "05158028", "05158032"],
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Preisliste verkauft die Teilausgaben Düsseldorf, Meerbusch, Ratingen, Mettmann und Hilden nur gemeinsam als Bezirksausgabe D (50.994 verkaufte Exemplare im 3. Quartal 2026). Die gestrichelten Grenzen auf ihrer Karte und die Kürzel im Titelkopf zeigen die Teilausgaben. Titelkopf: D-RA."
+  },
+  {
+   "id": "mettmann",
+   "name": "Mettmann (Niederbergische Zeitung)",
+   "belegung": "101381",
+   "kern": ["05158004", "05158024", "05158036"],
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Preisliste verkauft die Teilausgaben Düsseldorf, Meerbusch, Ratingen, Mettmann und Hilden nur gemeinsam als Bezirksausgabe D (50.994 verkaufte Exemplare im 3. Quartal 2026). Die gestrichelten Grenzen auf ihrer Karte und die Kürzel im Titelkopf zeigen die Teilausgaben. Titelkopf: D-ME, Untertitel „Niederbergische Zeitung“."
+  },
+  {
+   "id": "hilden",
+   "name": "Hilden (Hildener Zeitung, Haaner Zeitung)",
+   "belegung": "101381",
+   "kern": ["05158008", "05158016"],
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Preisliste verkauft die Teilausgaben Düsseldorf, Meerbusch, Ratingen, Mettmann und Hilden nur gemeinsam als Bezirksausgabe D (50.994 verkaufte Exemplare im 3. Quartal 2026). Die gestrichelten Grenzen auf ihrer Karte und die Kürzel im Titelkopf zeigen die Teilausgaben. Titelkopf: D-HI, Untertitel „Hildener Zeitung“ und „Haaner Zeitung“."
+  },
+  {
+   "id": "moenchengladbach",
+   "name": "Mönchengladbach (Gladbacher Zeitung, Rheydter Zeitung)",
+   "belegung": "101656",
+   "kern": ["05116000", "05162020"],
+   "rand": ["05162012"],
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    },
+    {
+     "url": "https://epaper.rp-online.de/titles/rheinischepost/14752",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Titelkopf: MG/MG-L, Untertitel „Gladbacher Zeitung“ und „Rheydter Zeitung“. Der Verlag bietet das E-Paper dieser Ausgabe auch unter dem Namen Korschenbroich an, und sie enthält Lokales aus Korschenbroich und Jüchen. Die Karte der Preisliste ordnet beide Orte der Neuß-Grevenbroicher Zeitung zu, deshalb stehen sie auch dort. Die Auflage der Bezirksausgabe MG (18.768 verkaufte Exemplare) enthält die Ausgabe Erkelenz."
+  },
+  {
+   "id": "erkelenz",
+   "name": "Erkelenz (Erkelenzer Zeitung)",
+   "belegung": "101656",
+   "kern": ["05370004", "05370020", "05370036", "05370040"],
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Titelkopf: ERK, Untertitel „Erkelenzer Zeitung“. In der Preisliste Teil der Bezirksausgabe MG, auf deren Karte gestrichelt abgegrenzt. Der übrige Kreis Heinsberg liegt außerhalb der Karte."
+  },
+  {
+   "id": "viersen",
+   "name": "Viersen (Grenzland-Kurier)",
+   "belegung": "100804",
+   "kern": ["05166004", "05166016", "05166020", "05166024", "05166032"],
+   "auflage": {
+    "verkauft": 8667,
+    "verbreitet": 8893,
+    "gedruckt": 7745,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Titelkopf: VIE, Untertitel „Grenzland-Kurier“."
+  },
+  {
+   "id": "krefeld",
+   "name": "Krefeld",
+   "belegung": "101833",
+   "kern": ["05114000", "05166008", "05166012", "05166028", "05166036"],
+   "auflage": {
+    "verkauft": 11328,
+    "verbreitet": 11742,
+    "gedruckt": 9942,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Titelkopf: KR/KK/KL. Im E-Paper auch unter den Namen Kempen und Willich."
+  },
+  {
+   "id": "duisburg",
+   "name": "Duisburg",
+   "belegung": "101657",
+   "kern": ["05112000"],
+   "auflage": {
+    "verkauft": 2453,
+    "verbreitet": 2780,
+    "gedruckt": 2411,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Titelkopf: DU."
+  },
+  {
+   "id": "kleve",
+   "name": "Kleve",
+   "belegung": "105303",
+   "kern": ["05154004", "05154008", "05154016", "05154024", "05154036", "05154040", "05154044", "05154056", "05554032"],
+   "auflage": {
+    "verkauft": 9713,
+    "verbreitet": 10100,
+    "gedruckt": 8781,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Im E-Paper auch unter den Namen Goch und Emmerich, alle drei mit demselben Titelkopf und Inhalt."
+  },
+  {
+   "id": "geldern",
+   "name": "Geldern",
+   "belegung": "101347",
+   "kern": ["05154012", "05154020", "05154028", "05154032", "05154052", "05154060", "05154064"],
+   "auflage": {
+    "verkauft": 6938,
+    "verbreitet": 7156,
+    "gedruckt": 6256,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Titelkopf: GEL/KEV. Im E-Paper auch unter dem Namen Kevelaer."
+  },
+  {
+   "id": "moers",
+   "name": "Moers (Der Grafschafter, Bote für Stadt und Land)",
+   "belegung": "100546",
+   "kern": ["05154048", "05170004", "05170020", "05170024", "05170028", "05170032", "05170040", "05170052"],
+   "auflage": {
+    "verkauft": 7790,
+    "verbreitet": 8172,
+    "gedruckt": 6962,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Titelkopf: MO/XA, Untertitel „Der Grafschafter“ und „Bote für Stadt und Land“. Im E-Paper auch unter dem Namen Xanten. Rheurdt liegt im Kreis Kleve, gehört auf der Karte des Verlags aber zu dieser Ausgabe."
+  },
+  {
+   "id": "wesel-dinslaken",
+   "name": "Wesel-Dinslaken",
+   "belegung": "103131",
+   "kern": ["05170008", "05170012", "05170016", "05170036", "05170044", "05170048"],
+   "auflage": {
+    "verkauft": 5198,
+    "verbreitet": 5668,
+    "gedruckt": 4795,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Titelkopf: WES/DIN. Im E-Paper unter den Namen Wesel und Dinslaken."
+  },
+  {
+   "id": "rhein-wupper",
+   "name": "Rhein-Wupper",
+   "belegung": "100932",
+   "kern": ["05158020", "05158026", "05316000", "05378008", "05378016"],
+   "auflage": {
+    "verkauft": 6982,
+    "verbreitet": 7324,
+    "gedruckt": 6208,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Titelkopf: LA/OP, im E-Paper unter den Namen Langenfeld und Leverkusen. Für Leverkusen nennt die Karte nur „LEV-Opladen“. Die ganze Stadt ist aufgenommen, weil die Ausgabe im E-Paper Leverkusen heißt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 173235,
+  "verbreitet": 179865,
+  "gedruckt": 149155,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, Gesamtausgabe mit Neuß-Grevenbroicher Zeitung, Bergischer Morgenpost, Solinger Morgenpost und Bocholter-Borkener Volksblatt"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027, Preisliste Nr. 91",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf"
+  },
+  {
+   "titel": "Reichweite und Auflagen (Webseite)",
+   "url": "https://rp-media.de/mediadaten/auflagen-und-leser"
+  },
+  {
+   "titel": "Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+   "gueltig_ab": "2026-12-24",
+   "url": "https://epaper.rp-online.de/titles/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.rp-online.de/titles/",
+   "was": "Erscheint aktuell, Lokalausgaben und Titelköpfe vom 24.12.2026"
+  },
+  {
+   "url": "https://rp-online.de/info/impressum/",
+   "was": "Verlag laut Impressum"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.rheinischepostmediengruppe.de/ueber-uns/historie",
+   "was": "Gründung und Geschichte der Mediengruppe"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Rheinische_Post",
+   "was": "Erscheinungstag der ersten Ausgabe, Format"
+  }
+ ],
+ "notiz": "Die Ausgaben folgen den Titelköpfen vom 24.12.2026 und der Karte der Preisliste Nr. 91. Lokale Untertitel wie „Erkelenzer Zeitung“ stehen nur klein unter dem Titel Rheinische Post und haben deshalb keine eigene Datei. An Sonn- und Feiertagen gibt es zusätzlich digitale Ausgaben.",
+ "ivw": ["1041", "1801", "1604", "1726", "1557", "1450", "1552", "1497", "1606", "1745", "1648"],
+ "ivw_notiz": "Die erste Kennung ist die Gesamtausgabe. Darin stecken auch die Neuß-Grevenbroicher Zeitung (19.326), die Bergische Morgenpost (3.477), die Belegung Solingen-Remscheid (2.151) und das Bocholter-Borkener Volksblatt (19.450 verkaufte Exemplare). Die weiteren Kennungen sind die Bezirksausgaben D, MG, VIE, KR, DU, KLE, GEL, MO, WES und OP."
+}

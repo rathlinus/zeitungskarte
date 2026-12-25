@@ -1,0 +1,85 @@
+{
+ "id": "reutlinger-general-anzeiger",
+ "name": "Reutlinger General-Anzeiger",
+ "kuerzel": "GEA",
+ "art": "hauptzeitung",
+ "verlag": "Reutlinger General-Anzeiger Verlags-GmbH + Co. KG",
+ "gruppe": "Reutlinger General-Anzeiger",
+ "sitz": {
+  "ort": "Reutlingen",
+  "ags": "08415061"
+ },
+ "website": "https://www.gea.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1888,
+ "geschichte": "Der Reutlinger General-Anzeiger wurde 1888 gegründet. Der Verlag gehört der Familie Lehari über die Buchhandlung Eugen Lachenmann.",
+ "ausgaben": [
+  {
+   "id": "hauptausgabe",
+   "name": "Hauptausgabe",
+   "belegung": "100341",
+   "kern": ["08116006", "08116063", "08415019", "08415027", "08415034", "08415053", "08415058", "08415060", "08415061", "08415073", "08415080", "08415085", "08415087", "08415089", "08415090", "08415091", "08415092", "08415093", "08416015", "08416022", "08416023", "08416025", "08416026", "08416031", "08417013", "08437031"],
+   "auflage": {
+    "verkauft": 31832,
+    "verbreitet": 32395,
+    "gedruckt": 23139,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 100341"
+   },
+   "beleg": [
+    {
+     "titel": "Prospektbeilagen Verbreitungsgebiet Reutlinger General-Anzeiger",
+     "url": "https://red.gea.de/REST/frontend/download/b2IvMTAvNTQ5MV8xX1ZlcmJyZWl0dW5nc2dlYmlldC5wZGY,/Verbreitungsgebiet.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Reutlinger General-Anzeiger 2027",
+     "url": "https://red.gea.de/REST/frontend/download/b2IvMTEvNTUxMl8xX0dFQV9NZWRpYWRhdGVuXzIwMjdfQTRfUlotV0VCX25ldS5wZGY,/GEA_Mediadaten_2027_A4_RZ-WEB_neu.pdf",
+     "seite": 12,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Gebiete 1 bis 10 der Preisliste sind Teilbelegungen für Prospekte. Die Auflage gilt für die Gesamtausgabe mit beiden Bezirksausgaben. Grabenstetten und Mehrstetten sind auf der Karte ausgespart."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 31832,
+  "verbreitet": 32395,
+  "stand": "2026-Q3",
+  "beleg": "Preisliste Nr. 74, Seite 2"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Reutlinger General-Anzeiger 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://red.gea.de/REST/frontend/download/b2IvMTEvNTUxMl8xX0dFQV9NZWRpYWRhdGVuXzIwMjdfQTRfUlotV0VCX25ldS5wZGY,/GEA_Mediadaten_2027_A4_RZ-WEB_neu.pdf"
+  },
+  {
+   "titel": "Prospektbeilagen Verbreitungsgebiet Reutlinger General-Anzeiger",
+   "url": "https://red.gea.de/REST/frontend/download/b2IvMTAvNTQ5MV8xX1ZlcmJyZWl0dW5nc2dlYmlldC5wZGY,/Verbreitungsgebiet.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://anzeigen.gea.de/gewerblich-inserieren/mediadaten.html",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://www.gea.de/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Reutlinger_General-Anzeiger",
+   "was": "Gründung, Eigentümer, Vollredaktion, Lokalausgaben"
+  }
+ ],
+ "notiz": "Echaz-Bote (Pfullingen) und Metzinger-Uracher General-Anzeiger (Metzingen, Bad Urach, Ermstal) sind Bezirksausgaben mit eigenem Eintrag.",
+ "ivw": ["1263"],
+ "ivw_notiz": "Die IVW weist nur die Gesamtausgabe mit Echaz-Bote und Metzinger-Uracher General-Anzeiger aus."
+}

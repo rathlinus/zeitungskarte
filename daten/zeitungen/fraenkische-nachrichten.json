@@ -1,0 +1,144 @@
+{
+ "id": "fraenkische-nachrichten",
+ "name": "Fränkische Nachrichten",
+ "kuerzel": "FN",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "mannheimer-morgen",
+  "text": "Überregionaler Teil vom Mannheimer Morgen"
+ },
+ "verlag": "Fränkische Nachrichten Verlags-GmbH",
+ "gruppe": "HAAS Mediengruppe",
+ "sitz": {
+  "ort": "Tauberbischofsheim",
+  "ags": "08128115"
+ },
+ "website": "https://www.fnweb.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erscheint seit dem 30. Juli 1946 in Tauberbischofsheim. 2015 übernahm sie die 1791 gegründete Tauber-Zeitung in Bad Mergentheim, die seitdem in der Ausgabe Bad Mergentheim aufgegangen ist.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "tauberbischofsheim",
+   "name": "Tauberbischofsheim",
+   "belegung": "TA",
+   "kern": ["08128006", "08128014", "08128045", "08128047", "08128061", "08128115", "08128128", "08128137", "08128138", "08128139", "09679122", "09679164"],
+   "auflage": {
+    "verkauft": 5492,
+    "verbreitet": 5602,
+    "gedruckt": 5943,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Fränkische Nachrichten Preisliste Nr. 73",
+     "url": "https://www.fnmedia.info/mediadaten/mediadaten_fn/",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Bütthard ist auf der Karte nicht beschriftet, liegt aber vollständig in der Farbe der Ausgabe. Für Neubrunn steht der Ortsteil Böttigheim."
+  },
+  {
+   "id": "bad-mergentheim",
+   "name": "Bad Mergentheim",
+   "belegung": "ME",
+   "kern": ["08126020", "08126056", "08128007", "08128020", "08128058", "08128082", "08128126", "09679118", "09679182", "09679192"],
+   "auflage": {
+    "verkauft": 5197,
+    "verbreitet": 5279,
+    "gedruckt": 5556,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Fränkische Nachrichten Preisliste Nr. 73",
+     "url": "https://www.fnmedia.info/mediadaten/mediadaten_fn/",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Diese Ausgabe trug bis Ende 2017 zusätzlich den Titel Tauber-Zeitung."
+  },
+  {
+   "id": "wertheim",
+   "name": "Wertheim",
+   "belegung": "WE",
+   "kern": ["08128039", "08128064", "08128131", "09677151"],
+   "auflage": {
+    "verkauft": 1893,
+    "verbreitet": 1931,
+    "gedruckt": 2151,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Fränkische Nachrichten Preisliste Nr. 73",
+     "url": "https://www.fnmedia.info/mediadaten/mediadaten_fn/",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "buchen-wallduern",
+   "name": "Buchen/Walldürn",
+   "belegung": "BU",
+   "kern": ["08126045", "08225001", "08225014", "08225032", "08225039", "08225052", "08225060", "08225075", "08225082", "08225091", "08225109", "08225114"],
+   "auflage": {
+    "verkauft": 2503,
+    "verbreitet": 2569,
+    "gedruckt": 2820,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Fränkische Nachrichten Preisliste Nr. 73",
+     "url": "https://www.fnmedia.info/mediadaten/mediadaten_fn/",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Fränkische Nachrichten, Preisliste Nr. 73",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.fnmedia.info/mediadaten/mediadaten_fn/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Fr%C3%A4nkische_Nachrichten",
+   "was": "Gründung, Mantel, Übernahme der Tauber-Zeitung"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2750002-0",
+   "was": "Titelzusatz Tauber-Zeitung bis 30.12.2017"
+  },
+  {
+   "url": "https://www.haas.media/marke/fraenkische-nachrichten/",
+   "was": "Marke der HAAS Mediengruppe"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die Gebiete wurden mit den Gemeindegrenzen abgeglichen, der mittlere Fehler lag bei 0,5 km.",
+ "ivw": ["1301"]
+}

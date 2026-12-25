@@ -1,0 +1,103 @@
+{
+ "id": "herborner-tageblatt",
+ "name": "Herborner Tageblatt",
+ "kuerzel": "HT",
+ "art": "kopfblatt",
+ "gehoert_zu": "wetzlarer-neue-zeitung",
+ "mantel": {
+  "von": "allgemeine-zeitung-mainz",
+  "text": "Überregionale Seiten aus der Zentralredaktion der VRM"
+ },
+ "verlag": "VRM Wetzlar GmbH",
+ "gruppe": "VRM",
+ "sitz": {
+  "ort": "Herborn",
+  "ags": "06532012"
+ },
+ "website": "https://www.mittelhessen.de/lokales/lahn-dill-kreis/herborn/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1848,
+ "geschichte": "Die Zeitung wurde 1848 als Wochenblatt gegründet und trägt seit 1898 ihren heutigen Namen. Seit 1956 gehört sie zum Wetzlarer Verlag. Seit 2016 entsteht sie in einer Redaktion mit der Dill-Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "202E",
+   "kern": ["06532004", "06532005", "06532006", "06532007", "06532009", "06532010", "06532011", "06532012", "06532017", "06532019", "06532020"],
+   "beleg": [
+    {
+     "titel": "VRM Mediadaten 2027",
+     "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "titel": "VRM Preisliste Nr. 2 2023",
+     "url": "https://anzeigenblatt-kompakt.de/wp-content/uploads/2007_5720_7021_7080_7520_Tarif_2023_A5.pdf",
+     "seite": 19,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "niedrig",
+   "notiz": "Der Verlag zeigt und verkauft Dill-Zeitung und Herborner Tageblatt nur gemeinsam als Dill-Block (202E). Eine Aufteilung der Gemeinden zwischen beiden Titeln ist nicht veröffentlicht, deshalb steht bei beiden das ganze Gebiet. Schwerpunkt des Herborner Tageblatts sind laut Wikipedia Herborn und Umgebung."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "VRM Mediadaten 2027, Preisliste Nr. 6",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf"
+  },
+  {
+   "titel": "VRM Mediadaten 2026, Preisliste Nr. 5a",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2026.pdf"
+  },
+  {
+   "titel": "VRM Preisliste Nr. 2 von 2023",
+   "gueltig_ab": "2023-01-01",
+   "url": "https://anzeigenblatt-kompakt.de/wp-content/uploads/2007_5720_7021_7080_7520_Tarif_2023_A5.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+   "was": "Ausgaben, Karte, Belegungsnummern"
+  },
+  {
+   "url": "https://www.vrm-abo.de/",
+   "was": "Titel im Abo-Shop im Dezember 2026"
+  },
+  {
+   "url": "https://www.mittelhessen.de/lokales/lahn-dill-kreis/",
+   "was": "Lokale Rubriken der Gemeinden"
+  },
+  {
+   "url": "https://epaper.mittelhessen.de/multishelf.act?region=E203",
+   "was": "Eigener Titel im E-Paper"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Dill-Zeitung",
+   "was": "Geschichte, Schwerpunkt"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=010139664",
+   "was": "Titel seit 1898"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/VRM_Wetzlar",
+   "was": "Titel und Geschichte der Zeitungsgruppe"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["2351"],
+ "ivw_notiz": "Die IVW weist nur den Dill-Block aus Dill-Zeitung und Herborner Tageblatt aus, deshalb steht hier keine eigene Auflage. Gemeinsam verkauft: 9.586 Exemplare im 3. Quartal 2026."
+}

@@ -1,0 +1,145 @@
+{
+ "id": "badisches-tagblatt",
+ "name": "Badisches Tagblatt",
+ "kuerzel": "BT",
+ "art": "kopfblatt",
+ "gehoert_zu": "badische-neueste-nachrichten",
+ "mantel": {
+  "von": "badische-neueste-nachrichten",
+  "text": "Überregionaler Teil der Badischen Neuesten Nachrichten"
+ },
+ "verlag": "Badische Neueste Nachrichten Badendruck GmbH",
+ "gruppe": "Badische Neueste Nachrichten Badendruck",
+ "sitz": {
+  "ort": "Baden-Baden",
+  "ags": "08211000"
+ },
+ "website": "https://bnn.de/mittelbaden",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1951,
+ "geschichte": "Das Badische Tagblatt entstand 1951 aus dem Badener Tagblatt, das auf ein Anzeigenblatt von 1811 zurückgeht, und dem Rastatter Südwest-Echo. 2021 wurde der Zusammenschluss mit den Badischen Neuesten Nachrichten angekündigt, seit Juli 2023 erscheint es unter deren Dach.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "baden-baden",
+   "name": "Baden-Baden",
+   "belegung": "171",
+   "kern": ["08211000", "08216049"],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 11,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Das Gesamtgebiet zeigt die Karte in Preisliste Nr. 78b, die Teilausgaben nur als Belegung für Beilagen. Sinzheim liegt auf der Karte im Gebiet des Badischen Tagblatts und grenzt an Baden-Baden, auf bnn.de steht es unter Bühl. Der Ortsteil Leiberstung liegt auf der Karte beim Acher- und Bühler Boten."
+  },
+  {
+   "id": "rastatt",
+   "name": "Rastatt",
+   "belegung": "172",
+   "kern": ["08216002", "08216005", "08216006", "08216009", "08216012", "08216022", "08216023", "08216024", "08216033", "08216039", "08216043", "08216052"],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 11,
+     "art": "liste"
+    },
+    {
+     "titel": "Ortsmenü bnn.de Rastatt",
+     "url": "https://bnn.de/mittelbaden/rastatt",
+     "seite": 1,
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Zuordnung zur Teilausgabe nach der Ortsseite Rastatt auf bnn.de, das Gesamtgebiet nach der Karte."
+  },
+  {
+   "id": "murgtal",
+   "name": "Murgtal",
+   "belegung": "173",
+   "kern": ["08216013", "08216015", "08216017", "08216029", "08216059"],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 11,
+     "art": "liste"
+    },
+    {
+     "url": "https://bnn.de/mittelbaden/gaggenau",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Zuordnung zur Teilausgabe nach der Ortsseite Gaggenau auf bnn.de. Herrenwies, Hundsbach, Raumünzach und Kirschbaumwasen (Gemeinde Forbach) liegen auf der Karte im Gebiet des Acher- und Bühler Boten."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 24887,
+  "verbreitet": 24991,
+  "stand": "2025-Q2",
+  "beleg": "Preisliste Nr. 78b, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 78b, Print und Digital 2027",
+   "gueltig_ab": "2027-02-01",
+   "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 78, Print und Digital 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://service.bnn.de/wp-content/uploads/2025/09/BNN_Preisliste_78_2026_Print_und_Digital.pdf"
+  },
+  {
+   "titel": "Verbreitungsgebiet BNN mit Auflage",
+   "url": "https://service.bnn.de/wp-content/uploads/2023/12/Verbreitungsgebiet_BNN_mit_Auflage.pdf"
+  },
+  {
+   "titel": "Ortsseite Rastatt auf bnn.de",
+   "url": "https://bnn.de/mittelbaden/rastatt"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Badisches_Tagblatt",
+   "was": "Gründung, Vorgänger und Zusammenschluss"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Badische_Neueste_Nachrichten",
+   "was": "Titel der Lokalausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["12804"]
+}

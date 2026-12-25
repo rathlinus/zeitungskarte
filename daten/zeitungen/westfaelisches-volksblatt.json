@@ -1,0 +1,162 @@
+{
+ "id": "westfaelisches-volksblatt",
+ "name": "Westfälisches Volksblatt",
+ "weitere_namen": ["Schlänger Zeitung"],
+ "kuerzel": "WV",
+ "art": "kopfblatt",
+ "gehoert_zu": "westfalen-blatt",
+ "mantel": {
+  "von": "westfalen-blatt",
+  "text": "Überregionale Seiten des Westfalen-Blatts, gemeinsam mit den Westfälischen Nachrichten"
+ },
+ "verlag": "Westfalen-Blatt Vereinigte Zeitungsverlage GmbH & Co. KG",
+ "gruppe": "Rheinische Post Mediengruppe",
+ "sitz": {
+  "ort": "Paderborn",
+  "ags": "05774032"
+ },
+ "website": "https://www.westfalen-blatt.de/owl/kreis-paderborn",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1848,
+ "geschichte": "Die Zeitung führt die Jahreszahl 1848 im Wappen des Titelkopfs und stand bis 1933 der Zentrumspartei nahe. 1958 kaufte sie der Verleger des Westfalen-Blatts.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "paderborn",
+   "name": "Paderborn",
+   "belegung": "142",
+   "kern": ["05766064", "05774004", "05774008", "05774012", "05774032"],
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "liste"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfalen-Blatt, Titelköpfe aller 25 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.westfalen-blatt.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Titelkopf lautet „Zeitung für den Kreis Paderborn, Schlänger Zeitung“. Schlangen liegt im Kreis Lippe, hat aber eine eigene Fassung im E-Paper unter diesem Titel. Die Gemeinden, die in den Titelköpfen der beiden anderen Ausgaben stehen, sind dort aufgeführt."
+  },
+  {
+   "id": "bueren-salzkotten",
+   "name": "Büren und Salzkotten",
+   "belegung": "142",
+   "kern": ["05774016", "05774028", "05774036", "05774040"],
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "liste"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfalen-Blatt, Titelköpfe aller 25 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.westfalen-blatt.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Titelkopf lautet „Zeitung für Büren, Salzkotten, Bad Wünnenberg und Lichtenau“. Der Inhalt ist im E-Paper derselbe wie in der Ausgabe Paderborn."
+  },
+  {
+   "id": "delbrueck-hoevelhof",
+   "name": "Delbrück und Hövelhof",
+   "belegung": "142",
+   "kern": ["05774020", "05774024"],
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "liste"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfalen-Blatt, Titelköpfe aller 25 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.westfalen-blatt.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Titelkopf lautet „Zeitung für Delbrück und Hövelhof“. Der Inhalt ist im E-Paper fast derselbe wie in der Ausgabe Paderborn."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 30429,
+  "verbreitet": 32488,
+  "gedruckt": 22667,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "OWL Media Solutions Preisliste Nr. 5",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf"
+  },
+  {
+   "titel": "Titelköpfe aller 25 E-Paper-Ausgaben vom 24.12.2026",
+   "gueltig_ab": "2026-12-24",
+   "url": "https://e-paper.westfalen-blatt.de/titles/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://e-paper.westfalen-blatt.de/titles/paderborn/4788",
+   "was": "Erscheint aktuell, Titelkopf vom 24.12.2026"
+  },
+  {
+   "url": "https://www.westfalen-blatt.de/impressum",
+   "was": "Verlag laut Impressum"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/04_16_2026_Rheinische_Post_WMH.html",
+   "was": "Freigabe der Übernahme durch die Rheinische Post Mediengruppe"
+  },
+  {
+   "url": "https://www.rheinischepostmediengruppe.de/ueber-uns/historie",
+   "was": "Übernahme 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Westfalen-Blatt",
+   "was": "Geschichte bis 1933, Verkauf 1958, Format"
+  },
+  {
+   "url": "https://www.westfalen-blatt.de/verlag/geschaeftsstellen",
+   "was": "Geschäftsstelle in Paderborn"
+  }
+ ],
+ "notiz": "Das Gründungsjahr stützt sich nur auf die Jahreszahl im Titelkopf.",
+ "ivw": ["2003"],
+ "ivw_notiz": "In der IVW-Liste heißt die Belegung „WB Kreis Paderborn (30)“."
+}

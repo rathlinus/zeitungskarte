@@ -1,0 +1,110 @@
+{
+ "id": "murrhardter-zeitung",
+ "name": "Murrhardter Zeitung",
+ "kuerzel": "MZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "backnanger-kreiszeitung",
+ "mantel": {
+  "von": "stuttgarter-nachrichten",
+  "text": "Gemeinsame Redaktion und überregionaler Teil mit der Backnanger Kreiszeitung, deren Mantel von den Stuttgarter Nachrichten kommt"
+ },
+ "verlag": "MZV Murrhardter Zeitungsverlag GmbH & Co. KG",
+ "gruppe": "Zeitungsverlag Waiblingen",
+ "sitz": {
+  "ort": "Murrhardt",
+  "ags": "08119044"
+ },
+ "website": "https://www.murrhardter-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Zeitung ist seit 1896 nachgewiesen, damals im 13. Jahrgang. Seit 1964 arbeitet sie mit der Backnanger Kreiszeitung zusammen, die 2008 die Redaktion übernahm. Im August 2026 kündigte der Zeitungsverlag Waiblingen die Übernahme an. Sie soll bis spätestens 31. Januar 2027 abgeschlossen sein.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "15",
+   "kern": ["08119044"],
+   "auflage": {
+    "verkauft": 1292,
+    "verbreitet": 1324,
+    "gedruckt": 1593,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Crossmedia Preisliste Nr. 60",
+     "url": "https://red.zvw.de/REST/frontend/download/b2IvMi8xMDI0XzFfTWVkaWFkYXRlbl8yMDI3LnBkZg,,/Mediadaten_2027.pdf",
+     "seite": 29,
+     "art": "karte"
+    },
+    {
+     "titel": "Backnanger Kreiszeitung Anzeigenpreisliste Nr. 63",
+     "url": "https://www.bkz.de/CustomImages/downloads/bkz-mediadaten-2026.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Murrhardter Zeitung Anzeigenpreisliste Nr. 56",
+     "url": "https://www.murrhardter-zeitung.de/CustomImages/muz/downloads/muz-mediadaten-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die eigene Preisliste nennt den östlichen Teil des Rems-Murr-Kreises und umkreist auf der Karte nur Murrhardt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 1418,
+  "verbreitet": 1449,
+  "gedruckt": 1718,
+  "stand": "2025-Q2",
+  "beleg": "Anzeigenpreisliste Nr. 56, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "Murrhardter Zeitung, Anzeigenpreisliste Nr. 56",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.murrhardter-zeitung.de/CustomImages/muz/downloads/muz-mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Crossmedia Preisliste Nr. 60",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://red.zvw.de/REST/frontend/download/b2IvMi8xMDI0XzFfTWVkaWFkYXRlbl8yMDI3LnBkZg,,/Mediadaten_2027.pdf"
+  },
+  {
+   "titel": "Backnanger Kreiszeitung, Anzeigenpreisliste Nr. 63",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.bkz.de/CustomImages/downloads/bkz-mediadaten-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ld.zdb-services.de/resource/125638-5",
+   "was": "Ältester Nachweis 1896"
+  },
+  {
+   "url": "https://www.murrhardter-zeitung.de/verlag/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://vszv.de/2026/09/01/die-verlage-in-waiblingen-backnang-und-murrhardt-werden-vereint/",
+   "was": "Übernahme durch den Zeitungsverlag Waiblingen"
+  },
+  {
+   "url": "https://www.bkz.de/nachrichten/in-eigener-sache-drei-verlage-werden-vereint-345149.html",
+   "was": "Übernahme und Zusammenarbeit der Verlage"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Im Impressum steht am 25. Dezember 2026 noch der bisherige Verlag. In der Preisliste 2027 des Zeitungsverlags Waiblingen ist die Zeitung schon enthalten. Dass der Mantel aus Stuttgart kommt, ist aus der gemeinsamen Redaktion mit Backnang abgeleitet.",
+ "ivw": ["1222"]
+}

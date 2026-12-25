@@ -1,0 +1,179 @@
+{
+ "id": "suedwest-presse",
+ "name": "Südwest Presse",
+ "kuerzel": "SWP",
+ "art": "hauptzeitung",
+ "verlag": "Neue Pressegesellschaft mbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Ulm",
+  "ags": "08421000"
+ },
+ "website": "https://www.swp.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Die Zeitung erschien am 10. November 1945 erstmals als Schwäbische Donau-Zeitung mit amerikanischer Lizenz und steht in der Nachfolge des 1859 gegründeten Ulmer Tagblatts. Seit 1968 heißt sie Südwest Presse und liefert den überregionalen Teil für Lokalzeitungen in Württemberg.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "ulm",
+   "name": "Südwest Presse Ulm",
+   "belegung": "13",
+   "kern": ["08135027", "08421000", "08425005", "08425008", "08425011", "08425013", "08425014", "08425017", "08425019", "08425020", "08425022", "08425024", "08425028", "08425031", "08425039", "08425062", "08425064", "08425066", "08425072", "08425075", "08425079", "08425083", "08425084", "08425085", "08425092", "08425097", "08425110", "08425112", "08425130", "08425135", "08425137", "08425138", "08425140", "08425141", "08426031", "08426065", "08426108", "08426125"],
+   "teile": [
+    {
+     "gemeinde": "08425071",
+     "teil": "Machtolsheim, Suppingen"
+    }
+   ],
+   "auflage": {
+    "verkauft": 36392,
+    "verbreitet": 36860,
+    "gedruckt": 33736,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 65, Seite 5; Belegung 13 einschließlich Neu-Ulm und Ehingen (IVW II/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Südwest Presse Ulm 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/d5eabf2e-eede-4f3e-bd1c-dade2216473b.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Südwest Presse Ehingen 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5758e532-9a45-4bb6-b0d9-6ac3e426dba0.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Langenau 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/0b2b5805-fba1-4b35-bdaa-58c906ee729d.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Karte mit Gemeindegrenzen im Kartenabgleich bestimmt (Urteil gut). Der Verlag zeigt die Ausgabe 13 zusammen mit Neu-Ulm und Ehingen; abgezogen sind die Gebiete der Karten für Neu-Ulm und Ehingen. Von Laichingen sind nur Machtolsheim und Suppingen eingefärbt, die Kernstadt ist weiß. Amstetten, Lonsee und Nellingen zeigt der Verlag zugleich für die Geislinger Zeitung."
+  },
+  {
+   "id": "neu-ulm",
+   "name": "Südwest Presse Neu-Ulm",
+   "belegung": "13a",
+   "kern": ["09774119", "09774155", "09775111", "09775115", "09775126", "09775129", "09775134", "09775135", "09775139", "09775143", "09775149", "09775152", "09775162", "09775164"],
+   "auflage": {
+    "verkauft": 7542,
+    "verbreitet": 7658,
+    "gedruckt": 7322,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 65, Seite 5"
+   },
+   "beleg": [
+    {
+     "titel": "Südwest Presse Neu-Ulm 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/4cbe1f33-393f-4ef1-bbe7-6d7c547fdc8e.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Südwest Presse Ulm 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/d5eabf2e-eede-4f3e-bd1c-dade2216473b.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Roggenburg ist auf der Neu-Ulmer Karte nur mit dem Ortsteil Biberach gezeigt, auf der Karte der Ulmer Preisliste ganz eingefärbt."
+  },
+  {
+   "id": "zollernalbkreis",
+   "name": "Südwest Presse Zollernalbkreis",
+   "belegung": "8",
+   "kern": ["08417002", "08417010", "08417014", "08417015", "08417016", "08417022", "08417029", "08417044", "08417045", "08417047", "08417052", "08417054", "08417057", "08417063", "08417071", "08417075", "08417078", "08417079"],
+   "beleg": [
+    {
+     "titel": "Neckar-Alb 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Südwest Presse Gesamt und Teilausgaben 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Verlag zeigt die Kreisausgabe Zollernalbkreis (Belegungen 7 und 8) nur zusammen. Sie umfasst laut Karte den ganzen Kreis. Die Abgrenzung zur Hohenzollerischen Zeitung folgt dem Mittelbereich Hechingen, den diese Zeitung im Untertitel nennt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 36392,
+  "verbreitet": 36860,
+  "gedruckt": 33736,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 65, Seite 5 (Belegung 13: Ulm, Neu-Ulm und Ehingen)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Partnerverbund Gesamt- und Teilbelegung, Preisliste Nr. 65",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf"
+  },
+  {
+   "titel": "Südwest Presse Ulm, Preisliste Nr. 82",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/d5eabf2e-eede-4f3e-bd1c-dade2216473b.pdf"
+  },
+  {
+   "titel": "Südwest Presse Neu-Ulm, Preisliste Nr. 82",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/4cbe1f33-393f-4ef1-bbe7-6d7c547fdc8e.pdf"
+  },
+  {
+   "titel": "Langenau Aktuell, Preisliste Nr. 45",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/0b2b5805-fba1-4b35-bdaa-58c906ee729d.pdf"
+  },
+  {
+   "titel": "Südwest Presse Neckar-Alb, Preisliste Nr. 77",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf"
+  },
+  {
+   "titel": "Südwest Presse Gesamt und Teilausgaben 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/08/10/8caadf05-9af0-42c9-b149-2f0268ab8a47.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.swp.de/impressum/",
+   "was": "Verlag der Südwest Presse"
+  },
+  {
+   "url": "https://epaper.swp.de/",
+   "was": "aktuelle Ausgabenliste"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCdwest_Presse",
+   "was": "Eigentümer, Geschichte, Verbund"
+  },
+  {
+   "url": "https://www.swp.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3D%22Schw%C3%A4bische+Donauzeitung%22",
+   "was": "Titelgeschichte (Zeitschriftendatenbank)"
+  }
+ ],
+ "notiz": "Emeringen und Grundsheim sind auf den Karten für Ulm und Ehingen nicht eingefärbt und fehlen deshalb. Langenau Aktuell und Blaumännle im E-Paper sind Beilagen und keine Tagesausgaben. Das Gründungsjahr der Titelgeschichte folgt Wikipedia.",
+ "ivw": ["1302"],
+ "ivw_notiz": "IVW-Nummer 1302 umfasst Ulm, Neu-Ulm und Ehingen. Die Ausgabe Zollernalbkreis wird mit der Hohenzollerischen Zeitung gemeldet (12920). Die Nummer 2032 ist die Gesamtbelegung mit allen Partnerzeitungen, auch mit verlagsfremden aus Heidenheim, Aalen und Schwäbisch Gmünd."
+}

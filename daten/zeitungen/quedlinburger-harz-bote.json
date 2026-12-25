@@ -27,7 +27,7 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "101507",
-   "kern": ["15085040", "15085090", "15085110", "15085145", "15085235", "15085287", "15085330"],
+   "kern": ["15085040", "15085090", "15085110", "15085145", "15085160", "15085235", "15085287", "15085330"],
    "auflage": {
     "verkauft": 5462,
     "verbreitet": 5957,
@@ -64,7 +64,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Gebiet aus den Karten des Verlags: Einzelkarte der Lokalausgabe (Preisliste 2015) und gemeindegenaue Karte des Anzeigenblatts Super Sonntag, das dieselben Belegungen hat (Juli 2022). Die gröbere Übersichtskarte von 2024 weicht ab: Dort liegt Falkenstein im Gebiet Aschersleben und Selke-Aue im Gebiet Halberstadt der Volksstimme. Selke-Aue steht deshalb bei beiden Zeitungen. Hedersleben ist nur auf der Karte von 2015 genannt, auf den neueren nicht, und fehlt hier. Altenbrak und Wendefurth (Stadt Thale) liegen außerhalb, sie gehören zur Volksstimme in Wernigerode."
+   "notiz": "Gebiet aus den Karten des Verlags: Einzelkarte der Lokalausgabe (Preisliste 2015) und gemeindegenaue Karte des Anzeigenblatts Super Sonntag, das dieselben Belegungen hat (Juli 2022). Die gröbere Übersichtskarte von 2024 weicht ab: Dort liegt Falkenstein im Gebiet Aschersleben und Selke-Aue im Gebiet Halberstadt der Volksstimme. Selke-Aue steht deshalb bei beiden Zeitungen. Hedersleben ist auf der Karte von 2015 genannt. Auf der Karte von 2022 fehlt es in der Fläche, steckt aber im Namen des Verteilbezirks (HESEDI für Hedersleben, Selke-Aue, Ditfurt). 2024 liegt es an der Grenze zum Gebiet Halberstadt und steht deshalb ebenfalls bei beiden Zeitungen. Altenbrak und Wendefurth (Stadt Thale) liegen außerhalb, sie gehören zur Volksstimme in Wernigerode."
   }
  ],
  "auflage_verlag": {

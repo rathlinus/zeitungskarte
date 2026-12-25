@@ -1,4 +1,4 @@
-import type { Ort, Ortsdaten, Schuldaten, SzDetail, Zeitungsdaten } from './typen';
+import type { Ort, Ortsdaten, Schuldaten, SchuldatenDatei, SzLand, Zeitungsdaten } from './typen';
 
 const cache = new Map<string, Promise<unknown>>();
 
@@ -17,8 +17,10 @@ const lade = <T,>(datei: string): Promise<T> => {
 
 export const ladeZeitungen = () => lade<Zeitungsdaten>('zeitungen.json');
 export const ladeOrte = () => lade<Ortsdaten>('orte.json');
-export const ladeSchulzeitungen = () => lade<Schuldaten>('schuelerzeitungen.json');
-export const ladeSchulzeitungDetails = (land: string) => lade<SzDetail[]>(`schuelerzeitungen/${land.toLowerCase()}.json`);
+export const ergaenze = (d: SchuldatenDatei): Schuldaten => ({ ...d, zeitungen: d.zeitungen.map((z) => { const { schule, ort, land, art } = d.punkte[z.punkt]!; return { ...z, schule, ort, land, art }; }) });
+let schuldaten: Promise<Schuldaten> | undefined;
+export const ladeSchulzeitungen = () => (schuldaten ??= lade<SchuldatenDatei>('schuelerzeitungen.json').then(ergaenze, (e: unknown) => { schuldaten = undefined; throw e; }));
+export const ladeSchulzeitungDetails = (land: string) => lade<SzLand>(`schuelerzeitungen/${land.toLowerCase()}.json`);
 
 export const ort = (d: Ortsdaten, i: number): Ort => {
   const k = d.kreise[d.kreis[i]!]!;

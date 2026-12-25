@@ -1,0 +1,79 @@
+{
+ "id": "metzinger-uracher-general-anzeiger",
+ "name": "Metzinger-Uracher General-Anzeiger",
+ "weitere_namen": ["Metzinger/Uracher General-Anzeiger"],
+ "art": "lokalausgabe",
+ "gehoert_zu": "reutlinger-general-anzeiger",
+ "mantel": {
+  "von": "reutlinger-general-anzeiger",
+  "text": "Überregionale Seiten des Reutlinger General-Anzeigers"
+ },
+ "verlag": "Reutlinger General-Anzeiger Verlags-GmbH + Co. KG",
+ "gruppe": "Reutlinger General-Anzeiger",
+ "sitz": {
+  "ort": "Metzingen",
+  "ags": "08415050"
+ },
+ "website": "https://www.gea.de/neckar-alb/neckar-erms/metzingen.html",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Der Metzinger-Uracher General-Anzeiger ist die Bezirksausgabe des Reutlinger General-Anzeigers für Metzingen, Bad Urach und das Ermstal.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["08116036", "08116046", "08415014", "08415029", "08415039", "08415050", "08415062", "08415078", "08415088"],
+   "auflage": {
+    "stand": "2027-01",
+    "quelle": "Preisliste Nr. 74, Seite 12: 794 Prospekte Montag bis Freitag, 828 am Samstag (Belegung, keine Auflagenmeldung)"
+   },
+   "beleg": [
+    {
+     "titel": "Prospektbeilagen Verbreitungsgebiet Reutlinger General-Anzeiger",
+     "url": "https://red.gea.de/REST/frontend/download/b2IvMTAvNTQ5MV8xX1ZlcmJyZWl0dW5nc2dlYmlldC5wZGY,/Verbreitungsgebiet.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Reutlinger General-Anzeiger 2027",
+     "url": "https://red.gea.de/REST/frontend/download/b2IvMTEvNTUxMl8xX0dFQV9NZWRpYWRhdGVuXzIwMjdfQTRfUlotV0VCX25ldS5wZGY,/GEA_Mediadaten_2027_A4_RZ-WEB_neu.pdf",
+     "seite": 12,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet 5 der Preisliste. Grabenstetten ist auf der Karte ausgespart, Römerstein liegt deshalb getrennt."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Reutlinger General-Anzeiger 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://red.gea.de/REST/frontend/download/b2IvMTEvNTUxMl8xX0dFQV9NZWRpYWRhdGVuXzIwMjdfQTRfUlotV0VCX25ldS5wZGY,/GEA_Mediadaten_2027_A4_RZ-WEB_neu.pdf"
+  },
+  {
+   "titel": "Prospektbeilagen Verbreitungsgebiet Reutlinger General-Anzeiger",
+   "url": "https://red.gea.de/REST/frontend/download/b2IvMTAvNTQ5MV8xX1ZlcmJyZWl0dW5nc2dlYmlldC5wZGY,/Verbreitungsgebiet.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://anzeigen.gea.de/gewerblich-inserieren/mediadaten.html",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://www.gea.de/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Reutlinger_General-Anzeiger",
+   "was": "Gründung, Eigentümer, Vollredaktion, Lokalausgaben"
+  }
+ ],
+ "notiz": "Der Verlag schreibt den Titel auch Metzinger/Uracher General-Anzeiger. Ein Gründungsjahr ist nicht belegt.",
+ "ivw": ["1263"],
+ "ivw_notiz": "Die IVW weist nur die Gesamtausgabe mit Echaz-Bote und Metzinger-Uracher General-Anzeiger aus."
+}

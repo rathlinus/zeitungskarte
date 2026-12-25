@@ -1,0 +1,117 @@
+{
+ "id": "hoextersche-zeitung",
+ "name": "Höxtersche Zeitung",
+ "weitere_namen": ["Warburger Kreisblatt"],
+ "art": "lokalausgabe",
+ "gehoert_zu": "westfalen-blatt",
+ "mantel": {
+  "von": "westfalen-blatt",
+  "text": "Überregionale Seiten des Westfalen-Blatts, gemeinsam mit den Westfälischen Nachrichten"
+ },
+ "verlag": "Westfalen-Blatt Vereinigte Zeitungsverlage GmbH & Co. KG",
+ "gruppe": "Rheinische Post Mediengruppe",
+ "sitz": {
+  "ort": "Höxter",
+  "ags": "05762020"
+ },
+ "website": "https://www.westfalen-blatt.de/owl/kreis-hoexter",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Ausgabe des Westfalen-Blatts für den Kreis Höxter hieß bis 1987 „Tageblatt für den Kreis Höxter“ und seit 1988 Höxtersche Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "144",
+   "kern": ["05762004", "05762008", "05762012", "05762016", "05762020", "05762024", "05762028", "05762032", "05762036", "05762040"],
+   "auflage": {
+    "verkauft": 14616,
+    "verbreitet": 15423,
+    "gedruckt": 10828,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "liste"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfalen-Blatt, Titelköpfe aller 25 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.westfalen-blatt.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Alle zehn Gemeinden des Kreises stehen in der Preisliste. Im E-Paper unter den Namen Höxter, Bad Driburg/Brakel und Warburg, alle mit demselben Titelkopf und Inhalt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 14616,
+  "verbreitet": 15423,
+  "gedruckt": 10828,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "OWL Media Solutions Preisliste Nr. 5",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf"
+  },
+  {
+   "titel": "Titelköpfe aller 25 E-Paper-Ausgaben vom 24.12.2026",
+   "gueltig_ab": "2026-12-24",
+   "url": "https://e-paper.westfalen-blatt.de/titles/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://e-paper.westfalen-blatt.de/titles/hoxter/4751",
+   "was": "Erscheint aktuell, Titelkopf vom 24.12.2026"
+  },
+  {
+   "url": "https://www.westfalen-blatt.de/impressum",
+   "was": "Verlag laut Impressum"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/04_16_2026_Rheinische_Post_WMH.html",
+   "was": "Freigabe der Übernahme durch die Rheinische Post Mediengruppe"
+  },
+  {
+   "url": "https://www.rheinischepostmediengruppe.de/ueber-uns/historie",
+   "was": "Übernahme 2026"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=idn%3D01585874X",
+   "was": "Höxtersche Zeitung seit 1988"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=idn%3D015858723",
+   "was": "Vorgänger 1951 bis 1987"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Westfalen-Blatt",
+   "was": "Format"
+  }
+ ],
+ "notiz": "Im großen Titelkopf steht Westfalen-Blatt, darunter „Höxtersche Zeitung“ und „Warburger Kreisblatt“. Das Gründungsjahr ist nicht belegt.",
+ "ivw": ["1531"],
+ "ivw_notiz": "In der IVW-Liste heißt die Belegung „WB Kreis Höxter (40)“."
+}

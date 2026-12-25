@@ -1,0 +1,103 @@
+{
+ "id": "markgraefler-tagblatt",
+ "name": "Markgräfler Tagblatt",
+ "art": "kopfblatt",
+ "gehoert_zu": "die-oberbadische",
+ "mantel": {
+  "von": "schwarzwaelder-bote",
+  "text": "Überregionaler Teil vom Schwarzwälder Boten"
+ },
+ "verlag": "Oberbadisches Verlagshaus Georg Jaumann GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Schopfheim",
+  "ags": "08336081"
+ },
+ "website": "https://www.schwarzwaelder-bote.de/lokales/schopfheim-wiesental/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1864,
+ "geschichte": "Erscheint seit 1864 in Schopfheim und kam 1973 zum Verlagshaus Jaumann in Lörrach. Seit dem 1. Januar 2024 gehört der Verlag ganz zum Schwarzwälder Boten, mit diesem seit 2025 zur Neuen Pressegesellschaft.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "MT",
+   "kern": ["08336004", "08336010", "08336025", "08336034", "08336036", "08336057", "08336079", "08336080", "08336081", "08336087", "08336089", "08336090", "08336094", "08336096", "08336103", "08336106", "08336107"],
+   "beleg": [
+    {
+     "titel": "Die Oberbadische Preisliste Nr. 72/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/8f250b37-650c-4b13-9433-51084b8a5155.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Verlagshaus Jaumann Ortsmenü",
+     "url": "https://web.archive.org/web/20230102191358/https://www.verlagshaus-jaumann.de/",
+     "seite": 1,
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags und die Ortsrubrik Schopfheim der früheren Verlagswebsite nennen dieselben Gemeinden."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 1631,
+  "verbreitet": 1703,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 72/1, Seite 3"
+ },
+ "mediadaten": [
+  {
+   "titel": "Die Oberbadische Preisliste Nr. 72/1",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/8f250b37-650c-4b13-9433-51084b8a5155.pdf"
+  },
+  {
+   "titel": "Die Oberbadische Preisliste Nr. 71/1",
+   "gueltig_ab": "2026-06-01",
+   "url": "https://swm-network.de/wp-content/uploads/2026/06/Preisliste_OV_71_1_2026.pdf"
+  },
+  {
+   "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf"
+  },
+  {
+   "titel": "Verlagshaus Jaumann, Ortsmenü der Website (Archivstand)",
+   "url": "https://web.archive.org/web/20230102191358/https://www.verlagshaus-jaumann.de/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/8f250b37-650c-4b13-9433-51084b8a5155.pdf",
+   "was": "Verlag, Auflage, Karte"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=012006351",
+   "was": "Erscheinen seit 1864"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Die_Oberbadische",
+   "was": "Übernahme 1973"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2023/schwarzwaelder-bote-uebernimmt-oberbadisches-verlagshaus-jaumann",
+   "was": "Übernahme zum 1. Januar 2024"
+  },
+  {
+   "url": "https://epaper.schwarzwaelder-bote.de/",
+   "was": "Eigene Ausgabe im E-Paper"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Kennung"
+  }
+ ],
+ "ivw": ["1285"]
+}

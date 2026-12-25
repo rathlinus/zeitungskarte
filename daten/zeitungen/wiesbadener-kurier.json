@@ -1,0 +1,139 @@
+{
+ "id": "wiesbadener-kurier",
+ "name": "Wiesbadener Kurier",
+ "kuerzel": "WK",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "allgemeine-zeitung-mainz",
+  "text": "Überregionale Seiten aus der Zentralredaktion der VRM"
+ },
+ "verlag": "VRM GmbH & Co. KG",
+ "gruppe": "VRM",
+ "sitz": {
+  "ort": "Wiesbaden",
+  "ags": "06414000"
+ },
+ "website": "https://www.wiesbadener-kurier.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Die erste Ausgabe erschien am 2. Oktober 1945 mit amerikanischer Lizenz. 1965 erwarb die Mainzer Verlagsanstalt, heute VRM, die Zeitung. 2020 ging das Wiesbadener Tagblatt in ihr auf.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "stadt",
+   "name": "Wiesbadener Kurier Stadtausgabe",
+   "belegung": "411",
+   "kern": ["06414000", "06436002", "06436007"],
+   "rand": ["06436006"],
+   "beleg": [
+    {
+     "titel": "VRM Mediadaten 2027",
+     "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+     "seite": 23,
+     "art": "karte"
+    },
+    {
+     "titel": "VRM Preisliste Nr. 2 2023",
+     "url": "https://anzeigenblatt-kompakt.de/wp-content/uploads/2007_5720_7021_7080_7520_Tarif_2023_A5.pdf",
+     "seite": 20,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte nennt nur größere Orte, ihre Umrisse folgen aber den Gemeindegrenzen. Sie wurde auf die Gemeindegrenzen gelegt. Der Umriss umfasst Wiesbaden, Hofheim und Eppstein. Eppstein ist auf der Karte von 2023 in dieser Ausgabe beschriftet. Die Stadtteile Amöneburg, Kastel und Kostheim zeichnet der Verlag bei der Mainzer Ausgabe der Allgemeinen Zeitung ein, der Wiesbadener Kurier hat aber eigene Rubriken für sie. Hochheim hat mit der Hochheimer Zeitung ein eigenes Wochenblatt der VRM. Weil der Kurier eine Rubrik für die Stadt hat, steht sie als Randgebiet hier."
+  },
+  {
+   "id": "untertaunus",
+   "name": "Wiesbadener Kurier Untertaunus - Idsteiner Land",
+   "belegung": "230E",
+   "kern": ["06439001", "06439002", "06439005", "06439006", "06439007", "06439008", "06439011", "06439014", "06439015", "06439016"],
+   "auflage": {
+    "verkauft": 8462,
+    "verbreitet": 8558,
+    "gedruckt": 6961,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "VRM Mediadaten 2027",
+     "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+     "seite": 23,
+     "art": "karte"
+    },
+    {
+     "titel": "VRM Preisliste Nr. 2 2023",
+     "url": "https://anzeigenblatt-kompakt.de/wp-content/uploads/2007_5720_7021_7080_7520_Tarif_2023_A5.pdf",
+     "seite": 20,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte nennt nur größere Orte, ihre Umrisse folgen aber den Gemeindegrenzen. Sie wurde auf die Gemeindegrenzen gelegt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 30193,
+  "verbreitet": 30533,
+  "gedruckt": 25269,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Wiesbadener Kurier (200E)"
+ },
+ "mediadaten": [
+  {
+   "titel": "VRM Mediadaten 2027, Preisliste Nr. 6",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf"
+  },
+  {
+   "titel": "VRM Mediadaten 2026, Preisliste Nr. 5a",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2026.pdf"
+  },
+  {
+   "titel": "VRM Preisliste Nr. 2 von 2023",
+   "gueltig_ab": "2023-01-01",
+   "url": "https://anzeigenblatt-kompakt.de/wp-content/uploads/2007_5720_7021_7080_7520_Tarif_2023_A5.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+   "was": "Ausgaben, Karte, Belegungsnummern"
+  },
+  {
+   "url": "https://www.vrm-abo.de/",
+   "was": "Titel im Abo-Shop im Dezember 2026"
+  },
+  {
+   "url": "https://www.wiesbadener-kurier.de/lokales/kreis-rheingau-taunus/",
+   "was": "Lokale Rubriken der Gemeinden"
+  },
+  {
+   "url": "https://www.wiesbadener-kurier.de/lokales/kreis-main-taunus/",
+   "was": "Rubriken Eppstein, Flörsheim, Hochheim, Hofheim"
+  },
+  {
+   "url": "https://www.wiesbadener-kurier.de/lokales/wiesbaden/",
+   "was": "Rubriken der Stadtteile"
+  },
+  {
+   "url": "https://epaper.wiesbadener-kurier.de/multishelf.act",
+   "was": "Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Wiesbadener_Kurier",
+   "was": "Gründung, Übernahme, Tagblatt"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1322"],
+ "ivw_notiz": "Die Zahl umfasst alle drei Ausgaben, auch den Rheingau Kurier. Die Stadtausgabe weist die IVW nicht einzeln aus."
+}

@@ -20,12 +20,19 @@
   "nur_epaper": []
  },
  "geschichte": "Die Lokalausgabe erscheint unter dem Titelkopf der Märkischen Oderzeitung mit eigenem Untertitel.",
+ "format": "Rheinisches Format",
  "ausgaben": [
   {
    "id": "eberswalde",
    "name": "Barnim-Echo Eberswalde",
    "belegung": "101816",
-   "kern": ["12060012", "12060034", "12060036", "12060045", "12060052", "12060068", "12060092", "12060100", "12060128", "12060149", "12060172", "12060176", "12060185", "12060296"],
+   "kern": ["12060012", "12060034", "12060036", "12060045", "12060052", "12060068", "12060092", "12060100", "12060128", "12060149", "12060161", "12060172", "12060176", "12060185", "12060198", "12060296"],
+   "teile": [
+    {
+     "gemeinde": "12060250",
+     "teil": "Grüntal, Sydow"
+    }
+   ],
    "auflage": {
     "verkauft": 3865,
     "verbreitet": 3935,
@@ -48,13 +55,19 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte des Verlags von 2026 wurde an den Gemeindegrenzen ausgerichtet, ihre Linien folgen den Grenzen der Gemeinden und Ämter. Eine genauere Karte oder Ortsliste des Verlags war nicht zu finden. Die Linie zwischen Eberswalde und Bernau ist grob gezeichnet. Die Gemeinde Schorfheide liegt danach bei Bernau, obwohl ihr größter Ort Finowfurt nahe an Eberswalde liegt."
+   "notiz": "Die Karte des Verlags von 2026 wurde an den Gemeindegrenzen ausgerichtet. Eine genauere Karte oder Ortsliste des Verlags war nicht zu finden. Die Linie zwischen Eberswalde und Bernau teilt die Gemeinde Schorfheide: Der größte Ort Finowfurt, Lichterfelde, Werbellin und Altenhof liegen bei Eberswalde. Auch Melchow und der Norden von Sydower Fließ liegen auf dieser Seite. Die Linie ist um etwa einen Kilometer ungenau."
   },
   {
    "id": "bernau",
    "name": "Barnim-Echo Bernau",
    "belegung": "100656",
-   "kern": ["12060005", "12060020", "12060024", "12060154", "12060161", "12060181", "12060192", "12060198", "12060250", "12060269", "12060280"],
+   "kern": ["12060005", "12060020", "12060024", "12060154", "12060181", "12060192", "12060250", "12060269", "12060280"],
+   "teile": [
+    {
+     "gemeinde": "12060198",
+     "teil": "Groß Schönebeck, Klandorf, Schluft, Eichhorst, Böhmerheide"
+    }
+   ],
    "auflage": {
     "verkauft": 4183,
     "verbreitet": 4293,
@@ -77,7 +90,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte des Verlags von 2026 wurde an den Gemeindegrenzen ausgerichtet, ihre Linien folgen den Grenzen der Gemeinden und Ämter. Eine genauere Karte oder Ortsliste des Verlags war nicht zu finden. Die Linie zwischen Eberswalde und Bernau ist grob gezeichnet. Bei der Gemeinde Schorfheide ist die Zuordnung zu Bernau unsicher."
+   "notiz": "Die Karte des Verlags von 2026 wurde an den Gemeindegrenzen ausgerichtet. Eine genauere Karte oder Ortsliste des Verlags war nicht zu finden. Von der Gemeinde Schorfheide liegt der Westen um Groß Schönebeck bei Bernau, der größte Ort Finowfurt bei Eberswalde. Die Linie ist um etwa einen Kilometer ungenau."
   }
  ],
  "auflage_verlag": {

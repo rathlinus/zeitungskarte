@@ -1,0 +1,99 @@
+{
+ "id": "suedhessen-morgen",
+ "name": "Südhessen Morgen",
+ "kuerzel": "SHM",
+ "art": "kopfblatt",
+ "gehoert_zu": "mannheimer-morgen",
+ "mantel": {
+  "von": "mannheimer-morgen",
+  "text": "Überregionale Seiten vom Mannheimer Morgen"
+ },
+ "verlag": "MANNHEIMER MORGEN GmbH",
+ "gruppe": "HAAS Mediengruppe",
+ "sitz": {
+  "ort": "Lampertheim",
+  "ags": "06431013"
+ },
+ "website": "https://www.mannheimer-morgen.de/suedhessen.html",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1991,
+ "geschichte": "Der Südhessen Morgen ging im Januar 1991 aus den Ausgaben Ried und Viernheim des Mannheimer Morgen hervor. Die Ausgaben Lampertheim und Bürstadt/Biblis wurden im Dezember 2016 zusammengelegt, seit März 2024 gibt es nur noch eine Ausgabe einschließlich Viernheim.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06431003", "06431005", "06431010", "06431013", "06431020"],
+   "auflage": {
+    "verkauft": 4733,
+    "verbreitet": 4802,
+    "gedruckt": 3696,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Südhessen Morgen Mediadaten 2027",
+     "url": "https://www.haas.media/wp-content/uploads/sites/4/2026/12/SHM_Mediadaten_2027.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Bergsträßer Anzeiger Mediadaten 2027",
+     "url": "https://www.haas.media/wp-content/uploads/sites/4/2026/12/BA_Mediadaten_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Südhessen Morgen Mediadaten 2027",
+     "url": "https://www.haas.media/wp-content/uploads/sites/4/2026/12/SHM_Mediadaten_2027.pdf",
+     "seite": 16,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte ist grob. Sie ordnet aber jeden eingezeichneten Ort eindeutig einer Farbe zu. Zum Südhessen Morgen gehören Groß-Rohrheim, Biblis mit Nordheim, Bürstadt, Lampertheim und Viernheim. Die Beilagenseite der Preisliste nennt Biblis, Bürstadt, Lampertheim und Viernheim."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4733,
+  "verbreitet": 4802,
+  "gedruckt": 3696,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Südhessen Morgen Gesamt"
+ },
+ "mediadaten": [
+  {
+   "titel": "Südhessen Morgen, Preisliste Nr. 78",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.haas.media/wp-content/uploads/sites/4/2026/12/SHM_Mediadaten_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.haas.media/wp-content/uploads/sites/4/2026/12/SHM_Mediadaten_2027.pdf",
+   "was": "Erscheinungsweise, Gebiet"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=015902188",
+   "was": "Ausgabe Viernheim 1991 bis 2024"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1322590982",
+   "was": "Eine Ausgabe seit März 2024"
+  },
+  {
+   "url": "https://www.viernheim.de/artikel/detail/News/amtliche-bekanntmachung-hauptsatzung-der-stadt-viernheim.html",
+   "was": "Amtliches Verkündigungsblatt in Viernheim"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["10874"]
+}

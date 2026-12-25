@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { datum, LAENDER, ladeSchulzeitungDetails } from '../daten';
-import type { Schuldaten, Stand, SzDetail, SzKurz } from '../typen';
+import type { Schuldaten, Stand, SzDetail, SzKurz, SzLand } from '../typen';
 import { Verweis } from './Verweis';
 
 export const OHNE_NAMEN = 'Schülerzeitung';
@@ -62,7 +62,7 @@ const RANG: Record<Stand, number> = { aktiv: 0, ruhend: 1, historisch: 2 };
 
 export function SchulTafel({ punkt, id, d }: { punkt: number; id: string | null; d: Schuldaten }) {
   const p = d.punkte[punkt]!;
-  const [details, setDetails] = useState<SzDetail[] | null>(null);
+  const [details, setDetails] = useState<SzLand | null>(null);
   const [fehler, setFehler] = useState(false);
   useEffect(() => {
     let da = true;
@@ -71,6 +71,7 @@ export function SchulTafel({ punkt, id, d }: { punkt: number; id: string | null;
     return () => { da = false; };
   }, [p.land]);
   const alle = d.zeitungen.filter((z) => z.punkt === punkt).toSorted((a, b) => RANG[a.stand] - RANG[b.stand] || (b.bis ?? 0) - (a.bis ?? 0));
+  const s = details?.schulen[punkt];
   const gewaehlt = alle.find((z) => z.id === id) ?? alle[0];
   if (!gewaehlt) return null;
   const andere = alle.filter((z) => z !== gewaehlt);
@@ -78,11 +79,11 @@ export function SchulTafel({ punkt, id, d }: { punkt: number; id: string | null;
     <article>
       <h1>{gewaehlt.name ?? OHNE_NAMEN}</h1>
       <p className="unter">
-        {p.website ? <Aussen href={p.website}>{p.schule}</Aussen> : p.schule}<br />
-        {[p.strasse, [p.plz, p.ort].filter(Boolean).join(' '), LAENDER[p.land] === p.ort ? '' : LAENDER[p.land]].filter(Boolean).join(', ')}
+        {s?.website ? <Aussen href={s.website}>{p.schule}</Aussen> : p.schule}<br />
+        {[s?.strasse, [s?.plz, p.ort].filter(Boolean).join(' '), LAENDER[p.land] === p.ort ? '' : LAENDER[p.land]].filter(Boolean).join(', ')}
       </p>
       {p.ungenau && <p className="hinweis">Der Punkt zeigt den Ort, nicht das Schulgebäude.</p>}
-      <Eintrag z={gewaehlt} x={details?.find((x) => x.id === gewaehlt.id)} />
+      <Eintrag z={gewaehlt} x={details?.zeitungen.find((x) => x.id === gewaehlt.id)} />
       {fehler && <p className="hinweis">Die Einzelheiten ließen sich nicht laden. Prüfe die Verbindung und öffne den Eintrag noch einmal.</p>}
       {andere.length > 0 && (
         <>

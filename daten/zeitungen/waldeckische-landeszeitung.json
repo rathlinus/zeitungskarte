@@ -1,0 +1,113 @@
+{
+ "id": "waldeckische-landeszeitung",
+ "name": "Waldeckische Landeszeitung",
+ "kuerzel": "WLZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Herkunft der überregionalen Seiten nicht belegt"
+ },
+ "verlag": "Wilhelm Bing Druckerei und Verlag GmbH",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Korbach",
+  "ags": "06635015"
+ },
+ "website": "https://www.wlz-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1887,
+ "geschichte": "Die Zeitung erschien am 10. Mai 1887 als Corbacher Zeitung und trägt seit Dezember 1910 ihren heutigen Namen. 2015 kaufte die Medien-Beteiligungsgesellschaft MBG den Verlag von Madsack. Die Frankenberger Zeitung wurde im selben Jahr eingestellt.",
+ "format": "Satzspiegel 431 x 282,5 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "3690",
+   "kern": ["06635002", "06635003", "06635007", "06635008", "06635009", "06635015", "06635016", "06635018", "06635019", "06635020", "06635021", "06635022"],
+   "auflage": {
+    "verkauft": 12139,
+    "verbreitet": 12282,
+    "gedruckt": 11113,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "WLZ Mediadaten 2027",
+     "url": "https://www.wlz-online.de/content/wlz/downloads/pdf/mediadaten_2027_lowres_neu.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "HNA Verbreitungsgebiet 2019",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "HNA Hauptpreisliste Nr. 68",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Titelkarte der Preisliste färbt genau diese zwölf Gemeinden ein. Der südliche Teil des Kreises gehört zur Ausgabe Frankenberg der HNA. Die größere Karte auf Seite 12 zeigt das Gebiet der Direktverteilung und nicht das der Zeitung."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 12139,
+  "verbreitet": 12282,
+  "gedruckt": 11113,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Waldeckische Landeszeitung"
+ },
+ "mediadaten": [
+  {
+   "titel": "WLZ Mediadaten, Preisliste Nr. 65",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.wlz-online.de/content/wlz/downloads/pdf/mediadaten_2027_lowres_neu.pdf"
+  },
+  {
+   "titel": "WLZ Mediadaten 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.wlz-online.de/content/wlz/downloads/pdf/mediadatenwlz26.pdf"
+  },
+  {
+   "titel": "HNA Hauptpreisliste Nr. 68",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf"
+  },
+  {
+   "titel": "HNA Verbreitungsgebiet 2019",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.wlz-online.de/content/wlz/downloads/pdf/mediadaten_2027_lowres_neu.pdf",
+   "was": "Verlag, Erscheinungsweise, Karte"
+  },
+  {
+   "url": "https://www.wlz-online.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.wlz-online.de/",
+   "was": "Lokale Rubriken der Gemeinden"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Waldeckische_Landeszeitung",
+   "was": "Gründung, Verkauf 2015"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1199"]
+}

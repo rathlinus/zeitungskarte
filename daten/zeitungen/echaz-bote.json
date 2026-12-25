@@ -1,0 +1,78 @@
+{
+ "id": "echaz-bote",
+ "name": "Echaz-Bote",
+ "art": "lokalausgabe",
+ "gehoert_zu": "reutlinger-general-anzeiger",
+ "mantel": {
+  "von": "reutlinger-general-anzeiger",
+  "text": "Überregionale Seiten des Reutlinger General-Anzeigers"
+ },
+ "verlag": "Reutlinger General-Anzeiger Verlags-GmbH + Co. KG",
+ "gruppe": "Reutlinger General-Anzeiger",
+ "sitz": {
+  "ort": "Pfullingen",
+  "ags": "08415059"
+ },
+ "website": "https://www.gea.de/neckar-alb/pfullingen-eningen-lichtenstein/pfullingen.html",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Der Echaz-Bote ist die Bezirksausgabe des Reutlinger General-Anzeigers für Pfullingen.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["08415059"],
+   "auflage": {
+    "stand": "2027-01",
+    "quelle": "Preisliste Nr. 74, Seite 12: 2.127 Prospekte Montag bis Freitag, 2.161 am Samstag (Belegung, keine Auflagenmeldung)"
+   },
+   "beleg": [
+    {
+     "titel": "Prospektbeilagen Verbreitungsgebiet Reutlinger General-Anzeiger",
+     "url": "https://red.gea.de/REST/frontend/download/b2IvMTAvNTQ5MV8xX1ZlcmJyZWl0dW5nc2dlYmlldC5wZGY,/Verbreitungsgebiet.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Reutlinger General-Anzeiger 2027",
+     "url": "https://red.gea.de/REST/frontend/download/b2IvMTEvNTUxMl8xX0dFQV9NZWRpYWRhdGVuXzIwMjdfQTRfUlotV0VCX25ldS5wZGY,/GEA_Mediadaten_2027_A4_RZ-WEB_neu.pdf",
+     "seite": 12,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet 6 der Preisliste. Eningen und Lichtenstein bilden dort ein eigenes Gebiet ohne den Titel Echaz-Bote."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Reutlinger General-Anzeiger 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://red.gea.de/REST/frontend/download/b2IvMTEvNTUxMl8xX0dFQV9NZWRpYWRhdGVuXzIwMjdfQTRfUlotV0VCX25ldS5wZGY,/GEA_Mediadaten_2027_A4_RZ-WEB_neu.pdf"
+  },
+  {
+   "titel": "Prospektbeilagen Verbreitungsgebiet Reutlinger General-Anzeiger",
+   "url": "https://red.gea.de/REST/frontend/download/b2IvMTAvNTQ5MV8xX1ZlcmJyZWl0dW5nc2dlYmlldC5wZGY,/Verbreitungsgebiet.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://anzeigen.gea.de/gewerblich-inserieren/mediadaten.html",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://www.gea.de/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Reutlinger_General-Anzeiger",
+   "was": "Gründung, Eigentümer, Vollredaktion, Lokalausgaben"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ist nicht belegt.",
+ "ivw": ["1263"],
+ "ivw_notiz": "Die IVW weist nur die Gesamtausgabe mit Echaz-Bote und Metzinger-Uracher General-Anzeiger aus."
+}

@@ -1,0 +1,106 @@
+{
+ "id": "brettener-nachrichten",
+ "name": "Brettener Nachrichten",
+ "art": "kopfblatt",
+ "gehoert_zu": "badische-neueste-nachrichten",
+ "mantel": {
+  "von": "badische-neueste-nachrichten",
+  "text": "Überregionaler Teil der Badischen Neuesten Nachrichten"
+ },
+ "verlag": "Badische Neueste Nachrichten Badendruck GmbH",
+ "gruppe": "Badische Neueste Nachrichten Badendruck",
+ "sitz": {
+  "ort": "Bretten",
+  "ags": "08215007"
+ },
+ "website": "https://bnn.de/kraichgau/bretten",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Badischen Neuesten Nachrichten, unter diesem Titel seit Januar 1950 nachgewiesen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "bretten",
+   "name": "Bretten",
+   "belegung": "140",
+   "kern": ["08215007", "08215025", "08215040", "08215059", "08215082", "08215089", "08215094", "08236033"],
+   "teile": [
+    {
+     "gemeinde": "08125026",
+     "teil": "Mühlbach"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 11,
+     "art": "liste"
+    },
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "url": "https://bnn.de/kraichgau/bretten",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt nur die gemeinsame Ausgabe 135 Bretten/Nördliche Hardt. Für Prospektbeilagen gibt es die Teilausgabe 140 Bretten. Die Trennung folgt der Ortsseite Bretten auf bnn.de und der Karte der Brettener Woche auf Seite 6, dort liegt auch Walzbachtal. Knittlingen ist mit Freudenstein, Hohenklingen und Kleinvillars auf der Karte genannt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 12783,
+  "verbreitet": 12838,
+  "stand": "2025-Q2",
+  "beleg": "Preisliste Nr. 78b, Seite 4 (Ausgabe 135 Bretten/Nördliche Hardt)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 78b, Print und Digital 2027",
+   "gueltig_ab": "2027-02-01",
+   "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 78, Print und Digital 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://service.bnn.de/wp-content/uploads/2025/09/BNN_Preisliste_78_2026_Print_und_Digital.pdf"
+  },
+  {
+   "titel": "Verbreitungsgebiet BNN mit Auflage",
+   "url": "https://service.bnn.de/wp-content/uploads/2023/12/Verbreitungsgebiet_BNN_mit_Auflage.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ld.zdb-services.de/resource/2862211-X",
+   "was": "Ältester Nachweis 1950"
+  },
+  {
+   "url": "https://service.bnn.de/geschaeftsstellen",
+   "was": "Titelname an der Geschäftsstelle, abgerufen am 25.12.2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Badische_Neueste_Nachrichten",
+   "was": "Titel der Lokalausgabe Bretten"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1416"],
+ "ivw_notiz": "Die IVW weist Bretten und Nördliche Hardt nur zusammen als Ausgabe 135 aus."
+}

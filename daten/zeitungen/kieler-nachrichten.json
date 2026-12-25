@@ -36,6 +36,12 @@
    },
    "beleg": [
     {
+     "titel": "Kieler Nachrichten Anzeigenpreise 2027",
+     "url": "https://kn.2027.mediadaten.online/angebote/kieler-nachrichten/",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
      "titel": "Kieler Nachrichten Karte Gesamtausgabe",
      "url": "https://kn.2027.mediadaten.online/wp-content/uploads/sites/6/2023/11/karte-kn-gesamtausgabe.svg",
      "art": "karte"
@@ -46,8 +52,8 @@
      "art": "auflage"
     }
    ],
-   "sicherheit": "mittel",
-   "notiz": "Die Karte des Verlags für 2027 zeigt nur das Gesamtgebiet. Die Trennlinien darin entsprechen den Ausgaben, sind aber nicht beschriftet. Altenholz und Molfsee sind einzeln umrandet und in der Kartendatei der Stadt Kiel zugeordnet. Kronshagen liegt in der Karte jenseits der Linie und steht deshalb bei der Holsteiner Zeitung."
+   "sicherheit": "hoch",
+   "notiz": "Eigene Karte des Verlags für 2027. Sie schließt Altenholz und Molfsee ein. Kronshagen gehört dort zur Holsteiner Zeitung."
   }
  ],
  "auflage_verlag": {

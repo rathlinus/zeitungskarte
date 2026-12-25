@@ -12,6 +12,28 @@
   "seiten": 28
  },
  {
+  "datei": "aschendorff/2026-12-grevener-zeitung-und-muenstersche-zeitung-titelseiten-der-e-paper-ausgab.png",
+  "titel": "Grevener Zeitung und Münstersche Zeitung, Titelseiten der E-Paper-Ausgaben vom 24.12.2026",
+  "art": "sonstiges",
+  "zeitungen": ["grevener-zeitung", "muenstersche-zeitung"],
+  "gueltig_ab": "2026-12-24",
+  "url": "https://e-paper.muensterschezeitung.de/titles/",
+  "abgerufen": "2026-12-25",
+  "sha256": "4ea1bfaf28feb8d46c7e9b69026c10b0b1ddc5708f3e4c9e89a7350f0fe1cd22",
+  "bytes": 394022
+ },
+ {
+  "datei": "aschendorff/2026-12-westfaelische-nachrichten-titelkoepfe-aller-15-e-paper-ausgaben-vom-24-1.png",
+  "titel": "Westfälische Nachrichten, Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+  "art": "sonstiges",
+  "zeitungen": ["ahlener-zeitung", "tageblatt-fuer-den-kreis-steinfurt", "westfaelische-nachrichten"],
+  "gueltig_ab": "2026-12-24",
+  "url": "https://e-paper.wn.de/titles/",
+  "abgerufen": "2026-12-25",
+  "sha256": "ea6c849c19ba85bd8762824f6a77119ccefedce89e3863c9a4c627fd92e3d1a0",
+  "bytes": 846175
+ },
+ {
   "datei": "aschendorff/2027-01-westfaelische-medien-solutions-mediadaten-2027.pdf",
   "titel": "Westfälische Medien Solutions Mediadaten 2027",
   "art": "preisliste",
@@ -45,6 +67,30 @@
   "sha256": "d2b63d51dc563ae3e4059b4aaaa5eba46094851a53b7492f8010ab069d404576",
   "bytes": 54836,
   "seiten": 4
+ },
+ {
+  "datei": "attenkofer/2026-01-mediadaten-region-sr-la-2026.pdf",
+  "titel": "Mediadaten Region SR/LA 2026",
+  "art": "preisliste",
+  "zeitungen": ["allgemeine-laber-zeitung", "bogener-zeitung", "chamer-zeitung", "dingolfinger-anzeiger", "donau-anzeiger", "donau-post", "hallertauer-zeitung", "koetztinger-zeitung", "landauer-zeitung", "landshuter-zeitung", "moosburger-zeitung", "plattlinger-anzeiger", "regensburger-zeitung", "rottenburger-anzeiger", "straubinger-tagblatt", "viechtacher-anzeiger", "vilsbiburger-zeitung"],
+  "gueltig_ab": "2026-01-01",
+  "url": "https://markt.idowa.de/mediadaten/download/2026/01/22/mediadaten-2026.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "3f7ce4160bc690925a0d3a51336c4b40342b2d361783394fe394cfd73b222d82",
+  "bytes": 6176580,
+  "seiten": 52
+ },
+ {
+  "datei": "attenkofer/2027-01-mediadaten-region-sr-la-2027.pdf",
+  "titel": "Mediadaten Region SR/LA 2027",
+  "art": "preisliste",
+  "zeitungen": ["allgemeine-laber-zeitung", "bogener-zeitung", "chamer-zeitung", "dingolfinger-anzeiger", "donau-anzeiger", "donau-post", "hallertauer-zeitung", "koetztinger-zeitung", "landauer-zeitung", "landshuter-zeitung", "moosburger-zeitung", "plattlinger-anzeiger", "regensburger-zeitung", "rottenburger-anzeiger", "straubinger-tagblatt", "viechtacher-anzeiger", "vilsbiburger-zeitung"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "f6ec6cf7bd95462323dca96f23b72ec9f78117492daa22e79e85267afdf8c11d",
+  "bytes": 17536922,
+  "seiten": 44
  },
  {
   "datei": "badischer-verlag/2026-01-bz-beilagen-bedarfsmengen-2026.pdf",
@@ -1073,6 +1119,30 @@
   "sha256": "763108bfd29311954a5c94df0a9723e7b5340f3c338c75705d6bca70488acd12",
   "bytes": 15341262,
   "seiten": 24
+ },
+ {
+  "datei": "druckerei-fuchs/2026-12-abonnement-und-erscheinungsgebiet-der-schwarzwaelder-post.pdf",
+  "titel": "Abonnement und Erscheinungsgebiet der Schwarzwälder Post",
+  "art": "webseite",
+  "zeitungen": ["schwarzwaelder-post"],
+  "stand": "2026-12-25",
+  "url": "https://schwarzwaelder-post.de/abo/",
+  "abgerufen": "2026-12-25",
+  "sha256": "392469b768e25b02362b37a1fc83ac8c753199f534cd57cc0cf0e601b84372c4",
+  "bytes": 59565,
+  "seiten": 3
+ },
+ {
+  "datei": "druckerei-fuchs/2026-12-werbeanzeige-in-der-schwarzwaelder-post.pdf",
+  "titel": "Werbeanzeige in der Schwarzwälder Post",
+  "art": "webseite",
+  "zeitungen": ["schwarzwaelder-post"],
+  "stand": "2026-12-25",
+  "url": "https://schwarzwaelder-post.de/werbeanzeige-in-der-schwarzwaelder-post/",
+  "abgerufen": "2026-12-25",
+  "sha256": "21269e817a4f0b0be493a4cd9d19cbd06f998779df83c9c864e09b86bab4a1a0",
+  "bytes": 30758,
+  "seiten": 1
  },
  {
   "datei": "dumont/2026-01-koelner-stadt-anzeiger-medien-mediadaten-2026.pdf",
@@ -3448,6 +3518,30 @@
   "seiten": 6
  },
  {
+  "datei": "mediengruppe-bayern/2022-01-mittelbayerische-zeitung-und-rundschau-verbreitungsgebiet.pdf",
+  "titel": "Mittelbayerische Zeitung und Rundschau Verbreitungsgebiet",
+  "art": "verbreitungskarte",
+  "zeitungen": ["bayerwald-echo", "koetztinger-umschau", "mittelbayerische-zeitung", "neumarkter-tagblatt", "woerther-anzeiger"],
+  "gueltig_ab": "2022-01-01",
+  "url": "https://www.mittelbayerische.de/content/download/11091385/file/Verbreitungsgebiet-MZ-RS_01.01.2022.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "96d85b4a34544818b8ed2ac7fdccb716f5778dc052cd29824656377f3ad53af8",
+  "bytes": 1180783,
+  "seiten": 1
+ },
+ {
+  "datei": "mediengruppe-bayern/2026-01-fraenkischer-tag-mediadaten-nr-9a.pdf",
+  "titel": "Fränkischer Tag Mediadaten Nr. 9a",
+  "art": "preisliste",
+  "zeitungen": ["bayerische-rundschau", "coburger-tageblatt", "fraenkischer-tag", "saale-zeitung"],
+  "gueltig_ab": "2026-01-01",
+  "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Mediadaten_Print_MGO_Nr9a_2026.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "be498ebeb77e432155a33391e5389f274a05a3a634cec73eee317f4381786dee",
+  "bytes": 3211735,
+  "seiten": 37
+ },
+ {
   "datei": "mediengruppe-bayern/2026-01-mittelbayerische-zeitung-preisliste-nr-79.pdf",
   "titel": "Mittelbayerische Zeitung Preisliste Nr. 79",
   "art": "preisliste",
@@ -3470,6 +3564,18 @@
   "sha256": "70c811a0872c987e040befde0b183bce0ffa1433f2934d7297aaba8916f4e3d2",
   "bytes": 10009902,
   "seiten": 42
+ },
+ {
+  "datei": "mediengruppe-bayern/2026-01-portfolio-mediengruppe-bayern-2026.pdf",
+  "titel": "Portfolio Mediengruppe Bayern 2026",
+  "art": "sonstiges",
+  "zeitungen": ["alt-neuoettinger-anzeiger", "bayerische-rundschau", "bayerwald-echo", "burghauser-anzeiger", "coburger-tageblatt", "deggendorfer-zeitung", "der-bayerwald-bote", "donaukurier", "eichstaetter-kurier", "fraenkischer-tag", "freilassinger-anzeiger", "grafenauer-anzeiger", "hilpoltsteiner-kurier", "koetztinger-umschau", "landauer-neue-presse", "mittelbayerische-zeitung", "neumarkter-tagblatt", "osterhofener-zeitung", "passauer-neue-presse", "pfaffenhofener-kurier", "plattlinger-zeitung", "reichenhaller-tagblatt", "rottaler-anzeiger", "saale-zeitung", "schrobenhausener-zeitung", "suedostbayerische-rundschau", "traunreuter-anzeiger", "trostberger-tagblatt", "viechtacher-bayerwald-bote", "vilshofener-anzeiger", "woerther-anzeiger"],
+  "gueltig_ab": "2026-01-01",
+  "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "90392d2d545892a5eab2fce75519f1575315a219a8b73b012b0dbe607c78523d",
+  "bytes": 10215856,
+  "seiten": 33
  },
  {
   "datei": "mediengruppe-bayern/2027-01-donaukurier-preisliste-nr-67.pdf",
@@ -3828,6 +3934,66 @@
   "seiten": 20
  },
  {
+  "datei": "neue-pressegesellschaft/2023-01-die-neckarquelle-preisliste-nr-74.pdf",
+  "titel": "Die Neckarquelle Preisliste Nr. 74",
+  "art": "preisliste",
+  "zeitungen": ["die-neckarquelle"],
+  "gueltig_ab": "2023-01-01",
+  "url": "https://web.archive.org/web/20231215204048/https://www.nq-online.de/sites/default/files/static/service/nq_mediadaten.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "76e5b69a05f66229565744f5d7eac276fdcfbba29f2fccb6cd87a6cf69309bd2",
+  "bytes": 3442072,
+  "seiten": 16
+ },
+ {
+  "datei": "neue-pressegesellschaft/2023-01-esslinger-zeitung-ortsmenue.pdf",
+  "titel": "Eßlinger Zeitung Ortsmenü",
+  "art": "webseite",
+  "zeitungen": ["esslinger-zeitung"],
+  "stand": "2023-01-01",
+  "url": "https://web.archive.org/web/20230101090202/https://www.esslinger-zeitung.de/",
+  "abgerufen": "2026-12-25",
+  "sha256": "902cf78b38fb4560ea195a04e8df72c0aeb1540ded601f5184405e1d8fd004a4",
+  "bytes": 1157554,
+  "seiten": 33
+ },
+ {
+  "datei": "neue-pressegesellschaft/2023-01-verlagshaus-jaumann-ortsmenue.pdf",
+  "titel": "Verlagshaus Jaumann Ortsmenü",
+  "art": "webseite",
+  "zeitungen": ["die-oberbadische", "markgraefler-tagblatt", "weiler-zeitung"],
+  "stand": "2023-01-02",
+  "url": "https://web.archive.org/web/20230102191358/https://www.verlagshaus-jaumann.de/",
+  "abgerufen": "2026-12-25",
+  "sha256": "f320ed4a329f00a03153d342f9ad2b3ed0a147ab8522e045ebd30419fb1efc3d",
+  "bytes": 522027,
+  "seiten": 13
+ },
+ {
+  "datei": "neue-pressegesellschaft/2025-01-tarif-leonberg-preisliste-nr-21.pdf",
+  "titel": "Tarif Leonberg Preisliste Nr. 21",
+  "art": "preisliste",
+  "zeitungen": ["leonberger-kreiszeitung", "stuttgarter-nachrichten", "stuttgarter-zeitung"],
+  "gueltig_ab": "2025-01-01",
+  "url": "https://swm-network.de/wp-content/uploads/2025/06/Master-Tarif-Leonberg-2025_170625.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "0cd2312868369a08d682ff3ca74a0612881646b4f1fa915038bc05e68ba9658a",
+  "bytes": 3616800,
+  "seiten": 31
+ },
+ {
+  "datei": "neue-pressegesellschaft/2025-04-tarif-lokal-stuttgart-preisliste-nr-09a.pdf",
+  "titel": "Tarif Lokal Stuttgart Preisliste Nr. 09a",
+  "art": "preisliste",
+  "zeitungen": ["filder-zeitung", "stuttgarter-nachrichten", "stuttgarter-zeitung"],
+  "gueltig_ab": "2025-04-01",
+  "url": "https://swm-network.de/wp-content/uploads/2025/06/Master-Tarif-Stuttgart-2025_170625.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "5caaa2fb370e71045b70b0c472149ab8d161d21773863f7a62dc4d3c68969a45",
+  "bytes": 3976649,
+  "seiten": 32
+ },
+ {
   "datei": "neue-pressegesellschaft/2026-01-bietigheimer-zeitung-2026.pdf",
   "titel": "Bietigheimer Zeitung 2026",
   "art": "preisliste",
@@ -3838,6 +4004,18 @@
   "sha256": "79ab726409834b057688e6a462eab2dcd6b3afb58b05c8e838623876d3464216",
   "bytes": 2021354,
   "seiten": 34
+ },
+ {
+  "datei": "neue-pressegesellschaft/2026-01-muehlacker-tagblatt-mediadaten-nr-69.pdf",
+  "titel": "Mühlacker Tagblatt Mediadaten Nr. 69",
+  "art": "preisliste",
+  "zeitungen": ["muehlacker-tagblatt"],
+  "gueltig_ab": "2026-01-01",
+  "url": "https://www.muehlacker-tagblatt.de/MediaImages/Mediadaten/Mediadaten-print-2026.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "ae603b3f0112409098da937b511742606c986682077b091818ca39c98f500c75",
+  "bytes": 1338373,
+  "seiten": 16
  },
  {
   "datei": "neue-pressegesellschaft/2026-01-suedwest-presse-gesamt-und-teilausgaben-2026.pdf",
@@ -3862,6 +4040,66 @@
   "sha256": "81d39481cecb03d6dc18139e1ded1fb51e2806e9f9141927b976c9748f4b62e3",
   "bytes": 7209569,
   "seiten": 16
+ },
+ {
+  "datei": "neue-pressegesellschaft/2026-01-tarif-esslingen-preisliste-nr-72.pdf",
+  "titel": "Tarif Esslingen Preisliste Nr. 72",
+  "art": "preisliste",
+  "zeitungen": ["cannstatter-zeitung", "esslinger-zeitung"],
+  "gueltig_ab": "2026-01-01",
+  "url": "https://swm-network.de/wp-content/uploads/2026/02/2026_Preisliste_Esslingen_SWM.N_Nr.72.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "dd5dab793c452859ff71300ea4182c50a62ec8344efd0596dfeaa2143dbc3929",
+  "bytes": 4019541,
+  "seiten": 31
+ },
+ {
+  "datei": "neue-pressegesellschaft/2026-01-tarif-lokal-stuttgart-preisliste-nr-10.pdf",
+  "titel": "Tarif Lokal Stuttgart Preisliste Nr. 10",
+  "art": "preisliste",
+  "zeitungen": ["cannstatter-zeitung", "fellbacher-zeitung"],
+  "gueltig_ab": "2026-01-01",
+  "url": "https://swm-network.de/wp-content/uploads/2026/01/2026_Preisliste_Tarif_Lokal_SWM.N_Nr_10.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "5a61b08538d577d88b24acd9a69d9bd4d6a00d6271de2558e7a4be7f960b066e",
+  "bytes": 3960191,
+  "seiten": 32
+ },
+ {
+  "datei": "neue-pressegesellschaft/2026-03-ludwigsburger-kreisausgabe-preisliste-nr-05a.pdf",
+  "titel": "Ludwigsburger Kreisausgabe Preisliste Nr. 05a",
+  "art": "preisliste",
+  "zeitungen": ["marbacher-zeitung", "stuttgarter-nachrichten", "stuttgarter-zeitung"],
+  "gueltig_ab": "2026-03-01",
+  "url": "https://swm-network.de/wp-content/uploads/2026/04/2026_Preisliste_Ludwigsburger_Kreisausgabe_SWM.N_Nr_5a-1.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "bb681aefadb03261f33f6114e9d00176bf91d233dd22576c7878616b154b76dd",
+  "bytes": 3562166,
+  "seiten": 29
+ },
+ {
+  "datei": "neue-pressegesellschaft/2026-06-die-oberbadische-preisliste-nr-71-1.pdf",
+  "titel": "Die Oberbadische Preisliste Nr. 71/1",
+  "art": "preisliste",
+  "zeitungen": ["die-oberbadische", "markgraefler-tagblatt", "weiler-zeitung"],
+  "gueltig_ab": "2026-06-01",
+  "url": "https://swm-network.de/wp-content/uploads/2026/06/Preisliste_OV_71_1_2026.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "569f79316c2faad45fb72eac11e69d2837b0768c07d515539370cf14685a3db4",
+  "bytes": 6612151,
+  "seiten": 14
+ },
+ {
+  "datei": "neue-pressegesellschaft/2026-06-schwarzwaelder-bote-preisliste-nr-81-1.pdf",
+  "titel": "Schwarzwälder Bote Preisliste Nr. 81/1",
+  "art": "preisliste",
+  "zeitungen": ["der-gesellschafter", "die-neckarquelle", "die-oberbadische", "kreisnachrichten-calw", "lahrer-zeitung", "markgraefler-tagblatt", "schwarzwaelder-bote", "weiler-zeitung"],
+  "gueltig_ab": "2026-06-01",
+  "url": "https://swm-network.de/wp-content/uploads/2026/06/SB_Preisliste_Nr81_1_2026.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "db4e32a8f8cdbdbeb3b029c4eff86145821ec83737ec08388a4aa481d912c4e1",
+  "bytes": 3548901,
+  "seiten": 26
  },
  {
   "datei": "neue-pressegesellschaft/2026-10-kreis-esslingen-mit-fildergebiet.pdf",
@@ -3924,6 +4162,66 @@
   "seiten": 43
  },
  {
+  "datei": "neue-pressegesellschaft/2026-10-tarif-esslingen-preisliste-nr-73.pdf",
+  "titel": "Tarif Esslingen Preisliste Nr. 73",
+  "art": "preisliste",
+  "zeitungen": ["esslinger-zeitung"],
+  "gueltig_ab": "2026-10-01",
+  "url": "https://swm-network.de/wp-content/uploads/2026/11/Mediadaten_Tarif_Esslingen_Ulmlayout_A4_021126.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "75969eb56dd4bf3a27445089c3ed4a6ac43800a1110396b91be7f5bbba1ab4b9",
+  "bytes": 9428636,
+  "seiten": 24
+ },
+ {
+  "datei": "neue-pressegesellschaft/2026-10-tarif-kreis-ludwigsburg.pdf",
+  "titel": "Tarif Kreis Ludwigsburg",
+  "art": "preisliste",
+  "zeitungen": ["kornwestheimer-zeitung"],
+  "gueltig_ab": "2026-10-01",
+  "url": "https://swm-network.de/wp-content/uploads/2026/11/Mediadaten_Tarif_Ludwigsburg_A4_021126.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "250f9edca108cf8b85af593c4bad65e7ed1077755bab593b52c66834bd156a0b",
+  "bytes": 9488671,
+  "seiten": 24
+ },
+ {
+  "datei": "neue-pressegesellschaft/2026-10-tarif-kreiszeitung-boeblinger-bote-preisliste-nr-65a.pdf",
+  "titel": "Tarif Kreiszeitung Böblinger Bote Preisliste Nr. 65a",
+  "art": "preisliste",
+  "zeitungen": ["kreiszeitung-boeblinger-bote"],
+  "gueltig_ab": "2026-10-01",
+  "url": "https://swm-network.de/wp-content/uploads/2026/11/Mediadaten_KBB_Ulmlayout_A4_021126.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "bf025630aba823dc6b2686f567d9cd18e1f27054319cbeb2674ba063919a7a18",
+  "bytes": 9493653,
+  "seiten": 25
+ },
+ {
+  "datei": "neue-pressegesellschaft/2026-10-tarif-lokal-stuttgart-preisliste-nr-10b.pdf",
+  "titel": "Tarif Lokal Stuttgart Preisliste Nr. 10b",
+  "art": "preisliste",
+  "zeitungen": ["cannstatter-zeitung", "fellbacher-zeitung"],
+  "gueltig_ab": "2026-10-01",
+  "url": "https://swm-network.de/wp-content/uploads/2026/11/Mediadaten_Tarif_Lokal_Ulmlayout_A4_021126.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "7424bb4fb66e436d7160525a271980f89605c4c9b49174b1365fa583ecf5be0d",
+  "bytes": 9719032,
+  "seiten": 24
+ },
+ {
+  "datei": "neue-pressegesellschaft/2027-01-die-oberbadische-preisliste-nr-72-1.pdf",
+  "titel": "Die Oberbadische Preisliste Nr. 72/1",
+  "art": "preisliste",
+  "zeitungen": ["die-oberbadische", "markgraefler-tagblatt", "weiler-zeitung"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/8f250b37-650c-4b13-9433-51084b8a5155.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "86adfa11ee8ad7e485807ece68d1346a75bb1e07f105569774f01c7df80fc643",
+  "bytes": 4984453,
+  "seiten": 14
+ },
+ {
   "datei": "neue-pressegesellschaft/2027-01-geislinger-zeitung-2027.pdf",
   "titel": "Geislinger Zeitung 2027",
   "art": "preisliste",
@@ -3951,7 +4249,7 @@
   "datei": "neue-pressegesellschaft/2027-01-neckar-alb-2027.pdf",
   "titel": "Neckar-Alb 2027",
   "art": "preisliste",
-  "zeitungen": ["alb-bote-muensingen", "hohenzollerische-zeitung", "metzinger-uracher-volksblatt", "neckar-chronik", "reutlinger-nachrichten"],
+  "zeitungen": ["alb-bote-muensingen", "hohenzollerische-zeitung", "metzinger-uracher-volksblatt", "neckar-chronik", "reutlinger-nachrichten", "schwaebisches-tagblatt"],
   "gueltig_ab": "2027-01-01",
   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf",
   "abgerufen": "2026-12-25",
@@ -3972,6 +4270,18 @@
   "seiten": 22
  },
  {
+  "datei": "neue-pressegesellschaft/2027-01-schwarzwaelder-bote-preisliste-nr-82-1.pdf",
+  "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+  "art": "preisliste",
+  "zeitungen": ["der-gesellschafter", "die-neckarquelle", "die-oberbadische", "kreisnachrichten-calw", "lahrer-zeitung", "markgraefler-tagblatt", "schwarzwaelder-bote", "weiler-zeitung"],
+  "gueltig_ab": "2027-01-01",
+  "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "ca50267999d5bf26793b8de81b9e9d12fbfca1bbf8a43ebdab4d8bb387b04bc8",
+  "bytes": 2968669,
+  "seiten": 26
+ },
+ {
   "datei": "neue-pressegesellschaft/2027-01-suedwest-presse-ehingen-2027.pdf",
   "titel": "Südwest Presse Ehingen 2027",
   "art": "preisliste",
@@ -3987,7 +4297,7 @@
   "datei": "neue-pressegesellschaft/2027-01-suedwest-presse-gesamt-und-teilausgaben-2027.pdf",
   "titel": "Südwest Presse Gesamt und Teilausgaben 2027",
   "art": "preisliste",
-  "zeitungen": ["alb-bote-muensingen", "ehinger-tagblatt", "geislinger-zeitung", "haller-tagblatt", "hohenloher-tagblatt", "hohenzollerische-zeitung", "metzinger-uracher-volksblatt", "neckar-chronik", "neue-wuerttembergische-zeitung", "reutlinger-nachrichten", "rundschau-fuer-den-schwaebischen-wald", "suedwest-presse"],
+  "zeitungen": ["alb-bote-muensingen", "ehinger-tagblatt", "geislinger-zeitung", "haller-tagblatt", "hohenloher-tagblatt", "hohenzollerische-zeitung", "metzinger-uracher-volksblatt", "neckar-chronik", "neue-wuerttembergische-zeitung", "reutlinger-nachrichten", "rundschau-fuer-den-schwaebischen-wald", "schwaebisches-tagblatt", "suedwest-presse"],
   "gueltig_ab": "2027-01-01",
   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf",
   "abgerufen": "2026-12-25",
@@ -4729,6 +5039,17 @@
   "seiten": 43
  },
  {
+  "datei": "owl-media-solutions/2026-12-westfalen-blatt-titelkoepfe-aller-25-e-paper-ausgaben-vom-24-12-2026.png",
+  "titel": "Westfalen-Blatt, Titelköpfe aller 25 E-Paper-Ausgaben vom 24.12.2026",
+  "art": "sonstiges",
+  "zeitungen": ["bielefelder-zeitung", "herforder-kreisblatt", "hoextersche-zeitung", "luebbecker-kreiszeitung", "rahdener-zeitung", "vlothoer-zeitung", "westfaelisches-volksblatt", "westfalen-blatt"],
+  "gueltig_ab": "2026-12-24",
+  "url": "https://e-paper.westfalen-blatt.de/titles/",
+  "abgerufen": "2026-12-25",
+  "sha256": "bb89e6fef9ad11c8ceaff6bb41a4bf3c87856478a5347c976448d39a14383586",
+  "bytes": 1411321
+ },
+ {
   "datei": "owl-media-solutions/2027-01-owl-media-solutions-preisliste-nr-5.pdf",
   "titel": "OWL Media Solutions Preisliste Nr. 5",
   "art": "preisliste",
@@ -5027,6 +5348,29 @@
   "seiten": 20
  },
  {
+  "datei": "rheinische-post/2026-12-rheinische-post-titelkoepfe-aller-34-e-paper-ausgaben-vom-24-12-2026.png",
+  "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+  "art": "sonstiges",
+  "zeitungen": ["bergische-morgenpost", "neuss-grevenbroicher-zeitung", "rheinische-post", "solinger-morgenpost"],
+  "gueltig_ab": "2026-12-24",
+  "url": "https://epaper.rp-online.de/titles/",
+  "abgerufen": "2026-12-25",
+  "sha256": "f19deff2f0350a5c262d371ab5a8957c69184640ba504eb55f1ec967602f5584",
+  "bytes": 2848039
+ },
+ {
+  "datei": "rheinische-post/2026-q2-reichweite-und-auflagen.pdf",
+  "titel": "Reichweite und Auflagen",
+  "art": "auflage",
+  "zeitungen": ["bergische-morgenpost", "neuss-grevenbroicher-zeitung", "rheinische-post", "solinger-morgenpost"],
+  "stand": "2026-Q2",
+  "url": "https://rp-media.de/mediadaten/auflagen-und-leser",
+  "abgerufen": "2026-12-25",
+  "sha256": "263ad543055bf4ba78ec3669df22423ec6586f3695d90c2a91ff38330c478f32",
+  "bytes": 207122,
+  "seiten": 5
+ },
+ {
   "datei": "rheinische-post/2027-01-rheinische-post-mediadaten-2027-preisliste-nr-91.pdf",
   "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
   "art": "preisliste",
@@ -5204,11 +5548,11 @@
   "seiten": 2
  },
  {
-  "datei": "roehm/2026-01-mediadaten-sz-bz-und-wochenblatt-2026.pdf",
-  "titel": "Mediadaten SZ/BZ und Wochenblatt 2026",
+  "datei": "roehm/2026-10-mediadaten-sz-bz-und-wochenblatt-nr-67.pdf",
+  "titel": "Mediadaten SZ/BZ und Wochenblatt Nr. 67",
   "art": "preisliste",
   "zeitungen": ["sindelfinger-zeitung-boeblinger-zeitung"],
-  "gueltig_ab": "2026-01-01",
+  "gueltig_ab": "2026-10-01",
   "url": "https://www.szbz.de/verlagsseiten/mediadaten/Mediadaten_SZBZ_2026.pdf",
   "abgerufen": "2026-12-25",
   "sha256": "fe9d8575aa7ec72dba233dea815346efadba14662aba6f4e7f9323bdc89c938b",
@@ -5312,11 +5656,11 @@
   "seiten": 4
  },
  {
-  "datei": "senner/2026-01-mediadaten-nuertinger-zeitung-wendlinger-zeitung-2026.pdf",
-  "titel": "Mediadaten Nürtinger Zeitung/Wendlinger Zeitung 2026",
+  "datei": "senner/2026-10-mediadaten-nuertinger-zeitung-wendlinger-zeitung-2026.pdf",
+  "titel": "Mediadaten Nürtinger Zeitung/Wendlinger Zeitung, Preisliste Nr. 68",
   "art": "preisliste",
   "zeitungen": ["nuertinger-zeitung", "wendlinger-zeitung"],
-  "gueltig_ab": "2026-01-01",
+  "gueltig_ab": "2026-10-01",
   "url": "https://www.ntz.de/fileadmin/files/anzeigen/mediadaten/2026/Mediadaten_2026.pdf",
   "abgerufen": "2026-12-25",
   "sha256": "a248a66d85169290bc0636a0d9bfe9ba6373aa21b1dff05e91acc5677970424b",

@@ -1,0 +1,85 @@
+{
+ "id": "kreiszeitung-boeblinger-bote",
+ "name": "Kreiszeitung Böblinger Bote",
+ "kuerzel": "KRZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "stuttgarter-nachrichten",
+  "text": "Überregionaler Mantel von den Stuttgarter Nachrichten"
+ },
+ "verlag": "Kreiszeitung Böblinger Bote Wilhelm Schlecht GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Böblingen",
+  "ags": "08115003"
+ },
+ "website": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1825,
+ "geschichte": "Der „Böblinger Bote“ geht auf das Jahr 1825 zurück und heißt seit dem 1. April 1967 „Kreiszeitung Böblinger Bote“. Der Verlag gehört zur Medienholding Süd und mit ihr seit 2025 zur Neuen Pressegesellschaft.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "SKB-KBB",
+   "kern": ["08115001", "08115002", "08115003", "08115004", "08115010", "08115013", "08115015", "08115016", "08115021", "08115022", "08115024", "08115029", "08115034", "08115037", "08115044", "08115045", "08115051", "08115053", "08115054"],
+   "beleg": [
+    {
+     "titel": "Tarif Kreiszeitung Böblinger Bote Preisliste Nr. 65a",
+     "url": "https://swm-network.de/wp-content/uploads/2026/11/Mediadaten_KBB_Ulmlayout_A4_021126.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Karte mit Gemeindegrenzen und allen Ortsnamen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9658,
+  "verbreitet": 9809,
+  "stand": "2025-Q2",
+  "beleg": "Preisliste Nr. 65a, Seite 5"
+ },
+ "mediadaten": [
+  {
+   "titel": "Tarif Kreiszeitung Böblinger Bote 2026/2027, Preisliste Nr. 65a",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://swm-network.de/wp-content/uploads/2026/11/Mediadaten_KBB_Ulmlayout_A4_021126.pdf"
+  },
+  {
+   "titel": "Stuttgarter Zeitung Anzeigengemeinschaft Preisliste Nr. 53a",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/2b958c5d-6d43-4b3c-822e-a9dea55c3063.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://swm-network.de/wp-content/uploads/2026/11/Mediadaten_KBB_Ulmlayout_A4_021126.pdf",
+   "was": "Karte, Auflage, Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreiszeitung_B%C3%B6blinger_Bote",
+   "was": "Gründung, Mantel, Eigentümer"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=010718214",
+   "was": "Name seit 1967"
+  },
+  {
+   "url": "https://epaper.stuttgarter-nachrichten.de/",
+   "was": "Ausgabenliste E-Paper"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Kennung"
+  }
+ ],
+ "notiz": "Die Zeitschriftendatenbank weist den „Böblinger Boten“ ab 1846 nach, davor ein Amts- und Intelligenzblatt. Das Gründungsjahr 1825 nennt Wikipedia.",
+ "ivw": ["1002"]
+}

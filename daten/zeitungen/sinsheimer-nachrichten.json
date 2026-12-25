@@ -1,0 +1,102 @@
+{
+ "id": "sinsheimer-nachrichten",
+ "name": "Sinsheimer Nachrichten",
+ "art": "lokalausgabe",
+ "gehoert_zu": "rhein-neckar-zeitung",
+ "mantel": {
+  "von": "rhein-neckar-zeitung",
+  "text": "Überregionaler Teil der Rhein-Neckar-Zeitung"
+ },
+ "verlag": "Rhein-Neckar-Zeitung GmbH",
+ "gruppe": "Rhein-Neckar-Zeitung",
+ "sitz": {
+  "ort": "Sinsheim",
+  "ags": "08226085"
+ },
+ "website": "https://www.rnz.de/region/sinsheim-kraichgau/sinsheim.html",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Rhein-Neckar-Zeitung. Eine Ausgabe für Elsenz und Kraichgau ist seit Dezember 1945 nachgewiesen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Sinsheim",
+   "belegung": "SI",
+   "kern": ["08125006", "08125026", "08125034", "08125047", "08125049", "08125087", "08215040", "08215082", "08215094", "08215097", "08226017", "08226020", "08226055", "08226058", "08226066", "08226085", "08226091", "08226101", "08226102", "08226106"],
+   "teile": [
+    {
+     "gemeinde": "08215064",
+     "teil": "Odenheim, Tiefenbach, Eichelberg"
+    }
+   ],
+   "auflage": {
+    "verkauft": 8056,
+    "verbreitet": 8228,
+    "gedruckt": 6514,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag",
+    "sa": 9148,
+    "mo_fr": 7841
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2026, Preisliste Nr. 78",
+     "url": "https://www.rnz.de/rnzPdf/Mediadaten.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet und Auflagen Gesamt-, Haupt- und Landausgabe",
+     "url": "https://www.rnz.de/rnzPdf/StellenanzeigenPreiseAusgaben.pdf",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 8205,
+  "verbreitet": 8391,
+  "stand": "2025-Q2",
+  "beleg": "Preisliste Nr. 78, Seite 5"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2026, Preisliste Nr. 78",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.rnz.de/rnzPdf/Mediadaten.pdf"
+  },
+  {
+   "titel": "Verbreitungsgebiet und Auflagen (Gesamt-, Haupt- und Landausgabe)",
+   "url": "https://www.rnz.de/rnzPdf/StellenanzeigenPreiseAusgaben.pdf"
+  },
+  {
+   "titel": "E-Paper: Liste der Ausgaben",
+   "url": "https://epaper.rnz.de/epaper/ausgaben/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.rnz.de/epaper/ausgaben/",
+   "was": "Ausgabe vom 24.12.2026 mit diesem Namen im Zeitungskopf"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/382714-8",
+   "was": "Nachweis der Ausgabe"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Rhein-Neckar-Zeitung",
+   "was": "Liste der Ausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1701"]
+}

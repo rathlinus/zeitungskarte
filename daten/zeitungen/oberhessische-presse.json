@@ -1,0 +1,92 @@
+{
+ "id": "oberhessische-presse",
+ "name": "Oberhessische Presse",
+ "kuerzel": "OP",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "HITZEROTH Druck + Medien GmbH & Co. KG",
+ "gruppe": "Hitzeroth",
+ "sitz": {
+  "ort": "Marburg",
+  "ags": "06534014"
+ },
+ "website": "https://www.op-marburg.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1951,
+ "geschichte": "Die Zeitung entstand 1951 aus der Oberhessischen Zeitung und der Marburger Presse. Der Verlag zählt seine Zeitungstradition ab 1866. 2002 bis 2014 hatte Madsack die Mehrheit, seit 2015 gehört der Verlag wieder ganz der Familie Hitzeroth.",
+ "format": "Satzspiegel 430 x 280 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06534001", "06534002", "06534003", "06534004", "06534005", "06534006", "06534007", "06534008", "06534009", "06534010", "06534011", "06534012", "06534013", "06534014", "06534015", "06534016", "06534017", "06534018", "06534019", "06534020", "06534021", "06534022"],
+   "auflage": {
+    "verkauft": 24844,
+    "verbreitet": 25908,
+    "gedruckt": 14921,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "OP Mediadaten 2027",
+     "url": "https://opmarburg.com/opmarburg/Mediadaten.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "titel": "OP Mediadaten 2027",
+     "url": "https://opmarburg.com/opmarburg/Mediadaten.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags zeigt alle 22 Gemeinden des Kreises Marburg-Biedenkopf. Die frühere Ausgabe Hinterland ging im Juli 2023 in der Hauptausgabe auf."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 24844,
+  "verbreitet": 25908,
+  "gedruckt": 14921,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Oberhessische Presse"
+ },
+ "mediadaten": [
+  {
+   "titel": "OP Mediadaten 2027, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://opmarburg.com/opmarburg/Mediadaten.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://opmarburg.com/opmarburg/Mediadaten.pdf",
+   "was": "Verlag, Karte, Auflage, Partnerschaft mit dem RND"
+  },
+  {
+   "url": "https://www.op-marburg.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1294876031",
+   "was": "Zusammenlegung der Ausgaben im Juli 2023"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Oberhessische_Presse",
+   "was": "Gründung, Eigentümer"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1227"]
+}

@@ -105,6 +105,12 @@ export type SzDetail = {
   notiz?: string;
 };
 
-export type SzPunkt = { lon: number; lat: number; schule: string; strasse?: string; plz?: string; ort: string; land: string; art: string; website?: string; ungenau?: boolean };
+export type SzPunkt = { lon: number; lat: number; schule: string; ort: string; land: string; art: string; ungenau?: boolean };
+
+// Address and website, only needed in the panel. Keyed by point index.
+export type SzSchule = { strasse?: string; plz?: string; website?: string };
+export type SzLand = { schulen: Record<string, SzSchule>; zeitungen: SzDetail[] };
 
 export type Schuldaten = { stand: string; zeitungen: SzKurz[]; punkte: SzPunkt[] };
+// In the file, school, place, state and type stand only once, at the point.
+export type SchuldatenDatei = Omit<Schuldaten, 'zeitungen'> & { zeitungen: Omit<SzKurz, 'schule' | 'ort' | 'land' | 'art'>[] };

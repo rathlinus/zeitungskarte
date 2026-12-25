@@ -1,0 +1,89 @@
+{
+ "id": "haller-tagblatt",
+ "name": "Haller Tagblatt",
+ "kuerzel": "HT",
+ "art": "kopfblatt",
+ "gehoert_zu": "suedwest-presse",
+ "mantel": {
+  "von": "suedwest-presse",
+  "text": "Überregionale Seiten von der Südwest Presse in Ulm"
+ },
+ "verlag": "SÜDWEST PRESSE Hohenlohe GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Schwäbisch Hall",
+  "ags": "08127076"
+ },
+ "website": "https://www.swp.de/lokales/schwaebisch-hall/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1788,
+ "geschichte": "Das Blatt erschien am 1. Juli 1788 erstmals als Hallisches Wochenblatt und heißt seit dem Jahreswechsel 1847/48 Haller Tagblatt. Seit dem 1. Oktober 2012 gehört es ganz der Neuen Pressegesellschaft.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Haller Tagblatt",
+   "belegung": "25",
+   "kern": ["08127009", "08127012", "08127013", "08127043", "08127052", "08127056", "08127059", "08127063", "08127076", "08127086", "08127089", "08127099", "08127100"],
+   "auflage": {
+    "verkauft": 12027,
+    "verbreitet": 12206,
+    "gedruckt": 11695,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 65, Seite 5"
+   },
+   "beleg": [
+    {
+     "titel": "Südwest Presse Hohenlohe 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/b9b537f1-dd8a-4efd-bc8f-428f53e62e8b.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Karte mit Orten und Gebietsgrenzen im Kartenabgleich bestimmt (Urteil gut)."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 12027,
+  "verbreitet": 12206,
+  "gedruckt": 11695,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 65, Seite 5"
+ },
+ "mediadaten": [
+  {
+   "titel": "Südwest Presse Hohenlohe, Preisliste Nr. 13",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/b9b537f1-dd8a-4efd-bc8f-428f53e62e8b.pdf"
+  },
+  {
+   "titel": "Partnerverbund Gesamt- und Teilbelegung, Preisliste Nr. 65",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.swp.de/",
+   "was": "aktuelle Ausgabenliste"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCdwest_Presse",
+   "was": "Eigentümer, Geschichte, Verbund"
+  },
+  {
+   "url": "https://www.swp.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Haller_Tagblatt",
+   "was": "Gründung, Geschichte, Eigentümer"
+  }
+ ],
+ "ivw": ["1278"]
+}

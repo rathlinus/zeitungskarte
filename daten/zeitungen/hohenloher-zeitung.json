@@ -1,0 +1,90 @@
+{
+ "id": "hohenloher-zeitung",
+ "name": "Hohenloher Zeitung",
+ "kuerzel": "HZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "heilbronner-stimme",
+ "mantel": {
+  "von": "heilbronner-stimme",
+  "text": "Überregionale Seiten der Heilbronner Stimme"
+ },
+ "verlag": "Heilbronner Stimme GmbH & Co. KG",
+ "gruppe": "Stimme Mediengruppe",
+ "sitz": {
+  "ort": "Künzelsau",
+  "ags": "08126046"
+ },
+ "website": "https://www.stimme.de/hohenlohe/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Hohenloher Zeitung ist die Ausgabe der Heilbronner Stimme für den Hohenlohekreis. 1955 ging der Kocher- und Jagstbote aus Künzelsau an den Verlag über.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101360",
+   "kern": ["08126011", "08126020", "08126028", "08126039", "08126045", "08126046", "08126047", "08126056", "08126058", "08126060", "08126066", "08126069", "08126072", "08126085", "08126086", "08126094"],
+   "auflage": {
+    "verkauft": 12085,
+    "verbreitet": 12702,
+    "gedruckt": 11293,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 101360",
+    "mo_fr": 11963,
+    "sa": 12715
+   },
+   "beleg": [
+    {
+     "titel": "Prospektbeilagen Heilbronner Stimme 2027",
+     "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Prospektbeilagen_Heilbronner_Stimme_2027.pdf",
+     "seite": 5,
+     "art": "liste"
+    },
+    {
+     "titel": "Mediadaten Heilbronner Stimme 2027",
+     "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Heilbronner_Stimme_Mediadaten_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 12464,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten Nr. 76, Seite 6",
+  "sa": 13342
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Heilbronner Stimme 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Heilbronner_Stimme_Mediadaten_2027.pdf"
+  },
+  {
+   "titel": "Prospektbeilagen Heilbronner Stimme 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Prospektbeilagen_Heilbronner_Stimme_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.stimme-mediengruppe.de/stimme/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://www.stimme.de/service/ueberuns/impressum/",
+   "was": "Verlag, Titel Heilbronner Stimme, Hohenloher Zeitung und Kraichgau Stimme"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Heilbronner_Stimme",
+   "was": "Gründung, Übernahmen, sechs Lokalausgaben seit 2017"
+  }
+ ],
+ "notiz": "Geschäftsstelle laut Mediadaten 2027 in Öhringen, Erscheinungsort laut IVW Künzelsau. Ein Gründungsjahr des Titels ist nicht belegt.",
+ "ivw": ["1564"]
+}

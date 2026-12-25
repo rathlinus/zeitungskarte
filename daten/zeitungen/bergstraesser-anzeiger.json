@@ -1,0 +1,93 @@
+{
+ "id": "bergstraesser-anzeiger",
+ "name": "Bergsträßer Anzeiger",
+ "kuerzel": "BA",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "mannheimer-morgen",
+  "text": "Überregionale Seiten vom Mannheimer Morgen"
+ },
+ "verlag": "Verlag Wilhelm Heß & Co. GmbH",
+ "gruppe": "HAAS Mediengruppe",
+ "sitz": {
+  "ort": "Bensheim",
+  "ags": "06431002"
+ },
+ "website": "https://www.bergstraesser-anzeiger.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1832,
+ "geschichte": "Die Zeitung geht auf das Jahr 1832 zurück und hieß bis 1968 Bergsträßer Anzeigeblatt. Heute gehört sie zur HAAS Mediengruppe.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06431002", "06431006", "06431011", "06431014", "06431015", "06431016", "06431022"],
+   "auflage": {
+    "verkauft": 9024,
+    "verbreitet": 9133,
+    "gedruckt": 6776,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Bergsträßer Anzeiger Mediadaten 2027",
+     "url": "https://www.haas.media/wp-content/uploads/sites/4/2026/12/BA_Mediadaten_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Südhessen Morgen Mediadaten 2027",
+     "url": "https://www.haas.media/wp-content/uploads/sites/4/2026/12/SHM_Mediadaten_2027.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte ist grob. Sie ordnet aber jeden eingezeichneten Ort eindeutig einer Farbe zu. Zum Bergsträßer Anzeiger gehören Zwingenberg, Bensheim, Einhausen, Lorsch, Heppenheim, Lautertal und Lindenfels. Hähnlein ist nur am Rand beschriftet und liegt außerhalb der Fläche."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9024,
+  "verbreitet": 9133,
+  "gedruckt": 6776,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Bergsträßer Anzeiger"
+ },
+ "mediadaten": [
+  {
+   "titel": "Bergsträßer Anzeiger, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.haas.media/wp-content/uploads/sites/4/2026/12/BA_Mediadaten_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.haas.media/wp-content/uploads/sites/4/2026/12/BA_Mediadaten_2027.pdf",
+   "was": "Verlag, Erscheinungsweise, Gebiet"
+  },
+  {
+   "url": "https://www.haas.media/marke/bergstraesser-anzeiger/",
+   "was": "Gründungsjahr 1832"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=010140123",
+   "was": "Titelgeschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Mannheimer_Morgen",
+   "was": "Mantel vom Mannheimer Morgen"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die IVW nennt den Verlag „Verlag W. Hess & Co. GmbH“, die Preisliste „Wilhelm Heß & Co. GmbH“.",
+ "ivw": ["1005"]
+}

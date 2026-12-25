@@ -1,0 +1,100 @@
+{
+ "id": "grevener-zeitung",
+ "name": "Grevener Zeitung",
+ "kuerzel": "GZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "muenstersche-zeitung",
+ "mantel": {
+  "von": "westfaelische-nachrichten",
+  "text": "Der Lokalteil kommt von den Westfälischen Nachrichten, die überregionalen Seiten entsprechen der Münsterschen Zeitung"
+ },
+ "verlag": "Münstersche Zeitung GmbH",
+ "gruppe": "Rheinische Post Mediengruppe",
+ "sitz": {
+  "ort": "Greven",
+  "ags": "05566012"
+ },
+ "website": "https://www.muensterschezeitung.de/mz/lokales/staedte/greven",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Zeitung ist die Ausgabe der Münsterschen Zeitung für Greven und Saerbeck. Die Zeitschriftendatenbank weist sie unter diesem Namen seit 1978 nach. Seit November 2014 erscheint sie bei Aschendorff.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "10145",
+   "kern": ["05566012", "05566080"],
+   "beleg": [
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 29,
+     "art": "liste"
+    },
+    {
+     "titel": "Grevener Zeitung und Münstersche Zeitung, Titelseiten der E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.muensterschezeitung.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Titelkopf nennt Greven, Reckenfeld, Gimbte und Saerbeck, das deckt sich mit Karte und Ortsverzeichnis."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Westfälische Medien Solutions Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf"
+  },
+  {
+   "titel": "Zeitungsgruppe Münsterland Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.zgm-muensterland.de/wp-content/uploads/2026/12/ZGM_Mediadaten_2027_20261119.pdf"
+  },
+  {
+   "titel": "Grevener Zeitung und Münstersche Zeitung, Titelseiten vom 24.12.2026",
+   "gueltig_ab": "2026-12-24",
+   "url": "https://e-paper.muensterschezeitung.de/titles/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://e-paper.muensterschezeitung.de/titles/",
+   "was": "Erscheint aktuell, eigener Titelkopf „Grevener Zeitung, Münstersche Zeitung“ vom 24.12.2026"
+  },
+  {
+   "url": "https://www.muensterschezeitung.de/impressum",
+   "was": "Verlag der Münsterschen Zeitung"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/04_16_2026_Rheinische_Post_WMH.html",
+   "was": "Freigabe der Übernahme durch die Rheinische Post Mediengruppe"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=idn%3D015685640",
+   "was": "Nachweis der Zeitschriftendatenbank 1978 bis 2014, 108. Jahrgang 1978"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=idn%3D1062729633",
+   "was": "Seit November 2014, Zeitung für Greven, Reckenfeld, Gimbte, Saerbeck"
+  }
+ ],
+ "notiz": "Der Titel gehört zur Münsterschen Zeitung, nicht zu den Westfälischen Nachrichten: So steht es im Titelkopf und in der Zeitschriftendatenbank. Das Gründungsjahr ist nicht belegt, 1978 zählte die Zeitung den 108. Jahrgang.",
+ "ivw": ["10305"],
+ "ivw_notiz": "Die IVW weist „WN/Grevener Zeitung (10145)“ nur gemeinsam aus: 5.495 verkaufte und 5.969 verbreitete Exemplare im 3. Quartal 2026."
+}

@@ -1,5 +1,5 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import type { Ausgabe, SzDetail, SzKurz, SzPunkt, Zeitung } from '../src/typen';
+import type { Ausgabe, SzDetail, SzKurz, SzLand, SzPunkt, SzSchule, Zeitung } from '../src/typen';
 
 export type RohAusgabe = {
   id: string; name: string; belegung?: string; bundesweit?: boolean; kern?: string[]; rand?: string[]; teile?: { gemeinde: string; teil?: string }[];
@@ -40,16 +40,17 @@ export function liesGruppen(zeitungen: RohZeitung[]): RohGruppe[] {
 
 type RohSchulzeitung = SzDetail & Omit<SzKurz, 'punkt'> & { schuleId: string };
 export function liesSchulzeitungen() {
-  const kurz: SzKurz[] = [], punkte: SzPunkt[] = [], details: Record<string, SzDetail[]> = {};
+  const kurz: SzKurz[] = [], punkte: SzPunkt[] = [], details: Record<string, SzLand> = {};
   if (existsSync('daten/schuelerzeitungen')) for (const f of readdirSync('daten/schuelerzeitungen').filter((x) => x.endsWith('.json')).sort()) {
     const land = f.slice(0, -5).toUpperCase();
-    const { schulen, zeitungen } = json<{ schulen: Record<string, SzPunkt>; zeitungen: RohSchulzeitung[] }>(`daten/schuelerzeitungen/${f}`);
+    const { schulen, zeitungen } = json<{ schulen: Record<string, SzPunkt & SzSchule>; zeitungen: RohSchulzeitung[] }>(`daten/schuelerzeitungen/${f}`);
     const nr = new Map<string, number>();
-    details[land] = zeitungen.map(({ schuleId, name, schule, ort, land: l, art, stand, bis, von, medium, ...d }) => {
-      if (!nr.has(schuleId)) { nr.set(schuleId, punkte.length); punkte.push(schulen[schuleId]!); }
+    const adressen: SzLand['schulen'] = {};
+    details[land] = { schulen: adressen, zeitungen: zeitungen.map(({ schuleId, name, schule, ort, land: l, art, stand, bis, von, medium, ...d }) => {
+      if (!nr.has(schuleId)) { const { strasse, plz, website, ...punkt } = schulen[schuleId]!; nr.set(schuleId, punkte.length); adressen[punkte.length] = { strasse, plz, website }; punkte.push(punkt); }
       kurz.push({ id: d.id, name, schule, ort, land: l, art, stand, bis, von, medium, punkt: nr.get(schuleId)! });
       return d;
-    });
+    }) };
   }
   return { kurz, punkte, details };
 }

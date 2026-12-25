@@ -1,6 +1,6 @@
 // Builds the files the app loads (public/daten) from the data in daten/.
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
-import type { Gruppe, Ortsdaten, Schuldaten, SzDetail, Zeitung, Zeitungsdaten } from '../src/typen';
+import type { Gruppe, Ortsdaten, SchuldatenDatei, Zeitung, Zeitungsdaten } from '../src/typen';
 import { faerbe, punkte } from './gebiete';
 import { liesGemeinden, liesGruppen, liesSchulzeitungen, liesZeitungen, slug } from './lesen';
 
@@ -80,11 +80,12 @@ schreibe('zeitungen.csv', csv([
 ]));
 
 const { kurz, punkte: pt, details } = liesSchulzeitungen();
-schreibe('schuelerzeitungen.json', { stand, zeitungen: kurz, punkte: pt } satisfies Schuldaten);
-for (const [l, d] of Object.entries(details) as [string, SzDetail[]][]) schreibe(`schuelerzeitungen/${l.toLowerCase()}.json`, d);
-const det = new Map(Object.values(details).flat().map((d) => [d.id, d]));
+schreibe('schuelerzeitungen.json', { stand, zeitungen: kurz.map(({ schule: _s, ort: _o, land: _l, art: _a, ...z }) => z), punkte: pt } satisfies SchuldatenDatei);
+for (const [l, d] of Object.entries(details)) schreibe(`schuelerzeitungen/${l.toLowerCase()}.json`, d);
+const det = new Map(Object.values(details).flatMap((d) => d.zeitungen).map((d) => [d.id, d]));
+const adresse = Object.assign({}, ...Object.values(details).map((d) => d.schulen)) as (typeof details)[string]['schulen'];
 schreibe('schuelerzeitungen.csv', csv([
   ['id', 'name', 'schule', 'schulart', 'strasse', 'plz', 'ort', 'land', 'lat', 'lon', 'stand', 'gegruendet', 'erster_nachweis', 'letzter_nachweis', 'medium', 'erscheint', 'website', 'instagram', 'schulwebsite', 'quellen'],
-  ...kurz.map((z) => { const p = pt[z.punkt]!, d = det.get(z.id); return [z.id, z.name, z.schule, z.art, p.strasse, p.plz, z.ort, z.land, p.lat, p.lon, z.stand, d?.gegruendet, d?.ersterNachweis, d?.letzterNachweis, z.medium, d?.erscheint, d?.links?.website, d?.links?.instagram, p.website, d?.quellen.map((q) => q.url).join(' ')]; }),
+  ...kurz.map((z) => { const p = pt[z.punkt]!, s = adresse[z.punkt]!, d = det.get(z.id); return [z.id, z.name, z.schule, z.art, s.strasse, s.plz, z.ort, z.land, p.lat, p.lon, z.stand, d?.gegruendet, d?.ersterNachweis, d?.letzterNachweis, z.medium, d?.erscheint, d?.links?.website, d?.links?.instagram, s.website, d?.quellen.map((q) => q.url).join(' ')]; }),
 ]));
 console.log(`${zeitungen.length} Zeitungen, ${gruppen.length} Gruppen, ${kurz.length} Schülerzeitungen an ${pt.length} Schulen`, readdirSync(ZIEL).join(' '));

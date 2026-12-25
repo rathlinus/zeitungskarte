@@ -1,0 +1,90 @@
+{
+ "id": "kraichgau-stimme",
+ "name": "Kraichgau Stimme",
+ "kuerzel": "KS",
+ "art": "kopfblatt",
+ "gehoert_zu": "heilbronner-stimme",
+ "mantel": {
+  "von": "heilbronner-stimme",
+  "text": "Überregionale Seiten der Heilbronner Stimme"
+ },
+ "verlag": "Heilbronner Stimme GmbH & Co. KG",
+ "gruppe": "Stimme Mediengruppe",
+ "sitz": {
+  "ort": "Eppingen",
+  "ags": "08125026"
+ },
+ "website": "https://www.stimme.de/kraichgau/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 2001,
+ "geschichte": "Die Kraichgau Stimme entstand 2001 aus der Eppinger Zeitung, die seit 1972 zum Verlag gehörte, und der Ausgabe Nordwest der Heilbronner Stimme.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "102724",
+   "kern": ["08125006", "08125026", "08125034", "08125047", "08125049", "08125087", "08215082", "08225042"],
+   "auflage": {
+    "verkauft": 3546,
+    "verbreitet": 3629,
+    "gedruckt": 3393,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 102724",
+    "mo_fr": 3498,
+    "sa": 3797
+   },
+   "beleg": [
+    {
+     "titel": "Prospektbeilagen Heilbronner Stimme 2027",
+     "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Prospektbeilagen_Heilbronner_Stimme_2027.pdf",
+     "seite": 6,
+     "art": "liste"
+    },
+    {
+     "titel": "Mediadaten Heilbronner Stimme 2027",
+     "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Heilbronner_Stimme_Mediadaten_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3880,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten Nr. 76, Seite 6",
+  "sa": 4265
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Heilbronner Stimme 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Heilbronner_Stimme_Mediadaten_2027.pdf"
+  },
+  {
+   "titel": "Prospektbeilagen Heilbronner Stimme 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Prospektbeilagen_Heilbronner_Stimme_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.stimme-mediengruppe.de/stimme/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://www.stimme.de/service/ueberuns/impressum/",
+   "was": "Verlag, Titel Heilbronner Stimme, Hohenloher Zeitung und Kraichgau Stimme"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Heilbronner_Stimme",
+   "was": "Gründung, Übernahmen, sechs Lokalausgaben seit 2017"
+  }
+ ],
+ "ivw": ["5502"]
+}

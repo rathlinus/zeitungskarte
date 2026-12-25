@@ -1,0 +1,126 @@
+{
+ "id": "starkenburger-echo",
+ "name": "Starkenburger Echo",
+ "art": "kopfblatt",
+ "gehoert_zu": "darmstaedter-echo",
+ "mantel": {
+  "von": "allgemeine-zeitung-mainz",
+  "text": "Überregionale Seiten aus der Zentralredaktion der VRM"
+ },
+ "verlag": "Echo Zeitungen GmbH",
+ "gruppe": "VRM",
+ "sitz": {
+  "ort": "Heppenheim (Bergstraße)",
+  "ags": "06431011"
+ },
+ "website": "https://www.echo-online.de/lokales/kreis-bergstrasse/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Zeitung hieß bis 1985 Südhessische Post. Von 2019 bis 2024 erschien sie mit der Bürstädter und der Lampertheimer Zeitung als Bergsträßer Echo. Seit Januar 2025 trägt sie wieder den Namen Starkenburger Echo.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Starkenburger Echo",
+   "belegung": "468E",
+   "kern": ["06431002", "06431005", "06431006", "06431007", "06431010", "06431011", "06431013", "06431015", "06431016", "06431017", "06431019", "06431022"],
+   "rand": ["06431003", "06431014", "06431020"],
+   "auflage": {
+    "verkauft": 3818,
+    "verbreitet": 3936,
+    "gedruckt": 3651,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "VRM Mediadaten 2027",
+     "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+     "seite": 23,
+     "art": "karte"
+    },
+    {
+     "titel": "VRM Preisliste Nr. 2 2023",
+     "url": "https://anzeigenblatt-kompakt.de/wp-content/uploads/2007_5720_7021_7080_7520_Tarif_2023_A5.pdf",
+     "seite": 20,
+     "art": "karte"
+    },
+    {
+     "titel": "Südhessen Morgen Mediadaten 2027",
+     "url": "https://www.haas.media/wp-content/uploads/sites/4/2026/12/SHM_Mediadaten_2027.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte nennt nur größere Orte, ihre Umrisse folgen aber den Gemeindegrenzen. Sie wurde auf die Gemeindegrenzen gelegt. Biblis liegt dort bei der Wormser Zeitung, Lautertal beim Darmstädter Echo, Viernheim bei keiner Ausgabe. Die Karte der HAAS Mediengruppe rechnet alle drei Orte zum Starkenburger Echo, deshalb stehen sie als Randgebiet hier. Grasellenbach, Wald-Michelbach und Birkenau liegen außerhalb beider Umrisse und haben nur eine Rubrik auf echo-online.de."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3818,
+  "verbreitet": 3936,
+  "gedruckt": 3651,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Starkenburger Echo (468E)"
+ },
+ "mediadaten": [
+  {
+   "titel": "VRM Mediadaten 2027, Preisliste Nr. 6",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf"
+  },
+  {
+   "titel": "VRM Mediadaten 2026, Preisliste Nr. 5a",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2026.pdf"
+  },
+  {
+   "titel": "VRM Preisliste Nr. 2 von 2023",
+   "gueltig_ab": "2023-01-01",
+   "url": "https://anzeigenblatt-kompakt.de/wp-content/uploads/2007_5720_7021_7080_7520_Tarif_2023_A5.pdf"
+  },
+  {
+   "titel": "Südhessen Morgen, Preisliste Nr. 78",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.haas.media/wp-content/uploads/sites/4/2026/12/SHM_Mediadaten_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+   "was": "Ausgaben, Karte, Belegungsnummern"
+  },
+  {
+   "url": "https://www.vrm-abo.de/",
+   "was": "Titel im Abo-Shop im Dezember 2026"
+  },
+  {
+   "url": "https://www.echo-online.de/lokales/kreis-bergstrasse/",
+   "was": "Lokale Rubriken der Gemeinden"
+  },
+  {
+   "url": "https://epaper.echo-online.de/multishelf.act?region=E468",
+   "was": "Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=023251158",
+   "was": "Vorgänger"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Lampertheimer_Zeitung",
+   "was": "Zusammenlegung mit Lampertheimer und Bürstädter Zeitung"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Echo_Zeitungen",
+   "was": "Geschichte und Titel der Echo-Zeitungen"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["11599"]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "heidelberger-nachrichten",
+ "name": "Heidelberger Nachrichten",
+ "art": "lokalausgabe",
+ "gehoert_zu": "rhein-neckar-zeitung",
+ "mantel": {
+  "von": "rhein-neckar-zeitung",
+  "text": "Überregionaler Teil der Rhein-Neckar-Zeitung"
+ },
+ "verlag": "Rhein-Neckar-Zeitung GmbH",
+ "gruppe": "Rhein-Neckar-Zeitung",
+ "sitz": {
+  "ort": "Heidelberg",
+  "ags": "08221000"
+ },
+ "website": "https://www.rnz.de/region/heidelberg.html",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Rhein-Neckar-Zeitung für die Stadt Heidelberg. 2010 wurde für die umliegenden Gemeinden die Ausgabe Region Heidelberg abgetrennt.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Heidelberger Nachrichten",
+   "kern": ["08221000", "08226012", "08226018"],
+   "beleg": [
+    {
+     "titel": "Mediadaten 2026, Preisliste Nr. 78",
+     "url": "https://www.rnz.de/rnzPdf/Mediadaten.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten 2026, Preisliste Nr. 78",
+     "url": "https://www.rnz.de/rnzPdf/Mediadaten.pdf",
+     "seite": 18,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte auf Seite 9 zeigt die Hauptausgabe Heidelberg als eine Fläche. Dossenheim und Eppelheim gehören nach der Karte „Blick in die Stadtteile“ auf Seite 18 zum Gebiet der Stadtausgabe."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2026, Preisliste Nr. 78",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.rnz.de/rnzPdf/Mediadaten.pdf"
+  },
+  {
+   "titel": "Verbreitungsgebiet und Auflagen (Gesamt-, Haupt- und Landausgabe)",
+   "url": "https://www.rnz.de/rnzPdf/StellenanzeigenPreiseAusgaben.pdf"
+  },
+  {
+   "titel": "E-Paper: Liste der Ausgaben",
+   "url": "https://epaper.rnz.de/epaper/ausgaben/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.rnz.de/epaper/ausgaben/",
+   "was": "Ausgabe vom 24.12.2026 mit diesem Namen im Zeitungskopf"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/806363-1",
+   "was": "Nachweis der Ausgabe"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Rhein-Neckar-Zeitung",
+   "was": "Liste der Ausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1901"],
+ "ivw_notiz": "Die IVW weist nur die Hauptausgabe Heidelberg aus. Sie enthält Heidelberger Nachrichten, Region Heidelberg, Wieslocher Nachrichten, Eberbacher Nachrichten und Bergstraße/Mannheim, Weinheimer Rundschau."
+}
