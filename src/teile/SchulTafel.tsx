@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { Fragment, useEffect, useState } from 'react';
 import { datum, LAENDER, ladeSchulzeitungDetails } from '../daten';
 import { nachStand, OHNE_NAMEN, standText } from '../schulen';
 import type { Schuldaten, SzDetail, SzKurz, SzLand } from '../typen';
@@ -9,8 +9,9 @@ const MEDIUM = { print: 'gedruckt', online: 'online', beides: 'gedruckt und onli
 const Fakt = ({ was, children }: { was: string; children: React.ReactNode }) => (children ? <div><dt>{was}</dt><dd>{children}</dd></div> : null);
 const Aussen = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} target="_blank" rel="noreferrer">{children}</a>;
 
-function Eintrag({ z, x }: { z: SzKurz; x: SzDetail | undefined }) {
+function Eintrag({ z, x, d }: { z: SzKurz; x: SzDetail | undefined; d: Schuldaten }) {
   const l = x?.links;
+  const andere = (ids?: string[]) => ids?.map((id, i) => <Fragment key={id}>{i > 0 && ', '}<Verweis href={`/schuelerzeitungen/${id}`}>{d.zeitungen.find((y) => y.id === id)?.name ?? OHNE_NAMEN}</Verweis></Fragment>);
   return (
     <>
       <p className={`stand ${z.stand}`}>{standText(z)}</p>
@@ -21,8 +22,11 @@ function Eintrag({ z, x }: { z: SzKurz; x: SzDetail | undefined }) {
           <Fakt was="Erscheint">{x.erscheint}</Fakt>
           <Fakt was="Gegründet">{x.gegruendet}</Fakt>
           <Fakt was="Erster Nachweis">{!x.gegruendet && x.ersterNachweis && x.ersterNachweis.slice(0, 4) !== x.letzterNachweis?.slice(0, 4) && datum(x.ersterNachweis)}</Fakt>
-          <Fakt was="Neuester Nachweis">{x.letzterNachweis ? datum(x.letzterNachweis) + (x.aktuellGenannt && z.stand === 'ruhend' ? ', heute noch ohne Datum auf der Website der Schule' : '') : x.aktuellGenannt && 'steht ohne Datum auf der Website der Schule'}</Fakt>
+          <Fakt was="Neuester Nachweis">{x.letzterNachweis ? datum(x.letzterNachweis) + (x.aktuellGenannt ? ', heute ohne Datum auf der Website der Schule' : '') : x.aktuellGenannt && 'steht ohne Datum auf der Website der Schule'}</Fakt>
           <Fakt was="Früher">{x.frueher?.join(', ')}</Fakt>
+          <Fakt was="Schule damals">{x.damals?.join(', ')}</Fakt>
+          <Fakt was="Vorgänger">{andere(x.vorgaenger)}</Fakt>
+          <Fakt was="Nachfolger">{andere(x.nachfolger)}</Fakt>
           <Fakt was="Preis">{x.preis}</Fakt>
           <Fakt was="Auflage">{x.auflage}</Fakt>
           <Fakt was="Umfang">{x.umfang}</Fakt>
@@ -78,7 +82,7 @@ export function SchulTafel({ punkt, id, d }: { punkt: number; id: string | null;
         {[s?.strasse, [s?.plz, p.ort].filter(Boolean).join(' '), LAENDER[p.land] === p.ort ? '' : LAENDER[p.land]].filter(Boolean).join(', ')}
       </p>
       {p.ungenau && <p className="hinweis">Der Punkt zeigt den Ort, nicht das Schulgebäude.</p>}
-      <Eintrag z={gewaehlt} x={details?.zeitungen.find((x) => x.id === gewaehlt.id)} />
+      <Eintrag z={gewaehlt} x={details?.zeitungen.find((x) => x.id === gewaehlt.id)} d={d} />
       {fehler && <p className="hinweis">Die Einzelheiten ließen sich nicht laden. Prüfe die Verbindung und öffne den Eintrag noch einmal.</p>}
       {andere.length > 0 && (
         <>

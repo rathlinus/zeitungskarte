@@ -87,12 +87,19 @@ export type SzKurz = {
   bis: number | null;
   von: number | null;
   medium: 'print' | 'online' | 'beides' | null;
+  // Earlier titles and what the school was called then. Only the search uses them.
+  auch?: string[];
   punkt: number;
 };
 
 export type SzDetail = {
   id: string;
   frueher?: string[];
+  // The school's name in the time of the paper, where it differs from today's.
+  damals?: string[];
+  // Ids of the papers it continued and that continued it.
+  vorgaenger?: string[];
+  nachfolger?: string[];
   gegruendet?: number;
   letzterNachweis?: string;
   ersterNachweis?: string;

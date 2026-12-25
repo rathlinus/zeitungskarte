@@ -24,6 +24,7 @@ npm run dev
 | `daten/gruppen.json` | Verlagsgruppen |
 | `daten/mediadaten.json` | Verzeichnis der ausgewerteten Mediadaten mit Fundort, Abrufdatum und Prüfsumme |
 | `daten/schuelerzeitungen/<land>.json` | Schülerzeitungen und ihre Schulen |
+| `daten/umgezogen.json` | alte Adressen von Schülerzeitungen, deren Einträge zusammengelegt wurden |
 | `daten/gebiete/` | Gemeinden, Kreise, Nachbarschaften, geänderte Schlüssel |
 | `daten/logos/` | Zeitungslogos |
 
@@ -31,7 +32,7 @@ Die Mediadaten selbst gehören den Verlagen und liegen nicht im Repo.
 
 Bei den Ausgaben einer Zeitung bedeutet `kern`: gehört laut Verlag zum Verbreitungsgebiet. `teile`: nur einzelne Ortsteile gehören dazu. `rand`: nur am Rand verbreitet, oder die Zeitung berichtet dort, ohne dass eine regelmäßige Verbreitung belegt ist. `sicherheit` sagt, wie gut das Gebiet belegt ist.
 
-Bei Schülerzeitungen leitet sich `stand` aus dem neuesten Nachweis ab: `aktiv` seit dem Schuljahr 2025/26, `ruhend` ab 2018, sonst `historisch`. Namen von Personen gehören nicht in die Daten.
+Bei Schülerzeitungen leitet sich `stand` aus dem neuesten Nachweis ab: `aktiv` seit dem Schuljahr 2025/26 oder wenn die Schule die Zeitung heute ohne Datum vorstellt (`aktuellGenannt`), `ruhend` ab 2018, sonst `historisch`. `frueher` sind ältere Titel, `damals` ist der Name der Schule zur Zeit der Zeitung, wenn sie heute anders heißt. `vorgaenger` und `nachfolger` verbinden Zeitungen, die laut Bibliothekskatalog aufeinander folgten. Namen von Personen gehören nicht in die Daten.
 
 ## Fehler melden
 

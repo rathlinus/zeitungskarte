@@ -23,7 +23,7 @@ const datum = z.string().regex(/^(1[89]|20)\d\d(-\d\d(-\d\d)?)?$/);
 const Schule = z.strictObject({ lon: z.number().min(5.5).max(15.5), lat: z.number().min(47).max(55.3), schule: text, strasse: z.string().optional(), plz: z.string().optional(), ort: text, land: z.string().length(2), art: z.string(), website: url.optional(), ungenau: z.boolean().optional() });
 const Schulzeitung = z.object({
   id, schuleId: text, name: text.nullable(), schule: text, ort: text, land: z.string().length(2), art: z.string(), stand: z.enum(['aktiv', 'ruhend', 'historisch']), bis: z.int().nullable(), von: z.int().nullable(), medium: z.enum(['print', 'online', 'beides']).nullable(),
-  letzterNachweis: datum.optional(), ersterNachweis: datum.optional(), gegruendet: z.int().optional(), links: z.record(z.enum(['website', 'seite', 'instagram', 'ausgaben', 'archiv']), url.optional()).optional(), quellen: z.array(z.object({ url, was: z.string().optional() })), kontakt: z.string().regex(/^[^@\s]+@[^@\s]+$/).optional(),
+  frueher: z.array(text).optional(), damals: z.array(text).optional(), vorgaenger: z.array(id).optional(), nachfolger: z.array(id).optional(), letzterNachweis: datum.optional(), ersterNachweis: datum.optional(), gegruendet: z.int().optional(), links: z.record(z.enum(['website', 'seite', 'instagram', 'ausgaben', 'archiv']), url.optional()).optional(), quellen: z.array(z.object({ url, was: z.string().optional() })), kontakt: z.string().regex(/^[^@\s]+@[^@\s]+$/).optional(),
 });
 
 const fehler: string[] = [];
@@ -33,7 +33,12 @@ const pruefe = <T,>(wo: string, s: z.ZodType<T>, x: unknown): T | null => {
   fehler.push(...r.error.issues.slice(0, 4).map((i) => `${wo}: ${i.path.join('.')} ${i.message}`));
   return null;
 };
-const json = (f: string) => JSON.parse(readFileSync(f, 'utf8')) as unknown;
+const json = (f: string) => {
+  const t = readFileSync(f, 'utf8');
+  // library records come with umlauts in two characters, search and sorting need them in one
+  if (t !== t.normalize('NFC')) fehler.push(`${f}: Umlaute in zerlegter Form`);
+  return JSON.parse(t) as unknown;
+};
 
 const { gemeinden } = liesGemeinden();
 const bekannt = new Set(gemeinden.map((g) => g.ags));
@@ -53,6 +58,7 @@ for (const i of Object.keys(json('daten/auflagen.json') as object)) if (!ids.has
 
 let n = 0;
 const sz = new Set<string>();
+const folgen: [string, string][] = [];
 if (existsSync('daten/schuelerzeitungen')) for (const f of readdirSync('daten/schuelerzeitungen')) {
   const { schulen, zeitungen: l } = json(`daten/schuelerzeitungen/${f}`) as { schulen: Record<string, unknown>; zeitungen: unknown[] };
   for (const [k, s] of Object.entries(schulen)) pruefe(`${f} ${k}`, Schule, s);
@@ -62,8 +68,14 @@ if (existsSync('daten/schuelerzeitungen')) for (const f of readdirSync('daten/sc
     n++;
     if (sz.has(r.id)) fehler.push(`${f}: ${r.id} doppelt`);
     sz.add(r.id);
+    for (const i of [...(r.vorgaenger ?? []), ...(r.nachfolger ?? [])]) folgen.push([r.id, i]);
     if (!schulen[r.schuleId]) fehler.push(`${f} ${r.id}: Schule ${r.schuleId} fehlt`);
   }
+}
+for (const [a, b] of folgen) if (!sz.has(b)) fehler.push(`${a}: Vorgänger oder Nachfolger ${b} gibt es nicht`);
+for (const [alt, neu] of Object.entries(json('daten/umgezogen.json') as Record<string, string>)) {
+  if (sz.has(alt)) fehler.push(`umgezogen.json: ${alt} gibt es noch`);
+  if (!sz.has(neu)) fehler.push(`umgezogen.json: ${neu} gibt es nicht`);
 }
 if (fehler.length) {
   console.error(fehler.slice(0, 60).join('\n') + (fehler.length > 60 ? `\n… insgesamt ${fehler.length} Fehler` : ''));

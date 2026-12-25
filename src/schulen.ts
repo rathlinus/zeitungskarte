@@ -5,8 +5,10 @@ export const OHNE_NAMEN = 'Schülerzeitung';
 export const STAND_TEXT: Record<Stand, string> = { aktiv: 'aktiv', ruhend: 'länger nicht nachgewiesen', historisch: 'historisch' };
 export const STAENDE = Object.keys(STAND_TEXT) as Stand[];
 
+// The first year whose evidence still counts as today.
+const HEUTE = 2025;
 export const standText = (z: Pick<SzKurz, 'stand' | 'bis'>): string =>
-  z.stand === 'aktiv' ? (z.bis ? 'aktiv' : 'aktiv laut Schulwebsite') : z.stand === 'ruhend' ? (z.bis ? `zuletzt ${z.bis} nachgewiesen` : 'ohne Datum belegt') : z.bis ? `historisch, zuletzt ${z.bis}` : 'historisch';
+  z.stand === 'aktiv' ? ((z.bis ?? 0) >= HEUTE ? 'aktiv' : 'aktiv laut Schulwebsite') : z.stand === 'ruhend' ? (z.bis ? `zuletzt ${z.bis} nachgewiesen` : 'ohne Datum belegt') : z.bis ? `historisch, zuletzt ${z.bis}` : 'historisch';
 
 // Active papers first, then the ones with the newest evidence.
 export const nachStand = (a: SzKurz, b: SzKurz) => STAENDE.indexOf(a.stand) - STAENDE.indexOf(b.stand) || (b.bis ?? 0) - (a.bis ?? 0);
