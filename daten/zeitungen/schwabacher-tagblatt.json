@@ -14,7 +14,7 @@
   "ort": "Schwabach",
   "ags": "09565000"
  },
- "website": "https://www.nordbayern.de/region/schwabach",
+ "website": "https://www.nn.de/schwabach",
  "erscheint": {
   "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
   "text": "Montag bis Samstag",
@@ -96,7 +96,6 @@
    "was": "Auflage, 3. Quartal 2026"
   }
  ],
- "notiz": "Die Websites nn.de und nordbayern.de schließen KI-Programme aus und wurden nicht ausgewertet.",
  "ivw": ["2451"],
  "ivw_notiz": "Zusammen mit der Nordbayerischen Zeitung gemeldet."
 }

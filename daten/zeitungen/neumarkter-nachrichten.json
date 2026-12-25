@@ -13,7 +13,7 @@
   "ort": "Neumarkt in der Oberpfalz",
   "ags": "09373147"
  },
- "website": "https://www.nordbayern.de/region/neumarkt",
+ "website": "https://www.nn.de/neumarkt",
  "erscheint": {
   "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
   "text": "Montag bis Samstag",
@@ -84,7 +84,7 @@
    "was": "Auflage, 3. Quartal 2026"
   }
  ],
- "notiz": "Der Süden und Osten des Landkreises (Parsberg, Lupburg, Seubersdorf, Hohenfels, Breitenbrunn, Dietfurt) liegen auf der Karte außerhalb des Gebiets. Das Gründungsjahr ist nicht belegt. Die Websites nn.de und nordbayern.de schließen KI-Programme aus und wurden nicht ausgewertet.",
+ "notiz": "Der Süden und Osten des Landkreises (Parsberg, Lupburg, Seubersdorf, Hohenfels, Breitenbrunn, Dietfurt) liegen auf der Karte außerhalb des Gebiets. Das Gründungsjahr ist nicht belegt.",
  "ivw": ["2436"],
  "ivw_notiz": "Zusammen mit der Nordbayerischen Zeitung gemeldet."
 }

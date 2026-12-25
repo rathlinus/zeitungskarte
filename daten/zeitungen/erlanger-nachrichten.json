@@ -14,7 +14,7 @@
   "ort": "Erlangen",
   "ags": "09562000"
  },
- "website": "https://www.nordbayern.de/region/erlangen",
+ "website": "https://www.nn.de/erlangen",
  "erscheint": {
   "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
   "text": "Montag bis Samstag",
@@ -87,7 +87,6 @@
    "was": "Auflage, 3. Quartal 2026"
   }
  ],
- "notiz": "Die Websites nn.de und nordbayern.de schließen KI-Programme aus und wurden nicht ausgewertet.",
  "ivw": ["2440"],
  "ivw_notiz": "Die IVW meldet die Zeitung zusammen mit den Nordbayerischen Nachrichten für Herzogenaurach und Höchstadt und der Nordbayerischen Zeitung."
 }

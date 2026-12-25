@@ -15,7 +15,7 @@
   "ort": "Roth",
   "ags": "09576143"
  },
- "website": "https://www.nordbayern.de/region/roth",
+ "website": "https://www.nn.de/roth",
  "erscheint": {
   "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
   "text": "Montag bis Samstag",
@@ -95,7 +95,7 @@
    "was": "Auflage, 3. Quartal 2026"
   }
  ],
- "notiz": "Das Gründungsjahr bleibt offen: Die Jahrgangszählung (88. Jahrgang 1949) deutet auf 1862, ein Beleg für die erste Ausgabe fehlt. Die Websites nn.de und nordbayern.de schließen KI-Programme aus und wurden nicht ausgewertet.",
+ "notiz": "Das Gründungsjahr bleibt offen: Die Jahrgangszählung (88. Jahrgang 1949) deutet auf 1862, ein Beleg für die erste Ausgabe fehlt.",
  "ivw": ["2450"],
  "ivw_notiz": "Zusammen mit der Nordbayerischen Zeitung gemeldet."
 }

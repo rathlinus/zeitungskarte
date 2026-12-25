@@ -14,7 +14,7 @@
   "ort": "Gunzenhausen",
   "ags": "09577136"
  },
- "website": "https://www.nordbayern.de/region/gunzenhausen",
+ "website": "https://www.nn.de/gunzenhausen",
  "erscheint": {
   "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
   "text": "Montag bis Samstag",
@@ -97,7 +97,7 @@
    "was": "Auflage, 3. Quartal 2026"
   }
  ],
- "notiz": "Die Websites nn.de und nordbayern.de schließen KI-Programme aus und wurden nicht ausgewertet. Der Titel ist in der Zeitschriftendatenbank mit abweichender Zählung ab 1849/50 geführt.",
+ "notiz": "Der Titel ist in der Zeitschriftendatenbank mit abweichender Zählung ab 1849/50 geführt.",
  "ivw": ["2453"],
  "ivw_notiz": "Die IVW-Zahl enthält die Nordbayerische Zeitung, die im selben Gebiet erscheint."
 }

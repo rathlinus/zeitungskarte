@@ -14,7 +14,7 @@
   "ort": "Fürth",
   "ags": "09563000"
  },
- "website": "https://www.nordbayern.de/region/fuerth",
+ "website": "https://www.nn.de/fuerth",
  "erscheint": {
   "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
   "text": "Montag bis Samstag",
@@ -87,7 +87,6 @@
    "was": "Auflage, 3. Quartal 2026"
   }
  ],
- "notiz": "Die Websites nn.de und nordbayern.de schließen KI-Programme aus und wurden nicht ausgewertet.",
  "ivw": ["2430"],
  "ivw_notiz": "Die IVW-Zahl enthält die Nordbayerische Zeitung, die im selben Gebiet erscheint."
 }
