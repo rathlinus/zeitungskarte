@@ -104,7 +104,9 @@ export function stil(b: Kartenbild, dunkel: boolean, wurzel: string): StyleSpeci
   if (b.namen.features.length) {
     const namensschild = (id: string, lokal: boolean, minzoom: number): LayerSpecification => ({
       id, type: 'symbol', source: 'namen', minzoom, filter: ['==', ['get', 'lokal'], lokal],
-      layout: { 'text-field': ['get', 't'], 'text-font': lokal ? HALBFETT : FETT, 'text-size': ['interpolate', ['linear'], ['zoom'], 5, ['*', 0.62, ['get', 'g']], 9, ['*', lokal ? 1.05 : 1.25, ['get', 'g']]], 'text-max-width': 6, 'text-line-height': 1.05, 'text-padding': 3, 'symbol-sort-key': ['get', 'r'] },
+      layout: { 'text-field': ['get', 't'], 'text-font': lokal ? HALBFETT : FETT, 'text-size': ['interpolate', ['linear'], ['zoom'], 5, ['*', 0.62, ['get', 'g']], 9, ['*', lokal ? 1.05 : 1.25, ['get', 'g']]], 'text-max-width': 6, 'text-line-height': 1.05, 'text-padding': 3, 'symbol-sort-key': ['get', 'r'],
+        // A name whose place is taken moves a little up or down instead of disappearing.
+        'text-variable-anchor': ['center', 'top', 'bottom'], 'text-radial-offset': 0.35 },
       paint: { 'text-color': t.schrift, 'text-halo-color': t.hof, 'text-halo-width': HOF },
     });
     layers.push(namensschild('ausgabennamen', true, b.ausgaben ? 8.2 : 5), namensschild('zeitungsnamen', false, 4));

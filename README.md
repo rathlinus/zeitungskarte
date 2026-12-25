@@ -20,7 +20,7 @@ npm run dev
 | Ort | Inhalt |
 |---|---|
 | `daten/zeitungen/<id>.json` | eine Tageszeitung: Verlag, Gruppe, Ausgaben mit Gemeinden (amtliche Schlüssel), Belege |
-| `daten/auflagen.json` | verkaufte Auflage je Zeitung laut IVW |
+| `daten/auflagen.json` | verkaufte Auflage je Zeitung laut IVW oder Verlag, mit den Titeln, für die sie gemeinsam gilt |
 | `daten/gruppen.json` | Verlagsgruppen |
 | `daten/mediadaten.json` | Verzeichnis der ausgewerteten Mediadaten mit Fundort, Abrufdatum und Prüfsumme |
 | `daten/schuelerzeitungen/<land>.json` | Schülerzeitungen und ihre Schulen |
