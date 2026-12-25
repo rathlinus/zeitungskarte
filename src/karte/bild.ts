@@ -29,7 +29,9 @@ export function belege(d: Zeitungsdaten, o: Ortsdaten): Belegung[] {
       const s = d.zeitungen[zi]!.sitz.i;
       return s === i ? 2 : o.kreis[s] === o.kreis[i] ? 1 : 0;
     };
-    l.sort((x, y) => rang[x.wie] - rang[y.wie] || naehe(y.z) - naehe(x.z) || dichte[y.z]! - dichte[x.z]!);
+    const neben = (zi: number) => (d.zeitungen[zi]!.gehoertZu ? 1 : 0);
+    const ganz = new Set(l.filter((x) => x.wie === 'kern' || l.some((y) => y !== x && y.z === x.z && x.wie === 'teil' && y.wie === 'teil')).map((x) => x.z));
+    l.sort((x, y) => (ganz.has(x.z) ? 0 : rang[x.wie]) - (ganz.has(y.z) ? 0 : rang[y.wie]) || naehe(y.z) - naehe(x.z) || neben(x.z) - neben(y.z) || dichte[y.z]! - dichte[x.z]! || x.z - y.z);
   });
   return b;
 }
@@ -57,13 +59,50 @@ export const einheit = (d: Zeitungsdaten): number[] => {
   return e;
 };
 
-// Titles with a regular local edition here. Where a paper appears under a title of its own, the main paper is left out.
+// Titles sold side by side in the same area (Weser-Kurier and Bremer Nachrichten): the sister title covers most of the main
+// paper's area. Everywhere else a title of its own replaces the main paper (Chemnitzer Zeitung for the Freie Presse).
+const parallele = new WeakMap<Zeitungsdaten, Set<string>>();
+const parallel = (d: Zeitungsdaten): Set<string> => {
+  let p = parallele.get(d);
+  if (!p) {
+    p = new Set();
+    const nach = new Map(d.zeitungen.map((z) => [z.id, z]));
+    const gebiet = (z: Zeitung) => new Set(z.ausgaben.flatMap((a) => [...a.kern, ...a.teile.map((t) => t[0])]));
+    for (const z of d.zeitungen) {
+      const haupt = z.gehoertZu ? nach.get(z.gehoertZu) : undefined;
+      if (!haupt) continue;
+      const g = gebiet(haupt), k = gebiet(z);
+      if (g.size && [...g].filter((i) => k.has(i)).length >= g.size / 2) p.add(`${z.id} ${haupt.id}`);
+    }
+    parallele.set(d, p);
+  }
+  return p;
+};
+
+export type Vorort = { z: number; ausgaben: { a: number; teil?: string }[] };
+
+// The papers of one municipality. `ganz`: covers it, also with several district editions. `teil`: only some districts.
+export function amOrt(b: Belegung, d: Zeitungsdaten): { ganz: Vorort[]; teil: Vorort[]; rand: Vorort[]; weitere: Vorort[] } {
+  const r = { ganz: [] as Vorort[], teil: [] as Vorort[], rand: [] as Vorort[], weitere: [] as Vorort[] };
+  for (const [z, l] of gruppiere(b.map((x): [number, number] => [x.z, b.indexOf(x)]))) {
+    const e = l.map((i) => b[i]!);
+    const kern = e.filter((x) => x.wie === 'kern'), teil = e.filter((x) => x.wie === 'teil');
+    const art = kern.length || teil.length > 1 ? 'ganz' : teil.length ? 'teil' : 'rand';
+    const ausgaben = (kern.length ? kern : teil.length ? teil : e).map((x) => ({ a: x.a, ...(x.teil ? { teil: x.teil } : {}) }));
+    r[istLokal(d.zeitungen[z]!) ? art : 'weitere'].push({ z, ausgaben });
+  }
+  const p = parallel(d);
+  for (const k of ['ganz', 'teil'] as const) {
+    const kinder = r.ganz.map((x) => d.zeitungen[x.z]!).filter((z) => z.gehoertZu);
+    r[k] = r[k].filter((x) => { const id = d.zeitungen[x.z]!.id; return !kinder.some((z) => z.gehoertZu === id && !p.has(`${z.id} ${id}`)); });
+  }
+  return r;
+}
+
+// Titles that count as local papers here.
 export const lokaleTitel = (b: Belegung, d: Zeitungsdaten): number[] => {
-  const mit = (wie: 'kern' | 'teil') => [...new Set(b.filter((x) => x.wie === wie && istLokal(d.zeitungen[x.z]!)).map((x) => x.z))];
-  const kern = mit('kern');
-  const l = kern.length ? kern : mit('teil');
-  const eltern = new Set(l.map((i) => d.zeitungen[i]!.gehoertZu).filter(Boolean));
-  return l.filter((i) => !eltern.has(d.zeitungen[i]!.id));
+  const { ganz, teil } = amOrt(b, d);
+  return (ganz.length ? ganz : teil).map((x) => x.z);
 };
 
 export const lokaleZeitungen = (b: Belegung, d: Zeitungsdaten): number[] => [...new Set(lokaleTitel(b, d).map((i) => einheit(d)[i]!))];

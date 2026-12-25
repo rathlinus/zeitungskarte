@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { belege, lokaleTitel, lokaleZeitungen, schulbild } from '../src/karte/bild';
+import { amOrt, belege, lokaleTitel, lokaleZeitungen, schulbild } from '../src/karte/bild';
 import type { Ausgabe, Ortsdaten, Schuldaten, Zeitung, Zeitungsdaten } from '../src/typen';
 
 const orte: Ortsdaten = {
@@ -57,5 +57,21 @@ describe('Lokalausgaben und ihre Hauptzeitung', () => {
   });
   it('nennt die Hauptzeitung, wo es keine Lokalausgabe gibt', () => {
     expect(lokaleZeitungen(b[0]!, d)).toEqual([0]);
+  });
+});
+
+describe('Zeitungen mit Stadtteilausgaben und Schwestertiteln', () => {
+  const d = daten([
+    zeitung('schwester', 0, [ausgabe({ kern: [0] })], { art: 'kopfblatt', gehoertZu: 'stadtzeitung' }),
+    zeitung('bezirksblatt', 0, [ausgabe({ teile: [[0, 'Süden']], kern: [1] })], { art: 'kopfblatt', gehoertZu: 'andere' }),
+    zeitung('stadtzeitung', 0, [ausgabe({ id: 'nord', teile: [[0, 'Norden']] }), ausgabe({ id: 'sued', teile: [[0, 'Süden']] })]),
+  ]);
+  const { ganz, teil } = amOrt(belege(d, orte)[0]!, d);
+  it('behandelt mehrere Stadtteilausgaben wie die ganze Stadt und nennt die Hauptzeitung zuerst', () => {
+    expect(ganz.map((v) => d.zeitungen[v.z]!.id)).toEqual(['stadtzeitung', 'schwester']);
+    expect(ganz[0]!.ausgaben).toHaveLength(2);
+  });
+  it('führt eine Zeitung für einen einzelnen Stadtteil getrennt auf', () => {
+    expect(teil.map((v) => [d.zeitungen[v.z]!.id, v.ausgaben[0]!.teil])).toEqual([['bezirksblatt', 'Süden']]);
   });
 });

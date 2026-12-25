@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import { datum, ort, zahl } from '../daten';
-import { istLokal, lokaleTitel, type Belegung } from '../karte/bild';
-import type { Ausgabe, Ortsdaten, Zeitung, Zeitungsdaten } from '../typen';
+import { amOrt, type Belegung, type Vorort } from '../karte/bild';
+import type { Ortsdaten, Zeitung, Zeitungsdaten } from '../typen';
 import { Icon } from './Icon';
 import { Verweis } from './Verweis';
 
@@ -9,11 +9,11 @@ const auflage = (z: Zeitung) => (z.auflage ? `${zahl(z.auflage.verkauft)} verkau
 
 export const Logo = ({ z }: { z: Zeitung }) => (z.logo ? <img className="zlogo" src={z.logo} alt={z.name} loading="lazy" /> : <span className="zname">{z.name}</span>);
 
-function Zeile({ z, a, zusatz, d }: { z: Zeitung; a?: Ausgabe; zusatz?: string; d: Zeitungsdaten }) {
+function Zeile({ z, ausgaben = [], teil = false, d }: { z: Zeitung; ausgaben?: { a: number; teil?: string }[]; teil?: boolean; d: Zeitungsdaten }) {
   const haupt = z.gehoertZu ? d.zeitungen.find((x) => x.id === z.gehoertZu) : undefined;
-  const lokal = a && !a.bundesweit && a.name !== z.name && a.name !== 'Gesamtausgabe' && z.ausgaben.length > 1 ? a.name : null;
   // A local edition without its own masthead is listed under the main paper's name.
   const kopf = haupt && z.art === 'lokalausgabe' ? haupt : z;
+  const namen = z.ausgaben.length > 1 ? ausgaben.map((x) => z.ausgaben[x.a]!).filter((a) => !a.bundesweit && a.name !== z.name && a.name !== 'Gesamtausgabe').map((a) => a.name) : [];
   return (
     <li>
       <Verweis href={`/zeitung/${z.id}`} className="zeile">
@@ -21,9 +21,8 @@ function Zeile({ z, a, zusatz, d }: { z: Zeitung; a?: Ausgabe; zusatz?: string; 
           <Logo z={kopf} />
           {kopf.logo && <span className="sr">{kopf.name}</span>}
           {kopf !== z && <span>Lokalausgabe {z.name}</span>}
-          {lokal && <span>Ausgabe {lokal}</span>}
+          {teil ? ausgaben.map((x) => x.teil && <span key={x.a}>{x.teil}</span>) : namen.length > 0 && <span>{namen.length > 1 ? 'Ausgaben' : 'Ausgabe'} {namen.join(', ')}</span>}
           {haupt && kopf === z && <span>gehört zu: {haupt.name}</span>}
-          {zusatz && <span>{zusatz}</span>}
           {auflage(z) && <span>{auflage(z)}</span>}
         </span>
         <Icon name="weiter" />
@@ -34,27 +33,16 @@ function Zeile({ z, a, zusatz, d }: { z: Zeitung; a?: Ausgabe; zusatz?: string; 
 
 export function OrtTafel({ i, d, o, bel }: { i: number; d: Zeitungsdaten; o: Ortsdaten; bel: Belegung[] }) {
   const x = ort(o, i);
-  const hier = bel[i]!;
-  const einmal = (l: Belegung) => [...new Map(l.map((b) => [b.z, b])).values()];
-  const titel = new Set(lokaleTitel(hier, d));
-  const kern = einmal(hier.filter((b) => b.wie === 'kern' && titel.has(b.z)));
-  const drin = new Set(hier.filter((b) => b.wie === 'kern' && istLokal(d.zeitungen[b.z]!)).map((b) => b.z));
-  const teil = einmal(hier.filter((b) => b.wie === 'teil' && !drin.has(b.z)));
-  teil.forEach((b) => drin.add(b.z));
-  const rand = einmal(hier.filter((b) => b.wie === 'rand' && !drin.has(b.z)));
-  const boulevard = einmal(hier.filter((b) => b.wie === 'kern' && !istLokal(d.zeitungen[b.z]!)));
+  const { ganz, teil, rand, weitere } = amOrt(bel[i]!, d);
+  const zeilen = (l: Vorort[], nurTeil = false) => <ul className="zeilen">{l.map((v) => <Zeile key={v.z} z={d.zeitungen[v.z]!} ausgaben={v.ausgaben} teil={nurTeil} d={d} />)}</ul>;
   return (
     <article>
       <h1>{x.name}</h1>
       <p className="unter">{x.kreis === x.name ? x.kreisBez : `${x.kreisBez} ${x.kreis}`}, {zahl(x.ew)} Einwohner</p>
-      {kern.length > 0 ? (
-        <ul className="zeilen">{kern.map((b) => <Zeile key={b.z} z={d.zeitungen[b.z]!} a={d.zeitungen[b.z]!.ausgaben[b.a]} d={d} />)}</ul>
-      ) : (
-        <p>{teil.length ? 'Nur Teile der Gemeinde gehören zum Gebiet einer Lokalzeitung.' : 'Für diese Gemeinde ist keine Lokalzeitung belegt.'}</p>
-      )}
-      {teil.length > 0 && <><h2>In einem Teil der Gemeinde</h2><ul className="zeilen">{teil.map((b) => <Zeile key={b.z} z={d.zeitungen[b.z]!} zusatz={b.teil} d={d} />)}</ul></>}
-      {rand.length > 0 && <><h2>Am Rand des Verbreitungsgebiets</h2><ul className="zeilen">{rand.map((b) => <Zeile key={b.z} z={d.zeitungen[b.z]!} a={d.zeitungen[b.z]!.ausgaben[b.a]} d={d} />)}</ul></>}
-      {boulevard.length > 0 && <><h2>Boulevard</h2><ul className="zeilen">{boulevard.map((b) => <Zeile key={b.z} z={d.zeitungen[b.z]!} a={d.zeitungen[b.z]!.ausgaben[b.a]} d={d} />)}</ul></>}
+      {ganz.length > 0 ? zeilen(ganz) : <p>{teil.length ? 'Nur Teile der Gemeinde gehören zum Gebiet einer Lokalzeitung.' : 'Für diese Gemeinde ist keine Lokalzeitung belegt.'}</p>}
+      {teil.length > 0 && <><h2>In einem Teil der Gemeinde</h2>{zeilen(teil, true)}</>}
+      {rand.length > 0 && <><h2>Am Rand des Verbreitungsgebiets</h2>{zeilen(rand)}</>}
+      {weitere.length > 0 && <><h2>Boulevard und Überregionales</h2>{zeilen(weitere)}</>}
     </article>
   );
 }

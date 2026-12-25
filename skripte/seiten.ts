@@ -2,7 +2,7 @@
 // titles and previews and the content can be read without JavaScript.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { datum, LAENDER, ort, zahl } from '../src/daten';
-import { belege, istLokal } from '../src/karte/bild';
+import { amOrt, belege } from '../src/karte/bild';
 import type { Ortsdaten, Schuldaten, SzDetail, Zeitungsdaten } from '../src/typen';
 
 const WURZEL = process.env.SITE_URL ?? 'https://zeitungskarte.linusrath.de';
@@ -58,10 +58,11 @@ for (const g of d.gruppen) {
 o.name.forEach((name, i) => {
   if (!o.ew[i]) return;
   const x = ort(o, i);
-  const hier = [...new Map(bel[i]!.map((b) => [b.z, b])).values()].filter((b) => istLokal(d.zeitungen[b.z]!));
-  const kern = hier.filter((b) => b.wie === 'kern').map((b) => d.zeitungen[b.z]!);
+  const { ganz, teil, rand } = amOrt(bel[i]!, d);
+  const hier = [...ganz.map((v) => ({ ...v, wie: 'kern' })), ...teil.map((v) => ({ ...v, wie: 'teil' })), ...rand.map((v) => ({ ...v, wie: 'rand' }))];
+  const kern = ganz.map((v) => d.zeitungen[v.z]!);
   seite(`/ort/${x.slug}`, `Zeitungen in ${name}${x.kreis === name ? '' : ` (${x.kreis})`}`, kern.length ? `Tageszeitungen für ${name}: ${kern.map((z) => z.name).join(', ')}.` : `Welche Tageszeitungen gibt es in ${name}?`,
-    `<h1>${e(name)}</h1><p>${e(x.kreis === name ? x.kreisBez : `${x.kreisBez} ${x.kreis}`)}, ${e(LAENDER[x.land])}, ${zahl(x.ew)} Einwohner</p>${hier.length ? liste(hier.map((b) => { const z = d.zeitungen[b.z]!; return link(`/zeitung/${z.id}`, z.name) + (b.wie === 'teil' ? ` (nur ${e(b.teil)})` : b.wie === 'rand' ? ' (am Rand des Verbreitungsgebiets)' : z.auflage ? `, ${zahl(z.auflage.verkauft)} verkaufte Exemplare` : ''); })) : '<p>Für diese Gemeinde ist keine Lokalzeitung belegt.</p>'}`);
+    `<h1>${e(name)}</h1><p>${e(x.kreis === name ? x.kreisBez : `${x.kreisBez} ${x.kreis}`)}, ${e(LAENDER[x.land])}, ${zahl(x.ew)} Einwohner</p>${hier.length ? liste(hier.map((b) => { const z = d.zeitungen[b.z]!; return link(`/zeitung/${z.id}`, z.name) + (b.wie === 'teil' ? ` (nur ${e(b.ausgaben.map((a) => a.teil).join(', '))})` : b.wie === 'rand' ? ' (am Rand des Verbreitungsgebiets)' : z.auflage ? `, ${zahl(z.auflage.verkauft)} verkaufte Exemplare` : ''); })) : '<p>Für diese Gemeinde ist keine Lokalzeitung belegt.</p>'}`);
 });
 const details = new Map(Object.keys(LAENDER).flatMap((l) => { try { return json<SzDetail[]>(`schuelerzeitungen/${l.toLowerCase()}.json`).map((x): [string, SzDetail] => [x.id, x]); } catch { return []; } }));
 for (const z of s.zeitungen) {
