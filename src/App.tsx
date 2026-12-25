@@ -115,7 +115,10 @@ export function App() {
     <>
       <header>
         <Verweis href="/" className="heim" aria-label="Zeitungskarte, Startseite"><Logo /></Verweis>
-        <Suchfeld zeitungen={schulen ? null : zd} orte={schulen ? null : od} schulen={schulen ? sd : null} platzhalter={schulen ? 'Schule, Ort oder Zeitung' : 'Ort, PLZ oder Zeitung'} />
+        <Suchfeld
+          zeitungen={schulen ? null : zd} orte={od} schulen={schulen ? sd : null} platzhalter={schulen ? 'Schule, Ort oder Zeitung' : 'Ort, PLZ oder Zeitung'}
+          {...(schulen && od ? { onOrt: (i: number) => { gehe('/schuelerzeitungen'); steuerung.current?.standort(od.lon[i]!, od.lat[i]!); } } : {})}
+        />
         <nav aria-label="Karten" className="umschalter">
           <Verweis href="/" aria-current={!schulen ? 'page' : undefined}>Tageszeitungen</Verweis>
           <Verweis href="/schuelerzeitungen" aria-current={schulen ? 'page' : undefined}>Schülerzeitungen</Verweis>

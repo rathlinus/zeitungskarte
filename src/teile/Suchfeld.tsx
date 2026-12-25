@@ -4,9 +4,9 @@ import { index, suche, type Fund } from '../suche';
 import type { Ortsdaten, Schuldaten, Zeitungsdaten } from '../typen';
 import { Icon } from './Icon';
 
-type Props = { zeitungen: Zeitungsdaten | null; orte: Ortsdaten | null; schulen: Schuldaten | null; platzhalter: string };
+type Props = { zeitungen: Zeitungsdaten | null; orte: Ortsdaten | null; schulen: Schuldaten | null; platzhalter: string; onOrt?: (i: number) => void };
 
-export function Suchfeld({ zeitungen, orte, schulen, platzhalter }: Props) {
+export function Suchfeld({ zeitungen, orte, schulen, platzhalter, onOrt }: Props) {
   const [text, setText] = useState('');
   const [offen, setOffen] = useState(false);
   const [aktiv, setAktiv] = useState(0);
@@ -25,7 +25,8 @@ export function Suchfeld({ zeitungen, orte, schulen, platzhalter }: Props) {
   }, []);
   const nimm = (f: Fund | undefined) => {
     if (!f) return;
-    gehe(f.pfad);
+    if (f.ort !== undefined && onOrt) onOrt(f.ort);
+    else gehe(f.pfad);
     setText('');
     setOffen(false);
     feld.current?.blur();

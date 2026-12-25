@@ -1,6 +1,7 @@
 import type { Ortsdaten, Schuldaten, Zeitungsdaten } from './typen';
 
-export type Fund = { art: 'ort' | 'zeitung' | 'gruppe' | 'schulzeitung'; text: string; zusatz: string; pfad: string; rang: number };
+// `ort` is the municipality index of a place.
+export type Fund = { art: 'ort' | 'zeitung' | 'gruppe' | 'schulzeitung'; text: string; zusatz: string; pfad: string; rang: number; ort?: number };
 
 export const falte = (s: string) =>
   s.toLowerCase().replace(/ß/g, 'ss').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
@@ -16,7 +17,7 @@ export function index(z: Zeitungsdaten | null, o: Ortsdaten | null, s: Schuldate
   z?.gruppen.forEach((g) => l.push({ namen: [falte(g.name)], schluessel: falte(g.name), gewicht: 1, fund: { art: 'gruppe', text: g.name, zusatz: 'Verlagsgruppe', pfad: `/gruppe/${g.id}` } }));
   o?.name.forEach((n, i) => {
     const k = o.kreise[o.kreis[i]!]!;
-    if (o.ew[i]) l.push({ namen: [falte(n), falte(ohneZusatz(n)), ...o.plz[i]!.split(' ')], schluessel: falte(n) + ' ' + o.plz[i], gewicht: Math.log10(o.ew[i]! + 10) / 2, fund: { art: 'ort', text: n, zusatz: k.name === n ? k.land : k.name, pfad: `/ort/${o.slug[i]}` } });
+    if (o.ew[i]) l.push({ namen: [falte(n), falte(ohneZusatz(n)), ...o.plz[i]!.split(' ')], schluessel: falte(n) + ' ' + o.plz[i], gewicht: Math.log10(o.ew[i]! + 10) / 2, fund: { art: 'ort', text: n, zusatz: k.name === n ? k.land : k.name, pfad: `/ort/${o.slug[i]}`, ort: i } });
   });
   s?.zeitungen.forEach((x) => l.push({ namen: [falte(x.name ?? ''), falte(x.schule)], schluessel: falte(`${x.name ?? ''} ${x.schule} ${x.ort}`), gewicht: x.stand === 'aktiv' ? 2 : 1, fund: { art: 'schulzeitung', text: x.name ?? 'Schülerzeitung ohne bekannten Namen', zusatz: `${x.schule}, ${x.ort}`, pfad: `/schuelerzeitungen/${x.id}` } }));
   return l;
