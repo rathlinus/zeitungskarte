@@ -1,0 +1,92 @@
+{
+ "id": "eichsfelder-tageblatt-duderstadt",
+ "name": "Eichsfelder Tageblatt",
+ "kuerzel": "ET",
+ "art": "kopfblatt",
+ "gehoert_zu": "goettinger-tageblatt",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Göttinger Tageblatt GmbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Duderstadt",
+  "ags": "03159010"
+ },
+ "website": "https://www.goettinger-tageblatt.de/lokales/goettingen-lk/duderstadt/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1950,
+ "geschichte": "Das Eichsfelder Tageblatt wurde 1950 als Ausgabe des Göttinger Tageblatts für Duderstadt und das Untereichsfeld gegründet.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Eichsfelder Tageblatt",
+   "belegung": "101153",
+   "kern": ["03159005", "03159006", "03159010", "03159011", "03159014", "03159022", "03159023", "03159025", "03159028", "03159032", "03159033", "03159035", "03159037"],
+   "rand": ["03159027", "03159030", "03159038"],
+   "auflage": {
+    "verkauft": 4037,
+    "verbreitet": 4281,
+    "gedruckt": 3094,
+    "stand": "2026-Q3",
+    "mo_fr": 3901,
+    "sa": 4722,
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Eichsfelder Tageblatt Karte",
+     "url": "https://gt.2027.mediadaten.online/wp-content/uploads/sites/4/2023/11/karte-gt-et-eichsfeld.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte nennt Duderstadt und Gieboldehausen, ihre Grenzen sind vereinfacht. Rhumspringe, Rüdershausen und Wollershausen liegen darauf etwa ein bis drei Kilometer außerhalb, gehören aber zur Samtgemeinde Gieboldehausen, für die es auf der Website ein eigenes Ressort gibt. Sie stehen deshalb als Rand."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4037,
+  "verbreitet": 4281,
+  "gedruckt": 3094,
+  "stand": "2026-Q3",
+  "mo_fr": 3901,
+  "sa": 4722,
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Eichsfelder Tageblatt Karte",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://gt.2027.mediadaten.online/wp-content/uploads/sites/4/2023/11/karte-gt-et-eichsfeld.svg"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://gt.2027.mediadaten.online/angebote/goettinger-tageblatt/",
+   "was": "Ausgaben und Karten 2027"
+  },
+  {
+   "url": "https://gt.2027.mediadaten.online/leistungsdaten/verlagsangaben/",
+   "was": "Verlag, Format, Erscheinungsweise"
+  },
+  {
+   "url": "https://epaper.goettinger-tageblatt.de/ausgaben/",
+   "was": "Ausgaben vom Dezember 2026, auch sonntags"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/G%C3%B6ttinger_Tageblatt",
+   "was": "Gründung, Geschichte"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1800"]
+}

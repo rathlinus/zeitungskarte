@@ -1,0 +1,98 @@
+{
+ "id": "borkumer-zeitung",
+ "name": "Borkumer Zeitung",
+ "kuerzel": "BZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "ostfriesen-zeitung",
+  "text": "Überregionale Seiten von der gemeinsamen Mantelredaktion der Zeitungsgruppe Ostfriesland, mit Inhalten der Neuen Osnabrücker Zeitung und der dpa"
+ },
+ "verlag": "ZGO Zeitungsgruppe Ostfriesland GmbH",
+ "gruppe": "NOZ/mh:n Medien",
+ "sitz": {
+  "ort": "Borkum",
+  "ags": "03457002"
+ },
+ "website": "https://www.borkumer-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Do", "Fr"],
+  "text": "Montag, Dienstag, Donnerstag und Freitag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1881,
+ "geschichte": "Die Zeitung erschien erstmals 1881 als „Borkumer Zeitung und Badezeitung“. Seit 2019 gehört sie zur Zeitungsgruppe Ostfriesland.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "104226",
+   "kern": ["03457002"],
+   "auflage": {
+    "verkauft": 466,
+    "verbreitet": 565,
+    "gedruckt": 444,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag, Dienstag, Donnerstag und Freitag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "ZGO Mediadaten 2026",
+     "url": "https://zgo.de/wp-content/uploads/2026/02/Mediadaten-2026.pdf",
+     "seite": 14,
+     "art": "karte"
+    },
+    {
+     "titel": "Webseite Borkumer Zeitung",
+     "url": "https://zgo.de/ueber-uns/tageszeitungen/borkumer-zeitung/",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 466,
+  "verbreitet": 565,
+  "gedruckt": 444,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag, Dienstag, Donnerstag und Freitag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Media-Daten 2026 der Zeitungsgruppe Ostfriesland",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://zgo.de/wp-content/uploads/2026/02/Mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Zahlen, Daten, Fakten 2027, Preisliste Nr. 62",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://drive.google.com/uc?export=download&id=1ljhZAHVfXiJBmWDfoVTOOiYLTP9toIml"
+  },
+  {
+   "titel": "Verlagsseite Borkumer Zeitung",
+   "url": "https://zgo.de/ueber-uns/tageszeitungen/borkumer-zeitung/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://zgo.de/ueber-uns/tageszeitungen/borkumer-zeitung/",
+   "was": "Gründung, Erscheinungstage"
+  },
+  {
+   "url": "https://zgo.de/ueber-uns/historie/",
+   "was": "Geschichte der Zeitungsgruppe"
+  },
+  {
+   "url": "https://newsroom.manda.co/uebernahme-einer-mehrheitsbeteiligung-an-der-zeitungsgruppe-ostfriesland-durch-die-neue-osnabruecker-zeitung-genehmigt/",
+   "was": "Freigabe der Mehrheitsübernahme durch das Bundeskartellamt am 21. Oktober 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Borkumer_Zeitung",
+   "was": "Geschichte, Mantel"
+  }
+ ],
+ "notiz": "Das Bundeskartellamt hat die Mehrheitsübernahme der Zeitungsgruppe Ostfriesland durch NOZ/mh:n Medien am 21. Oktober 2026 freigegeben.",
+ "ivw": ["11859"]
+}

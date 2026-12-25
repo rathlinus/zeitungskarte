@@ -1,0 +1,81 @@
+{
+ "id": "butzbacher-zeitung",
+ "name": "Butzbacher Zeitung",
+ "kuerzel": "BZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "giessener-allgemeine",
+  "text": "Überregionale Seiten wie in der Gießener Allgemeinen (Titelseiten vom 24. Dezember 2026)"
+ },
+ "verlag": "Mittelhessische Druck- und Verlagshaus GmbH & Co. KG",
+ "gruppe": "Mittelhessische Druck- und Verlagshaus (MDV), mit der Ippen-Gruppe verbunden",
+ "sitz": {
+  "ort": "Butzbach",
+  "ags": "06440005"
+ },
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1848,
+ "geschichte": "Die Zeitung geht auf den 1848 gegründeten Freien Stadt- und Landboten zurück und heißt seit 1897 Butzbacher Zeitung. Seit 2021 ist sie im Verlag der Gießener Allgemeinen nachgewiesen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06440005", "06440015", "06440018", "06440022", "06531009", "06532022"],
+   "auflage": {
+    "verkauft": 3983,
+    "verbreitet": 4068,
+    "gedruckt": 4115,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Tageszeitungen 2026 (Stand Oktober)",
+     "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf",
+     "seite": 24,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3983,
+  "verbreitet": 4068,
+  "gedruckt": 4115,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Butzbacher Zeitung, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Tageszeitungen 2026, Stand Oktober",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.giessener-allgemeine.de/epaper/ausgaben/",
+   "was": "Eigene Ausgabe im E-Paper der Gießener Allgemeinen, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Butzbacher_Zeitung",
+   "was": "Geschichte"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/3075120-2",
+   "was": "Verlag seit 2021 nachgewiesen"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Die Website butzbacher-zeitung.de zeigte im Dezember 2026 nur eine Fehlerseite.",
+ "ivw": ["1001"]
+}

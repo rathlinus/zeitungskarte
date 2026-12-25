@@ -1,0 +1,105 @@
+{
+ "id": "oschatzer-allgemeine-zeitung",
+ "name": "Oschatzer Allgemeine Zeitung",
+ "weitere_namen": ["Oschatzer Allgemeine"],
+ "kuerzel": "OAZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "leipziger-volkszeitung",
+ "mantel": {
+  "von": "leipziger-volkszeitung",
+  "text": "Überregionaler und regionaler Teil der Leipziger Volkszeitung, mit Seiten vom RedaktionsNetzwerk Deutschland"
+ },
+ "verlag": "Leipziger Verlags- und Druckereigesellschaft mbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Oschatz",
+  "ags": "14730230"
+ },
+ "website": "https://www.lvz.de/lokales/nordsachsen/oschatz/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag, sonntags als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1991,
+ "geschichte": "Die Zeitung erscheint seit dem 1. Oktober 1991 unter diesem Titel. Vorher gab es seit 1946 eine Oschatzer Ausgabe der Leipziger Volkszeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "OAZ / ZIS 101431",
+   "kern": ["14730050", "14730060", "14730170", "14730200", "14730210", "14730230", "14730330"],
+   "auflage": {
+    "verkauft": 3235,
+    "verbreitet": 4244,
+    "gedruckt": 3219,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 101431"
+   },
+   "beleg": [
+    {
+     "titel": "Oschatzer Allgemeine Karte",
+     "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2023/10/karte-lvz-oschatz.svg",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt. Die Karte zieht die Kreisgrenze bei Dahlen gerade und schneidet dabei den Ortsteil Börln ab. Er gehört zu Dahlen und damit zu diesem Gebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3235,
+  "verbreitet": 4244,
+  "gedruckt": 3219,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3/2026, ZIS 101431"
+ },
+ "mediadaten": [
+  {
+   "titel": "Karte der Ausgabe in den Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2023/10/karte-lvz-oschatz.svg"
+  },
+  {
+   "titel": "Preisliste 2027, Ausgabe OAZ",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/ausgaben/leipziger-volkszeitung-oschatzer-allgemeine-oaz/"
+  },
+  {
+   "titel": "Leipziger Volkszeitung, Ausgabenübersicht 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/angebote/leipziger-volkszeitung/"
+  },
+  {
+   "titel": "Preisliste 2027, Gesamtausgabe",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/ausgaben/leipziger-volkszeitung-gesamtausgabe/"
+  },
+  {
+   "titel": "Prospektbeilagen, Preise 2027 und Auflagen 2026",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/startseite/beilagen-tageszeitung/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://leipzig.2027.mediadaten.online/startseite/leistungsdaten-tz/verlagsangaben/",
+   "was": "Verlag, Erscheinungsweise"
+  },
+  {
+   "url": "https://epaper.lvz.de/ausgaben/",
+   "was": "Ausgabe vom 24. Dezember 2026, Sonntagsausgabe vom 20. Dezember 2026 als E-Paper"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=016704541",
+   "was": "Beginn am 1. Oktober 1991, Vorgänger"
+  }
+ ],
+ "ivw": ["2707"]
+}

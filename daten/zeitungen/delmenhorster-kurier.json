@@ -1,0 +1,94 @@
+{
+ "id": "delmenhorster-kurier",
+ "name": "Delmenhorster Kurier",
+ "kuerzel": "DK",
+ "art": "lokalausgabe",
+ "gehoert_zu": "weser-kurier",
+ "mantel": {
+  "von": "weser-kurier",
+  "text": "Mantelteil vom Weser-Kurier"
+ },
+ "verlag": "Bremer Tageszeitungen AG",
+ "gruppe": "Bremer Tageszeitungen",
+ "sitz": {
+  "ort": "Delmenhorst",
+  "ags": "03401000"
+ },
+ "website": "https://www.weser-kurier.de/regionalausgaben/delmenhorster-kurier/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Ausgabe entstand in den 1970er-Jahren, als der Weser-Kurier seine Berichte aus dem Bremer Umland ausbaute.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101851",
+   "kern": ["03401000", "03458001", "03458002", "03458003", "03458004", "03458005", "03458006", "03458008", "03458010", "03458011", "03458012", "03458014", "03458015"],
+   "auflage": {
+    "verkauft": 3005,
+    "verbreitet": 3917,
+    "gedruckt": 2858,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Weser-Kurier Preisliste und Mediadaten Nr. 81",
+     "url": "https://pageeditor.weser-kurier.de/filemanager/WK_Preisliste_2027_81_A4_09_Digital.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Weser-Kurier Preisliste und Mediadaten Nr. 80",
+     "url": "https://verlag.weser-kurier.de/media/Mediadaten/weser-kurier-preisliste-und-mediadaten-nr-80.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelkoepfe der Regionalausgaben 1",
+     "url": "https://ezeitung.weser-kurier.de/titles",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3005,
+  "verbreitet": 3917,
+  "gedruckt": 2858,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste und Mediadaten Nr. 81",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://pageeditor.weser-kurier.de/filemanager/WK_Preisliste_2027_81_A4_09_Digital.pdf"
+  },
+  {
+   "titel": "Preisliste und Mediadaten Nr. 80",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://verlag.weser-kurier.de/media/Mediadaten/weser-kurier-preisliste-und-mediadaten-nr-80.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Bremer_Tageszeitungen",
+   "was": "Geschichte und Ausgaben"
+  },
+  {
+   "url": "https://ezeitung.weser-kurier.de/titles",
+   "was": "Erscheint am 24. Dezember 2026 als eigene Ausgabe"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "ivw": ["1035"]
+}

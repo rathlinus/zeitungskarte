@@ -1,0 +1,87 @@
+{
+ "id": "wermelskirchener-general-anzeiger",
+ "name": "Wermelskirchener General-Anzeiger",
+ "weitere_namen": ["Bergischer Volksbote"],
+ "kuerzel": "WGA",
+ "art": "kopfblatt",
+ "gehoert_zu": "remscheider-general-anzeiger",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack), seit November 2023"
+ },
+ "verlag": "Remscheider Medienhaus GmbH & Co. KG",
+ "gruppe": "B. Boll Mediengruppe",
+ "sitz": {
+  "ort": "Wermelskirchen",
+  "ags": "05378032"
+ },
+ "website": "https://www.rga.de/lokales/wermelskirchen/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Der Wermelskirchener General-Anzeiger ist die Ausgabe des Remscheider General-Anzeigers für Wermelskirchen und Burscheid. Mit dem Hauptblatt kam er 2011 zum Medienhaus B. Boll.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Wermelskirchener General-Anzeiger",
+   "belegung": "WGA",
+   "kern": ["05378008", "05378032"],
+   "auflage": {
+    "verkauft": 2157,
+    "verbreitet": 2367,
+    "gedruckt": 1934,
+    "stand": "2026-Q3",
+    "quelle": "Preisliste Nr. 75, Seite 7"
+   },
+   "beleg": [
+    {
+     "titel": "Remscheider General-Anzeiger Preisliste 2027",
+     "url": "https://b.boll-mediengruppe.de/wp-content/uploads/2026/12/Preisliste_RGA_neues-Layout-2027_A5-quer-11.pdf",
+     "seite": 8,
+     "art": "karte"
+    },
+    {
+     "titel": "Remscheider General-Anzeiger Preisliste 2027",
+     "url": "https://b.boll-mediengruppe.de/wp-content/uploads/2026/12/Preisliste_RGA_neues-Layout-2027_A5-quer-11.pdf",
+     "seite": 7,
+     "art": "auflage"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 2157,
+  "verbreitet": 2367,
+  "gedruckt": 1934,
+  "stand": "2026-Q3",
+  "beleg": "Preisliste Nr. 75, Seite 7"
+ },
+ "mediadaten": [
+  {
+   "titel": "Remscheider General-Anzeiger Preisliste 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://b.boll-mediengruppe.de/wp-content/uploads/2026/12/Preisliste_RGA_neues-Layout-2027_A5-quer-11.pdf"
+  },
+  {
+   "titel": "Remscheider General-Anzeiger Preisliste Nr. 74",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://b.boll-mediengruppe.de/wp-content/uploads/2026/10/preisliste_rga_nr74_2026_neu_okt.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Remscheider_General-Anzeiger",
+   "was": "Kopfausgabe des Remscheider General-Anzeigers, Übernahme 2011, Format, Mantel"
+  },
+  {
+   "url": "https://b.boll-mediengruppe.de/wp-content/uploads/2026/12/Preisliste_RGA_neues-Layout-2027_A5-quer-11.pdf",
+   "was": "Belegbare Lokalausgabe ab 1. Januar 2027, Erscheinungstage des Hauptblatts"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ist nicht belegt. Die Preisliste 2026 führt die Ausgabe als „Wermelskirchener General-Anzeiger/Bergischer Volksbote“, die Preisliste 2027 nur noch unter dem ersten Namen.",
+ "ivw_notiz": "Die IVW-Liste weist die Ausgabe nicht einzeln aus, ihre Auflage ist im Remscheider General-Anzeiger enthalten. Belegungsnummer im ZIS: 105366."
+}

@@ -1,0 +1,104 @@
+{
+ "id": "chamer-zeitung",
+ "name": "Chamer Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "straubinger-tagblatt",
+ "mantel": {
+  "von": "straubinger-tagblatt",
+  "text": "Lokalausgabe mit dem Mantel des Straubinger Tagblatts"
+ },
+ "verlag": "Cl. Attenkofer'sche Buch- und Kunstdruckerei Verlagsbuchhandlung Straubing KG",
+ "gruppe": "Mediengruppe Attenkofer",
+ "sitz": {
+  "ort": "Cham",
+  "ags": "09372116"
+ },
+ "website": "https://www.idowa.de/regionen/cham/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1967,
+ "geschichte": "Als Erstausgabe nennt der Verlag den 18. Oktober 1967. Die Zeitung ist die Ausgabe des Straubinger Tagblatts für die Stadt Cham und den westlichen Landkreis Cham.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "110",
+   "kern": ["09372112", "09372116", "09372126", "09372128", "09372142", "09372146", "09372147", "09372153", "09372154", "09372155", "09372157", "09372158", "09372161", "09372163", "09372164", "09372165", "09372168", "09372170", "09372171", "09372174", "09372175"],
+   "auflage": {
+    "verkauft": 13041,
+    "verbreitet": 13511,
+    "gedruckt": 10276,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Region SR/LA 2027",
+     "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf",
+     "seite": 26,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelseite chamer-zeitung Verbreitungsgebiet",
+     "url": "https://www.mediengruppe-attenkofer.de/chamer-zeitung/",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte der Mediadaten 2027 wurde als Vektorgrafik mit den Gemeindegrenzen abgeglichen; maßgeblich ist, in welchem nummerierten Gebiet der Ortspunkt des Hauptorts liegt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 13041,
+  "verbreitet": 13511,
+  "gedruckt": 10276,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Region SR/LA 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf"
+  },
+  {
+   "titel": "Mediadaten Region SR/LA 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://markt.idowa.de/mediadaten/download/2026/01/22/mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 66",
+   "gueltig_ab": "2016-01-01",
+   "url": "https://web.archive.org/web/20160412104741id_/http://markt.idowa.de/mediadaten/download/2015/10/02/mediadaten-2016-zeitung.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 59",
+   "gueltig_ab": "2009-01-01",
+   "url": "https://web.archive.org/web/20090717103708id_/http://www.idowa.de:80/abo/mediadaten/download/index/dow/112.html"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf",
+   "was": "Verbreitungskarte, Ausgabennummern, Verlage, Erscheinungsweise, Format"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/chamer-zeitung/",
+   "was": "Erstausgabe und Beschreibung des Verbreitungsgebiets"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/impressum/",
+   "was": "Verlag"
+  }
+ ],
+ "ivw": ["1426"]
+}

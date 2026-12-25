@@ -1,0 +1,78 @@
+{
+ "id": "rems-zeitung",
+ "name": "Rems-Zeitung",
+ "kuerzel": "RZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack), seit dem 1. Oktober 2026; davor von den Stuttgarter Nachrichten"
+ },
+ "verlag": "Remsdruckerei Sigg, Härtel u. Co. KG",
+ "gruppe": "Remsdruckerei",
+ "sitz": {
+  "ort": "Schwäbisch Gmünd",
+  "ags": "08136065"
+ },
+ "website": "https://www.remszeitung.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1786,
+ "geschichte": "Die erste Ausgabe erschien am 11. April 1786 in Schwäbisch Gmünd. Seit 1867 trägt die Zeitung den heutigen Namen; 1936 wurde sie zwangsweise verkauft, 1949 begann der frühere Verlag neu.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100943",
+   "kern": ["08119001", "08136007", "08136009", "08136015", "08136020", "08136024", "08136027", "08136028", "08136029", "08136034", "08136040", "08136042", "08136043", "08136044", "08136049", "08136061", "08136062", "08136065", "08136066", "08136070", "08136079"],
+   "auflage": {
+    "verkauft": 9357,
+    "verbreitet": 9666,
+    "gedruckt": 8756,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 100943"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Rems-Zeitung 2027",
+     "url": "https://cloud.remszeitung.de/index.php/s/yT2kGCfczHbQF2C/download",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Karte ohne Ortsliste, mit den Gemeindegrenzen abgeglichen. Das Ortsmenü der Website nennt dieselben Gemeinden und zusätzlich Abtsgmünd und Essingen, die auf der Karte zum Gebiet der Aalener Nachrichten gehören."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9459,
+  "verbreitet": 9767,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten Nr. 70, Seite 3"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Rems-Zeitung 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://cloud.remszeitung.de/index.php/s/yT2kGCfczHbQF2C/download"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://anzeigen.remszeitung.de/mediadaten",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://www.remszeitung.de/impressum/",
+   "was": "Verlag, Partner im RedaktionsNetzwerk Deutschland, Ortsmenü"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Rems-Zeitung",
+   "was": "Gründung, Titelgeschichte, Wechsel des Mantels"
+  }
+ ],
+ "notiz": "Das Nachrichtenportal remszeitung.de betreibt das RND; die gedruckte Zeitung und die Beiträge der Redaktion verantwortet die Remsdruckerei.",
+ "ivw": ["1287"]
+}

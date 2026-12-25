@@ -1,0 +1,123 @@
+{
+ "id": "strelitzer-zeitung",
+ "name": "Strelitzer Zeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "nordkurier",
+ "mantel": {
+  "von": "nordkurier",
+  "text": "Mantel des Nordkuriers"
+ },
+ "verlag": "Nordkurier Mediengruppe GmbH & Co. KG",
+ "gruppe": "SV Gruppe (Schwäbischer Verlag)",
+ "sitz": {
+  "ort": "Neustrelitz",
+  "ags": "13071110"
+ },
+ "website": "https://www.nordkurier.de/regional/neustrelitz/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Dienstag bis Sonntag gedruckt, zugestellt am Vorabend; montags nur als E-Paper",
+  "nur_epaper": ["Mo"]
+ },
+ "geschichte": "Lokalausgabe des Nordkuriers. Die Ausgabe für Neustrelitz hieß 1990 „Neustrelitz-Regional“ und 1991 „Mecklenburg-Strelitzer Zeitung“.",
+ "format": "Berliner Format (Satzspiegel 281,5 × 439 mm)",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100223",
+   "kern": ["13071011", "13071012", "13071025", "13071033", "13071042", "13071054", "13071058", "13071066", "13071075", "13071080", "13071083", "13071090", "13071099", "13071100", "13071105", "13071110", "13071119", "13071130", "13071132", "13071133", "13071147", "13071153", "13071159", "13071162", "13071164", "13071167"],
+   "teile": [
+    {
+     "gemeinde": "13071026",
+     "teil": "Neu Käbelich"
+    },
+    {
+     "gemeinde": "13071122",
+     "teil": "Retzow, Zartwitz, Leppin, Klopzow, Kotzow"
+    },
+    {
+     "gemeinde": "13075130",
+     "teil": "Lauenhagen, Marienfelde, Karlsfelde"
+    }
+   ],
+   "auflage": {
+    "verkauft": 3781,
+    "verbreitet": 3876,
+    "gedruckt": 3652,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3. Quartal 2026, Strelitzer Zeitung, Di-So; darin 461 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
+     "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 50 Nordkurier und SVZ 2025",
+     "url": "https://www.nordkurier-mediengruppe.de/wp-content/uploads/2025/03/Preisliste-NK_SVZ_2025.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
+     "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+     "seite": 5,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet stammt aus der Karte der Preisliste 2027. Weil deren Bild klein ist, wurden die Grenzen an der größeren, inhaltsgleichen Karte der Preisliste 2025 gemessen und auf die Gemeindegrenzen eingepasst."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3781,
+  "verbreitet": 3876,
+  "gedruckt": 3652,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Strelitzer Zeitung, Di-So; darin 461 E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Agenturpreisliste Nr. 52",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf"
+  },
+  {
+   "titel": "Ortspreisliste Nr. 52",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/0f58f56b5d/lokale_ortspreisliste_nordkuriermediengruppe_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 50",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://www.nordkurier-mediengruppe.de/wp-content/uploads/2025/03/Preisliste-NK_SVZ_2025.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mediasales.sv-gruppe.de/preislisten",
+   "was": "Preislisten 2027"
+  },
+  {
+   "url": "https://epaper.nordkurier.de/titles/",
+   "was": "Aktuelle E-Paper-Ausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.nordkurier.de/regional/mecklenburg-vorpommern/mit-diesem-verfahren-koennen-wir-die-gedruckte-zeitung-auch-in-zehn-jahren-noch-zustellen-4758328",
+   "was": "Umstellung auf Dienstag bis Sonntag und Zustellung am Vorabend"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017667550",
+   "was": "Titel und Beginn der Lokalausgabe"
+  }
+ ],
+ "notiz": "Ein sicheres Gründungsjahr der Lokalausgabe wurde nicht gefunden.",
+ "ivw": ["1814"]
+}

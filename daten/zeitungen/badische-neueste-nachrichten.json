@@ -1,0 +1,167 @@
+{
+ "id": "badische-neueste-nachrichten",
+ "name": "Badische Neueste Nachrichten",
+ "kuerzel": "BNN",
+ "art": "hauptzeitung",
+ "verlag": "Badische Neueste Nachrichten Badendruck GmbH",
+ "gruppe": "Badische Neueste Nachrichten Badendruck",
+ "sitz": {
+  "ort": "Karlsruhe",
+  "ags": "08212000"
+ },
+ "website": "https://bnn.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die erste Ausgabe erschien im März 1946 in Karlsruhe. 2023 kam das Badische Tagblatt unter das Dach der Badischen Neuesten Nachrichten.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "karlsruhe",
+   "name": "Karlsruhe-Stadt",
+   "belegung": "110",
+   "kern": ["07334002", "07334008", "07334012", "07334013", "07334021", "07334501", "08212000"],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet BNN mit Auflage",
+     "url": "https://service.bnn.de/wp-content/uploads/2023/12/Verbreitungsgebiet_BNN_mit_Auflage.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 11,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Auf der linken Rheinseite nennt die Karte Jockgrim, Kandel, Wörth, Maximiliansau, Hagenbach und Berg. Neuburg am Rhein ist nicht beschriftet, liegt aber zwischen Hagenbach, Berg und dem Rhein innerhalb der Fläche. Weitere Orte der Südpfalz zeigt die Karte nicht."
+  },
+  {
+   "id": "ettlingen",
+   "name": "Ettlingen / Albtal / Südliche Hardt",
+   "belegung": "120",
+   "kern": ["08215017", "08215046", "08215047", "08215096", "08215108", "08215110", "08235018", "08235033"],
+   "teile": [
+    {
+     "gemeinde": "08236072",
+     "teil": "Pfinzweiler"
+    }
+   ],
+   "auflage": {
+    "verkauft": 14012,
+    "verbreitet": 14097,
+    "gedruckt": 9916,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet BNN mit Auflage",
+     "url": "https://service.bnn.de/wp-content/uploads/2023/12/Verbreitungsgebiet_BNN_mit_Auflage.pdf",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Pfinzweiler liegt auf der Karte in der Farbe der Ausgabe Ettlingen, die übrigen Ortsteile von Straubenhardt gehören zum Pforzheimer Kurier."
+  },
+  {
+   "id": "hardt",
+   "name": "Hardt",
+   "belegung": "130",
+   "kern": ["08215090", "08215099", "08215101", "08215102", "08215105", "08215109", "08215111"],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 11,
+     "art": "liste"
+    },
+    {
+     "titel": "Ortsmenü bnn.de Karlsruher Norden",
+     "url": "https://bnn.de/karlsruhe/karlsruher-norden",
+     "seite": 1,
+     "art": "webseite"
+    },
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Preisliste zeigt auf der Karte nur die gemeinsame Ausgabe 135 Bretten/Nördliche Hardt. Für Prospektbeilagen lassen sich 130 Hardt und 140 Bretten getrennt buchen. Die Trennung folgt den Ortsseiten auf bnn.de (Karlsruher Norden und Pfinztal) und der Karte der Anzeigenblätter auf Seite 6. Der Ortsteil Neudorf liegt auf der Karte im Gebiet der Bruchsaler Rundschau."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 104950,
+  "verbreitet": 105512,
+  "stand": "2025-Q2",
+  "beleg": "Preisliste Nr. 78b, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 78b, Print und Digital 2027",
+   "gueltig_ab": "2027-02-01",
+   "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 78, Print und Digital 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://service.bnn.de/wp-content/uploads/2025/09/BNN_Preisliste_78_2026_Print_und_Digital.pdf"
+  },
+  {
+   "titel": "Verbreitungsgebiet BNN mit Auflage",
+   "url": "https://service.bnn.de/wp-content/uploads/2023/12/Verbreitungsgebiet_BNN_mit_Auflage.pdf"
+  },
+  {
+   "titel": "Ortsseite Karlsruher Norden auf bnn.de",
+   "url": "https://bnn.de/karlsruhe/karlsruher-norden"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Badische_Neueste_Nachrichten",
+   "was": "Gründungsjahr, Lokalausgaben und ihre Titel"
+  },
+  {
+   "url": "https://service.bnn.de/medienhaus",
+   "was": "Erste Ausgabe im März 1946"
+  },
+  {
+   "url": "https://service.bnn.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die Orte der eigenständig benannten Ausgaben stehen in deren Dateien: Acher- und Bühler Bote, Badisches Tagblatt, Brettener Nachrichten, Bruchsaler Rundschau und Pforzheimer Kurier.",
+ "ivw": ["12798"],
+ "ivw_notiz": "12798 ist die Gesamtausgabe mit allen Kopfblättern. Die Hauptausgabe ohne Pforzheimer Kurier und Acher- und Bühler Bote hat die Nummer 12800, die Ausgabe Ettlingen 1473."
+}

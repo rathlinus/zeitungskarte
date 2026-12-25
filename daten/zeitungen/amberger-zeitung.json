@@ -1,0 +1,90 @@
+{
+ "id": "amberger-zeitung",
+ "name": "Amberger Zeitung",
+ "kuerzel": "AZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "der-neue-tag",
+ "mantel": {
+  "von": "der-neue-tag",
+  "text": "Überregionaler Teil gemeinsam mit Der neue Tag"
+ },
+ "verlag": "Oberpfalz Medien GmbH",
+ "gruppe": "Oberpfalz Medien",
+ "sitz": {
+  "ort": "Amberg",
+  "ags": "09361000"
+ },
+ "website": "https://www.onetz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1868,
+ "geschichte": "Die Zeitung geht auf die Amberger Volkszeitung zurück, die am 1. Juli 1868 erstmals erschien. Seit Oktober 1948 gehört sie zum Verlag von Der neue Tag.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Amberg und Landkreis",
+   "belegung": "7",
+   "kern": ["09361000", "09371111", "09371118", "09371120", "09371121", "09371122", "09371123", "09371126", "09371127", "09371129", "09371132", "09371136", "09371144", "09371146", "09371148", "09371150", "09371154", "09371156"],
+   "beleg": [
+    {
+     "titel": "Oberpfalz Medien Tarif 2027",
+     "url": "https://oberpfalzmedien.de/wp-content/uploads/2026/11/Tarif_2027.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Oberpfalz Medien Tarif 2027",
+     "url": "https://oberpfalzmedien.de/wp-content/uploads/2026/11/Tarif_2027.pdf",
+     "seite": 30,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Flächen der Verlagskarte folgen den Gemeindegrenzen. Poppenricht gehört dort zu dieser Ausgabe."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Oberpfalz Medien, Preisliste Nr. 62",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oberpfalzmedien.de/wp-content/uploads/2026/11/Tarif_2027.pdf"
+  },
+  {
+   "titel": "Oberpfalz Medien, Preisliste Nr. 61",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://oberpfalzmedien.de/wp-content/uploads/2025/10/Preisliste_Nr61_Tarif-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://oberpfalzmedien.de/oberpfalz-medien/geschichte/",
+   "was": "Gründung und Übernahmen"
+  },
+  {
+   "url": "https://oberpfalzmedien.de/geschaeftsfelder/zeitungen/",
+   "was": "Titel und Ausgaben"
+  },
+  {
+   "url": "https://oberpfalzmedien.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Der_neue_Tag_(Weiden_in_der_Oberpfalz)",
+   "was": "Vorgeschichte seit 1868"
+  },
+  {
+   "url": "https://d-nb.info/017786738",
+   "was": "Titel seit Oktober 1948"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1389"],
+ "ivw_notiz": "Die IVW meldet Amberger Zeitung und Sulzbach-Rosenberger Zeitung zusammen als Hauptausgabe Amberg: 17.352 verkaufte Exemplare im 3. Quartal 2026, davon 4.625 der Sulzbach-Rosenberger Zeitung."
+}

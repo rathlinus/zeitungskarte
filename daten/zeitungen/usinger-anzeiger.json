@@ -1,0 +1,85 @@
+{
+ "id": "usinger-anzeiger",
+ "name": "Usinger Anzeiger",
+ "kuerzel": "UA",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "giessener-allgemeine",
+  "text": "Überregionale Seiten wie in der Gießener Allgemeinen (Titelseiten vom 24. Dezember 2026)"
+ },
+ "verlag": "Taunus Verlag GmbH & Co. KG",
+ "gruppe": "Mittelhessische Druck- und Verlagshaus (MDV), mit der Ippen-Gruppe verbunden",
+ "sitz": {
+  "ort": "Usingen",
+  "ags": "06434011"
+ },
+ "website": "https://www.usinger-anzeiger.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1866,
+ "geschichte": "Die Zeitung wurde 1866 in Usingen gegründet. Seit 2021 gehört sie zum Verlag der Gießener Allgemeinen, ihre Redaktion arbeitet seitdem mit der Taunus Zeitung zusammen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06434004", "06434007", "06434009", "06434011", "06434012", "06434013"],
+   "auflage": {
+    "verkauft": 3078,
+    "verbreitet": 3188,
+    "gedruckt": 3004,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Tageszeitungen 2026 (Stand Oktober)",
+     "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf",
+     "seite": 26,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.usinger-anzeiger.de/lokales/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3078,
+  "verbreitet": 3188,
+  "gedruckt": 3004,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Usinger Anzeiger, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Tageszeitungen 2026, Stand Oktober",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.usinger-anzeiger.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.usinger-anzeiger.de/epaper/ausgaben/",
+   "was": "Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Usinger_Anzeiger",
+   "was": "Geschichte, Gemeinden, Eigentümer"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "ivw": ["1305"]
+}

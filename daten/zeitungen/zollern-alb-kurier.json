@@ -1,0 +1,99 @@
+{
+ "id": "zollern-alb-kurier",
+ "name": "Zollern-Alb-Kurier",
+ "kuerzel": "ZAK",
+ "art": "kopfblatt",
+ "gehoert_zu": "schwaebische-zeitung",
+ "mantel": {
+  "von": "schwaebische-zeitung",
+  "text": "Überregionale Seiten von der Zentralredaktion der Schwäbischen Zeitung in Ravensburg"
+ },
+ "verlag": "Druck- und Verlagshaus Hermann Daniel GmbH & Co. KG",
+ "gruppe": "SV Gruppe (Schwäbischer Verlag)",
+ "sitz": {
+  "ort": "Balingen",
+  "ags": "08417002"
+ },
+ "website": "https://www.schwaebische.de/regional/zollernalb",
+ "erscheint": {
+  "tage": ["Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Gedruckt Dienstag bis Sonntag, das E-Paper erscheint jeweils einen Tag früher",
+  "nur_epaper": []
+ },
+ "gegruendet": 1848,
+ "geschichte": "Geht auf das am 1. Oktober 1848 in Balingen gegründete „Politische Volksblatt für Stadt und Land“ zurück, später „Der Volksfreund“. Der heutige Name entstand 1973, seit der Übernahme durch den Schwäbischen Verlag kommen die überregionalen Seiten nicht mehr von der Südwest Presse.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "65",
+   "kern": ["08417002", "08417010", "08417014", "08417015", "08417016", "08417022", "08417029", "08417044", "08417045", "08417047", "08417052", "08417054", "08417057", "08417071", "08417078", "08417079"],
+   "auflage": {
+    "verkauft": 8175,
+    "verbreitet": 8699,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 81, Seite 4 (IVW 2/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nr. 80",
+     "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Straßberg und Winterlingen liegen auf der Karte des Verlags im Gebiet der Ausgabe Sigmaringen der Schwäbischen Zeitung."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 8175,
+  "verbreitet": 8699,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 81, Seite 4 (IVW 2/2026)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Agenturpreisliste Nr. 81",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf"
+  },
+  {
+   "titel": "Ortspreisliste 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/3f425b8060/lokale_ortspreisliste_schwabischmedia_2027.pdf"
+  },
+  {
+   "titel": "Agenturpreisliste Nr. 80",
+   "gueltig_ab": "2026-11-03",
+   "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Zollern-Alb-Kurier",
+   "was": "Gründung, Geschichte, Verlag"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2022/schwaebischer-verlag-uebernimmt-druck-und-verlagshaus-hermann-daniel",
+   "was": "Übernahme durch den Schwäbischen Verlag"
+  },
+  {
+   "url": "https://schwaebisch-media.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Zeile"
+  }
+ ],
+ "notiz": "Laut den Preislisten Nr. 80 (gültig ab 3. November 2026) und Nr. 81 erscheint die gedruckte Zeitung Dienstag bis Sonntag, nur die Ostalb-Ausgaben kommen werktäglich. Die IVW führt für das 3. Quartal 2026 noch Montag bis Samstag.",
+ "ivw": ["12675"]
+}

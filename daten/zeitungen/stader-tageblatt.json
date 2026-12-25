@@ -1,0 +1,78 @@
+{
+ "id": "stader-tageblatt",
+ "name": "Stader Tageblatt",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "nordsee-zeitung",
+  "text": "Überregionale Seiten von der Redaktionsgemeinschaft Nordsee bei der Nordsee-Zeitung in Bremerhaven"
+ },
+ "verlag": "Zeitungsverlag Krause GmbH & Co. KG",
+ "gruppe": "Verlegerfamilie Krause",
+ "sitz": {
+  "ort": "Stade",
+  "ags": "03359038"
+ },
+ "website": "https://www.tageblatt.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1872,
+ "geschichte": "Die Zeitung erschien erstmals am 2. Januar 1872. 1911 kaufte sie die Verlegerfamilie Krause, der sie bis heute gehört.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101138",
+   "kern": ["03359001", "03359002", "03359004", "03359005", "03359007", "03359008", "03359009", "03359011", "03359012", "03359013", "03359014", "03359015", "03359016", "03359017", "03359018", "03359019", "03359020", "03359021", "03359022", "03359023", "03359024", "03359025", "03359026", "03359027", "03359029", "03359030", "03359031", "03359032", "03359033", "03359034", "03359035", "03359036", "03359038", "03359039", "03359040"],
+   "auflage": {
+    "verkauft": 14230,
+    "verbreitet": 14557,
+    "gedruckt": 11800,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Tageblatt Preisliste Nr. 73",
+     "url": "https://www.tageblatt.de/Uploads/Anzeigen/Preisliste/mediadaten-preisliste-tageblatt-2027.pdf",
+     "seite": 14,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 14230,
+  "verbreitet": 14557,
+  "gedruckt": 11800,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Tageblatt Preisliste Nr. 73",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.tageblatt.de/Uploads/Anzeigen/Preisliste/mediadaten-preisliste-tageblatt-2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.tageblatt.de/Verlag/wir-ueber-uns",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Stader_Tageblatt",
+   "was": "Mantel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Wikipedia nennt 1871 als Gründungsjahr, der Verlag den 2. Januar 1872.",
+ "ivw": ["1297"]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "toelzer-kurier",
+ "name": "Tölzer Kurier",
+ "art": "kopfblatt",
+ "gehoert_zu": "muenchner-merkur",
+ "mantel": {
+  "von": "muenchner-merkur",
+  "text": "Überregionaler Teil vom Münchner Merkur"
+ },
+ "verlag": "Münchener Zeitungs-Verlag GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Bad Tölz",
+  "ags": "09173112"
+ },
+ "website": "https://www.merkur.de/lokales/bad-toelz/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1863,
+ "geschichte": "Die Zeitung erschien zuerst im Januar 1863 als Tölzer Amts- und Wochenblatt. Den Namen Tölzer Kurier trägt sie nach Angaben des Verlags seit 1875, die Zeitschriftendatenbank führt ihn ab November 1892. Nach der Unterbrechung ab 1945 kam sie im Juli 1949 wieder heraus. Seit August 1983 ist sie eine Ausgabe des Münchner Merkur.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "tk",
+   "name": "Tölzer Kurier",
+   "belegung": "101926",
+   "kern": ["09173111", "09173112", "09173124", "09173127", "09173131", "09173135", "09173140", "09173141", "09173145"],
+   "beleg": [
+    {
+     "titel": "Karte Tölzer Kurier",
+     "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Toelz.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet Tölzer Kurier",
+     "url": "https://merkurtz.media/toelzer-kurier/",
+     "seite": 1,
+     "art": "text"
+    },
+    {
+     "url": "https://epaper.merkur.de/titles/",
+     "art": "liste"
+    },
+    {
+     "url": "https://web.archive.org/web/20140904104120/http://www.merkur-online.de/lokales/bad-toelz/kochel-am-see/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "niedrig",
+   "notiz": "Der Verlag zeigt das Gebiet beider Ausgaben zusammen. Die Außengrenze ist sicher, die Aufteilung ist geschätzt. Der E-Paper-Kiosk führt die Ausgaben Tölzer Kurier (TK) und Tölzer Kurier - Loisachtal (TL). Kochel, Schlehdorf, Benediktbeuern und Bichl liegen im Loisachtal und liefen auf merkur-online.de unter den Rubriken Kochel am See und Benediktbeuern. Unter Benediktbeuern standen auch viele Nachrichten aus Bad Heilbrunn. Deshalb ist Bad Heilbrunn zusätzlich Randgebiet der Ausgabe Loisachtal."
+  },
+  {
+   "id": "loisachtal",
+   "name": "Tölzer Kurier Loisachtal",
+   "kern": ["09173113", "09173115", "09173133", "09173142"],
+   "rand": ["09173111"],
+   "beleg": [
+    {
+     "titel": "Karte Tölzer Kurier",
+     "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Toelz.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet Tölzer Kurier",
+     "url": "https://merkurtz.media/toelzer-kurier/",
+     "seite": 1,
+     "art": "text"
+    },
+    {
+     "url": "https://epaper.merkur.de/titles/",
+     "art": "liste"
+    },
+    {
+     "url": "https://web.archive.org/web/20140904104120/http://www.merkur-online.de/lokales/bad-toelz/kochel-am-see/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "niedrig",
+   "notiz": "Der Verlag zeigt das Gebiet beider Ausgaben zusammen. Die Außengrenze ist sicher, die Aufteilung ist geschätzt. Der E-Paper-Kiosk führt die Ausgaben Tölzer Kurier (TK) und Tölzer Kurier - Loisachtal (TL). Kochel, Schlehdorf, Benediktbeuern und Bichl liegen im Loisachtal und liefen auf merkur-online.de unter den Rubriken Kochel am See und Benediktbeuern. Unter Benediktbeuern standen auch viele Nachrichten aus Bad Heilbrunn. Deshalb ist Bad Heilbrunn zusätzlich Randgebiet der Ausgabe Loisachtal."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 8618,
+  "verbreitet": 10124,
+  "gedruckt": 6601,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Tölzer Kurier, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Allgemeine Preisliste Nr. 83",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://merkurtz.media/wp-content/uploads/2026/12/MerkurtzMEDIA_Allgemeine-Preisliste-Nr.-83_2027.pdf"
+  },
+  {
+   "titel": "Karte des Verbreitungsgebiets",
+   "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Toelz.png"
+  },
+  {
+   "titel": "Seite zum Verbreitungsgebiet",
+   "url": "https://merkurtz.media/toelzer-kurier/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.merkur.de/titles/",
+   "was": "Ausgabe erscheint im Dezember 2026"
+  },
+  {
+   "url": "https://www.merkur.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%BCnchner_Merkur",
+   "was": "Lokalausgaben und Eigentümer"
+  },
+  {
+   "url": "https://produkte.merkur.de/abopreise/",
+   "was": "Erscheinungstage"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017743931",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=01774394X",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1047218119",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  },
+  {
+   "url": "https://web.archive.org/web/2020/http://www.merkur-online.de/lokales/bad-toelz/150-jahre-toelzer-kurier-jubilaeum/toelzer-kurier-feiert-150-geburtstag-2687413.html",
+   "was": "Geschichte und Gründung"
+  }
+ ],
+ "notiz": "Die IVW und die Preisliste kennen nur eine gemeinsame Belegung 100926.",
+ "ivw": ["1716"]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "traunsteiner-tagblatt",
+ "name": "Traunsteiner Tagblatt",
+ "kuerzel": "TT",
+ "art": "hauptzeitung",
+ "verlag": "A. Miller Zeitungsverlag KG",
+ "gruppe": "A. Miller",
+ "sitz": {
+  "ort": "Traunstein",
+  "ags": "09189155"
+ },
+ "website": "https://www.traunsteiner-tagblatt.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1855,
+ "geschichte": "Die Zeitung erschien am 1. Juli 1855 erstmals als Wochenblatt und gehört seither der Familie Miller. 1936 wurde sie enteignet, seit September 1949 erscheint sie wieder. Seit 2000 heißt sie Traunsteiner Tagblatt, vorher Traunsteiner Wochenblatt.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["09172134", "09189113", "09189114", "09189119", "09189120", "09189124", "09189127", "09189129", "09189130", "09189135", "09189139", "09189140", "09189141", "09189143", "09189145", "09189146", "09189148", "09189150", "09189154", "09189155", "09189159", "09189160", "09189161", "09189162", "09189165"],
+   "rand": ["09172112", "09172114", "09172118", "09187114", "09187118", "09187125", "09187128", "09187132", "09187162", "09187168", "09189111", "09189118", "09189133", "09189134", "09189157"],
+   "beleg": [
+    {
+     "titel": "Traunsteiner Tagblatt Verkaufsstellen",
+     "url": "https://web.archive.org/web/20261118054318/https://www.traunsteiner-tagblatt.de/das-traunsteiner-tagblatt/verkaufsstellen.html",
+     "seite": 1,
+     "art": "liste"
+    },
+    {
+     "titel": "Das Traunsteiner Tagblatt",
+     "url": "https://web.archive.org/web/20261019223013/https://www.traunsteiner-tagblatt.de/das-traunsteiner-tagblatt.html",
+     "seite": 4,
+     "art": "text"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Traunsteiner_Tagblatt",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "niedrig",
+   "notiz": "Eine Verbreitungskarte fehlt, die Grenzen der Hauszustellung sind nicht bekannt. Das Gebiet folgt der Angabe „vorwiegend den südlichen Teil des Landkreises Traunstein“ bei Wikipedia und der Liste der Verkaufsstellen des Verlags. Staudach-Egerndach, Surberg und Wonneberg haben dort keine Verkaufsstelle, liegen aber zwischen den genannten Orten. Teisendorf gehört zum Rupertiwinkel, den der Verlag als Gebiet nennt, und hat sechs Verkaufsstellen. Randgebiet sind Orte im Norden des Landkreises, am westlichen Chiemsee und im Berchtesgadener Land, für die nur der Einzelverkauf belegt ist. In Berchtesgaden und Bischofswiesen gibt es die Zeitung ebenfalls zu kaufen, dort erscheint aber der Berchtesgadener Anzeiger desselben Verlags."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 10463,
+  "verbreitet": 10942,
+  "gedruckt": 10938,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026"
+ },
+ "mediadaten": [
+  {
+   "titel": "Traunsteiner Tagblatt, Verkaufsstellen",
+   "url": "https://web.archive.org/web/20261118054318/https://www.traunsteiner-tagblatt.de/das-traunsteiner-tagblatt/verkaufsstellen.html"
+  },
+  {
+   "titel": "Das Traunsteiner Tagblatt, Selbstdarstellung",
+   "url": "https://web.archive.org/web/20261019223013/https://www.traunsteiner-tagblatt.de/das-traunsteiner-tagblatt.html"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://web.archive.org/web/20261019223013/https://www.traunsteiner-tagblatt.de/das-traunsteiner-tagblatt.html",
+   "was": "Gründung, Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Traunsteiner_Tagblatt",
+   "was": "Gebiet, eigene Vollredaktion, Titel seit 2000"
+  },
+  {
+   "url": "https://web.archive.org/web/20261110171508/https://www.traunsteiner-tagblatt.de/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Ausgewertet wurden nur archivierte Verlagsseiten vom Oktober und November 2026. Mediadaten gibt der Verlag nur auf Anfrage über ein Formular heraus. Der auf der Website gezeigte Plan des Traunsteiner Anzeigen-Kuriers gilt für das Anzeigenblatt und nicht für die Zeitung.",
+ "ivw": ["1300"]
+}

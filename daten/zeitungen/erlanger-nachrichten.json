@@ -1,0 +1,92 @@
+{
+ "id": "erlanger-nachrichten",
+ "name": "Erlanger Nachrichten",
+ "kuerzel": "EN",
+ "art": "kopfblatt",
+ "gehoert_zu": "nuernberger-nachrichten",
+ "mantel": {
+  "von": "nuernberger-nachrichten",
+  "text": "Mantel von den Nürnberger Nachrichten"
+ },
+ "verlag": "Verlag Nürnberger Presse Druckhaus Nürnberg GmbH & Co. KG",
+ "gruppe": "Verlag Nürnberger Presse",
+ "sitz": {
+  "ort": "Erlangen",
+  "ags": "09562000"
+ },
+ "website": "https://www.nn.de/erlangen",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1949,
+ "geschichte": "Die Zeitung erscheint seit dem 21. April 1949 unter diesem Namen, vorher gab es eine Erlanger Ausgabe der Nürnberger Nachrichten. Von Juli 1959 bis Ende 1980 ging sie im Erlanger Tagblatt auf, dessen Name steht bis heute im Untertitel.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Erlangen",
+   "belegung": "32",
+   "kern": ["09562000", "09572115", "09572119", "09572120", "09572121", "09572131", "09572137", "09572141", "09572142", "09572154", "09572158"],
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 18,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 41,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Preisliste zeigt die Belegung 32 zusammen mit den Nordbayerischen Nachrichten für Herzogenaurach und Höchstadt. Eine weiße Linie in beiden Karten trennt die Gebiete. Der Westen des Landkreises Erlangen-Höchstadt und Schlüsselfeld stehen deshalb bei den Nordbayerischen Nachrichten."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 20057,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 69, Seite 6, mit den Nordbayerischen Nachrichten für Herzogenaurach und Höchstadt"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 68",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://vnp.de/wp-content/uploads/25-557_Preisliste_Gesamt_2026_IA_neu_web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/N%C3%BCrnberger_Nachrichten",
+   "was": "Mantel, Kopfblätter"
+  },
+  {
+   "url": "https://vnp.de/downloads/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://d-nb.info/017764440",
+   "was": "Titelgeschichte"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["2440"],
+ "ivw_notiz": "Die IVW meldet die Zeitung zusammen mit den Nordbayerischen Nachrichten für Herzogenaurach und Höchstadt und der Nordbayerischen Zeitung."
+}

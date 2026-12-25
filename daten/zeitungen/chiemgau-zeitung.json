@@ -1,0 +1,99 @@
+{
+ "id": "chiemgau-zeitung",
+ "name": "Chiemgau-Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "oberbayerisches-volksblatt",
+ "mantel": {
+  "von": "muenchner-merkur",
+  "text": "Der Mantelteil entsteht in Zusammenarbeit mit dem Münchner Merkur"
+ },
+ "verlag": "OVB GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Prien am Chiemsee",
+  "ags": "09187162"
+ },
+ "website": "https://www.ovb-online.de/rosenheim/chiemgau/index.html",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Chiemgau-Zeitung erschien schon vor 1945 in Prien und ist ab 1905 nachgewiesen, eine Beilage zu ihr schon ab 1890. Seit Herbst 1949 kommt sie wieder heraus und gehört heute zu den OVB Heimatzeitungen.",
+ "format": "Satzspiegel 324 × 474 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101845",
+   "kern": ["09187114", "09187118", "09187121", "09187123", "09187125", "09187128", "09187132", "09187138", "09187139", "09187145", "09187162", "09187168", "09189113", "09189114", "09189119", "09189120", "09189129", "09189137", "09189139", "09189141", "09189143", "09189146", "09189159", "09189160"],
+   "rand": ["09189111", "09189126", "09189130", "09189140", "09189149", "09189155", "09189161"],
+   "beleg": [
+    {
+     "titel": "Mediadaten Nr. 78",
+     "url": "https://www.ovb-mediasales.de/wp-content/uploads/2022/11/2027_OVB_MediaSales_Mediadaten_Nr78-1.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Orte Region Chiemgau",
+     "url": "https://www.ovb-online.de/rosenheim/chiemgau/",
+     "seite": 1,
+     "art": "liste"
+    },
+    {
+     "url": "https://www.ovb-heimatzeitungen.de/?mut=CH",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Die Zuordnung folgt dem Ortsmenü auf ovb-online.de und den Lokalseiten der E-Paper-Ausgaben vom 11. bis 24. Dezember 2026. Bad Endorf, Eggstätt, Halfing, Höslwang und Pittenhart stehen auch im Menü Rosenheim Land. Nachrichten von dort drucken Chiemgau-Zeitung und Oberbayerisches Volksblatt beide, online liefen sie weit überwiegend unter Chiemgau. Traunstein kommt fast täglich vor, liegt aber außerhalb der farbigen Fläche und ist deshalb Randgebiet. Vachendorf, Nußdorf, Ruhpolding, Kienberg, Altenmarkt und Tacherting liegen ganz oder überwiegend in der Fläche, haben aber keine eigene Lokalseite. Auch sie sind Randgebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6055,
+  "verbreitet": 6206,
+  "gedruckt": 4872,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Chiemgau-Zeitung, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nr. 78",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.ovb-mediasales.de/wp-content/uploads/2022/11/2027_OVB_MediaSales_Mediadaten_Nr78-1.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.ovb-heimatzeitungen.de/impressum",
+   "was": "Verlag, Erscheinen im Dezember 2026"
+  },
+  {
+   "url": "https://verlag.ovb-heimatzeitungen.de/%C3%BCber-uns/",
+   "was": "Sieben Regionalausgaben, Erscheinungstage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Oberbayerisches_Volksblatt",
+   "was": "Gesellschafter, Gebiete der Ausgaben, Mantel"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017767229",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017815649",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  },
+  {
+   "url": "https://www.ovb-online.de/rosenheim/chiemgau/",
+   "was": "Orte der Lokalredaktion"
+  }
+ ],
+ "notiz": "Das Gründungsjahr ist nicht belegt.",
+ "ivw": ["3473"]
+}

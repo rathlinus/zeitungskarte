@@ -1,0 +1,88 @@
+{
+ "id": "gransee-zeitung",
+ "name": "Gransee-Zeitung",
+ "kuerzel": "GZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "maerkische-oderzeitung",
+  "text": "Überregionaler Teil von der Märkischen Oderzeitung"
+ },
+ "verlag": "Märkisches Medienhaus GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Gransee",
+  "ags": "12065100"
+ },
+ "website": "https://www.moz.de/lokales/gransee/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1991,
+ "geschichte": "Die Zeitung erschien erstmals am 19. Oktober 1991 als Schwester des Oranienburger Generalanzeigers. Sie gehörte zur Ippen-Gruppe, seit 2011 zum Verlag der Märkischen Oderzeitung und damit seit Ende 2012 ganz zur Neuen Pressegesellschaft.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101807",
+   "kern": ["12065084", "12065100", "12065117", "12065198", "12065276", "12065301", "12065310", "12065356"],
+   "auflage": {
+    "verkauft": 1856,
+    "verbreitet": 1912,
+    "gedruckt": 1981,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags ist vereinfacht gezeichnet. Im Löwenberger Land verläuft die Grenze durch die Gemeinde: Nassenheide und Neuhof liegen im Gebiet des Oranienburger Generalanzeigers, Neuendorf und Teschendorf dicht an der Grenze."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 1856,
+  "verbreitet": 1912,
+  "gedruckt": 1981,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.moz.de/",
+   "was": "Ausgabe im E-Paper-Angebot, 25. Dezember 2026"
+  },
+  {
+   "url": "https://www.moz.de/impressum/",
+   "was": "Verlag, Eigentümer, Titel des Verlags"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Gransee-Zeitung",
+   "was": "Geschichte, Erscheinungstage, Mantel"
+  },
+  {
+   "url": "https://www.moz.de/mediadaten/",
+   "was": "aktuelle Preisliste"
+  }
+ ],
+ "notiz": "Eine Preisliste für 2027 war am 25. Dezember 2026 noch nicht online.",
+ "ivw": ["2808"]
+}

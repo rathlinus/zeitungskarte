@@ -1,0 +1,307 @@
+{
+ "id": "nrz",
+ "name": "Neue Ruhr Zeitung / Neue Rhein Zeitung",
+ "weitere_namen": ["Neue Ruhr Zeitung", "Neue Rhein Zeitung", "NRZ"],
+ "kuerzel": "NRZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "funke",
+  "text": "Überregionale Seiten in Zusammenarbeit mit der Funke Zentralredaktion"
+ },
+ "verlag": "Funke Medien NRW GmbH",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Essen",
+  "ags": "05113000"
+ },
+ "website": "https://www.nrz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1946,
+ "geschichte": "Erschien am 13. Juli 1946 erstmals mit britischer Lizenz. Im westlichen Ruhrgebiet heißt sie Neue Ruhr Zeitung, am Niederrhein und in Düsseldorf Neue Rhein Zeitung. 1975 übernahm die WAZ die Mehrheit.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "essen",
+   "name": "Essen",
+   "belegung": "11TA0103",
+   "kern": ["05113000"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen WAZ und NRZ hier nur gemeinsam."
+  },
+  {
+   "id": "duisburg",
+   "name": "Duisburg",
+   "belegung": "11TA0101",
+   "kern": ["05112000"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen WAZ und NRZ hier nur gemeinsam."
+  },
+  {
+   "id": "muelheim",
+   "name": "Mülheim",
+   "belegung": "11TA0105",
+   "kern": ["05117000"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen WAZ und NRZ hier nur gemeinsam."
+  },
+  {
+   "id": "oberhausen",
+   "name": "Oberhausen",
+   "belegung": "11TA0106",
+   "kern": ["05119000"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen WAZ und NRZ hier nur gemeinsam."
+  },
+  {
+   "id": "duesseldorf",
+   "name": "Düsseldorf",
+   "belegung": "11TA0151",
+   "kern": ["05111000"],
+   "auflage": {
+    "verkauft": 1870,
+    "verbreitet": 1992,
+    "gedruckt": 2477,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, FUNKE Medien NRW Düsseldorf 151 (NRZ)"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "dinslaken",
+   "name": "Dinslaken",
+   "belegung": "11TA0002",
+   "kern": ["05170008", "05170016", "05170044"],
+   "auflage": {
+    "verkauft": 8688,
+    "verbreitet": 8798,
+    "gedruckt": 6771,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, FUNKE Medien NRW Dinslaken 002 (NRZ)"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    },
+    {
+     "url": "https://www.nrz.de/",
+     "art": "webseite"
+    },
+    {
+     "titel": "ZDB Neue Ruhr Zeitung / Neue Rhein Zeitung",
+     "url": "https://d-nb.info/1048749746",
+     "art": "katalog"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zeigt Dinslaken und Wesel als ein Gebiet. Die Aufteilung folgt den Lokalteilen auf nrz.de und den Untertiteln der Ausgaben. Hünxe steht auch im Untertitel der Ausgabe Wesel."
+  },
+  {
+   "id": "wesel",
+   "name": "Wesel",
+   "belegung": "11TA0052",
+   "kern": ["05170012", "05170016", "05170036", "05170048"],
+   "auflage": {
+    "verkauft": 4760,
+    "verbreitet": 4836,
+    "gedruckt": 4124,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, FUNKE Medien NRW Wesel 052 (NRZ)"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    },
+    {
+     "url": "https://www.nrz.de/",
+     "art": "webseite"
+    },
+    {
+     "titel": "ZDB Neue Ruhr Zeitung / Neue Rhein Zeitung",
+     "url": "https://d-nb.info/1035747103",
+     "art": "katalog"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zeigt Dinslaken und Wesel als ein Gebiet. Die Aufteilung folgt den Lokalteilen auf nrz.de und den Untertiteln der Ausgaben. Hünxe steht in den Untertiteln beider Ausgaben („Dinslaken, Voerde, Hünxe“ und „Wesel, Hamminkeln, Hünxe, Schermbeck“)."
+  },
+  {
+   "id": "moers",
+   "name": "Moers",
+   "belegung": "11TA0104",
+   "kern": ["05154020", "05154048", "05170004", "05170020", "05170024", "05170028", "05170032", "05170040", "05170052"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen WAZ und NRZ hier nur gemeinsam. Die frühere Ausgabe Rheinberg/Xanten/Alpen/Sonsbeck ist seit Januar 2026 Teil der Ausgabe Moers."
+  },
+  {
+   "id": "kleve",
+   "name": "Kleve/Emmerich",
+   "belegung": "11TA0155",
+   "kern": ["05154004", "05154008", "05154016", "05154024", "05154036", "05154040", "05154044", "05154056", "05154064", "05554032"],
+   "auflage": {
+    "verkauft": 3751,
+    "verbreitet": 3873,
+    "gedruckt": 3576,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, FUNKE Medien NRW Kleve/Emme 155 (NRZ)"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet folgt der Karte der Preisliste, abgeglichen mit den Gemeindegrenzen. Kevelaer liegt danach außerhalb, Wikipedia zählt es noch zum Gebiet."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_Ruhr_Zeitung",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://www.nrz.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.nrz.de/",
+   "was": "Lokalteile"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Neue%20Rhein%20Zeitung%22",
+   "was": "Ausgaben und Zusammenlegungen"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22NRZ%20am%20Sonntag%22",
+   "was": "Sonntagsausgabe als E-Paper seit 2024"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Für 2027 lag am 25.12.2026 noch keine Preisliste vor.",
+ "ivw": ["1343"],
+ "ivw_notiz": "Die IVW weist WAZ, NRZ, WP, WR und IKZ nur in der gemeinsamen Gesamtausgabe 850 und nach örtlichen Belegungen aus, nicht nach Titeln."
+}

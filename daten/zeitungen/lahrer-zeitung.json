@@ -1,0 +1,101 @@
+{
+ "id": "lahrer-zeitung",
+ "name": "Lahrer Zeitung",
+ "kuerzel": "LZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "schwarzwaelder-bote",
+ "mantel": {
+  "von": "schwarzwaelder-bote",
+  "text": "Mantel vom Schwarzwälder Boten"
+ },
+ "verlag": "Lahrer Zeitung GmbH",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Lahr/Schwarzwald",
+  "ags": "08317065"
+ },
+ "website": "https://www.schwarzwaelder-bote.de/lokales/kreis-ortenau/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1794,
+ "geschichte": "1794 als „Lahrer Wochenblatt“ gegründet, seit 1869 „Lahrer Zeitung“. Nach dem Krieg erschien sie wieder ab dem 15. Oktober 1949. Seit 2003 gehört sie zum Schwarzwälder Boten, mit ihm seit 2025 zur Neuen Pressegesellschaft.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Ortenaukreis (West): Lahr, Ettenheim",
+   "belegung": "L",
+   "kern": ["08317026", "08317031", "08317059", "08317065", "08317073", "08317075", "08317113", "08317114", "08317121", "08317127", "08317150", "08317152"],
+   "teile": [
+    {
+     "gemeinde": "08317151",
+     "teil": "Ichenheim, Dundenheim, Schutterzell"
+    }
+   ],
+   "auflage": {
+    "verkauft": 6045,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 82/1, Seite 4 (IVW II/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 4,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte der Preisliste ist vereinfacht gezeichnet. Sie wurde an 45 Ortspunkten eingepasst (mittlere Abweichung etwa 1,7 km); welcher Ausgabe ein Ort am Rand gehört, entscheidet der Landkreis im Ausgabennamen. Wikipedia nennt als Gebiet den früheren Landkreis Lahr. Von Neuried gehörten Ichenheim, Dundenheim und Schutterzell dazu; auf der Karte liegt ebenfalls nur der südliche Teil im Gebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6045,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 82/1, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf"
+  },
+  {
+   "titel": "Schwarzwälder Bote Preisliste Nr. 81/1",
+   "gueltig_ab": "2026-06-01",
+   "url": "https://swm-network.de/wp-content/uploads/2026/06/SB_Preisliste_Nr81_1_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+   "was": "Karte, Auflage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Lahrer_Zeitung",
+   "was": "Gründung, Mantel, Eigentümer, Gebiet"
+  },
+  {
+   "url": "https://epaper.schwarzwaelder-bote.de/",
+   "was": "Eigene Ausgabe im E-Paper"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Kennung"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Landkreis_Lahr",
+   "was": "Gemeinden des früheren Landkreises"
+  }
+ ],
+ "ivw": ["1351"]
+}

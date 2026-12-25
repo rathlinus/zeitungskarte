@@ -1,0 +1,104 @@
+{
+ "id": "northeimer-neueste-nachrichten",
+ "name": "Northeimer Neueste Nachrichten",
+ "kuerzel": "NNN",
+ "art": "lokalausgabe",
+ "gehoert_zu": "hna",
+ "mantel": {
+  "von": "hna",
+  "text": "Überregionale Seiten von der HNA in Kassel"
+ },
+ "verlag": "Verlag Dierichs GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Northeim",
+  "ags": "03155011"
+ },
+ "website": "https://www.hna.de/lokales/northeim/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1909,
+ "geschichte": "Die Zeitung wurde 1909 in Northeim gegründet. In den 1970er Jahren übernahm sie der Verlag Dierichs in Kassel, seit 1975 erscheint sie als Ausgabe der Hessischen/Niedersächsischen Allgemeinen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03155005", "03155006", "03155007", "03155009", "03155010", "03155011"],
+   "beleg": [
+    {
+     "titel": "HNA Verbreitungsgebiet 2019",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "HNA Hauptpreisliste Nr. 68",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.hna.de/lokales/northeim/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Grundlage ist die genaue Karte des Verlags von 2019. Die vereinfachte Karte in der Preisliste 2027 zeigt dieselbe Aufteilung. Die Ausgabe 3710 (Northeim) umfasst dort auch Uslar und Bodenfelde, die zur Sollinger Allgemeinen gehören. Die Website führt auch Einbeck, Dassel, Kreiensen und Bad Gandersheim. Auf der Karte liegen sie außerhalb. Die Grenze zur Sollinger Allgemeinen zeigt der Verlag nicht. Die Zuordnung von Hardegsen zu Northeim ist deshalb nicht gesichert."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9913,
+  "verbreitet": 9986,
+  "gedruckt": 8273,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, HNA Northeim, Montag bis Samstag, zusammen mit der Sollinger Allgemeinen"
+ },
+ "mediadaten": [
+  {
+   "titel": "HNA Hauptpreisliste Nr. 68",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf"
+  },
+  {
+   "titel": "HNA Preisliste Prospekte Nr. 67",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/Preisliste_Prospekte_Nr_67_2026.pdf"
+  },
+  {
+   "titel": "HNA Verbreitungsgebiet 2019",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.hna.de/ueber-uns/impressum/",
+   "was": "Verlag, Lokalredaktionen"
+  },
+  {
+   "url": "https://epaper.hna.de/titles/",
+   "was": "Eigene Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hessische/Nieders%C3%A4chsische_Allgemeine",
+   "was": "Lokalausgaben, Geschichte"
+  },
+  {
+   "url": "https://m.unser-stadtplan.de/stadtplan/northeim/kartenstartpunkt/stadtplan-northeim.map",
+   "was": "Gründung 1909, Übernahme 1974"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1501126-4",
+   "was": "Erscheinungsverlauf 1960 bis 1974"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "ivw": ["1992"],
+ "ivw_notiz": "Die IVW meldet Northeimer Neueste Nachrichten und Sollinger Allgemeine zusammen als HNA Northeim."
+}

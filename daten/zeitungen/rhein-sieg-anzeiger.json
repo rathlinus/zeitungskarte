@@ -1,0 +1,83 @@
+{
+ "id": "rhein-sieg-anzeiger",
+ "name": "Rhein-Sieg-Anzeiger",
+ "art": "lokalausgabe",
+ "gehoert_zu": "koelner-stadt-anzeiger",
+ "mantel": {
+  "von": "koelner-stadt-anzeiger",
+  "text": "Mantel des Kölner Stadt-Anzeigers"
+ },
+ "verlag": "M. DuMont Schauberg Expedition der Kölnischen Zeitung GmbH & Co. KG",
+ "gruppe": "DuMont",
+ "sitz": {
+  "ort": "Siegburg",
+  "ags": "05382060"
+ },
+ "website": "https://www.ksta.de/region/rhein-sieg-bonn",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Der Rhein-Sieg-Anzeiger ist die Lokalausgabe des Kölner Stadt-Anzeigers für den Rhein-Sieg-Kreis rechts des Rheins. Die Zeitschriftendatenbank weist sie ab 1983 nach.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Rhein-Sieg-Kreis rechtsrheinisch",
+   "belegung": "HS",
+   "kern": ["05382008", "05382016", "05382020", "05382024", "05382028", "05382036", "05382040", "05382044", "05382052", "05382056", "05382060", "05382068", "05382076"],
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.ksta.de/region/rhein-sieg-bonn",
+     "art": "webseite"
+    },
+    {
+     "url": "https://www.ksta.de/region/rhein-sieg-bonn/bad-honnef",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt nur die ganze Hauptausgabe Süd, in der drei Titel erscheinen: Bonn und den gesamten Rhein-Sieg-Kreis. Wo innerhalb dieser Ausgabe der Rhein-Sieg-Anzeiger erscheint, weist der Verlag nicht aus. Die Aufteilung folgt den Ortsseiten von ksta.de und der Beschreibung bei Wikipedia (rechtsrheinischer Rhein-Sieg-Kreis). Auch Bonn und Bornheim links des Rheins haben auf ksta.de eine Ortsseite, der Titel ist dort aber nicht belegt."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf"
+  },
+  {
+   "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/8b7e82b7-cb7f-4b7e-ba18-88e2196cfebe/KStAM-Mediadaten-2026-final.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+   "was": "Ausgaben, Titel und Gebiete ab 1. Januar 2027"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3D%22Rhein-Sieg-Anzeiger%22",
+   "was": "Nachweis ab 1983"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kölner_Stadt-Anzeiger",
+   "was": "Gebiet: rechtsrheinischer Rhein-Sieg-Kreis um Siegburg"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026, erscheint montags bis samstags"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ist nicht belegt.",
+ "ivw": ["12672"],
+ "ivw_notiz": "IVW-Belegung Zeitungsgruppe Köln HS Hauptausgabe Süd: 13.579 verkaufte Exemplare im 3. Quartal 2026, Bonner Rundschau, Rhein-Sieg-Anzeiger und Rhein-Sieg-Rundschau zusammen."
+}

@@ -1,0 +1,86 @@
+{
+ "id": "kinzigtal-nachrichten",
+ "name": "Kinzigtal-Nachrichten",
+ "weitere_namen": ["Kinzigtal Nachrichten"],
+ "kuerzel": "KN",
+ "art": "kopfblatt",
+ "gehoert_zu": "fuldaer-zeitung",
+ "mantel": {
+  "von": "fuldaer-zeitung",
+  "text": "Überregionale Seiten der Fuldaer Zeitung"
+ },
+ "verlag": "Verlag Parzeller GmbH & Co. KG",
+ "gruppe": "Parzeller",
+ "sitz": {
+  "ort": "Schlüchtern",
+  "ags": "06435025"
+ },
+ "website": "https://www.fuldaerzeitung.de/kinzigtal/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1951,
+ "geschichte": "Die Zeitung entstand aus der Schlüchterner Nebenausgabe der Fuldaer Volkszeitung und erscheint seit März 1951 unter eigenem Titel.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Lokal Süd",
+   "belegung": "30",
+   "kern": ["06435002", "06435025", "06435027", "06435028", "06535004"],
+   "auflage": {
+    "verkauft": 3495,
+    "verbreitet": 3720,
+    "gedruckt": 3766,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Tageszeitungen 2027",
+     "url": "https://www.parzeller-verlag.de/mediadaten?file=files/downloads/Mediadaten%20Tageszeitungen%202027%28Print%20-%20g%C3%BCltig%20ab%2001.01.2027%29.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags zeigt jede Gemeinde mit Namen und Grenze."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3495,
+  "verbreitet": 3720,
+  "gedruckt": 3766,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Kinzigtal-Nachrichten"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Tageszeitungen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.parzeller-verlag.de/mediadaten?file=files/downloads/Mediadaten%20Tageszeitungen%202027%28Print%20-%20g%C3%BCltig%20ab%2001.01.2027%29.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.parzeller-verlag.de/mediadaten",
+   "was": "Mediadaten 2027 mit Ausgaben, Karte und Auflage"
+  },
+  {
+   "url": "https://www.fuldaerzeitung.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=015297284",
+   "was": "Eigener Titel seit März 1951, Vorgänger"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die eigene Website kinzigtal-nachrichten.de war am 25.12.2026 nicht erreichbar.",
+ "ivw": ["2887"]
+}

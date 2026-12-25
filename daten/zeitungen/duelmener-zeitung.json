@@ -1,0 +1,90 @@
+{
+ "id": "duelmener-zeitung",
+ "name": "Dülmener Zeitung",
+ "kuerzel": "DZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "westfaelische-nachrichten",
+  "text": "Überregionale Seiten von den Westfälischen Nachrichten (Aschendorff, Münster), Zeitungsgruppe Münsterland"
+ },
+ "verlag": "J. Horstmannsche Buchhandlung GmbH & Co. KG",
+ "gruppe": "Horstmann",
+ "sitz": {
+  "ort": "Dülmen",
+  "ags": "05558016"
+ },
+ "website": "https://www.dzonline.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1907,
+ "geschichte": "Die Dülmener Zeitung entstand am 1. Oktober 1907 aus dem Dülmener Anzeiger und der Dülmen-Halterner Volkszeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "330",
+   "kern": ["05558016"],
+   "auflage": {
+    "verkauft": 6589,
+    "verbreitet": 6734,
+    "gedruckt": 4861,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Tarif 2027",
+     "url": "https://abo.dzonline.de/DZ-Tarif-2027.pdf",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "titel": "Tarif 2026",
+     "url": "https://www.borkenerzeitung.de/Uploads/pdf/bz-tarif-2026.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zeigt genau das Stadtgebiet mit den Ortsteilen Buldern, Hausdülmen, Hiddingsel, Merfeld und Rorup."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6589,
+  "verbreitet": 6734,
+  "gedruckt": 4861,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Tarif 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://abo.dzonline.de/DZ-Tarif-2027.pdf"
+  },
+  {
+   "titel": "Tarif 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://abo.dzonline.de/DZ-Tarif-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.dzonline.de/dz/service/informationen/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/D%C3%BClmener_Zeitung",
+   "was": "Geschichte, überregionale Seiten"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "ivw": ["1758"]
+}

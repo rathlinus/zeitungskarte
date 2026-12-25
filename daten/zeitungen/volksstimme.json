@@ -1,0 +1,113 @@
+{
+ "id": "volksstimme",
+ "name": "Volksstimme",
+ "weitere_namen": ["Magdeburger Volksstimme"],
+ "kuerzel": "VS",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Eigene Mantelredaktion in Barleben. Politik und Wirtschaft liefert seit Juli 2024 die Neue Berliner Redaktionsgesellschaft (NBR) der Neuen Pressegesellschaft in Ulm."
+ },
+ "verlag": "Mitteldeutsche Verlags- und Druckhaus GmbH",
+ "gruppe": "Bauer Media Group / Mediengruppe Mitteldeutschland",
+ "sitz": {
+  "ort": "Magdeburg",
+  "ags": "15003000"
+ },
+ "website": "https://www.volksstimme.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1890,
+ "geschichte": "1890 als sozialdemokratische Tageszeitung in Magdeburg gegründet, 1933 verboten und 1947 als Zeitung der SED neu gestartet. Seit 1991 gehört sie zur Bauer Media Group, die 2020 auch die Mitteldeutsche Zeitung in Halle übernahm.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "magdeburg",
+   "name": "Magdeburg",
+   "belegung": "101091",
+   "kern": ["15003000"],
+   "auflage": {
+    "verkauft": 27157,
+    "verbreitet": 29502,
+    "gedruckt": 23485,
+    "stand": "2026-Q3",
+    "mo_fr": 26384,
+    "sa": 31040,
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2025 Sachsen-Anhalt (wiederhergestellte Archivkopie)",
+     "url": "https://web.archive.org/web/20250709115620id_/https://www.media-mitteldeutschland.de/uploads/J0aPOUxP/Media-Daten-MM-Sachsen-Anhalt-2025.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 1c 2024",
+     "url": "https://web.archive.org/web/20240622033805id_/https://www.media-mitteldeutschland.de/uploads/fpOH8GJS/Preisliste-Nr-1c__ab08_06_2024__KLEIN.pdf",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags zeigt für die Ausgabe Magdeburg genau das Stadtgebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 113287,
+  "verbreitet": 121765,
+  "gedruckt": 102379,
+  "stand": "2026-Q3",
+  "mo_fr": 110765,
+  "sa": 126138,
+  "beleg": "IVW 3. Quartal 2026, Volksstimme Gesamt, alle 18 Lokalausgaben, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2025 Sachsen-Anhalt (wiederhergestellte Archivkopie)",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://web.archive.org/web/20250709115620id_/https://www.media-mitteldeutschland.de/uploads/J0aPOUxP/Media-Daten-MM-Sachsen-Anhalt-2025.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 1c",
+   "gueltig_ab": "2024-06-08",
+   "url": "https://web.archive.org/web/20240622033805id_/https://www.media-mitteldeutschland.de/uploads/fpOH8GJS/Preisliste-Nr-1c__ab08_06_2024__KLEIN.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.volksstimme.de/dashboard.act",
+   "was": "Erscheint aktuell (Ausgabe vom 24.12.2026)"
+  },
+  {
+   "url": "https://www.volksstimme.de/general/kontakt-1111909",
+   "was": "Lokalausgaben und zuständige Lokalredaktionen, Verlag"
+  },
+  {
+   "url": "https://www.volksstimme.de/sachsen-anhalt/das-verbreitungsgebiet-der-volksstimme-387714",
+   "was": "18 Lokalausgaben und ihre Lokalteil-Titel (2010)"
+  },
+  {
+   "url": "https://taz.de/Die-Volksstimme-in-Sachsen-Anhalt/!6202696/",
+   "was": "18 Lokalausgaben, Eigentümer (August 2026)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2024/volksstimme-und-mitteldeutsche-zeitung-sind-mantelpartner-der-neuen-berliner-redaktionsgesellschaft",
+   "was": "Überregionale Inhalte von der NBR seit Juli 2024"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Volksstimme",
+   "was": "Gründungsjahr, Geschichte"
+  }
+ ],
+ "notiz": "Neuere Preislisten verschickt der Verlag nur auf Anfrage. Die 17 übrigen Lokalausgaben (Salzwedel, Klötze, Gardelegen, Osterburg, Stendal, Havelberg, Haldensleben, Wolmirstedt, Oschersleben, Wanzleben, Burg, Genthin, Zerbst, Schönebeck, Staßfurt, Halberstadt, Wernigerode) stehen als eigene Titel in der Liste.",
+ "ivw": ["137", "138"],
+ "ivw_notiz": "Erste Kennung: Volksstimme Gesamt mit allen Lokalausgaben. Zweite Kennung: Lokalausgabe Magdeburg."
+}

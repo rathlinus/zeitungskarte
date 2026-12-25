@@ -1,0 +1,164 @@
+{
+ "id": "hellweger-anzeiger",
+ "name": "Hellweger Anzeiger",
+ "kuerzel": "HA",
+ "art": "hauptzeitung",
+ "verlag": "Zeitungsverlag Rubens GmbH & Co. KG",
+ "gruppe": "Lensing Media",
+ "sitz": {
+  "ort": "Unna",
+  "ags": "05978036"
+ },
+ "website": "https://www.hellwegeranzeiger.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1845,
+ "geschichte": "Die Zeitung erschien am 15. Februar 1845 zuerst als Hellweger Bote. Seit 2015 macht die Redaktion in Unna die überregionalen Seiten selbst, der Hauptsport kommt vom Medienhaus Lensing. Im Dezember 2025 gab das Bundeskartellamt die Übernahme durch den Verlag der Ruhr Nachrichten frei.",
+ "ausgaben": [
+  {
+   "id": "unna",
+   "name": "Unna",
+   "kern": ["05978036"],
+   "beleg": [
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "url": "https://e-zeitung.hellwegeranzeiger.de/titles/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das E-Paper bietet für jede der fünf Kommunen eine eigene Ausgabe an, die Preisliste nennt dieselben fünf Orte. Seit Juli 2023 führt die Zeitschriftendatenbank die früheren Lokalausgaben als eine Zeitung."
+  },
+  {
+   "id": "kamen",
+   "name": "Kamen",
+   "kern": ["05978020"],
+   "beleg": [
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "url": "https://e-zeitung.hellwegeranzeiger.de/titles/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das E-Paper bietet für jede der fünf Kommunen eine eigene Ausgabe an, die Preisliste nennt dieselben fünf Orte. Seit Juli 2023 führt die Zeitschriftendatenbank die früheren Lokalausgaben als eine Zeitung."
+  },
+  {
+   "id": "bergkamen",
+   "name": "Bergkamen",
+   "kern": ["05978004"],
+   "beleg": [
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "url": "https://e-zeitung.hellwegeranzeiger.de/titles/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das E-Paper bietet für jede der fünf Kommunen eine eigene Ausgabe an, die Preisliste nennt dieselben fünf Orte. Seit Juli 2023 führt die Zeitschriftendatenbank die früheren Lokalausgaben als eine Zeitung."
+  },
+  {
+   "id": "froendenberg",
+   "name": "Fröndenberg",
+   "kern": ["05978012"],
+   "beleg": [
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "url": "https://e-zeitung.hellwegeranzeiger.de/titles/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das E-Paper bietet für jede der fünf Kommunen eine eigene Ausgabe an, die Preisliste nennt dieselben fünf Orte. Seit Juli 2023 führt die Zeitschriftendatenbank die früheren Lokalausgaben als eine Zeitung."
+  },
+  {
+   "id": "holzwickede",
+   "name": "Holzwickede",
+   "kern": ["05978016"],
+   "beleg": [
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "url": "https://e-zeitung.hellwegeranzeiger.de/titles/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das E-Paper bietet für jede der fünf Kommunen eine eigene Ausgabe an, die Preisliste nennt dieselben fünf Orte. Seit Juli 2023 führt die Zeitschriftendatenbank die früheren Lokalausgaben als eine Zeitung."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 17864,
+  "verbreitet": 24574,
+  "gedruckt": 14249,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper, gemeinsam mit den Ausgaben Unna und Kamen der Westfälischen Rundschau"
+ },
+ "mediadaten": [
+  {
+   "titel": "mgw Preisliste Tageszeitungen regional 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf"
+  },
+  {
+   "titel": "mgw Preisliste Tageszeitungen national 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-National-2027-final-02122026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.hellwegeranzeiger.de/info/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hellweger_Anzeiger",
+   "was": "Gründung, Orte, überregionale Seiten"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Medienhaus_Lensing",
+   "was": "Beteiligung von Lensing"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/3167895-6",
+   "was": "Zusammenlegung der Lokalausgaben 2023"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  },
+  {
+   "url": "https://www.radiowoche.de/gruenes-licht-fuer-medienfusion-ruhr-nachrichten-uebernehmen-rubens-gruppe/",
+   "was": "Übernahme durch Ruhr Nachrichten / Lensing"
+  }
+ ],
+ "ivw": ["6828"],
+ "ivw_notiz": "Die Zahl gilt gemeinsam mit den Ausgaben Unna und Kamen der Westfälischen Rundschau."
+}

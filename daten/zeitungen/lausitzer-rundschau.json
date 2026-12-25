@@ -1,0 +1,358 @@
+{
+ "id": "lausitzer-rundschau",
+ "name": "Lausitzer Rundschau",
+ "kuerzel": "LR",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Überregionaler Teil aus der gemeinsamen Zentralredaktion der Neuen Pressegesellschaft, deren Berliner Redaktion Politik und Wirtschaft liefert."
+ },
+ "verlag": "LR Medienverlag GmbH",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Cottbus",
+  "ags": "12052000"
+ },
+ "website": "https://www.lr-online.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erschien erstmals am 20. Mai 1946 in Bautzen und zog 1952 nach Cottbus. Bis zur Wende war sie Organ der SED im Bezirk Cottbus. 1991 kaufte die Saarbrücker Zeitung das Blatt, seit 2018 gehört es zur Neuen Pressegesellschaft.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "cottbus",
+   "name": "Cottbus Stadt und Land",
+   "belegung": "100800",
+   "kern": ["12052000", "12071028", "12071032", "12071041", "12071052", "12071057", "12071060", "12071164", "12071244", "12071301", "12071304", "12071341", "12071386", "12071401", "12071412"],
+   "auflage": {
+    "verkauft": 8475,
+    "verbreitet": 8657,
+    "gedruckt": 9518,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 7,
+     "art": "liste"
+    },
+    {
+     "titel": "Verbreitungsgebiet Karten 2020 Lausitzer Rundschau",
+     "url": "https://static.lr-digital.de/pdf/Verbreitungsgebiet-Karten_2020_LR-LaWo_WEB.PDF",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags von 2020 wurde an den Gemeindegrenzen ausgerichtet, die Übersicht von 2026 bestätigt sie. Tauer, Jänschwalde und Heinersbrück gehören zum Amt Peitz, liegen nach den gezeichneten Grenzen beider Karten aber bei der Ausgabe Spree-Neiße. Die Ortspunkte der Karte von 2020 liegen ein bis zwei Kilometer zu weit südwestlich und damit an oder über der Grenze zu Cottbus."
+  },
+  {
+   "id": "spree-neisse",
+   "name": "Spree-Neiße",
+   "belegung": "104297",
+   "kern": ["12071044", "12071074", "12071076", "12071153", "12071160", "12071176", "12071189", "12071193", "12071294", "12071337", "12071372", "12071384", "12071392", "12071408", "12071414"],
+   "teile": [
+    {
+     "gemeinde": "12071301",
+     "teil": "Bagenz, Kahsel"
+    }
+   ],
+   "auflage": {
+    "verkauft": 4185,
+    "verbreitet": 4299,
+    "gedruckt": 4859,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 7,
+     "art": "liste"
+    },
+    {
+     "titel": "Verbreitungsgebiet Karten 2020 Lausitzer Rundschau",
+     "url": "https://static.lr-digital.de/pdf/Verbreitungsgebiet-Karten_2020_LR-LaWo_WEB.PDF",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Zur Ausgabe gehören die Redaktionen Forst, Guben und Spremberg. Die Karte des Verlags von 2020 wurde an den Gemeindegrenzen ausgerichtet. Sie zeigt Tauer und Jänschwalde bei Guben, Heinersbrück bei Forst und den Süden von Neuhausen/Spree bei Spremberg. Die Übersicht von 2026 zeichnet die Grenze zu Cottbus im Norden genauso."
+  },
+  {
+   "id": "spreewald",
+   "name": "Spreewald (Lübbenau, Lübben, Luckau)",
+   "belegung": "104299",
+   "kern": ["12061005", "12061017", "12061061", "12061097", "12061164", "12061219", "12061244", "12061265", "12061316", "12061320", "12061329", "12061352", "12061405", "12061428", "12061435", "12061450", "12061470", "12061471", "12061476", "12061510", "12066008", "12066041", "12066052", "12066196", "12066202", "12066320", "12072053", "12072055"],
+   "teile": [
+    {
+     "gemeinde": "12072157",
+     "teil": "Rietdorf, Niendorf, Bollensdorf, Karlsdorf, Mehlsdorf"
+    }
+   ],
+   "auflage": {
+    "verkauft": 5368,
+    "verbreitet": 5475,
+    "gedruckt": 6190,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 7,
+     "art": "liste"
+    },
+    {
+     "titel": "Verbreitungsgebiet Karten 2020 Lausitzer Rundschau",
+     "url": "https://static.lr-digital.de/pdf/Verbreitungsgebiet-Karten_2020_LR-LaWo_WEB.PDF",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags von 2026 folgt den Grenzen der Gemeinden und Ämter, zeichnet sie aber vereinfacht. Für einzelne Orte wurde die genauere Karte von 2020 herangezogen. Beide Karten schließen Dahme/Mark, Dahmetal und den Osten von Ihlow im Landkreis Teltow-Fläming ein. Neupetershain und Neu-Seeland lagen 2020 in diesem Gebiet, 2026 zeigt die Karte sie bei Senftenberg."
+  },
+  {
+   "id": "elbe-elster",
+   "name": "Elbe-Elster",
+   "belegung": "104302",
+   "kern": ["12062024", "12062088", "12062092", "12062124", "12062128", "12062134", "12062140", "12062177", "12062196", "12062208", "12062219", "12062224", "12062232", "12062237", "12062240", "12062282", "12062289", "12062293", "12062333", "12062336", "12062341", "12062372", "12062410", "12062417", "12062425", "12062440", "12062445", "12062453", "12062461", "12062464", "12062469", "12062492", "12062500"],
+   "auflage": {
+    "verkauft": 6157,
+    "verbreitet": 6326,
+    "gedruckt": 7004,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 7,
+     "art": "liste"
+    },
+    {
+     "titel": "Verbreitungsgebiet Karten 2020 Lausitzer Rundschau",
+     "url": "https://static.lr-digital.de/pdf/Verbreitungsgebiet-Karten_2020_LR-LaWo_WEB.PDF",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte von 2026 zeigt den ganzen Landkreis, die Karte von 2020 nennt Orte in allen Teilen. Zur Ausgabe gehören die Redaktionen Elsterwerda, Finsterwalde und Herzberg."
+  },
+  {
+   "id": "senftenberg",
+   "name": "Senftenberg",
+   "belegung": "100902",
+   "kern": ["12066064", "12066104", "12066112", "12066116", "12066120", "12066124", "12066132", "12066168", "12066176", "12066188", "12066226", "12066228", "12066240", "12066272", "12066285", "12066292", "12066296", "12066304", "12066316"],
+   "auflage": {
+    "verkauft": 3760,
+    "verbreitet": 3855,
+    "gedruckt": 4254,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 7,
+     "art": "liste"
+    },
+    {
+     "titel": "Verbreitungsgebiet Karten 2020 Lausitzer Rundschau",
+     "url": "https://static.lr-digital.de/pdf/Verbreitungsgebiet-Karten_2020_LR-LaWo_WEB.PDF",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags von 2026 wurde an den Gemeindegrenzen ausgerichtet, ihre Linien folgen den Grenzen der Gemeinden und Ämter. Für die einzelnen Orte wurde die genauere Karte von 2020 herangezogen, die Dörfer benennt. Neupetershain und Neu-Seeland gehörten 2020 noch zum Gebiet um Lübbenau."
+  },
+  {
+   "id": "hoyerswerda",
+   "name": "Hoyerswerda",
+   "belegung": "100443",
+   "kern": ["14625030", "14625120", "14625240", "14625310", "14625330", "14625570", "14625640"],
+   "teile": [
+    {
+     "gemeinde": "14625420",
+     "teil": "Liebegast, Scheckthal"
+    },
+    {
+     "gemeinde": "14625280",
+     "teil": "Wartha"
+    },
+    {
+     "gemeinde": "14626060",
+     "teil": "Uhyst, Mönau, Drehna, Bärwalde"
+    }
+   ],
+   "auflage": {
+    "verkauft": 1692,
+    "verbreitet": 1736,
+    "gedruckt": 2031,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 7,
+     "art": "liste"
+    },
+    {
+     "titel": "Verbreitungsgebiet Karten 2020 Lausitzer Rundschau",
+     "url": "https://static.lr-digital.de/pdf/Verbreitungsgebiet-Karten_2020_LR-LaWo_WEB.PDF",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte von 2026 zeigt Hoyerswerda und Weißwasser nur gemeinsam als \"Sachsen\". Die Grenze zwischen beiden Ausgaben stammt aus der Karte von 2020. Von Oßling liegt dort nur der Nordosten im Gebiet, der Hauptort liegt außerhalb. Die Karte von 2026 zeichnet den Südrand gröber."
+  },
+  {
+   "id": "weisswasser",
+   "name": "Weißwasser",
+   "belegung": "100830",
+   "kern": ["14626010", "14626060", "14626100", "14626120", "14626250", "14626460", "14626490", "14626560", "14626590", "14626600"],
+   "auflage": {
+    "verkauft": 2193,
+    "verbreitet": 2247,
+    "gedruckt": 2500,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 7,
+     "art": "liste"
+    },
+    {
+     "titel": "Verbreitungsgebiet Karten 2020 Lausitzer Rundschau",
+     "url": "https://static.lr-digital.de/pdf/Verbreitungsgebiet-Karten_2020_LR-LaWo_WEB.PDF",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte von 2026 zeigt Hoyerswerda und Weißwasser nur gemeinsam als \"Sachsen\". Die Grenze zwischen beiden Ausgaben stammt aus der Karte von 2020. Der Süden von Boxberg um Klitten liegt außerhalb."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 38086,
+  "verbreitet": 38851,
+  "gedruckt": 36356,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf"
+  },
+  {
+   "titel": "Verbreitungsgebiet Karten 2020 Lausitzer Rundschau",
+   "gueltig_ab": "2020-01-01",
+   "url": "https://static.lr-digital.de/pdf/Verbreitungsgebiet-Karten_2020_LR-LaWo_WEB.PDF"
+  },
+  {
+   "titel": "Preisliste Mediengruppe Brandenburg Nr. 05/2025",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2025/09/25/9d7d7b84-f0a1-4022-b9ed-6e4f7204de39.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.lr-online.de/",
+   "was": "Ausgabenliste des E-Papers, erscheint aktuell"
+  },
+  {
+   "url": "https://www.lr-online.de/impressum/",
+   "was": "Verlag und Gesellschafter"
+  },
+  {
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+   "was": "Lokalausgaben, Verbreitungskarte, Verlag"
+  },
+  {
+   "url": "https://static.lr-digital.de/pdf/Verbreitungsgebiet-Karten_2020_LR-LaWo_WEB.PDF",
+   "was": "Karte mit Ortsnamen, Stand 2020"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Lausitzer_Rundschau",
+   "was": "Gründung, Geschichte, Format"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2025/neue-pressegesellschaft-richtet-redaktion-neu-aus",
+   "was": "Gemeinsame Verantwortung für den Mantel aller Zeitungen der Gruppe"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCdwest_Presse",
+   "was": "Berliner Redaktion liefert Politik und Wirtschaft"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die Preisliste bietet weitere Kombinationen an, zum Beispiel Wirtschaftsraum Cottbus und Spree-Neiße (102812) und Seenland (104736).",
+ "ivw": ["2242"]
+}

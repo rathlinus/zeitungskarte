@@ -1,0 +1,120 @@
+{
+ "id": "suedthueringer-zeitung",
+ "name": "Südthüringer Zeitung",
+ "kuerzel": "stz",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "freies-wort",
+  "text": "Mantelteil von Freies Wort"
+ },
+ "verlag": "Suhler Verlagsgesellschaft mbH & Co. KG",
+ "gruppe": "Südwestdeutsche Medienholding (SWMH), Regionalgruppe Hof/Coburg/Suhl",
+ "sitz": {
+  "ort": "Bad Salzungen",
+  "ags": "16063003"
+ },
+ "website": "https://www.insuedthueringen.de/region/bad_salzungen",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Dienstag bis Samstag, montags nur als E-Paper",
+  "nur_epaper": ["Mo"]
+ },
+ "gegruendet": 1990,
+ "geschichte": "Die Zeitung erschien erstmals am 8. März 1990 als Projekt der Fuldaer Zeitung und ging später an den Süddeutschen Verlag. Seit Januar 2025 gibt es die Montagsausgabe nur noch digital.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "bad-salzungen",
+   "name": "Bad Salzungen",
+   "belegung": "101759",
+   "kern": ["16063003", "16063004", "16063011", "16063015", "16063023", "16063032", "16063033", "16063051", "16063062", "16063068", "16063078", "16063082", "16063084", "16063086", "16063099", "16063101", "16066095"],
+   "beleg": [
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 66,
+     "art": "karte"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 69,
+     "art": "liste"
+    },
+    {
+     "titel": "E-Paper Ausgabenliste inSüdthüringen",
+     "url": "https://zeitung.insuedthueringen.de/",
+     "seite": 1,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeigt Gemeindegrenzen und wurde auf die heutigen Grenzen gelegt, die Abweichung liegt meist unter 300 Metern. Kaltennordheim liegt mit dem Hauptort im Bereich Bad Salzungen, die südlichen Ortsteile gehören zu Meiningen. Die IVW meldet Freies Wort und Südthüringer Zeitung in Bad Salzungen gemeinsam: 6.750 verkaufte Exemplare im 3. Quartal 2026."
+  },
+  {
+   "id": "schmalkalden-meiningen",
+   "name": "Schmalkalden / Meiningen",
+   "belegung": "105818",
+   "kern": ["16066013", "16066022", "16066023", "16066047", "16066059", "16066061", "16066063", "16066064", "16066069", "16066074"],
+   "rand": ["16066005", "16066012", "16066015", "16066016", "16066017", "16066018", "16066019", "16066024", "16066025", "16066038", "16066039", "16066041", "16066042", "16066045", "16066049", "16066052", "16066056", "16066057", "16066058", "16066065", "16066076", "16066079", "16066081", "16066086", "16066093", "16066094"],
+   "beleg": [
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 66,
+     "art": "karte"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 69,
+     "art": "liste"
+    },
+    {
+     "titel": "E-Paper Ausgabenliste inSüdthüringen",
+     "url": "https://zeitung.insuedthueringen.de/",
+     "seite": 1,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeigt Gemeindegrenzen und wurde auf die heutigen Grenzen gelegt, die Abweichung liegt meist unter 300 Metern. Die Ausgabe ist nach Schmalkalden und Meiningen benannt. Laut Wikipedia erscheint die Zeitung nur in den früheren Kreisen Bad Salzungen und Schmalkalden, deshalb steht der Raum Meiningen als Randgebiet. Die Preisliste nennt für Schmalkalden und Meiningen nur Freies Wort, eine eigene Gebietsangabe für die Südthüringer Zeitung fehlt. Die IVW meldet Freies Wort, Südthüringer Zeitung und Meininger Tageblatt hier gemeinsam: 10.660 verkaufte Exemplare im 3. Quartal 2026."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027, Südthüringer Presse Plus Nr. 34",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf"
+  },
+  {
+   "titel": "Liste der E-Paper-Ausgaben",
+   "gueltig_ab": "2026-12-25",
+   "url": "https://zeitung.insuedthueringen.de/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.insuedthueringen.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://zeitung.insuedthueringen.de/",
+   "was": "Ausgaben am 25. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCdth%C3%BCringer_Zeitung",
+   "was": "Gründung, Geschichte, Verbreitungsgebiet"
+  },
+  {
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+   "was": "Landkreise der Verbreitung, Stand 2021"
+  }
+ ],
+ "ivw": ["582", "13039"],
+ "ivw_notiz": "Die IVW meldet Freies Wort und Südthüringer Zeitung in Bad Salzungen gemeinsam: 6.750 verkaufte Exemplare im 3. Quartal 2026. Die IVW meldet Freies Wort, Südthüringer Zeitung und Meininger Tageblatt hier gemeinsam: 10.660 verkaufte Exemplare im 3. Quartal 2026."
+}

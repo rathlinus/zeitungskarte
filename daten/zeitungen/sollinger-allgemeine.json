@@ -1,0 +1,92 @@
+{
+ "id": "sollinger-allgemeine",
+ "name": "Sollinger Allgemeine",
+ "art": "lokalausgabe",
+ "gehoert_zu": "hna",
+ "mantel": {
+  "von": "hna",
+  "text": "Überregionale Seiten von der HNA in Kassel"
+ },
+ "verlag": "Verlag Dierichs GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Uslar",
+  "ags": "03155012"
+ },
+ "website": "https://www.hna.de/lokales/uslar-solling/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Ausgabe gehörte früher zur Hannoverschen Presse und kam in den 1970er Jahren zum Verlag Dierichs in Kassel. Seit 1975 erscheint sie als Ausgabe der Hessischen/Niedersächsischen Allgemeinen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03155002", "03155012"],
+   "beleg": [
+    {
+     "titel": "HNA Verbreitungsgebiet 2019",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "HNA Hauptpreisliste Nr. 68",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.hna.de/lokales/uslar-solling/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karten des Verlags zeigen nur die gemeinsame Ausgabe Northeim (3710). Die Abgrenzung stützt sich auf den Lokalteil Uslar / Solling der Website, der über Uslar und Bodenfelde berichtet."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "HNA Hauptpreisliste Nr. 68",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf"
+  },
+  {
+   "titel": "HNA Preisliste Prospekte Nr. 67",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/Preisliste_Prospekte_Nr_67_2026.pdf"
+  },
+  {
+   "titel": "HNA Verbreitungsgebiet 2019",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.hna.de/ueber-uns/impressum/",
+   "was": "Verlag, Lokalredaktionen"
+  },
+  {
+   "url": "https://epaper.hna.de/titles/",
+   "was": "Eigene Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hessische/Nieders%C3%A4chsische_Allgemeine",
+   "was": "Lokalausgaben, Geschichte"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1065478-1",
+   "was": "Erscheinungsverlauf seit 1975"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ist nicht belegt. Eine eigene Auflage nennt der Verlag nicht.",
+ "ivw": ["1992"],
+ "ivw_notiz": "Die IVW meldet Northeimer Neueste Nachrichten und Sollinger Allgemeine zusammen als HNA Northeim."
+}

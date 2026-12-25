@@ -1,0 +1,173 @@
+{
+ "id": "heilbronner-stimme",
+ "name": "Heilbronner Stimme",
+ "kuerzel": "HSt",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Wer die überregionalen Seiten zuliefert, ist nicht belegt; die Mediadaten nennen keinen Partner."
+ },
+ "verlag": "Heilbronner Stimme GmbH & Co. KG",
+ "gruppe": "Stimme Mediengruppe",
+ "sitz": {
+  "ort": "Heilbronn",
+  "ags": "08121000"
+ },
+ "website": "https://www.stimme.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Heilbronner Stimme erschien zuerst am 28. März 1946 mit einer Lizenz der US-Militärregierung. Der Verlag übernahm 1955 den Kocher- und Jagstboten, 1967 die Unterländer Volkszeitung, 1968 die Neckar-Rundschau und 1972 die Eppinger Zeitung.",
+ "ausgaben": [
+  {
+   "id": "stadt",
+   "name": "Stadtausgabe Heilbronn",
+   "kern": ["08121000"],
+   "beleg": [
+    {
+     "titel": "Prospektbeilagen Heilbronner Stimme 2027",
+     "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Prospektbeilagen_Heilbronner_Stimme_2027.pdf",
+     "seite": 10,
+     "art": "liste"
+    },
+    {
+     "titel": "Mediadaten Heilbronner Stimme 2027",
+     "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Heilbronner_Stimme_Mediadaten_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Stadtausgabe hat in der Preisliste keine eigene ZIS-Nummer und wird in der IVW nicht einzeln ausgewiesen."
+  },
+  {
+   "id": "nord",
+   "name": "Landkreis Nord",
+   "belegung": "102726",
+   "kern": ["08125005", "08125007", "08125027", "08125039", "08125048", "08125063", "08125065", "08125068", "08125069", "08125078", "08125079", "08125084", "08125096", "08125103", "08125111", "08125113", "08225033"],
+   "auflage": {
+    "verkauft": 10203,
+    "verbreitet": 10531,
+    "gedruckt": 9380,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 102726",
+    "mo_fr": 10068,
+    "sa": 10888
+   },
+   "beleg": [
+    {
+     "titel": "Prospektbeilagen Heilbronner Stimme 2027",
+     "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Prospektbeilagen_Heilbronner_Stimme_2027.pdf",
+     "seite": 8,
+     "art": "liste"
+    },
+    {
+     "titel": "Mediadaten Heilbronner Stimme 2027",
+     "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Heilbronner_Stimme_Mediadaten_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "ost",
+   "name": "Landkreis Ost",
+   "belegung": "105209",
+   "kern": ["08118060", "08125001", "08125008", "08125021", "08125024", "08125030", "08125046", "08125057", "08125059", "08125094", "08125098", "08125102", "08125107", "08125110"],
+   "auflage": {
+    "verkauft": 8853,
+    "verbreitet": 9093,
+    "gedruckt": 8328,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 105209",
+    "mo_fr": 8717,
+    "sa": 9545
+   },
+   "beleg": [
+    {
+     "titel": "Prospektbeilagen Heilbronner Stimme 2027",
+     "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Prospektbeilagen_Heilbronner_Stimme_2027.pdf",
+     "seite": 7,
+     "art": "liste"
+    },
+    {
+     "titel": "Mediadaten Heilbronner Stimme 2027",
+     "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Heilbronner_Stimme_Mediadaten_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "west",
+   "name": "Landkreis West",
+   "belegung": "102874",
+   "kern": ["08118010", "08118040", "08125013", "08125017", "08125038", "08125056", "08125058", "08125061", "08125066", "08125074", "08125081", "08125086", "08125108"],
+   "auflage": {
+    "verkauft": 8000,
+    "verbreitet": 8198,
+    "gedruckt": 7378,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 102874",
+    "mo_fr": 7887,
+    "sa": 8573
+   },
+   "beleg": [
+    {
+     "titel": "Prospektbeilagen Heilbronner Stimme 2027",
+     "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Prospektbeilagen_Heilbronner_Stimme_2027.pdf",
+     "seite": 9,
+     "art": "liste"
+    },
+    {
+     "titel": "Mediadaten Heilbronner Stimme 2027",
+     "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Heilbronner_Stimme_Mediadaten_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Güglingen fehlt in der Ortsliste der Beilagengebiete, liegt aber auf beiden Karten in der Westausgabe."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 58162,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten Nr. 76, Seite 6 (Gesamtausgabe mit Hohenloher Zeitung und Kraichgau Stimme)",
+  "sa": 62788
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Heilbronner Stimme 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Heilbronner_Stimme_Mediadaten_2027.pdf"
+  },
+  {
+   "titel": "Prospektbeilagen Heilbronner Stimme 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.stimme-mediengruppe.de/wp-content/uploads/Prospektbeilagen_Heilbronner_Stimme_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.stimme-mediengruppe.de/stimme/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://www.stimme.de/service/ueberuns/impressum/",
+   "was": "Verlag, Titel Heilbronner Stimme, Hohenloher Zeitung und Kraichgau Stimme"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Heilbronner_Stimme",
+   "was": "Gründung, Übernahmen, sechs Lokalausgaben seit 2017"
+  }
+ ],
+ "notiz": "Hohenloher Zeitung und Kraichgau Stimme sind eigene Einträge. Ob die Zeitung Inhalte des RedaktionsNetzwerks Deutschland bezieht, ist nicht geklärt.",
+ "ivw": ["1081"],
+ "ivw_notiz": "Die Gesamtauflage enthält Hohenloher Zeitung und Kraichgau Stimme."
+}

@@ -1,0 +1,402 @@
+ags;name;bez;land
+01001;Flensburg;Kreisfreie Stadt;SH
+01002;Kiel;Kreisfreie Stadt;SH
+01003;Lübeck;Kreisfreie Stadt;SH
+01004;Neumünster;Kreisfreie Stadt;SH
+01051;Dithmarschen;Kreis;SH
+01053;Herzogtum Lauenburg;Kreis;SH
+01054;Nordfriesland;Kreis;SH
+01055;Ostholstein;Kreis;SH
+01056;Pinneberg;Kreis;SH
+01057;Plön;Kreis;SH
+01058;Rendsburg-Eckernförde;Kreis;SH
+01059;Schleswig-Flensburg;Kreis;SH
+01060;Segeberg;Kreis;SH
+01061;Steinburg;Kreis;SH
+01062;Stormarn;Kreis;SH
+02000;Hamburg;Kreisfreie Stadt;HH
+03101;Braunschweig;Kreisfreie Stadt;NI
+03102;Salzgitter;Kreisfreie Stadt;NI
+03103;Wolfsburg;Kreisfreie Stadt;NI
+03151;Gifhorn;Landkreis;NI
+03153;Goslar;Landkreis;NI
+03154;Helmstedt;Landkreis;NI
+03155;Northeim;Landkreis;NI
+03157;Peine;Landkreis;NI
+03158;Wolfenbüttel;Landkreis;NI
+03159;Göttingen;Landkreis;NI
+03241;Region Hannover;Landkreis;NI
+03251;Diepholz;Landkreis;NI
+03252;Hameln-Pyrmont;Landkreis;NI
+03254;Hildesheim;Landkreis;NI
+03255;Holzminden;Landkreis;NI
+03256;Nienburg (Weser);Landkreis;NI
+03257;Schaumburg;Landkreis;NI
+03351;Celle;Landkreis;NI
+03352;Cuxhaven;Landkreis;NI
+03353;Harburg;Landkreis;NI
+03354;Lüchow-Dannenberg;Landkreis;NI
+03355;Lüneburg;Landkreis;NI
+03356;Osterholz;Landkreis;NI
+03357;Rotenburg (Wümme);Landkreis;NI
+03358;Heidekreis;Landkreis;NI
+03359;Stade;Landkreis;NI
+03360;Uelzen;Landkreis;NI
+03361;Verden;Landkreis;NI
+03401;Delmenhorst;Kreisfreie Stadt;NI
+03402;Emden;Kreisfreie Stadt;NI
+03403;Oldenburg (Oldb);Kreisfreie Stadt;NI
+03404;Osnabrück;Kreisfreie Stadt;NI
+03405;Wilhelmshaven;Kreisfreie Stadt;NI
+03451;Ammerland;Landkreis;NI
+03452;Aurich;Landkreis;NI
+03453;Cloppenburg;Landkreis;NI
+03454;Emsland;Landkreis;NI
+03455;Friesland;Landkreis;NI
+03456;Grafschaft Bentheim;Landkreis;NI
+03457;Leer;Landkreis;NI
+03458;Oldenburg;Landkreis;NI
+03459;Osnabrück;Landkreis;NI
+03460;Vechta;Landkreis;NI
+03461;Wesermarsch;Landkreis;NI
+03462;Wittmund;Landkreis;NI
+04011;Bremen;Kreisfreie Stadt;HB
+04012;Bremerhaven;Kreisfreie Stadt;HB
+05111;Düsseldorf;Kreisfreie Stadt;NW
+05112;Duisburg;Kreisfreie Stadt;NW
+05113;Essen;Kreisfreie Stadt;NW
+05114;Krefeld;Kreisfreie Stadt;NW
+05116;Mönchengladbach;Kreisfreie Stadt;NW
+05117;Mülheim an der Ruhr;Kreisfreie Stadt;NW
+05119;Oberhausen;Kreisfreie Stadt;NW
+05120;Remscheid;Kreisfreie Stadt;NW
+05122;Solingen;Kreisfreie Stadt;NW
+05124;Wuppertal;Kreisfreie Stadt;NW
+05154;Kleve;Kreis;NW
+05158;Mettmann;Kreis;NW
+05162;Rhein-Kreis Neuss;Kreis;NW
+05166;Viersen;Kreis;NW
+05170;Wesel;Kreis;NW
+05314;Bonn;Kreisfreie Stadt;NW
+05315;Köln;Kreisfreie Stadt;NW
+05316;Leverkusen;Kreisfreie Stadt;NW
+05334;Städteregion Aachen;Kreis;NW
+05358;Düren;Kreis;NW
+05362;Rhein-Erft-Kreis;Kreis;NW
+05366;Euskirchen;Kreis;NW
+05370;Heinsberg;Kreis;NW
+05374;Oberbergischer Kreis;Kreis;NW
+05378;Rheinisch-Bergischer Kreis;Kreis;NW
+05382;Rhein-Sieg-Kreis;Kreis;NW
+05512;Bottrop;Kreisfreie Stadt;NW
+05513;Gelsenkirchen;Kreisfreie Stadt;NW
+05515;Münster;Kreisfreie Stadt;NW
+05554;Borken;Kreis;NW
+05558;Coesfeld;Kreis;NW
+05562;Recklinghausen;Kreis;NW
+05566;Steinfurt;Kreis;NW
+05570;Warendorf;Kreis;NW
+05711;Bielefeld;Kreisfreie Stadt;NW
+05754;Gütersloh;Kreis;NW
+05758;Herford;Kreis;NW
+05762;Höxter;Kreis;NW
+05766;Lippe;Kreis;NW
+05770;Minden-Lübbecke;Kreis;NW
+05774;Paderborn;Kreis;NW
+05911;Bochum;Kreisfreie Stadt;NW
+05913;Dortmund;Kreisfreie Stadt;NW
+05914;Hagen;Kreisfreie Stadt;NW
+05915;Hamm;Kreisfreie Stadt;NW
+05916;Herne;Kreisfreie Stadt;NW
+05954;Ennepe-Ruhr-Kreis;Kreis;NW
+05958;Hochsauerlandkreis;Kreis;NW
+05962;Märkischer Kreis;Kreis;NW
+05966;Olpe;Kreis;NW
+05970;Siegen-Wittgenstein;Kreis;NW
+05974;Soest;Kreis;NW
+05978;Unna;Kreis;NW
+06411;Darmstadt;Kreisfreie Stadt;HE
+06412;Frankfurt am Main;Kreisfreie Stadt;HE
+06413;Offenbach am Main;Kreisfreie Stadt;HE
+06414;Wiesbaden;Kreisfreie Stadt;HE
+06415;Hanau;Kreisfreie Stadt;HE
+06431;Bergstraße;Landkreis;HE
+06432;Darmstadt-Dieburg;Landkreis;HE
+06433;Groß-Gerau;Landkreis;HE
+06434;Hochtaunuskreis;Landkreis;HE
+06435;Main-Kinzig-Kreis;Landkreis;HE
+06436;Main-Taunus-Kreis;Landkreis;HE
+06437;Odenwaldkreis;Landkreis;HE
+06438;Offenbach;Landkreis;HE
+06439;Rheingau-Taunus-Kreis;Landkreis;HE
+06440;Wetteraukreis;Landkreis;HE
+06531;Gießen;Landkreis;HE
+06532;Lahn-Dill-Kreis;Landkreis;HE
+06533;Limburg-Weilburg;Landkreis;HE
+06534;Marburg-Biedenkopf;Landkreis;HE
+06535;Vogelsbergkreis;Landkreis;HE
+06611;Kassel;Kreisfreie Stadt;HE
+06631;Fulda;Landkreis;HE
+06632;Hersfeld-Rotenburg;Landkreis;HE
+06633;Kassel;Landkreis;HE
+06634;Schwalm-Eder-Kreis;Landkreis;HE
+06635;Waldeck-Frankenberg;Landkreis;HE
+06636;Werra-Meißner-Kreis;Landkreis;HE
+07111;Koblenz;Kreisfreie Stadt;RP
+07131;Ahrweiler;Landkreis;RP
+07132;Altenkirchen (Westerwald);Landkreis;RP
+07133;Bad Kreuznach;Landkreis;RP
+07134;Birkenfeld;Landkreis;RP
+07135;Cochem-Zell;Landkreis;RP
+07137;Mayen-Koblenz;Landkreis;RP
+07138;Neuwied;Landkreis;RP
+07140;Rhein-Hunsrück-Kreis;Landkreis;RP
+07141;Rhein-Lahn-Kreis;Landkreis;RP
+07143;Westerwaldkreis;Landkreis;RP
+07211;Trier;Kreisfreie Stadt;RP
+07231;Bernkastel-Wittlich;Landkreis;RP
+07232;Eifelkreis Bitburg-Prüm;Landkreis;RP
+07233;Vulkaneifel;Landkreis;RP
+07235;Trier-Saarburg;Landkreis;RP
+07311;Frankenthal (Pfalz);Kreisfreie Stadt;RP
+07312;Kaiserslautern;Kreisfreie Stadt;RP
+07313;Landau in der Pfalz;Kreisfreie Stadt;RP
+07314;Ludwigshafen am Rhein;Kreisfreie Stadt;RP
+07315;Mainz;Kreisfreie Stadt;RP
+07316;Neustadt an der Weinstraße;Kreisfreie Stadt;RP
+07317;Pirmasens;Kreisfreie Stadt;RP
+07318;Speyer;Kreisfreie Stadt;RP
+07319;Worms;Kreisfreie Stadt;RP
+07320;Zweibrücken;Kreisfreie Stadt;RP
+07331;Alzey-Worms;Landkreis;RP
+07332;Bad Dürkheim;Landkreis;RP
+07333;Donnersbergkreis;Landkreis;RP
+07334;Germersheim;Landkreis;RP
+07335;Kaiserslautern;Landkreis;RP
+07336;Kusel;Landkreis;RP
+07337;Südliche Weinstraße;Landkreis;RP
+07338;Rhein-Pfalz-Kreis;Landkreis;RP
+07339;Mainz-Bingen;Landkreis;RP
+07340;Südwestpfalz;Landkreis;RP
+08111;Stuttgart;Stadtkreis;BW
+08115;Böblingen;Landkreis;BW
+08116;Esslingen;Landkreis;BW
+08117;Göppingen;Landkreis;BW
+08118;Ludwigsburg;Landkreis;BW
+08119;Rems-Murr-Kreis;Landkreis;BW
+08121;Heilbronn;Stadtkreis;BW
+08125;Heilbronn;Landkreis;BW
+08126;Hohenlohekreis;Landkreis;BW
+08127;Schwäbisch Hall;Landkreis;BW
+08128;Main-Tauber-Kreis;Landkreis;BW
+08135;Heidenheim;Landkreis;BW
+08136;Ostalbkreis;Landkreis;BW
+08211;Baden-Baden;Stadtkreis;BW
+08212;Karlsruhe;Stadtkreis;BW
+08215;Karlsruhe;Landkreis;BW
+08216;Rastatt;Landkreis;BW
+08221;Heidelberg;Stadtkreis;BW
+08222;Mannheim;Stadtkreis;BW
+08225;Neckar-Odenwald-Kreis;Landkreis;BW
+08226;Rhein-Neckar-Kreis;Landkreis;BW
+08231;Pforzheim;Stadtkreis;BW
+08235;Calw;Landkreis;BW
+08236;Enzkreis;Landkreis;BW
+08237;Freudenstadt;Landkreis;BW
+08311;Freiburg im Breisgau;Stadtkreis;BW
+08315;Breisgau-Hochschwarzwald;Landkreis;BW
+08316;Emmendingen;Landkreis;BW
+08317;Ortenaukreis;Landkreis;BW
+08325;Rottweil;Landkreis;BW
+08326;Schwarzwald-Baar-Kreis;Landkreis;BW
+08327;Tuttlingen;Landkreis;BW
+08335;Konstanz;Landkreis;BW
+08336;Lörrach;Landkreis;BW
+08337;Waldshut;Landkreis;BW
+08415;Reutlingen;Landkreis;BW
+08416;Tübingen;Landkreis;BW
+08417;Zollernalbkreis;Landkreis;BW
+08421;Ulm;Stadtkreis;BW
+08425;Alb-Donau-Kreis;Landkreis;BW
+08426;Biberach;Landkreis;BW
+08435;Bodenseekreis;Landkreis;BW
+08436;Ravensburg;Landkreis;BW
+08437;Sigmaringen;Landkreis;BW
+09161;Ingolstadt;Kreisfreie Stadt;BY
+09162;München;Kreisfreie Stadt;BY
+09163;Rosenheim;Kreisfreie Stadt;BY
+09171;Altötting;Landkreis;BY
+09172;Berchtesgadener Land;Landkreis;BY
+09173;Bad Tölz-Wolfratshausen;Landkreis;BY
+09174;Dachau;Landkreis;BY
+09175;Ebersberg;Landkreis;BY
+09176;Eichstätt;Landkreis;BY
+09177;Erding;Landkreis;BY
+09178;Freising;Landkreis;BY
+09179;Fürstenfeldbruck;Landkreis;BY
+09180;Garmisch-Partenkirchen;Landkreis;BY
+09181;Landsberg am Lech;Landkreis;BY
+09182;Miesbach;Landkreis;BY
+09183;Mühldorf a.Inn;Landkreis;BY
+09184;München;Landkreis;BY
+09185;Neuburg-Schrobenhausen;Landkreis;BY
+09186;Pfaffenhofen a.d.Ilm;Landkreis;BY
+09187;Rosenheim;Landkreis;BY
+09188;Starnberg;Landkreis;BY
+09189;Traunstein;Landkreis;BY
+09190;Weilheim-Schongau;Landkreis;BY
+09261;Landshut;Kreisfreie Stadt;BY
+09262;Passau;Kreisfreie Stadt;BY
+09263;Straubing;Kreisfreie Stadt;BY
+09271;Deggendorf;Landkreis;BY
+09272;Freyung-Grafenau;Landkreis;BY
+09273;Kelheim;Landkreis;BY
+09274;Landshut;Landkreis;BY
+09275;Passau;Landkreis;BY
+09276;Regen;Landkreis;BY
+09277;Rottal-Inn;Landkreis;BY
+09278;Straubing-Bogen;Landkreis;BY
+09279;Dingolfing-Landau;Landkreis;BY
+09361;Amberg;Kreisfreie Stadt;BY
+09362;Regensburg;Kreisfreie Stadt;BY
+09363;Weiden i.d.OPf.;Kreisfreie Stadt;BY
+09371;Amberg-Sulzbach;Landkreis;BY
+09372;Cham;Landkreis;BY
+09373;Neumarkt i.d.OPf.;Landkreis;BY
+09374;Neustadt a.d.Waldnaab;Landkreis;BY
+09375;Regensburg;Landkreis;BY
+09376;Schwandorf;Landkreis;BY
+09377;Tirschenreuth;Landkreis;BY
+09461;Bamberg;Kreisfreie Stadt;BY
+09462;Bayreuth;Kreisfreie Stadt;BY
+09463;Coburg;Kreisfreie Stadt;BY
+09464;Hof;Kreisfreie Stadt;BY
+09471;Bamberg;Landkreis;BY
+09472;Bayreuth;Landkreis;BY
+09473;Coburg;Landkreis;BY
+09474;Forchheim;Landkreis;BY
+09475;Hof;Landkreis;BY
+09476;Kronach;Landkreis;BY
+09477;Kulmbach;Landkreis;BY
+09478;Lichtenfels;Landkreis;BY
+09479;Wunsiedel i.Fichtelgebirge;Landkreis;BY
+09561;Ansbach;Kreisfreie Stadt;BY
+09562;Erlangen;Kreisfreie Stadt;BY
+09563;Fürth;Kreisfreie Stadt;BY
+09564;Nürnberg;Kreisfreie Stadt;BY
+09565;Schwabach;Kreisfreie Stadt;BY
+09571;Ansbach;Landkreis;BY
+09572;Erlangen-Höchstadt;Landkreis;BY
+09573;Fürth;Landkreis;BY
+09574;Nürnberger Land;Landkreis;BY
+09575;Neustadt a.d.Aisch-Bad Windsheim;Landkreis;BY
+09576;Roth;Landkreis;BY
+09577;Weißenburg-Gunzenhausen;Landkreis;BY
+09661;Aschaffenburg;Kreisfreie Stadt;BY
+09662;Schweinfurt;Kreisfreie Stadt;BY
+09663;Würzburg;Kreisfreie Stadt;BY
+09671;Aschaffenburg;Landkreis;BY
+09672;Bad Kissingen;Landkreis;BY
+09673;Rhön-Grabfeld;Landkreis;BY
+09674;Haßberge;Landkreis;BY
+09675;Kitzingen;Landkreis;BY
+09676;Miltenberg;Landkreis;BY
+09677;Main-Spessart;Landkreis;BY
+09678;Schweinfurt;Landkreis;BY
+09679;Würzburg;Landkreis;BY
+09761;Augsburg;Kreisfreie Stadt;BY
+09762;Kaufbeuren;Kreisfreie Stadt;BY
+09763;Kempten (Allgäu);Kreisfreie Stadt;BY
+09764;Memmingen;Kreisfreie Stadt;BY
+09771;Aichach-Friedberg;Landkreis;BY
+09772;Augsburg;Landkreis;BY
+09773;Dillingen a.d.Donau;Landkreis;BY
+09774;Günzburg;Landkreis;BY
+09775;Neu-Ulm;Landkreis;BY
+09776;Lindau (Bodensee);Landkreis;BY
+09777;Ostallgäu;Landkreis;BY
+09778;Unterallgäu;Landkreis;BY
+09779;Donau-Ries;Landkreis;BY
+09780;Oberallgäu;Landkreis;BY
+10041;Regionalverband Saarbrücken;Landkreis;SL
+10042;Merzig-Wadern;Landkreis;SL
+10043;Neunkirchen;Landkreis;SL
+10044;Saarlouis;Landkreis;SL
+10045;Saarpfalz-Kreis;Landkreis;SL
+10046;St. Wendel;Landkreis;SL
+11000;Berlin;Kreisfreie Stadt;BE
+12051;Brandenburg an der Havel;Kreisfreie Stadt;BB
+12052;Cottbus;Kreisfreie Stadt;BB
+12053;Frankfurt (Oder);Kreisfreie Stadt;BB
+12054;Potsdam;Kreisfreie Stadt;BB
+12060;Barnim;Landkreis;BB
+12061;Dahme-Spreewald;Landkreis;BB
+12062;Elbe-Elster;Landkreis;BB
+12063;Havelland;Landkreis;BB
+12064;Märkisch-Oderland;Landkreis;BB
+12065;Oberhavel;Landkreis;BB
+12066;Oberspreewald-Lausitz;Landkreis;BB
+12067;Oder-Spree;Landkreis;BB
+12068;Ostprignitz-Ruppin;Landkreis;BB
+12069;Potsdam-Mittelmark;Landkreis;BB
+12070;Prignitz;Landkreis;BB
+12071;Spree-Neiße;Landkreis;BB
+12072;Teltow-Fläming;Landkreis;BB
+12073;Uckermark;Landkreis;BB
+13003;Rostock;Kreisfreie Stadt;MV
+13004;Schwerin;Kreisfreie Stadt;MV
+13071;Mecklenburgische Seenplatte;Landkreis;MV
+13072;Rostock;Landkreis;MV
+13073;Vorpommern-Rügen;Landkreis;MV
+13074;Nordwestmecklenburg;Landkreis;MV
+13075;Vorpommern-Greifswald;Landkreis;MV
+13076;Ludwigslust-Parchim;Landkreis;MV
+14511;Chemnitz;Kreisfreie Stadt;SN
+14521;Erzgebirgskreis;Landkreis;SN
+14522;Mittelsachsen;Landkreis;SN
+14523;Vogtlandkreis;Landkreis;SN
+14524;Zwickau;Landkreis;SN
+14612;Dresden;Kreisfreie Stadt;SN
+14625;Bautzen;Landkreis;SN
+14626;Görlitz;Landkreis;SN
+14627;Meißen;Landkreis;SN
+14628;Sächsische Schweiz-Osterzgebirge;Landkreis;SN
+14713;Leipzig;Kreisfreie Stadt;SN
+14729;Leipzig;Landkreis;SN
+14730;Nordsachsen;Landkreis;SN
+15001;Dessau-Roßlau;Kreisfreie Stadt;ST
+15002;Halle (Saale);Kreisfreie Stadt;ST
+15003;Magdeburg;Kreisfreie Stadt;ST
+15081;Altmarkkreis Salzwedel;Landkreis;ST
+15082;Anhalt-Bitterfeld;Landkreis;ST
+15083;Börde;Landkreis;ST
+15084;Burgenlandkreis;Landkreis;ST
+15085;Harz;Landkreis;ST
+15086;Jerichower Land;Landkreis;ST
+15087;Mansfeld-Südharz;Landkreis;ST
+15088;Saalekreis;Landkreis;ST
+15089;Salzlandkreis;Landkreis;ST
+15090;Stendal;Landkreis;ST
+15091;Wittenberg;Landkreis;ST
+16051;Erfurt;Kreisfreie Stadt;TH
+16052;Gera;Kreisfreie Stadt;TH
+16053;Jena;Kreisfreie Stadt;TH
+16054;Suhl;Kreisfreie Stadt;TH
+16055;Weimar;Kreisfreie Stadt;TH
+16061;Eichsfeld;Landkreis;TH
+16062;Nordhausen;Landkreis;TH
+16063;Wartburgkreis;Landkreis;TH
+16064;Unstrut-Hainich-Kreis;Landkreis;TH
+16065;Kyffhäuserkreis;Landkreis;TH
+16066;Schmalkalden-Meiningen;Landkreis;TH
+16067;Gotha;Landkreis;TH
+16068;Sömmerda;Landkreis;TH
+16069;Hildburghausen;Landkreis;TH
+16070;Ilm-Kreis;Landkreis;TH
+16071;Weimarer Land;Landkreis;TH
+16072;Sonneberg;Landkreis;TH
+16073;Saalfeld-Rudolstadt;Landkreis;TH
+16074;Saale-Holzland-Kreis;Landkreis;TH
+16075;Saale-Orla-Kreis;Landkreis;TH
+16076;Greiz;Landkreis;TH
+16077;Altenburger Land;Landkreis;TH

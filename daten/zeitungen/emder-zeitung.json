@@ -1,0 +1,107 @@
+{
+ "id": "emder-zeitung",
+ "name": "Emder Zeitung",
+ "kuerzel": "EZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack), seit dem Verkauf an Madsack 2026"
+ },
+ "verlag": "Emder Zeitung GmbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Emden",
+  "ags": "03402000"
+ },
+ "website": "https://www.nwzonline.de/lokales/emden/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1900,
+ "geschichte": "Die Zeitung erschien am 15. November 1900 zuerst als Rhein-Ems-Zeitung. Nach dem Verbot durch die Nationalsozialisten kam sie 1949 wieder heraus und heißt seit den 1970er Jahren Emder Zeitung.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03402000", "03452011", "03452014"],
+   "auflage": {
+    "verkauft": 4863,
+    "verbreitet": 5046,
+    "gedruckt": 4009,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "ZN Regio 1 Karte",
+     "url": "https://nwz.2027.mediadaten.online/wp-content/uploads/sites/24/2026/10/karte-nwz-zn-regio-1.svg",
+     "art": "karte"
+    },
+    {
+     "titel": "Emden Karte",
+     "url": "https://nwz.2027.mediadaten.online/wp-content/uploads/sites/24/2026/11/karte-nwz-emden-02.svg",
+     "art": "karte"
+    },
+    {
+     "url": "https://www.nwzonline.de/services/ihr-kontakt-zur-nordwest-zeitung-nwz-4T32PYR2VJC2FMXG3IDPVOCMWI.html",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karten zeigen Emden mit Hinte und Krummhörn, die Redaktion nennt dieselben Gemeinden. Wikipedia nennt außerdem Borkum und Teile von Moormerland und Ihlow, der Verlag zeigt sie nicht."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4863,
+  "verbreitet": 5046,
+  "gedruckt": 4009,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Emden Karte",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://nwz.2027.mediadaten.online/wp-content/uploads/sites/24/2026/11/karte-nwz-emden-02.svg"
+  },
+  {
+   "titel": "ZN Regio 1 Karte",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://nwz.2027.mediadaten.online/wp-content/uploads/sites/24/2026/10/karte-nwz-zn-regio-1.svg"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://nwz.2027.mediadaten.online/angebote/emder-zeitung/",
+   "was": "Ausgabe und Karten 2027"
+  },
+  {
+   "url": "https://nwz.2027.mediadaten.online/leistungsdaten-tageszeitungen/verlagsangaben/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.nwzonline.de/services/ihr-kontakt-zur-nordwest-zeitung-nwz-4T32PYR2VJC2FMXG3IDPVOCMWI.html",
+   "was": "Gemeinden der Redaktion"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Emder_Zeitung",
+   "was": "Gründung, Geschichte, Format"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2025/madsack-uebernimmt-nordwest-mediengruppe",
+   "was": "Eigentümer seit 1. Januar 2026"
+  },
+  {
+   "url": "https://www.nwzonline.de/lokales/nordwest-mediengruppe-und-madsack-redaktion-baut-zusammenarbeit-mit-rnd-aus-M3RLNDMEV46AJUI7S62WHUDKVU.html",
+   "was": "Zusammenarbeit mit dem RedaktionsNetzwerk Deutschland"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1049"]
+}

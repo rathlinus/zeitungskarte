@@ -1,0 +1,87 @@
+{
+ "id": "wertheimer-zeitung",
+ "name": "Wertheimer Zeitung",
+ "kuerzel": "WZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "main-echo",
+ "mantel": {
+  "von": "main-echo",
+  "text": "Überregionaler Teil vom Main-Echo"
+ },
+ "verlag": "Verlag und Druckerei Main-Echo GmbH & Co. KG",
+ "gruppe": "Main-Echo",
+ "sitz": {
+  "ort": "Wertheim",
+  "ags": "08128131"
+ },
+ "website": "https://www.main-echo.de/region/kreis-main-tauber/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Eine Wertheimer Zeitung gab es bereits von 1869 bis 1940. Als Ausgabe des Main-Echo ist der Titel seit 1967 nachgewiesen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Wertheim",
+   "belegung": "6",
+   "kern": ["08128064", "08128131"],
+   "teile": [
+    {
+     "gemeinde": "08128039",
+     "teil": "Boxtal, Rauenberg, Wessental"
+    }
+   ],
+   "auflage": {
+    "verkauft": 1469,
+    "verbreitet": 1563,
+    "gedruckt": 1498,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Main-Echo Anzeigenpreisliste Nr. 72",
+     "url": "https://www.main-echo.de/pdf/mediadaten.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt grobe Farbflächen. Freudenberg selbst liegt in der Ausgabe Miltenberg, die Fläche von Wertheim reicht aber bis kurz vor die Stadt. Nach dem Abgleich mit den Gemeindegrenzen liegen Boxtal, Rauenberg und Wessental in der Fläche von Wertheim, Ebenheid in der von Miltenberg. Beschriftet sind die Ortsteile nicht. Kreuzwertheim ist auf der Karte der Ausgabe Lohr/Marktheidenfeld zugeordnet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 1749,
+  "stand": "2024-Q4",
+  "beleg": "Preisliste Nr. 72, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "Main-Echo, Anzeigenpreisliste Nr. 72",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.main-echo.de/pdf/mediadaten.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ld.zdb-services.de/resource/1262181-X",
+   "was": "Nachweis seit 1967"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1444245-0",
+   "was": "Älteres Blatt 1869 bis 1940"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Main-Echo",
+   "was": "Titel und Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["13302"]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "leine-deister-zeitung",
+ "name": "Leine-Deister-Zeitung",
+ "kuerzel": "LDZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "ippen",
+  "text": "Überregionale Beiträge von der Zentralredaktion der Ippen-Gruppe"
+ },
+ "verlag": "F. Wolff & Sohn KG",
+ "gruppe": "Ippen",
+ "sitz": {
+  "ort": "Gronau (Leine)",
+  "ags": "03254043"
+ },
+ "website": "https://www.leinetal24.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1873,
+ "geschichte": "Die Zeitung wurde 1873 in Gronau als Kreisblatt gegründet, 1943 eingestellt und 1949 neu herausgegeben. 1977 wurde der Verlag an die Ippen-Gruppe verkauft.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101247",
+   "kern": ["03254002", "03254013", "03254014", "03254026", "03254041", "03254043", "03254045"],
+   "auflage": {
+    "verbreitet": 3742,
+    "stand": "2025-Q1",
+    "quelle": "Preisliste Nr. 61/1, Seite 6"
+   },
+   "beleg": [
+    {
+     "titel": "Leine-Deister-Zeitung Preisliste Nr. 61-1",
+     "url": "https://www.leinetal24.de/content/leinetal24-de/downloads/pdf/Preisliste_2026_ePaper.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte stimmt mit den Gemeindegrenzen überein. Die Karte in der Dewezet-Preisliste zeigt ein kleineres Gebiet ohne Alfeld und Sibbesse."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 3742,
+  "stand": "2025-Q1",
+  "beleg": "Preisliste Nr. 61/1, Seite 6"
+ },
+ "mediadaten": [
+  {
+   "titel": "Leine-Deister-Zeitung Preisliste Nr. 61-1",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.leinetal24.de/content/leinetal24-de/downloads/pdf/Preisliste_2026_ePaper.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.leinetal24.de/ueber-uns/impressum/",
+   "was": "Verlag, Zentralredaktion"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Leine-Deister-Zeitung",
+   "was": "Geschichte"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "ivw": ["1072"]
+}

@@ -1,0 +1,107 @@
+{
+ "id": "allgemeine-zeitung-coesfeld",
+ "name": "Allgemeine Zeitung",
+ "weitere_namen": ["Billerbecker Anzeiger", "Gescherer Zeitung"],
+ "kuerzel": "AZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "westfaelische-nachrichten",
+  "text": "Überregionaler Teil der Westfälischen Nachrichten aus Münster"
+ },
+ "verlag": "Verlag J. Fleißig GmbH & Co. KG",
+ "gruppe": "Rheinische Post Mediengruppe",
+ "sitz": {
+  "ort": "Coesfeld",
+  "ags": "05558012"
+ },
+ "website": "https://www.azonline.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1834,
+ "geschichte": "Die Zeitung geht auf das „Wochenblatt der Kreise Coesfeld, Borken, Ahaus“ von 1834 zurück. Seit 2024 gehört der Verlag zur Westfälischen Medien Holding, deren Übernahme durch die Rheinische Post Mediengruppe das Bundeskartellamt im April 2026 freigegeben hat.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "10320",
+   "kern": ["05554016", "05558008", "05558012", "05558040"],
+   "teile": [
+    {
+     "gemeinde": "05558032",
+     "teil": "Darup"
+    }
+   ],
+   "auflage": {
+    "verkauft": 13299,
+    "verbreitet": 13400,
+    "gedruckt": 11441,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Allgemeine Zeitung Tarif",
+     "url": "https://az-online.eu/Online-Werbemittel/Mediadaten/AZ-Tarif.pdf",
+     "seite": 2,
+     "art": "verlagsangaben"
+    },
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 29,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Ortsverzeichnis ordnet auch Darup der Allgemeinen Zeitung zu, das übrige Nottuln den Westfälischen Nachrichten. Die Website hat für Darup eine eigene Rubrik."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 13299,
+  "verbreitet": 13400,
+  "gedruckt": 11441,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Westfälische Medien Solutions Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf"
+  },
+  {
+   "titel": "Zeitungsgruppe Münsterland Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.zgm-muensterland.de/wp-content/uploads/2026/12/ZGM_Mediadaten_2027_20261119.pdf"
+  },
+  {
+   "titel": "Allgemeine Zeitung Tarif",
+   "url": "https://az-online.eu/Online-Werbemittel/Mediadaten/AZ-Tarif.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Allgemeine_Zeitung_(Coesfeld)",
+   "was": "Geschichte, Eigentümer, Mantel"
+  },
+  {
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/04_16_2026_Rheinische_Post_WMH.html",
+   "was": "Freigabe der Übernahme durch die Rheinische Post"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026, erscheint montags bis samstags"
+  }
+ ],
+ "notiz": "Der Billerbecker Anzeiger und die Gescherer Zeitung erschienen bis Januar 2026 unter eigenem Titel.",
+ "ivw": ["1031"]
+}

@@ -1,0 +1,124 @@
+{
+ "id": "bergedorfer-zeitung",
+ "name": "Bergedorfer Zeitung",
+ "weitere_namen": ["Lauenburgische Landeszeitung"],
+ "kuerzel": "BZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "hamburger-abendblatt",
+ "mantel": {
+  "von": "funke",
+  "text": "Überregionale Seiten von der Funke Zentralredaktion"
+ },
+ "verlag": "Funke Medien Hamburg GmbH",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Hamburg",
+  "ags": "02000000"
+ },
+ "website": "https://www.abendblatt.de/hamburg/bergedorf/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1874,
+ "geschichte": "Die erste Ausgabe erschien am 1. November 1874 in Bergedorf. Von 1974 an gehörte die Zeitung ganz zu Axel Springer, später kam sie zur Funke Mediengruppe. Im Juli 2024 ging der Titelkopf der Lauenburgischen Landeszeitung in ihr auf.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Bergedorfer Zeitung / Lauenburgische Landeszeitung",
+   "belegung": "100884",
+   "kern": ["01053006", "01053007", "01053012", "01053015", "01053017", "01053019", "01053020", "01053022", "01053027", "01053028", "01053029", "01053031", "01053032", "01053035", "01053036", "01053042", "01053045", "01053047", "01053048", "01053050", "01053052", "01053053", "01053056", "01053058", "01053059", "01053064", "01053071", "01053072", "01053073", "01053074", "01053080", "01053082", "01053083", "01053087", "01053089", "01053091", "01053092", "01053104", "01053106", "01053111", "01053113", "01053115", "01053116", "01053119", "01053125", "01053126", "01053128", "01053131", "01053132", "01053134", "01053135", "01062053"],
+   "rand": ["01053129", "01062018", "01062060"],
+   "teile": [
+    {
+     "gemeinde": "02000000",
+     "teil": "Bergedorf, Lohbrügge, Allermöhe, Neuallermöhe, Billwerder, Moorfleet, Tatenberg, Spadenland, Ochsenwerder, Reitbrook, Kirchwerder, Neuengamme, Altengamme, Curslack, Billbrook"
+    }
+   ],
+   "auflage": {
+    "verkauft": 8333,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 7 für 2027, Seite 15, Verlagsangabe, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE MediaSales Hamburg Preisliste 2026",
+     "url": "https://funkemediasales.de/pdfs/PL_2026_FUNKEMediaSalesHamburg.pdf",
+     "seite": 15,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE MediaSales Hamburg Preisliste 2027",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesHamburg.pdf",
+     "seite": 14,
+     "art": "karte"
+    },
+    {
+     "titel": "Hamburger Abendblatt Preisliste Nr. 4a August 2024",
+     "url": "https://bcn.group/fileadmin/Assets/_ALT/Mediadaten_2024/Mediadaten_Regional/Hamburger_Abendblatt_Gesamtausgabe_Objektprofil_2024_01.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Das Gebiet folgt der Karte in der Preisliste ab September 2026, die es eigens schraffiert. Die Karte für 2027 trennt es nicht mehr von der Stadtausgabe des Hamburger Abendblatts, die dort ebenfalls erscheint. Reinbek, Glinde und Wentorf ordnet der Verlag dem Abendblatt zu, Ausgabe Nord. Sie sind als Randgebiet eingetragen, weil die Zeitung auch über diese Orte berichtet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 8333,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 7 für 2027, Seite 15, Verlagsangabe, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "FUNKE MediaSales Hamburg Preisliste Nr. 7",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesHamburg.pdf"
+  },
+  {
+   "titel": "FUNKE MediaSales Hamburg Preisliste 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2026_FUNKEMediaSalesHamburg.pdf"
+  },
+  {
+   "titel": "Verteilgebiete Hamburger Abendblatt",
+   "url": "https://funkemediasales.de/medien/hamburger-abendblatt-werbung/"
+  },
+  {
+   "titel": "Hamburger Abendblatt Preisliste Nr. 4a",
+   "gueltig_ab": "2024-08-01",
+   "url": "https://bcn.group/fileadmin/Assets/_ALT/Mediadaten_2024/Mediadaten_Regional/Hamburger_Abendblatt_Gesamtausgabe_Objektprofil_2024_01.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesHamburg.pdf",
+   "was": "Auflage, Buchung, Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Bergedorfer_Zeitung",
+   "was": "Gründung, Eigentümer, Gebiet"
+  },
+  {
+   "url": "https://www.ikiosk.de/shop/epaper/bergedorfer-zeitung.html",
+   "was": "Titelkopf vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://www.new-business.de/_rubric/detail.php?rubric=MEDIEN&nr=813199",
+   "was": "Gemeinsamer Titelkopf ab Juli 2024"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3D%22Lauenburgische%20Landeszeitung%22",
+   "was": "Lauenburgische Landeszeitung 1838 bis 2024"
+  },
+  {
+   "url": "https://www.zeitung.de/medien/bergedorfer-zeitung/",
+   "was": "Übernahme durch Funke"
+  }
+ ],
+ "notiz": "Das Format ist vom Hamburger Abendblatt übernommen, dieselbe Preisliste nennt für beide dieselben Anzeigenmaße. Die Stadtteile sind nach dem Bezirk Bergedorf benannt.",
+ "ivw": ["10272"],
+ "ivw_notiz": "Die IVW weist die Auflage seit 2014 nur zusammen mit dem Hamburger Abendblatt aus."
+}

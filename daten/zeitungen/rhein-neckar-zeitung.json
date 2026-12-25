@@ -1,0 +1,93 @@
+{
+ "id": "rhein-neckar-zeitung",
+ "name": "Rhein-Neckar-Zeitung",
+ "kuerzel": "RNZ",
+ "art": "hauptzeitung",
+ "verlag": "Rhein-Neckar-Zeitung GmbH",
+ "gruppe": "Rhein-Neckar-Zeitung",
+ "sitz": {
+  "ort": "Heidelberg",
+  "ags": "08221000"
+ },
+ "website": "https://www.rnz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Die Zeitung erschien erstmals am 5. September 1945 in Heidelberg mit einer amerikanischen Lizenz. 2009 übernahm sie die Eberbacher Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "region-heidelberg",
+   "name": "Region Heidelberg",
+   "kern": ["06431018", "08226006", "08226022", "08226027", "08226029", "08226041", "08226048", "08226049", "08226056", "08226060", "08226076", "08226080", "08226086", "08226097", "08226099", "08226104"],
+   "rand": ["08226084"],
+   "beleg": [
+    {
+     "titel": "Mediadaten 2026, Preisliste Nr. 78",
+     "url": "https://www.rnz.de/rnzPdf/Mediadaten.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten 2026, Preisliste Nr. 78",
+     "url": "https://www.rnz.de/rnzPdf/Mediadaten.pdf",
+     "seite": 18,
+     "art": "karte"
+    },
+    {
+     "titel": "E-Paper Ausgabenliste RNZ",
+     "url": "https://epaper.rnz.de/epaper/ausgaben/",
+     "seite": 1,
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte auf Seite 9 zeigt die Hauptausgabe Heidelberg als eine Fläche. Welche Gemeinden zur Region gehören, folgt der Karte „Blick in die Region“ auf Seite 18. Schwetzingen ist auf Seite 9 mit einem Punkt in der farbigen Fläche eingetragen, das Stadtgebiet liegt aber westlich davon und außerhalb der Fläche. Auf rnz.de hat die Stadt eine eigene Ortsseite."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 65130,
+  "verbreitet": 66574,
+  "stand": "2025-Q2",
+  "beleg": "Preisliste Nr. 78, Seite 5 (mit Eberbacher Zeitung)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2026, Preisliste Nr. 78",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.rnz.de/rnzPdf/Mediadaten.pdf"
+  },
+  {
+   "titel": "Verbreitungsgebiet und Auflagen (Gesamt-, Haupt- und Landausgabe)",
+   "url": "https://www.rnz.de/rnzPdf/StellenanzeigenPreiseAusgaben.pdf"
+  },
+  {
+   "titel": "E-Paper: Liste der Ausgaben",
+   "url": "https://epaper.rnz.de/epaper/ausgaben/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Rhein-Neckar-Zeitung",
+   "was": "Gründung und Ausgaben"
+  },
+  {
+   "url": "https://www.rnz.de/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.rnz.de/epaper/ausgaben/",
+   "was": "Ausgabe vom 24.12.2026 mit diesem Namen im Zeitungskopf"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die Zeitung erscheint in acht Ausgaben. Sieben davon tragen im Kopf einen eigenen Namen und haben eigene Dateien. Die Gebiete wurden mit den Gemeindegrenzen abgeglichen, der mittlere Fehler lag bei 0,4 km.",
+ "ivw": ["1080"],
+ "ivw_notiz": "1080 ist die Gesamtausgabe mit allen Lokalausgaben und der Eberbacher Zeitung, 1901 die Hauptausgabe Heidelberg."
+}

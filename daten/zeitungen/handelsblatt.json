@@ -1,0 +1,75 @@
+{
+ "id": "handelsblatt",
+ "name": "Handelsblatt",
+ "kuerzel": "HB",
+ "art": "wirtschaft",
+ "verlag": "Handelsblatt GmbH",
+ "gruppe": "DvH Medien (Dieter von Holtzbrinck)",
+ "sitz": {
+  "ort": "Düsseldorf",
+  "ags": "05111000"
+ },
+ "website": "https://www.handelsblatt.com/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr"],
+  "text": "Montag bis Freitag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die erste Ausgabe erschien am 16. Mai 1946 mit britischer Lizenz. Seit 1959 kommt die Zeitung börsentäglich heraus, 1969 stieg Georg von Holtzbrinck ein. Zum 1. Januar 2027 geht die Handelsblatt Media Group in der neuen Gruppe Holtzbrinck Media auf.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "ZIS 101739",
+   "bundesweit": true,
+   "beleg": [
+    {
+     "titel": "Handelsblatt Basispräsentation 2027",
+     "url": "https://iqmedia.de/wp-content/uploads/2022/01/HB_Basispraesentation_2027.pdf",
+     "seite": 5,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 109118,
+  "verbreitet": 119475,
+  "gedruckt": 33870,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3/2026, ZIS 101739"
+ },
+ "mediadaten": [
+  {
+   "titel": "Handelsblatt Basispräsentation 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://iqmedia.de/wp-content/uploads/2022/01/HB_Basispraesentation_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Handelsblatt",
+   "was": "Gründung, Geschichte"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2026/holtzbrinck-buendelt-handelsblatt-tagesspiegel-und-dvh-medien",
+   "was": "Holtzbrinck Media ab 2027"
+  },
+  {
+   "url": "https://iqmedia.de/download-center/?_custom-download-category=mediadaten",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Verlag und Auflage"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2026/holtzbrinck-buendelt-handelsblatt-tagesspiegel-und-dvh-medien",
+   "was": "Eigentümer und Bündelung zu Holtzbrinck Media ab 2027"
+  }
+ ],
+ "notiz": "Ab 1. Januar 2027 sollen Handelsblatt Media Group, Tagesspiegel und DvH Medien zur Gruppe Holtzbrinck Media gehören.",
+ "ivw": ["1036"]
+}

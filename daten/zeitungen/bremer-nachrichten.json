@@ -1,0 +1,64 @@
+{
+ "id": "bremer-nachrichten",
+ "name": "Bremer Nachrichten",
+ "kuerzel": "BN",
+ "art": "kopfblatt",
+ "gehoert_zu": "weser-kurier",
+ "mantel": {
+  "von": "weser-kurier",
+  "text": "Mantelteil vom Weser-Kurier"
+ },
+ "verlag": "Bremer Tageszeitungen AG",
+ "gruppe": "Bremer Tageszeitungen",
+ "sitz": {
+  "ort": "Bremen",
+  "ags": "04011000"
+ },
+ "website": "https://www.weser-kurier.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1743,
+ "geschichte": "Das älteste erhaltene Exemplar der Bremer Wöchentlichen Nachrichten stammt vom 7. Januar 1743. Den heutigen Namen trägt die Zeitung seit 1854, im September 1974 übernahm sie der Verlag des Weser-Kuriers.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["04011000"],
+   "beleg": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Bremer_Tageszeitungen",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "niedrig",
+   "notiz": "Der Verlag nennt für die Bremer Nachrichten kein eigenes Gebiet. Laut Wikipedia unterscheidet sich die Zeitung vom Weser-Kurier nur durch den Namen auf der Titelseite. Eingetragen ist nur die Stadt Bremen, die Verbreitung im Umland ist nicht belegt."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste und Mediadaten Nr. 81",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://pageeditor.weser-kurier.de/filemanager/WK_Preisliste_2027_81_A4_09_Digital.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Bremer_Nachrichten",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Bremer_Tageszeitungen",
+   "was": "Geschichte und Ausgaben"
+  },
+  {
+   "url": "https://www.weser-kurier.de/doc7etv7vomww2lb80o1td",
+   "was": "Das Impressum nennt die Zeitung neben Weser-Kurier und Verdener Nachrichten"
+  }
+ ],
+ "notiz": "In der Preisliste 2027 und in der Auswahl der E-Paper-Ausgaben kommt der Titel nicht vor. Dass er noch gedruckt wird, ist nur durch Wikipedia und das Impressum belegt.",
+ "ivw_notiz": "In der IVW nicht einzeln ausgewiesen, laut Wikipedia in der Gesamtausgabe des Weser-Kuriers enthalten."
+}

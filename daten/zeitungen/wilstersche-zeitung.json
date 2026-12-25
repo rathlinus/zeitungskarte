@@ -1,0 +1,98 @@
+{
+ "id": "wilstersche-zeitung",
+ "name": "Wilstersche Zeitung",
+ "kuerzel": "WIZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "flensburger-tageblatt",
+ "mantel": {
+  "von": "neue-osnabruecker-zeitung",
+  "text": "Überregionale Seiten aus der gemeinsamen Zentralredaktion von NOZ und sh:z in Osnabrück"
+ },
+ "verlag": "Schleswig-Holsteinischer Zeitungsverlag GmbH & Co. KG",
+ "gruppe": "NOZ/mh:n Medien",
+ "sitz": {
+  "ort": "Wilster",
+  "ags": "01061113"
+ },
+ "website": "https://www.shz.de/lokales/wilster",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1890,
+ "geschichte": "Die Zeitung besteht seit 1890 und kam 1999 zum sh:z.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "102113",
+   "kern": ["01061007", "01061008", "01061018", "01061020", "01061023", "01061025", "01061052", "01061059", "01061060", "01061062", "01061063", "01061070", "01061077", "01061095", "01061102", "01061106", "01061110", "01061113", "01061119"],
+   "rand": ["01061002"],
+   "auflage": {
+    "verkauft": 1568,
+    "mo_fr": 1550,
+    "sa": 1646,
+    "stand": "2025-Q2",
+    "quelle": "Mediadaten sh:z 2026, Seite 3 (Verlagsangabe, gedruckt und digital)"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten sh:z 2026",
+     "url": "https://noz-mhn.de/app/uploads/2026/03/26-0265-Mediadaten-shz-2026_WEB-005.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags wurde an den Gemeindegrenzen ausgerichtet. Am westlichen Rand trifft die Fläche die Gemeindegrenzen nicht genau. Büttel, Ecklak und Kudensee sind zugeordnet, weil sie zur Wilstermarsch gehören, die Wikipedia als Gebiet nennt. Aebtissinwisch ist Randgebiet, dort erscheint vor allem die Norddeutsche Rundschau."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 1568,
+  "mo_fr": 1550,
+  "sa": 1646,
+  "stand": "2025-Q2",
+  "beleg": "Mediadaten sh:z 2026, Seite 3 (Verlagsangabe, gedruckt und digital)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten sh:z 2026, Preisliste Nr. 39",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://noz-mhn.de/app/uploads/2026/03/26-0265-Mediadaten-shz-2026_WEB-005.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://noz-mhn.de/vermarktung/shz-mediadaten/",
+   "was": "Mediadaten, Erscheinungsweise, Gebiet in Stichworten"
+  },
+  {
+   "url": "https://mein.shz.de/epaper",
+   "was": "Erscheint weiter im E-Paper-Angebot (Stand 24. Dezember 2026)"
+  },
+  {
+   "url": "https://www.shz.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.newsroom.de/news/aktuelle-meldungen/vermischtes-3/nicht-von-der-stange-wie-nozmhn-zeitung-neu-produziert-975444/",
+   "was": "Mantel aus der Zentralredaktion in Osnabrück"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Schleswig-Holsteinischer_Zeitungsverlag",
+   "was": "Gründungsjahr, Gebiet und Jahr des Beitritts zum Verlag"
+  },
+  {
+   "url": "https://malterer.de/holg/Press.pdf",
+   "was": "Übernahme 1999"
+  }
+ ],
+ "ivw": ["5936"],
+ "ivw_notiz": "Die IVW weist Norddeutsche Rundschau und Wilstersche Zeitung gemeinsam aus. In der Preisliste gehört auch die Glückstädter Fortuna zu dieser Belegung. Die IVW-Zahlen für das 3. Quartal 2026 weisen E-Paper bei den Einzelausgaben nicht aus und sind deshalb viel niedriger als die Verlagsangabe."
+}

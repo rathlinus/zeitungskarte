@@ -1,0 +1,80 @@
+{
+ "id": "bz-berlin",
+ "name": "B.Z.",
+ "kuerzel": "B.Z.",
+ "art": "boulevard",
+ "verlag": "Axel Springer Deutschland GmbH",
+ "gruppe": "Axel Springer",
+ "sitz": {
+  "ort": "Berlin",
+  "ags": "11000000"
+ },
+ "website": "https://www.bz-berlin.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1877,
+ "geschichte": "Die Zeitung erschien erstmals am 1. Oktober 1877 als Berliner Zeitung und wurde 1904 zur B.Z. am Mittag. Nach der Einstellung im Zweiten Weltkrieg kam sie am 19. November 1953 wieder heraus. Seit 1960 gehört sie zu Axel Springer.",
+ "format": "Nordisches Tabloidformat",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "ZIS 101955",
+   "kern": ["11000000", "12054000", "12060005", "12060020", "12060024", "12060034", "12060036", "12060045", "12060052", "12060092", "12060128", "12060154", "12060161", "12060172", "12060181", "12060192", "12060198", "12060250", "12060269", "12060280", "12061020", "12061112", "12061192", "12061216", "12061217", "12061260", "12061332", "12061433", "12061444", "12061448", "12061492", "12061540", "12061572", "12063036", "12063056", "12063080", "12063148", "12063208", "12063228", "12063273", "12063357", "12064029", "12064044", "12064053", "12064084", "12064125", "12064136", "12064153", "12064205", "12064222", "12064227", "12064303", "12064336", "12064370", "12064371", "12064380", "12064393", "12064408", "12064417", "12064428", "12064472", "12065036", "12065096", "12065136", "12065144", "12065165", "12065180", "12065193", "12065225", "12065251", "12065256", "12065332", "12067124", "12067173", "12067201", "12067440", "12067469", "12067544", "12069017", "12069249", "12069304", "12069397", "12069454", "12069590", "12069596", "12069604", "12069616", "12069656", "12072017", "12072120", "12072240", "12072340", "12072477"],
+   "teile": [
+    {
+     "gemeinde": "12064349",
+     "teil": "Neulietzegöricke, Karlshof"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "BILD B.Z. Berlin-Brandenburg-Gesamt Preisliste 2026",
+     "url": "https://www.mediaimpact.de/wp-content/uploads/Preisliste_BERLIN-BRANDENBURG-GESAMT_2026_ab-01.01.2026-1.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags zeigt das Gebiet als schraffierte Fläche in Berlin und im Umland. Die Gemeinden sind durch Abgleich mit den Gemeindegrenzen bestimmt. Zwischen den breiten Streifen bleiben einzelne Gemeinden am Rand unsicher, etwa Liepe, Niederfinow und Groß Kreutz. Grünheide und Zossen liegen nur zum Teil in der Fläche, aber mit dem Hauptort. In Neulewin sind nur die Dörfer im Nordwesten schraffiert. Am Mellensee, Löwenberger Land, Trebbin und Oderberg sind höchstens am Rand berührt und deshalb nicht eingetragen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 56957,
+  "verbreitet": 63178,
+  "gedruckt": 52791,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3/2026, ZIS 101955"
+ },
+ "mediadaten": [
+  {
+   "titel": "BILD B.Z. Berlin-Brandenburg-Gesamt Preisliste 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediaimpact.de/wp-content/uploads/Preisliste_BERLIN-BRANDENBURG-GESAMT_2026_ab-01.01.2026-1.pdf"
+  },
+  {
+   "titel": "BILD und B.Z. Reichweiten und Auflagen Oktober 2026",
+   "gueltig_ab": "2026-10-21",
+   "url": "https://www.mediaimpact.de/wp-content/uploads/Reichweiten_Auflagen_BILD_B.Z._Stand-21.10.2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/B.Z.",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://www.mediaimpact.de/brands/b-z/",
+   "was": "Erscheinungstage, Mediadaten"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Verlag und Auflage"
+  }
+ ],
+ "notiz": "Verlag ist laut IVW und Preisliste die Axel Springer Deutschland GmbH, nicht mehr die B.Z. Ullstein GmbH. Eine Preisliste für 2027 war am 25. Dezember 2026 noch nicht online.",
+ "ivw": ["9891"]
+}

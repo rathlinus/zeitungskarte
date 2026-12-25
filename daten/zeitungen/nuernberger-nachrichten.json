@@ -1,0 +1,92 @@
+{
+ "id": "nuernberger-nachrichten",
+ "name": "Nürnberger Nachrichten",
+ "kuerzel": "NN",
+ "art": "hauptzeitung",
+ "verlag": "Verlag Nürnberger Presse Druckhaus Nürnberg GmbH & Co. KG",
+ "gruppe": "Verlag Nürnberger Presse",
+ "sitz": {
+  "ort": "Nürnberg",
+  "ags": "09564000"
+ },
+ "website": "https://www.nn.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Die Zeitung erscheint seit dem 11. Oktober 1945 mit der dritten Lizenz der amerikanischen Militärregierung in Bayern. Seit 1959 beziehen Heimatzeitungen der Region ihren Mantel von ihr. Seit Oktober 2020 macht eine gemeinsame Redaktion auch die Nürnberger Zeitung.",
+ "format": "Berliner Format, Satzspiegel 280 × 438 mm",
+ "ausgaben": [
+  {
+   "id": "stadt-nuernberg",
+   "name": "Stadtausgabe Nürnberg",
+   "belegung": "07",
+   "kern": ["09564000"],
+   "auflage": {
+    "verkauft": 30499,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 69, Seite 6"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 17,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Verlag verkauft die Stadtausgabe zusammen mit der Nürnberger Zeitung. Die Auflage gilt für beide Blätter."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 164948,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 69, Seite 6, Gesamtausgabe mit der Nürnberger Zeitung und allen Heimatzeitungen"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 68",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://vnp.de/wp-content/uploads/25-557_Preisliste_Gesamt_2026_IA_neu_web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://vnp.de/geschichte/",
+   "was": "Gründung 1945, Nürnberger Modell, Übernahme der Nürnberger Zeitung"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/N%C3%BCrnberger_Nachrichten",
+   "was": "Ausgaben, Format, gemeinsame Redaktion seit 2020"
+  },
+  {
+   "url": "https://d-nb.info/017747422",
+   "was": "Erscheinungsverlauf"
+  },
+  {
+   "url": "https://vnp.de/downloads/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Außerhalb Nürnbergs erscheint die Zeitung unter eigenen Namen: Erlanger, Fürther und Neumarkter Nachrichten, Nordbayerische Nachrichten und die Heimatzeitungen der Partnerverlage. Sie haben eigene Einträge. Die S-Bahn-Ausgabe ist eine Anzeigenkombination.",
+ "ivw": ["1244"],
+ "ivw_notiz": "Die IVW meldet die Gesamtausgabe zusammen mit der Nürnberger Zeitung und allen Heimatzeitungen. Die Stadtausgabe Nürnberg hat die Nummer 13067, ebenfalls zusammen mit der Nürnberger Zeitung."
+}

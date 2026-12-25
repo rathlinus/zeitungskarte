@@ -1,0 +1,115 @@
+{
+ "id": "cannstatter-zeitung",
+ "name": "Cannstatter Zeitung",
+ "weitere_namen": ["Untertürkheimer Zeitung", "Cannstatter Zeitung / Untertürkheimer Zeitung"],
+ "kuerzel": "CZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "esslinger-zeitung",
+ "mantel": {
+  "von": "stuttgarter-nachrichten",
+  "text": "Inhalte von den Stuttgarter Nachrichten; laut Wikipedia keine eigene Lokalredaktion mehr"
+ },
+ "verlag": "Rotenberg Verlag GmbH",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Stuttgart-Bad Cannstatt",
+  "ags": "08111000"
+ },
+ "website": "https://www.stuttgarter-zeitung.de/thema/bad-cannstatt/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1824,
+ "geschichte": "Erscheint seit 1824 in Cannstatt. Der Rotenberg Verlag mit der Untertürkheimer Zeitung (gegründet 1899) gehört seit 1960 zum Bechtle-Verlag in Esslingen. Seit 2018 (E-Paper) und 2020 (Druck) erscheinen beide als eine Zeitung. 2025 verkaufte die Südwestdeutsche Medien Holding ihre Anteile an die Neue Pressegesellschaft.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Cannstatter Zeitung / Untertürkheimer Zeitung",
+   "belegung": "SZT-STF",
+   "teile": [
+    {
+     "gemeinde": "08111000",
+     "teil": "Bad Cannstatt, Mühlhausen, Münster, Untertürkheim, Obertürkheim, Wangen, Hedelfingen"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Tarif Esslingen Preisliste Nr. 72",
+     "url": "https://swm-network.de/wp-content/uploads/2026/02/2026_Preisliste_Esslingen_SWM.N_Nr.72.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Tarif Lokal Stuttgart Preisliste Nr. 10b",
+     "url": "https://swm-network.de/wp-content/uploads/2026/11/Mediadaten_Tarif_Lokal_Ulmlayout_A4_021126.pdf",
+     "seite": 5,
+     "art": "liste"
+    },
+    {
+     "url": "https://zdb-katalog.de/title.xhtml?idn=010715983",
+     "art": "liste"
+    },
+    {
+     "url": "https://zdb-katalog.de/title.xhtml?idn=010710450",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte der Preisliste Nr. 72 zeigt mit hellblauen Linien die Teilgebiete der Stuttgarter Stadtausgabe; das Gebiet Bad Cannstatt umfasst diese sieben Stadtbezirke. Die früheren Untertitel der beiden Zeitungen nennen dieselben Stadtteile, dazu Heumaden und Stuttgart-Ost, die auf der Karte zu anderen Teilgebieten gehören. Laut Preisliste Nr. 10b verkaufen Stuttgarter Zeitung, Stuttgarter Nachrichten und Cannstatter Zeitung in Bad Cannstatt zusammen 9.100 Exemplare."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Tarif Lokal Stuttgart Preisliste Nr. 10b",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://swm-network.de/wp-content/uploads/2026/11/Mediadaten_Tarif_Lokal_Ulmlayout_A4_021126.pdf"
+  },
+  {
+   "titel": "Tarif Lokal Stuttgart Preisliste Nr. 10",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://swm-network.de/wp-content/uploads/2026/01/2026_Preisliste_Tarif_Lokal_SWM.N_Nr_10.pdf"
+  },
+  {
+   "titel": "Tarif Esslingen Preisliste Nr. 72",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://swm-network.de/wp-content/uploads/2026/02/2026_Preisliste_Esslingen_SWM.N_Nr.72.pdf"
+  },
+  {
+   "titel": "Stuttgarter Zeitung Anzeigengemeinschaft Preisliste Nr. 53a",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/2b958c5d-6d43-4b3c-822e-a9dea55c3063.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://swm-network.de/wp-content/uploads/2026/02/2026_Preisliste_Esslingen_SWM.N_Nr.72.pdf",
+   "was": "Karte der Teilgebiete"
+  },
+  {
+   "url": "https://swm-network.de/wp-content/uploads/2026/11/Mediadaten_Tarif_Lokal_Ulmlayout_A4_021126.pdf",
+   "was": "Titel, Buchung, Auflage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Cannstatter_Zeitung",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1213300789",
+   "was": "Vereinigte Zeitung seit 2020, Verlag"
+  },
+  {
+   "url": "https://epaper.stuttgarter-nachrichten.de/",
+   "was": "Ausgabenliste E-Paper"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Kennung"
+  }
+ ],
+ "notiz": "Die Zeitschriftendatenbank führt die Cannstatter Zeitung erst ab 1841, Wikipedia nennt 1824. Verlag nach der Zeitschriftendatenbank. Die gemeinsame Preisliste nennt für alle Titel nur die Stuttgarter Zeitung Verlagsgesellschaft mbH.",
+ "ivw": ["12477"],
+ "ivw_notiz": "Die IVW weist nur die gesamte Stuttgarter Stadtausgabe aus, also Stuttgarter Zeitung, Stuttgarter Nachrichten und Cannstatter Zeitung zusammen."
+}

@@ -1,0 +1,94 @@
+{
+ "id": "walsroder-zeitung",
+ "name": "Walsroder Zeitung",
+ "kuerzel": "WZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "J. Gronemann GmbH & Co. KG",
+ "gruppe": "Gronemann",
+ "sitz": {
+  "ort": "Walsrode",
+  "ags": "03358024"
+ },
+ "website": "https://www.wz-net.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1867,
+ "geschichte": "Die Zeitung geht auf das Walsroder Wochenblatt zurück, das 1867 mit Druckerei und Verlag gegründet wurde. Den heutigen Namen trägt sie seit 1891.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03358001", "03358003", "03358005", "03358006", "03358007", "03358008", "03358009", "03358010", "03358011", "03358012", "03358013", "03358014", "03358015", "03358018", "03358020", "03358024", "03358501"],
+   "teile": [
+    {
+     "gemeinde": "03351024",
+     "teil": "Thören"
+    },
+    {
+     "gemeinde": "03351023",
+     "teil": "Jeversen"
+    }
+   ],
+   "auflage": {
+    "verkauft": 9436,
+    "verbreitet": 9439,
+    "gedruckt": 6225,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Walsroder Zeitung Mediadaten Nr. 61",
+     "url": "https://www.wz-net.de/sites/default/files/static/pdf/wz-anzeigentarife_0.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Walsroder Zeitung Mediadaten Nr. 61",
+     "url": "https://www.wz-net.de/sites/default/files/static/pdf/wz-anzeigentarife_0.pdf",
+     "seite": 15,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte beschriftet außerdem Thören und Jeversen im Landkreis Celle knapp außerhalb der farbigen Fläche. In der Beilagentabelle kommen sie nicht vor."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9436,
+  "verbreitet": 9439,
+  "gedruckt": 6225,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nr. 61",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://www.wz-net.de/sites/default/files/static/pdf/wz-anzeigentarife_0.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Walsroder_Zeitung",
+   "was": "Gründungsjahr und Geschichte"
+  },
+  {
+   "url": "https://www.wz-net.de/impressum.html",
+   "was": "Verlag und Inhalte vom RedaktionsNetzwerk Deutschland"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "ivw": ["1319"]
+}

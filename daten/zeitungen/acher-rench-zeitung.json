@@ -1,0 +1,87 @@
+{
+ "id": "acher-rench-zeitung",
+ "name": "Acher-Rench-Zeitung",
+ "kuerzel": "ARZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "offenburger-tageblatt",
+ "mantel": {
+  "von": "offenburger-tageblatt",
+  "text": "Überregionale Seiten von der Redaktion der Mittelbadischen Presse (Offenburger Tageblatt)"
+ },
+ "verlag": "Reiff Verlag GmbH & Co. KG",
+ "gruppe": "Reiff Medien",
+ "sitz": {
+  "ort": "Oberkirch",
+  "ags": "08317089"
+ },
+ "website": "https://bo.de/tag/oberkirch",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1979,
+ "geschichte": "Entstand am 1. Oktober 1979 aus der „Acherner Zeitung“ und der seit 1907 nachgewiesenen „Renchtal-Zeitung“.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "3",
+   "kern": ["08317001", "08317005", "08317008", "08317056", "08317067", "08317068", "08317089", "08317098", "08317102", "08317110", "08317116", "08317118", "08317126", "08317153"],
+   "auflage": {
+    "verkauft": 6549,
+    "verbreitet": 6562,
+    "gedruckt": 6936,
+    "stand": "2025-Q3",
+    "quelle": "Preisliste Nr. 64, Seite 2"
+   },
+   "beleg": [
+    {
+     "titel": "Mittelbadische Presse Anzeigenpreisliste Nr. 64",
+     "url": "https://reiff-multichannel.de/documents/Reiff_%20Preisliste%202026_WEB.pdf",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6549,
+  "verbreitet": 6562,
+  "gedruckt": 6936,
+  "stand": "2025-Q3",
+  "beleg": "Preisliste Nr. 64, Seite 2, nur gedruckte Auflage"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mittelbadische Presse Anzeigenpreisliste Nr. 64",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://reiff-multichannel.de/documents/Reiff_%20Preisliste%202026_WEB.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=tit+all+\"Acher-Rench-Zeitung\"",
+   "was": "Gründung und Vorgänger (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://offenburger-tageblatt.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.mittelbadische.de/publication-selection",
+   "was": "Titel erscheint weiter"
+  },
+  {
+   "url": "https://bo.de/tag/achern/",
+   "was": "Ortsmarken der Artikel als Gegenprobe zum Gebiet"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Zeile"
+  }
+ ],
+ "ivw": ["1354"]
+}

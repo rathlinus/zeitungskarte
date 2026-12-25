@@ -1,0 +1,103 @@
+{
+ "id": "grevesmuehlener-zeitung",
+ "name": "Grevesmühlener Zeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "ostsee-zeitung",
+ "mantel": {
+  "von": "ostsee-zeitung",
+  "text": "Mantel der Ostsee-Zeitung mit überregionalen Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Ostsee-Zeitung GmbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Grevesmühlen",
+  "ags": "13074026"
+ },
+ "website": "https://www.ostsee-zeitung.de/lokales/nordwestmecklenburg/grevesmuehlen/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1991,
+ "geschichte": "Lokalausgabe der Ostsee-Zeitung, unter diesem Namen seit dem 2. Januar 1991. Seit dem 1. Januar 2009 macht eine gemeinsame Lokalredaktion auch die Mecklenburg-Seiten der Lübecker Nachrichten.",
+ "format": "Berliner Format (Satzspiegel 280 × 430 mm)",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["13074005", "13074010", "13074016", "13074017", "13074026", "13074027", "13074037", "13074039", "13074049", "13074052", "13074067", "13074069", "13074071", "13074074", "13074076", "13074077", "13074079", "13074085", "13074093", "13074094"],
+   "teile": [
+    {
+     "gemeinde": "13074032",
+     "teil": "Groß Walmstorf, Wahrstorf, Wohlenhagen"
+    }
+   ],
+   "auflage": {
+    "verkauft": 3809,
+    "stand": "2026-Q3",
+    "quelle": "Verlagsangabe 3/2026, Ausgaben und Auflagen 2027"
+   },
+   "beleg": [
+    {
+     "titel": "Ostsee-Zeitung Karte grevesmuehlen",
+     "url": "https://oz.2027.mediadaten.online/wp-content/uploads/sites/10/2023/11/karte-oz-grevesmuehlen.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet stammt aus der Karte des Verlags für 2027. Sie wurde an der Küste und an den Kreisgrenzen auf die Gemeindegrenzen eingepasst. Die Karte teilt die Gemeinde Hohenkirchen: Groß Walmstorf und Umgebung gehören hierher, der Hauptort zu Wismar."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3809,
+  "stand": "2026-Q3",
+  "beleg": "Verlagsangabe 3/2026, Ausgaben und Auflagen 2027"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verbreitungskarte 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/wp-content/uploads/sites/10/2023/11/karte-oz-grevesmuehlen.svg"
+  },
+  {
+   "titel": "Ausgaben und Auflagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/angebote/ostsee-zeitung/"
+  },
+  {
+   "titel": "Prospektbeilagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/prospekte-tageszeitung/"
+  },
+  {
+   "titel": "Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/leistungsdaten/verlagsangaben/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://oz.2027.mediadaten.online/angebote/ostsee-zeitung/",
+   "was": "Ausgaben und Auflagen 2027"
+  },
+  {
+   "url": "https://epaper.ostsee-zeitung.de/ausgaben/",
+   "was": "Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ostsee-Zeitung",
+   "was": "Geschichte und Eigentümer"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=019236697",
+   "was": "Titel und Beginn der Lokalausgabe"
+  }
+ ],
+ "notiz": "Die IVW weist diese Ausgabe nicht mehr einzeln aus.",
+ "ivw_notiz": "In der IVW nicht einzeln ausgewiesen. Verlagsangabe: 3.809 verkaufte Exemplare (3/2026)."
+}

@@ -1,0 +1,82 @@
+{
+ "id": "ipf-und-jagst-zeitung",
+ "name": "Ipf- und Jagst-Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "schwaebische-zeitung",
+ "mantel": {
+  "von": "schwaebische-zeitung",
+  "text": "Überregionale Seiten von der Zentralredaktion der Schwäbischen Zeitung in Ravensburg"
+ },
+ "verlag": "Schwäbischer Verlag GmbH & Co. KG Drexler, Gessler",
+ "gruppe": "SV Gruppe (Schwäbischer Verlag)",
+ "sitz": {
+  "ort": "Ellwangen (Jagst)",
+  "ags": "08136019"
+ },
+ "website": "https://www.schwaebische.de/regional/ostalb/ellwangen",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1904,
+ "geschichte": "Entstand 1904 aus den Zeitungen „Jagstzeitung“ in Ellwangen und „Der Ipf“. Von 1935 bis 1949 erschien sie nicht.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "69",
+   "kern": ["08127012", "08127013", "08127102", "08127104", "08136003", "08136010", "08136018", "08136019", "08136035", "08136037", "08136038", "08136046", "08136060", "08136068", "08136071", "08136075", "08136082", "08136084", "08136087", "08136089"],
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nr. 80",
+     "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Agenturpreisliste Nr. 81",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf"
+  },
+  {
+   "titel": "Ortspreisliste 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/3f425b8060/lokale_ortspreisliste_schwabischmedia_2027.pdf"
+  },
+  {
+   "titel": "Agenturpreisliste Nr. 80",
+   "gueltig_ab": "2026-11-03",
+   "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=tit+all+\"Ipf-+und+Jagst-Zeitung\"",
+   "was": "Gründung und Vorgänger (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://schwaebisch-media.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Zeile"
+  }
+ ],
+ "notiz": "Der Verlag nennt nur eine gemeinsame Auflage mit den Aalener Nachrichten: 6.242 verkauft, 6.423 verbreitet (IVW 2/2026). Beide erscheinen laut Preisliste Nr. 81 weiter werktäglich.",
+ "ivw": ["1459"],
+ "ivw_notiz": "Die IVW meldet Ipf- und Jagst-Zeitung und Aalener Nachrichten zusammen."
+}

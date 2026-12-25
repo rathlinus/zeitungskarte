@@ -1,0 +1,103 @@
+{
+ "id": "weiler-zeitung",
+ "name": "Weiler Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "die-oberbadische",
+ "mantel": {
+  "von": "schwarzwaelder-bote",
+  "text": "Überregionaler Teil vom Schwarzwälder Boten"
+ },
+ "verlag": "Oberbadisches Verlagshaus Georg Jaumann GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Weil am Rhein",
+  "ags": "08336091"
+ },
+ "website": "https://www.schwarzwaelder-bote.de/lokales/weil-am-rhein-rebland/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Ausgabe der Oberbadischen für Weil am Rhein und das Rebland mit dem Zusatz „Weiler Zeitung“ im Kopf; eine eigene Bezirksausgabe ist in der Zeitschriftendatenbank ab 1984 nachgewiesen. Seit dem 1. Januar 2024 gehört der Verlag ganz zum Schwarzwälder Boten, mit diesem seit 2025 zur Neuen Pressegesellschaft.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Weiler Zeitung (Weil am Rhein, Rebland, Kandertal)",
+   "belegung": "DO/WZ",
+   "kern": ["08336006", "08336008", "08336014", "08336019", "08336024", "08336045", "08336073", "08336075", "08336078", "08336091", "08336100", "08336104"],
+   "rand": ["08315074"],
+   "beleg": [
+    {
+     "titel": "Die Oberbadische Preisliste Nr. 72/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/8f250b37-650c-4b13-9433-51084b8a5155.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Verlagshaus Jaumann Ortsmenü",
+     "url": "https://web.archive.org/web/20230102191358/https://www.verlagshaus-jaumann.de/",
+     "seite": 1,
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verbreitungskarte zeigt Die Oberbadische und die Weiler Zeitung als eine Fläche. Die Orte stammen aus der Rubrik Weil am Rhein der früheren Verlagswebsite (Archivstand Januar 2023). Müllheim liegt außerhalb der Karte, hatte dort aber eine Ortsrubrik, und Wikipedia nennt eine tägliche Lokalseite; deshalb steht es als Rand. Ortsrubriken gab es auch für Auggen, Badenweiler und Neuenburg, weitere Belege fehlen."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Die Oberbadische Preisliste Nr. 72/1",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/8f250b37-650c-4b13-9433-51084b8a5155.pdf"
+  },
+  {
+   "titel": "Die Oberbadische Preisliste Nr. 71/1",
+   "gueltig_ab": "2026-06-01",
+   "url": "https://swm-network.de/wp-content/uploads/2026/06/Preisliste_OV_71_1_2026.pdf"
+  },
+  {
+   "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf"
+  },
+  {
+   "titel": "Verlagshaus Jaumann, Ortsmenü der Website (Archivstand)",
+   "url": "https://web.archive.org/web/20230102191358/https://www.verlagshaus-jaumann.de/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/8f250b37-650c-4b13-9433-51084b8a5155.pdf",
+   "was": "Titel, Verlag, Karte"
+  },
+  {
+   "url": "https://web.archive.org/web/20230102191358/https://www.verlagshaus-jaumann.de/",
+   "was": "Orte der Rubrik Weil am Rhein"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1046701266",
+   "was": "Laufende Ausgabe OVW, Weiler Zeitung"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=01801836X",
+   "was": "Bezirksausgabe ab 1984"
+  },
+  {
+   "url": "https://epaper.schwarzwaelder-bote.de/",
+   "was": "Eigene Ausgabe im E-Paper"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Kennung"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%BCllheim_im_Markgr%C3%A4flerland",
+   "was": "Lokalseite für Müllheim"
+  }
+ ],
+ "notiz": "Gründungsjahr nicht belegt.",
+ "ivw": ["1957"],
+ "ivw_notiz": "Die IVW-Zahl gilt für Die Oberbadische zusammen mit der Weiler Zeitung."
+}

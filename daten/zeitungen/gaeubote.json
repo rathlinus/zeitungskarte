@@ -1,0 +1,92 @@
+{
+ "id": "gaeubote",
+ "name": "Gäubote",
+ "weitere_namen": ["Gäubote – Die Herrenberger Zeitung"],
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "stuttgarter-nachrichten",
+  "text": "Überregionale Seiten von den Stuttgarter Nachrichten"
+ },
+ "verlag": "Theodor Körner GmbH & Co. KG Druckerei und Verlag",
+ "gruppe": "Theodor Körner",
+ "sitz": {
+  "ort": "Herrenberg",
+  "ags": "08115021"
+ },
+ "website": "https://www.gaeubote.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1838,
+ "geschichte": "Die erste Ausgabe erschien am 17. Juli 1838. Die Zeitung gehört bis heute einem eigenen Verlag in Herrenberg.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["08115004", "08115010", "08115015", "08115016", "08115021", "08115022", "08115034", "08115037", "08115053", "08235080", "08416048"],
+   "teile": [
+    {
+     "gemeinde": "08235046",
+     "teil": "Emmingen"
+    }
+   ],
+   "auflage": {
+    "verkauft": 9079,
+    "verbreitet": 9240,
+    "stand": "2026-Q2",
+    "quelle": "Anzeigen-Preisliste Nr. 70, Seite 4"
+   },
+   "beleg": [
+    {
+     "titel": "Anzeigen-Preisliste Nr. 70",
+     "url": "https://www.gaeubote.de/Media/Anzeigen/inhalt/tarif-27.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Anzeigen-Preisliste Nr. 70",
+     "url": "https://www.gaeubote.de/Media/Anzeigen/inhalt/tarif-27.pdf",
+     "seite": 4,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "In Wildberg nennt der Verlag die Kernstadt, Sulz am Eck und Gültlingen, nicht aber Effringen und Schönbronn. Emmingen (Stadt Nagold) steht nur auf der Karte, nicht in der Ortsliste."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9079,
+  "verbreitet": 9240,
+  "stand": "2026-Q2",
+  "beleg": "Anzeigen-Preisliste Nr. 70, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "Anzeigen-Preisliste Nr. 70",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.gaeubote.de/Media/Anzeigen/inhalt/tarif-27.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Gäubote",
+   "was": "Gründungsjahr, Mantel"
+  },
+  {
+   "url": "https://www.gaeubote.de/Nachrichten/Impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.gaeubote.de/Verlag/Anzeigen",
+   "was": "Preisliste 2027"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Zeile"
+  }
+ ],
+ "ivw": ["1077"]
+}

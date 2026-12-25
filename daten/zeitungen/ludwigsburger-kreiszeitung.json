@@ -1,0 +1,110 @@
+{
+ "id": "ludwigsburger-kreiszeitung",
+ "name": "Ludwigsburger Kreiszeitung",
+ "kuerzel": "LKZ",
+ "art": "hauptzeitung",
+ "verlag": "Ungeheuer + Ulmer KG GmbH + Co.",
+ "gruppe": "Ungeheuer + Ulmer",
+ "sitz": {
+  "ort": "Ludwigsburg",
+  "ags": "08118048"
+ },
+ "website": "https://www.lkz.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1818,
+ "geschichte": "Vorläufer ist das Ludwigsburger Wochenblatt vom 1. Juli 1818. Seit 1949 heißt die Zeitung Ludwigsburger Kreiszeitung; seit 1933 gehört der Neckar- und Enzbote zum Verlag.",
+ "ausgaben": [
+  {
+   "id": "stadt",
+   "name": "Stadtausgabe",
+   "kern": ["08118046", "08118048", "08118068", "08118076", "08118077", "08118079", "08118081"],
+   "auflage": {
+    "verbreitet": 14875,
+    "stand": "2025-Q2",
+    "quelle": "Mediadaten 2026, Seite 3"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Ludwigsburger Kreiszeitung 2026",
+     "url": "https://www.lkz.de/REST/frontend/download/b2IvNS8yNjg1XzJfMjAyNl9NZWRpYWRhdGVuLUxLWi5wZGY,/2026_Mediadaten-LKZ.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte beschriftet vier Ausgaben. Das Gebiet Bietigheim-Bissingen/Sachsenheim ist mit dem Gebiet Ludwigsburg ohne Trennlinie verbunden und dem Schild Stadtausgabe zugeordnet; eine Ortsliste gibt es nicht."
+  },
+  {
+   "id": "bottwartal-neckartal",
+   "name": "Bottwartal/Neckartal",
+   "kern": ["08118001", "08118006", "08118014", "08118021", "08118049", "08118054", "08118060", "08118063", "08118070", "08118078", "08119038", "08125008"],
+   "auflage": {
+    "verbreitet": 8389,
+    "stand": "2025-Q2",
+    "quelle": "Mediadaten 2026, Seite 3"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Ludwigsburger Kreiszeitung 2026",
+     "url": "https://www.lkz.de/REST/frontend/download/b2IvNS8yNjg1XzJfMjAyNl9NZWRpYWRhdGVuLUxLWi5wZGY,/2026_Mediadaten-LKZ.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "strohgaeu",
+   "name": "Strohgäu",
+   "kern": ["08118003", "08118011", "08118012", "08118019", "08118027", "08118050", "08118051", "08118059", "08118067", "08118071", "08118073", "08118080"],
+   "auflage": {
+    "verbreitet": 6694,
+    "stand": "2025-Q2",
+    "quelle": "Mediadaten 2026, Seite 3"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Ludwigsburger Kreiszeitung 2026",
+     "url": "https://www.lkz.de/REST/frontend/download/b2IvNS8yNjg1XzJfMjAyNl9NZWRpYWRhdGVuLUxLWi5wZGY,/2026_Mediadaten-LKZ.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 34959,
+  "verbreitet": 35256,
+  "stand": "2025-Q2",
+  "beleg": "Mediadaten 2026, Seite 3 (mit Neckar- und Enzbote)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Ludwigsburger Kreiszeitung 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.lkz.de/REST/frontend/download/b2IvNS8yNjg1XzJfMjAyNl9NZWRpYWRhdGVuLUxLWi5wZGY,/2026_Mediadaten-LKZ.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.lkz.de/service/mediadaten.html",
+   "was": "Mediadaten 2026"
+  },
+  {
+   "url": "https://www.lkz.de/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ludwigsburger_Kreiszeitung",
+   "was": "Gründung, Titelgeschichte, eigene Mantelredaktion, Neckar- und Enzbote"
+  }
+ ],
+ "notiz": "Mediadaten für 2027 waren am 25. Dezember 2026 noch nicht auf der Verlagsseite. Dass die überregionalen Seiten aus der eigenen Redaktion kommen, ist mit einem Beleg von 2013 bei Wikipedia belegt.",
+ "ivw": ["1206"],
+ "ivw_notiz": "Die Gesamtauflage enthält den Neckar- und Enzboten."
+}

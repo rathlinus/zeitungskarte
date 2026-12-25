@@ -1,0 +1,88 @@
+{
+ "id": "volkszeitung-schweinfurt",
+ "name": "Volkszeitung",
+ "weitere_namen": ["Schweinfurter Volkszeitung"],
+ "art": "kopfblatt",
+ "gehoert_zu": "main-post",
+ "mantel": {
+  "von": "main-post",
+  "text": "Überregionaler und fränkischer Teil von der Main-Post"
+ },
+ "verlag": "Main-Post GmbH",
+ "gruppe": "pd media (bis November 2026 Mediengruppe Pressedruck)",
+ "sitz": {
+  "ort": "Schweinfurt",
+  "ags": "09662000"
+ },
+ "website": "https://www.mainpost.de/schweinfurt",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "30 / 3P",
+   "kern": ["09662000", "09674139", "09678115", "09678123", "09678128", "09678132", "09678135", "09678136", "09678138", "09678160", "09678168", "09678170", "09678174", "09678175", "09678176", "09678178", "09678181", "09678186", "09678190", "09678192", "09678193", "09678196"],
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027 Grundpreise",
+     "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelseite Volkszeitung 20261224",
+     "url": "https://epaper.mainpost.de/mps/download/MAINGDRHGNIK/d3d87836-0176-4352-b553-9ca6db6c1f3e/MAINPOST_20261224_VZSW_2/THUMBNAIL_1-x_75_300.webp",
+     "art": "titelseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Gebiet nach der Ausgabenkarte 2027. Die Linien der Karte folgen den Gemeindegrenzen. Schweinfurter Tagblatt und Volkszeitung erscheinen nebeneinander, die Karte zeigt ein gemeinsames Gebiet. Der Raum Gerolzhofen hat eine eigene Ausgabe der Main-Post. Im E-Paper steht die Volkszeitung unter der Region Schweinfurt. Gädheim im Landkreis Haßberge liegt auf der Karte ebenfalls im Schweinfurter Gebiet."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027 Grundpreise",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf"
+  },
+  {
+   "titel": "Mediadaten 2027 Lokalpreise",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Lokalpreise.pdf"
+  },
+  {
+   "titel": "Titelseite Volkszeitung 20261224",
+   "url": "https://epaper.mainpost.de/mps/download/MAINGDRHGNIK/d3d87836-0176-4352-b553-9ca6db6c1f3e/MAINPOST_20261224_VZSW_2/THUMBNAIL_1-x_75_300.webp"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mainpost.de/schweinfurt",
+   "was": "Lokalseite"
+  },
+  {
+   "url": "https://www.mainpost.de/unternehmen/impressum-108915064",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.mainpost.de/dashboard.act",
+   "was": "Erscheint im E-Paper-Angebot, Ausgabe vom 24. Dezember 2026 (Volkszeitung)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Main-Post",
+   "was": "Zugehörigkeit zum Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ließ sich nicht belegen.",
+ "ivw": ["1642"],
+ "ivw_notiz": "Die IVW meldet nur die Ausgabe 30 Schweinfurt. Darin stecken Schweinfurter Tagblatt, Volkszeitung, Gerolzhofen, Haßfurter Tagblatt und Bote vom Haßgau."
+}

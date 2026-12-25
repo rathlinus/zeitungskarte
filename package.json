@@ -1,0 +1,34 @@
+{
+  "name": "zeitungskarte",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run daten && tsc --noEmit && vite build && tsx skripte/seiten.tsx",
+    "daten": "tsx skripte/daten.ts",
+    "pruefen": "tsx skripte/pruefen.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/nunito-sans": "5.3.1",
+    "maplibre-gl": "6.22.0",
+    "pmtiles": "4.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/geojson": "7946.0.16",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vite": "8.4.2",
+    "vitest": "5.1.2",
+    "zod": "4.6.7"
+  }
+}

@@ -1,0 +1,125 @@
+{
+ "id": "plauener-zeitung",
+ "name": "Plauener Zeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "freie-presse",
+ "mantel": {
+  "von": "freie-presse",
+  "text": "Überregionale Seiten der Freien Presse aus Chemnitz"
+ },
+ "verlag": "Chemnitzer Verlag und Druck GmbH & Co. KG",
+ "gruppe": "Medien Union (Ludwigshafen)",
+ "sitz": {
+  "ort": "Plauen",
+  "ags": "14523320"
+ },
+ "website": "https://www.freiepresse.de/vogtland/plauen",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Freien Presse für Plauen und Umgebung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Plauener Zeitung",
+   "belegung": "643",
+   "kern": ["14523100", "14523270", "14523310", "14523320", "14523330", "14523365", "14523410", "14523450"],
+   "auflage": {
+    "verkauft": 11532,
+    "stand": "2026-Q3",
+    "quelle": "Mediadaten Nr. 44, Ausgabenübersicht 2027, Seite 1; darin 3.769 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Freie Presse Karte und Titelseiten",
+     "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2026/Karte_und_Mockup_Freie_Presse.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Freie Presse Mediadaten Nr. 41",
+     "url": "https://www.freiepresse.de/FILES/ANZEIGEN/FreiePresseMediadaten_Nr41_01012024.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.freiepresse.de/vogtland/plauen",
+     "art": "web"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 11532,
+  "stand": "2026-Q3",
+  "beleg": "Mediadaten Nr. 44, Ausgabenübersicht 2027, Seite 1; darin 3.769 E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nr. 44, Ausgabenübersicht 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/Freie_Presse_Ausgaben_Auflagen_IVWIII_26_2027_Website_NLM.pdf"
+  },
+  {
+   "titel": "Mediadaten Nr. 44, Orts- und Grundpreise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/FP_Orts-und_Grundpreise_2027_Website_NLM.pdf"
+  },
+  {
+   "titel": "Mediadaten Nr. 44, Beilagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/FP_Beilagen_2027_Website_NLM_NEU.pdf"
+  },
+  {
+   "titel": "Mediadaten Freie Presse 2027 (Webseite)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/mediadaten/freie-presse/2027/"
+  },
+  {
+   "titel": "Karte der Lokalausgaben",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2026/Karte_und_Mockup_Freie_Presse.png"
+  },
+  {
+   "titel": "Mediadaten Nr. 41",
+   "gueltig_ab": "2024-01-01",
+   "url": "https://www.freiepresse.de/FILES/ANZEIGEN/FreiePresseMediadaten_Nr41_01012024.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.freiepresse.de/verlag/plauener-zeitung-artikel11411366",
+   "was": "Name der Lokalausgabe, Lokalredaktion"
+  },
+  {
+   "url": "https://www.freiepresse.de/vogtland/plauen",
+   "was": "Lokalteil der Website: welche Orte die Redaktion betreut (Stand Dezember 2026)"
+  },
+  {
+   "url": "https://www.freiepresse.de/sitemaps/articles_last2months.xml",
+   "was": "Zuordnung der Orte zu den Lokalteilen"
+  },
+  {
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/Freie_Presse_Ausgaben_Auflagen_IVWIII_26_2027_Website_NLM.pdf",
+   "was": "Ausgabe, Belegungsnummer und Auflage"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  },
+  {
+   "url": "https://www.freiepresse.de/impressum",
+   "was": "Verlag und Herausgeber"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Freie_Presse",
+   "was": "Format"
+  }
+ ],
+ "notiz": "Gründungsjahr der Lokalausgabe nicht gefunden.",
+ "ivw": ["12293"],
+ "ivw_notiz": "Die IVW weist die Ausgabe als „Freie Presse Plauen“ mit 10.160 verkauften Exemplaren aus. Die Zahl des Verlags ist höher, weil er die E-Paper-Abos aller Ausgaben anteilig auf die Lokalausgaben verteilt."
+}

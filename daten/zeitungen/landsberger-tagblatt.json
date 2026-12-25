@@ -1,0 +1,92 @@
+{
+ "id": "landsberger-tagblatt",
+ "name": "Landsberger Tagblatt",
+ "weitere_namen": ["Ammersee-Zeitung", "Oberbayerische Nachrichten"],
+ "art": "kopfblatt",
+ "gehoert_zu": "augsburger-allgemeine",
+ "mantel": {
+  "von": "augsburger-allgemeine",
+  "text": "Überregionale Seiten von der Augsburger Allgemeinen"
+ },
+ "verlag": "Presse-Druck- und Verlags-GmbH",
+ "gruppe": "pd media (bis November 2026 Mediengruppe Pressedruck)",
+ "sitz": {
+  "ort": "Landsberg am Lech",
+  "ags": "09181130"
+ },
+ "website": "https://www.augsburger-allgemeine.de/landsberg",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "format": "Satzspiegel 290 × 440 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "423",
+   "kern": ["09181111", "09181113", "09181114", "09181115", "09181116", "09181118", "09181120", "09181121", "09181122", "09181123", "09181124", "09181126", "09181127", "09181128", "09181129", "09181130", "09181132", "09181133", "09181134", "09181135", "09181137", "09181138", "09181139", "09181140", "09181141", "09181142", "09181143", "09181144", "09181145", "09181146"],
+   "auflage": {
+    "verkauft": 11181,
+    "verbreitet": 11400,
+    "gedruckt": 9656,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Landsberger Tagblatt"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten und Preise 2027",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste 2027 Landsberger Tagblatt",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/641/LT_PL_2027_DINA4_wickelfalz_web.pdf",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Verbreitungskarte 2027. Die Grenzen der Karte folgen den Gemeindegrenzen."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 11605,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten und Preise 2027, Seite 4, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste 2027 Landsberger Tagblatt",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/641/LT_PL_2027_DINA4_wickelfalz_web.pdf"
+  },
+  {
+   "titel": "Mediadaten und Preise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.augsburger-allgemeine.de/landsberg",
+   "was": "Internetseite"
+  },
+  {
+   "url": "https://www.augsburger-allgemeine.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.augsburger-allgemeine.de/dashboard.act",
+   "was": "Erscheint im E-Paper-Angebot, Ausgabe vom 24. Dezember 2026 (Landsberger Tagblatt)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ließ sich nicht belegen. Obermeitingen gehört nach der Karte zur Schwabmünchner Allgemeinen. Der gedruckte Ammersee Kurier wurde Ende 2025 eingestellt.",
+ "ivw": ["1570"]
+}

@@ -1,0 +1,120 @@
+{
+ "id": "vorpommern-kurier",
+ "name": "Vorpommern Kurier",
+ "weitere_namen": ["Anklamer Zeitung"],
+ "art": "lokalausgabe",
+ "gehoert_zu": "nordkurier",
+ "mantel": {
+  "von": "nordkurier",
+  "text": "Mantel des Nordkuriers"
+ },
+ "verlag": "Nordkurier Mediengruppe GmbH & Co. KG",
+ "gruppe": "SV Gruppe (Schwäbischer Verlag)",
+ "sitz": {
+  "ort": "Anklam",
+  "ags": "13075005"
+ },
+ "website": "https://www.nordkurier.de/regional/anklam/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Dienstag bis Sonntag gedruckt, zugestellt am Vorabend; montags nur als E-Paper",
+  "nur_epaper": ["Mo"]
+ },
+ "geschichte": "Lokalausgabe des Nordkuriers für Anklam, Jarmen und Loitz. Bis Oktober 2011 hieß die Anklamer Ausgabe „Anklamer Zeitung“. Der „Usedomkurier“ erschien von 1994 bis 2014.",
+ "format": "Berliner Format (Satzspiegel 281,5 × 439 mm)",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100879",
+   "kern": ["13075005", "13075007", "13075009", "13075013", "13075015", "13075020", "13075021", "13075022", "13075029", "13075036", "13075043", "13075053", "13075054", "13075061", "13075068", "13075070", "13075073", "13075074", "13075082", "13075088", "13075094", "13075098", "13075101", "13075110", "13075116", "13075121", "13075122", "13075123", "13075125", "13075127", "13075128", "13075134", "13075140", "13075150", "13075155"],
+   "teile": [
+    {
+     "gemeinde": "13071076",
+     "teil": "Pensin, Quitzerow, Ückeritz"
+    },
+    {
+     "gemeinde": "13075023",
+     "teil": "Hedwigshof"
+    }
+   ],
+   "auflage": {
+    "verkauft": 3369,
+    "verbreitet": 3461,
+    "gedruckt": 3037,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3. Quartal 2026, Vorpommern Kurier, Di-So; darin 579 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
+     "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 50 Nordkurier und SVZ 2025",
+     "url": "https://www.nordkurier-mediengruppe.de/wp-content/uploads/2025/03/Preisliste-NK_SVZ_2025.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
+     "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+     "seite": 5,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet stammt aus der Karte der Preisliste 2027. Weil deren Bild klein ist, wurden die Grenzen an der größeren, inhaltsgleichen Karte der Preisliste 2025 gemessen und auf die Gemeindegrenzen eingepasst. Die Insel Usedom gehört auf der Karte nicht dazu. Der Aboshop trennt zwischen Anklam und Tutow/Jarmen/Loitz, Preisliste und Karte zeigen nur eine Ausgabe. Den Rand bei Lassan zeichnet die Karte als gerade Linie. Die Stadt liegt knapp innerhalb, die nördlichen Ortsteile liegen außerhalb."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3369,
+  "verbreitet": 3461,
+  "gedruckt": 3037,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Vorpommern Kurier, Di-So; darin 579 E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Agenturpreisliste Nr. 52",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf"
+  },
+  {
+   "titel": "Ortspreisliste Nr. 52",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/0f58f56b5d/lokale_ortspreisliste_nordkuriermediengruppe_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 50",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://www.nordkurier-mediengruppe.de/wp-content/uploads/2025/03/Preisliste-NK_SVZ_2025.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mediasales.sv-gruppe.de/preislisten",
+   "was": "Preislisten 2027"
+  },
+  {
+   "url": "https://epaper.nordkurier.de/titles/",
+   "was": "Aktuelle E-Paper-Ausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.nordkurier.de/regional/mecklenburg-vorpommern/mit-diesem-verfahren-koennen-wir-die-gedruckte-zeitung-auch-in-zehn-jahren-noch-zustellen-4758328",
+   "was": "Umstellung auf Dienstag bis Sonntag und Zustellung am Vorabend"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017282586",
+   "was": "Titel und Beginn der Lokalausgabe"
+  }
+ ],
+ "notiz": "Ein sicheres Gründungsjahr der Lokalausgabe wurde nicht gefunden.",
+ "ivw": ["1811"]
+}

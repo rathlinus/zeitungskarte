@@ -1,0 +1,138 @@
+{
+ "id": "neubrandenburger-zeitung",
+ "name": "Neubrandenburger Zeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "nordkurier",
+ "mantel": {
+  "von": "nordkurier",
+  "text": "Mantel des Nordkuriers"
+ },
+ "verlag": "Nordkurier Mediengruppe GmbH & Co. KG",
+ "gruppe": "SV Gruppe (Schwäbischer Verlag)",
+ "sitz": {
+  "ort": "Neubrandenburg",
+  "ags": "13071107"
+ },
+ "website": "https://www.nordkurier.de/regional/neubrandenburg/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Dienstag bis Sonntag gedruckt, zugestellt am Vorabend; montags nur als E-Paper",
+  "nur_epaper": ["Mo"]
+ },
+ "gegruendet": 1994,
+ "geschichte": "Folgte im Februar 1994 auf die „Neubrandenburger Rundschau“, die Neubrandenburger Ausgabe des Nordkuriers seit April 1990.",
+ "format": "Berliner Format (Satzspiegel 281,5 × 439 mm)",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101339",
+   "kern": ["13071004", "13071009", "13071010", "13071016", "13071019", "13071021", "13071022", "13071026", "13071028", "13071035", "13071037", "13071044", "13071049", "13071050", "13071055", "13071057", "13071059", "13071067", "13071079", "13071081", "13071102", "13071104", "13071107", "13071108", "13071111", "13071117", "13071120", "13071125", "13071127", "13071135", "13071140", "13071141", "13071145", "13071146", "13071158", "13071160", "13071161", "13071163", "13071166", "13071170"],
+   "teile": [
+    {
+     "gemeinde": "13071002",
+     "teil": "Neuenhagen"
+    },
+    {
+     "gemeinde": "13071006",
+     "teil": "Breest, Klempenow, Bittersberg"
+    },
+    {
+     "gemeinde": "13071041",
+     "teil": "Letzin, Prützen, Marienhöhe"
+    },
+    {
+     "gemeinde": "13071090",
+     "teil": "Dewitz, Marienhof"
+    }
+   ],
+   "auflage": {
+    "verkauft": 7996,
+    "verbreitet": 8259,
+    "gedruckt": 7561,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3. Quartal 2026, Neubrandenburger Zeitung, Di-So; darin 1.369 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
+     "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2026",
+     "url": "https://a.storyblok.com/f/293255839257592/x/42ffec4cb6/agentur-pl-nordkurier-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 50 Nordkurier und SVZ 2025",
+     "url": "https://www.nordkurier-mediengruppe.de/wp-content/uploads/2025/03/Preisliste-NK_SVZ_2025.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
+     "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+     "seite": 5,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet stammt aus der Karte der Preisliste 2027. Weil deren Bild klein ist, wurden die Grenzen an der größeren, inhaltsgleichen Karte der Preisliste 2025 gemessen und auf die Gemeindegrenzen eingepasst. Das Gebiet schließt Altentreptow ein. Der Aboshop nennt dafür noch eine eigene Ausgabe (Treptower Tageblatt), Preisliste und Karte nicht."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7996,
+  "verbreitet": 8259,
+  "gedruckt": 7561,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Neubrandenburger Zeitung, Di-So; darin 1.369 E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Agenturpreisliste Nr. 52",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf"
+  },
+  {
+   "titel": "Ortspreisliste Nr. 52",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/0f58f56b5d/lokale_ortspreisliste_nordkuriermediengruppe_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 50",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://www.nordkurier-mediengruppe.de/wp-content/uploads/2025/03/Preisliste-NK_SVZ_2025.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 51",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/42ffec4cb6/agentur-pl-nordkurier-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mediasales.sv-gruppe.de/preislisten",
+   "was": "Preislisten 2027"
+  },
+  {
+   "url": "https://epaper.nordkurier.de/titles/",
+   "was": "Aktuelle E-Paper-Ausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.nordkurier.de/regional/mecklenburg-vorpommern/mit-diesem-verfahren-koennen-wir-die-gedruckte-zeitung-auch-in-zehn-jahren-noch-zustellen-4758328",
+   "was": "Umstellung auf Dienstag bis Sonntag und Zustellung am Vorabend"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=946763437",
+   "was": "Titel und Beginn der Lokalausgabe"
+  }
+ ],
+ "ivw": ["1810"]
+}

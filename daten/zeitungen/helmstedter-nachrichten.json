@@ -1,0 +1,99 @@
+{
+ "id": "helmstedter-nachrichten",
+ "name": "Helmstedter Nachrichten",
+ "art": "kopfblatt",
+ "gehoert_zu": "braunschweiger-zeitung",
+ "mantel": {
+  "von": "funke",
+  "text": "Überregionale Seiten von der Funke Zentralredaktion in Berlin"
+ },
+ "verlag": "FUNKE Medien Niedersachsen GmbH",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Helmstedt",
+  "ags": "03154028"
+ },
+ "website": "https://www.braunschweiger-zeitung.de/niedersachsen/helmstedt/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Helmstedter Nachrichten sind eine Lokalausgabe der Braunschweiger Zeitung und in der Zeitschriftendatenbank ab 1966 nachgewiesen. Seit dem 1. Juli 2026 sind sie mit der Gifhorner Rundschau in gemeinsamen Ausgaben vereinigt.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "west",
+   "name": "Gifhorn-Süd, Helmstedt-West (Teil Helmstedt)",
+   "belegung": "41TA1420",
+   "kern": ["03154002", "03154005", "03154006", "03154012", "03154013", "03154014", "03154017", "03154019", "03154021", "03154022", "03154025", "03154026", "03154027", "03154028"],
+   "beleg": [
+    {
+     "titel": "FUNKE MediaSales Niedersachsen Preisliste Nr. 7",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf",
+     "seite": 16,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Diese Ausgabe erscheint mit dem Titelkopf Braunschweiger Zeitung."
+  },
+  {
+   "id": "ost",
+   "name": "Wolfsburg, Gifhorn, Helmstedt-Ost (Teil Helmstedt)",
+   "belegung": "41TA1430",
+   "kern": ["03154001", "03154004", "03154007", "03154008", "03154009", "03154015", "03154016", "03154018", "03154024"],
+   "beleg": [
+    {
+     "titel": "FUNKE MediaSales Niedersachsen Preisliste Nr. 7",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf",
+     "seite": 16,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Diese Ausgabe erscheint mit dem Titelkopf Wolfsburger Nachrichten. Rennau und Mariental liegen auf der Karte an der Grenze der beiden Ausgaben, der größere Teil der Fläche gehört zu dieser Ausgabe."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6777,
+  "verbreitet": 6920,
+  "gedruckt": 5653,
+  "stand": "2026-Q3",
+  "mo_fr": 6727,
+  "sa": 7042,
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "FUNKE MediaSales Niedersachsen, Preisliste Nr. 7",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf"
+  },
+  {
+   "titel": "BCN Braunschweiger Zeitung und Harz Kurier, Preisliste Nr. 5",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2025/Mediadaten_Regional_2025/BCN_Tarif_Niedersachen_Zeitung_Funke_02_2025.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesNiedersachsen.pdf",
+   "was": "Ausgaben, Verbreitungskarten, Verlag"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=tit%3D%22Helmstedter+Nachrichten%22&recordSchema=MARC21-xml",
+   "was": "Titelnachweis und Änderung zum 1. Juli 2026"
+  },
+  {
+   "url": "https://rundblick-niedersachsen.de/medienkonzentration-in-niedersachsen-wie-madsack-noz-und-funke-dominieren",
+   "was": "Mantel aus der Zentralredaktion in Berlin"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "In der Preisliste 2027 heißen die Belegungen nach den Gebieten. Der Name Helmstedter Nachrichten steht dort in der Beschreibung der Hauptausgabe.",
+ "ivw": ["2199"]
+}

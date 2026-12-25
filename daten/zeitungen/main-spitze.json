@@ -1,0 +1,93 @@
+{
+ "id": "main-spitze",
+ "name": "Main-Spitze",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "allgemeine-zeitung-mainz",
+  "text": "Überregionale Seiten aus der Zentralredaktion der VRM"
+ },
+ "verlag": "VRM GmbH & Co. KG",
+ "gruppe": "VRM",
+ "sitz": {
+  "ort": "Rüsselsheim am Main",
+  "ags": "06433012"
+ },
+ "website": "https://www.main-spitze.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1877,
+ "geschichte": "Die Zeitung erschien erstmals am 3. Oktober 1877 als Anzeiger für Rüsselsheim und Umgebung. 1972 übernahm die Mainzer Verlagsanstalt, heute VRM, die Zeitung. Seit 2022 ist sie inhaltlich gleich mit dem Rüsselsheimer Echo.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Main-Spitze",
+   "belegung": "488E",
+   "kern": ["06433002", "06433005", "06433009", "06433010", "06433012", "06433014", "06436004"],
+   "beleg": [
+    {
+     "titel": "VRM Mediadaten 2027",
+     "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+     "seite": 23,
+     "art": "karte"
+    },
+    {
+     "titel": "VRM Preisliste Nr. 2 2023",
+     "url": "https://anzeigenblatt-kompakt.de/wp-content/uploads/2007_5720_7021_7080_7520_Tarif_2023_A5.pdf",
+     "seite": 20,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte nennt nur größere Orte, ihre Umrisse folgen aber den Gemeindegrenzen. Sie wurde auf die Gemeindegrenzen gelegt. Flörsheim liegt auf der Karte in dieser Ausgabe. Kelsterbach liegt außerhalb."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "VRM Mediadaten 2027, Preisliste Nr. 6",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf"
+  },
+  {
+   "titel": "VRM Mediadaten 2026, Preisliste Nr. 5a",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2026.pdf"
+  },
+  {
+   "titel": "VRM Preisliste Nr. 2 von 2023",
+   "gueltig_ab": "2023-01-01",
+   "url": "https://anzeigenblatt-kompakt.de/wp-content/uploads/2007_5720_7021_7080_7520_Tarif_2023_A5.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+   "was": "Ausgaben, Karte, Belegungsnummern"
+  },
+  {
+   "url": "https://www.vrm-abo.de/",
+   "was": "Titel im Abo-Shop im Dezember 2026"
+  },
+  {
+   "url": "https://www.vrm-mediasales.de/portfolio/printmedien/tageszeitungen",
+   "was": "Gebiet: Rüsselsheim und nördlicher Kreis Groß-Gerau, dazu Nachrichten aus dem Main-Taunus-Kreis"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Main-Spitze",
+   "was": "Gründung, Übernahme 1972"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Echo_Zeitungen",
+   "was": "Geschichte und Titel der Echo-Zeitungen"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["10934"],
+ "ivw_notiz": "Main-Spitze und Rüsselsheimer Echo sind seit 2022 inhaltlich gleich. IVW und Mediadaten weisen beide nur zusammen aus (488E), deshalb steht hier keine eigene Auflage. Gemeinsam verkauft: 6.027 Exemplare im 3. Quartal 2026."
+}

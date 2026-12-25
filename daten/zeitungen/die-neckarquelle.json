@@ -1,0 +1,90 @@
+{
+ "id": "die-neckarquelle",
+ "name": "Die Neckarquelle",
+ "kuerzel": "NQ",
+ "art": "kopfblatt",
+ "gehoert_zu": "schwarzwaelder-bote",
+ "mantel": {
+  "von": "schwarzwaelder-bote",
+  "text": "Seit Mai 2024 nicht mehr Ausgabe der Südwest Presse. Buchung und E-Paper laufen über den Schwarzwälder Boten; wer die überregionalen Seiten macht, nennt der Verlag nicht ausdrücklich"
+ },
+ "verlag": "Hermann Kuhn GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Villingen-Schwenningen",
+  "ags": "08326074"
+ },
+ "website": "https://www.schwarzwaelder-bote.de/lokales/schwarzwald-baar/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1880,
+ "geschichte": "Erscheint seit Mai 1880 in Schwenningen, nach dem Krieg wieder seit 1949, lange als Ausgabe der Südwest Presse. 2024 übernahm der Schwarzwälder Bote den Verlag; seit dem 14. Mai 2024 heißt die Zeitung nur noch „Die Neckarquelle“.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["08325072", "08326003", "08326010", "08326041", "08326061", "08326074", "08327049"],
+   "beleg": [
+    {
+     "titel": "Die Neckarquelle Preisliste Nr. 74",
+     "url": "https://web.archive.org/web/20231215204048/https://www.nq-online.de/sites/default/files/static/service/nq_mediadaten.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.bdzv.de/service/presse/branchennachrichten/2024/schwarzwaelder-bote-uebernimmt-neckarquelle",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Karte aus der letzten eigenen Preisliste von 2023, die das Wayback Machine-Archiv bewahrt. Zur Übernahme 2024 nannte der BDZV Villingen-Schwenningen, Trossingen und Bad Dürrheim als Verbreitungsgebiet. Eine neuere Karte nur für die Neckarquelle gibt es nicht."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf"
+  },
+  {
+   "titel": "Südwest Presse Die Neckarquelle Preisliste Nr. 74",
+   "gueltig_ab": "2023-01-01",
+   "url": "https://web.archive.org/web/20231215204048/https://www.nq-online.de/sites/default/files/static/service/nq_mediadaten.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://web.archive.org/web/20231215204048/https://www.nq-online.de/sites/default/files/static/service/nq_mediadaten.pdf",
+   "was": "Karte des Verbreitungsgebiets"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2024/schwarzwaelder-bote-uebernimmt-neckarquelle",
+   "was": "Übernahme 2024"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=010714626",
+   "was": "Erscheinen seit 1880"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1329657985",
+   "was": "Eigener Titel seit dem 14. Mai 2024"
+  },
+  {
+   "url": "https://epaper.schwarzwaelder-bote.de/",
+   "was": "Eigene Ausgabe im E-Paper"
+  },
+  {
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+   "was": "Partnertitel 2027"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Kennung"
+  }
+ ],
+ "ivw": ["1727"],
+ "ivw_notiz": "Die IVW weist die Neckarquelle nur zusammen mit der Ausgabe B1 des Schwarzwälder Boten aus."
+}

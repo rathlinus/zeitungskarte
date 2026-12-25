@@ -1,0 +1,88 @@
+{
+ "id": "coburger-tageblatt",
+ "name": "Coburger Tageblatt",
+ "kuerzel": "CT",
+ "art": "kopfblatt",
+ "gehoert_zu": "fraenkischer-tag",
+ "mantel": {
+  "von": "fraenkischer-tag",
+  "text": "Überregionaler Teil vom Fränkischer Tag"
+ },
+ "verlag": "mgo Lokale Medien GmbH & Co. KG",
+ "gruppe": "Mediengruppe Bayern",
+ "sitz": {
+  "ort": "Coburg",
+  "ags": "09463000"
+ },
+ "website": "https://www.fraenkischertag.de/coburgertageblatt/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1886,
+ "geschichte": "Ein Blatt dieses Namens erschien schon von 1848 bis 1851. Die heutige Zählung der Jahrgänge beginnt mit der Neugründung von 1886. 2026 übernahm die Mediengruppe Bayern den Verlag.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "CT",
+   "kern": ["09463000", "09473112", "09473120", "09473121", "09473132", "09473134", "09473138", "09473141", "09473144", "09473151", "09473153", "09473158", "09473159", "09473165", "09473166", "09473170", "09473174", "09473175"],
+   "auflage": {
+    "verbreitet": 5990,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten Print Nr. 10, Seite 7 (IVW II/2026, Montag bis Freitag; Samstag: 7.118 Exemplare)"
+   },
+   "beleg": [
+    {
+     "titel": "Fränkischer Tag Mediadaten Nr. 10",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Mediadaten_MGO_ZRM_Nr10_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Itzgrund ist auf der Karte schraffiert, dort gibt es auch die Ausgabe Lichtenfels des Fränkischen Tags."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 5990,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten Print Nr. 10, Seite 7 (IVW II/2026, Montag bis Freitag; Samstag: 7.118 Exemplare)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Print Nr. 10",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Mediadaten_MGO_ZRM_Nr10_2027.pdf"
+  },
+  {
+   "titel": "Mediadaten Print Nr. 9a",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Mediadaten_Print_MGO_Nr9a_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://webreader.fraenkischertag.de/titles/",
+   "was": "Ausgabe erscheint aktuell (Auswahl im E-Paper, 25.12.2026)"
+  },
+  {
+   "url": "https://www.mediengruppe-bayern.de/mediengruppe/konzernstruktur/fraenkischer-tag/",
+   "was": "Verlag und Konzern"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=idn%3D017659868",
+   "was": "Titelgeschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=idn%3D1025594673",
+   "was": "Jahrgangszählung (128. Jahrgang 2013)"
+  },
+  {
+   "url": "https://www.horizont.net/medien/nachrichten/zeitungsmarkt-bayern-kartellamt-gibt-uebernahme-von-mediengruppe-oberfranken-frei-232360",
+   "was": "Übernahme der Mediengruppe Oberfranken 2026"
+  }
+ ],
+ "ivw": ["1026"]
+}

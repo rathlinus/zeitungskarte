@@ -1,0 +1,85 @@
+{
+ "id": "giessener-anzeiger",
+ "name": "Gießener Anzeiger",
+ "kuerzel": "GA",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Eigene Titelseite, die sich von der Gießener Allgemeinen unterscheidet. Woher die überregionalen Seiten kommen, ist nicht belegt."
+ },
+ "verlag": "GA Media GmbH & Co. KG",
+ "gruppe": "Mittelhessische Druck- und Verlagshaus (MDV), mit der Ippen-Gruppe verbunden",
+ "sitz": {
+  "ort": "Gießen",
+  "ags": "06531005"
+ },
+ "website": "https://www.giessener-anzeiger.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1750,
+ "geschichte": "Die Zeitung wurde 1750 als Gießer Wochenblatt gegründet. Sie gehörte zuletzt der VRM in Mainz, seit Oktober 2021 gehört sie zum Verlag der Gießener Allgemeinen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06531001", "06531002", "06531003", "06531004", "06531005", "06531006", "06531007", "06531008", "06531009", "06531010", "06531011", "06531012", "06531013", "06531014", "06531015", "06531016", "06531017", "06531018", "06535013"],
+   "auflage": {
+    "verkauft": 7234,
+    "verbreitet": 7433,
+    "gedruckt": 7534,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Tageszeitungen 2026 (Stand Oktober)",
+     "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf",
+     "seite": 13,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.giessener-anzeiger.de/lokales/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7234,
+  "verbreitet": 7433,
+  "gedruckt": 7534,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Gießener Anzeiger, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Tageszeitungen 2026, Stand Oktober",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.giessener-anzeiger.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.giessener-anzeiger.de/epaper/ausgaben/",
+   "was": "Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Gie%C3%9Fener_Anzeiger",
+   "was": "Geschichte, Eigentümer"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "ivw": ["12231"]
+}

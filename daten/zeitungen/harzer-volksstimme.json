@@ -1,0 +1,131 @@
+{
+ "id": "harzer-volksstimme",
+ "name": "Harzer Volksstimme",
+ "art": "lokalausgabe",
+ "gehoert_zu": "volksstimme",
+ "mantel": {
+  "von": "volksstimme",
+  "text": "Mantel der Volksstimme aus Barleben, Politik und Wirtschaft mit Inhalten der Neuen Berliner Redaktionsgesellschaft (NBR)"
+ },
+ "verlag": "Mitteldeutsche Verlags- und Druckhaus GmbH",
+ "gruppe": "Bauer Media Group / Mediengruppe Mitteldeutschland",
+ "sitz": {
+  "ort": "Wernigerode",
+  "ags": "15085370"
+ },
+ "website": "https://www.volksstimme.de/lokal/wernigerode",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der 1890 in Magdeburg gegründeten Volksstimme, die seit 1991 zur Bauer Media Group gehört. Die Ausgabe für Wernigerode hieß schon 2010 „Harzer Volksstimme“.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101642",
+   "kern": ["15085055", "15085190", "15085227", "15085228", "15085370"],
+   "teile": [
+    {
+     "gemeinde": "15085330",
+     "teil": "Altenbrak, Treseburg, Wendefurth"
+    }
+   ],
+   "auflage": {
+    "verkauft": 10242,
+    "verbreitet": 10872,
+    "gedruckt": 9183,
+    "stand": "2026-Q3",
+    "mo_fr": 10025,
+    "sa": 11387,
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2025 Sachsen-Anhalt (wiederhergestellte Archivkopie)",
+     "url": "https://web.archive.org/web/20250709115620id_/https://www.media-mitteldeutschland.de/uploads/J0aPOUxP/Media-Daten-MM-Sachsen-Anhalt-2025.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 1c 2024",
+     "url": "https://web.archive.org/web/20240622033805id_/https://www.media-mitteldeutschland.de/uploads/fpOH8GJS/Preisliste-Nr-1c__ab08_06_2024__KLEIN.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.volksstimme.de/lokal/wernigerode/treseburg-ringt-um-den-wilhelmsblick-951033",
+     "art": "text"
+    },
+    {
+     "titel": "Belegungskarte Super Sonntag Juli 2022 (Bild aus Archivkopie)",
+     "url": "https://web.archive.org/web/20230207084612id_/https://www.media-mitteldeutschland.de/uploads/pRDT6GzV/KarteWS-Sued_SuSo_ab07.2022.pdf",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Grenzen aus der Karte des Verlags, auf die Gemeindegrenzen eingepasst. Von Thale gehören nur Altenbrak, Treseburg und Wendefurth zum Gebiet, die übrige Stadt gehört zur Ausgabe Quedlinburg der Mitteldeutschen Zeitung. Allrode und Treseburg liegen auf der Karte fast auf der Grenze. Auf der genaueren Karte des Anzeigenblatts Super Sonntag von 2022 liegt Allrode im Gebiet Quedlinburg, Treseburg außerhalb. Der Ortsteil Danstedt der Gemeinde Nordharz liegt im Gebiet Halberstadt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 10242,
+  "verbreitet": 10872,
+  "gedruckt": 9183,
+  "stand": "2026-Q3",
+  "mo_fr": 10025,
+  "sa": 11387,
+  "beleg": "IVW 3. Quartal 2026, Volksstimme Wernigerode, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2025 Sachsen-Anhalt (wiederhergestellte Archivkopie)",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://web.archive.org/web/20250709115620id_/https://www.media-mitteldeutschland.de/uploads/J0aPOUxP/Media-Daten-MM-Sachsen-Anhalt-2025.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 1c",
+   "gueltig_ab": "2024-06-08",
+   "url": "https://web.archive.org/web/20240622033805id_/https://www.media-mitteldeutschland.de/uploads/fpOH8GJS/Preisliste-Nr-1c__ab08_06_2024__KLEIN.pdf"
+  },
+  {
+   "titel": "Belegungskarte Super Sonntag Juli 2022 (Bild aus Archivkopie)",
+   "gueltig_ab": "2022-07-01",
+   "url": "https://web.archive.org/web/20230207084612id_/https://www.media-mitteldeutschland.de/uploads/pRDT6GzV/KarteWS-Sued_SuSo_ab07.2022.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.volksstimme.de/dashboard.act",
+   "was": "Erscheint aktuell (Ausgabe vom 24.12.2026)"
+  },
+  {
+   "url": "https://www.volksstimme.de/general/kontakt-1111909",
+   "was": "Lokalausgaben und zuständige Lokalredaktionen, Verlag"
+  },
+  {
+   "url": "https://www.volksstimme.de/sachsen-anhalt/das-verbreitungsgebiet-der-volksstimme-387714",
+   "was": "18 Lokalausgaben und ihre Lokalteil-Titel (2010)"
+  },
+  {
+   "url": "https://taz.de/Die-Volksstimme-in-Sachsen-Anhalt/!6202696/",
+   "was": "18 Lokalausgaben, Eigentümer (August 2026)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2024/volksstimme-und-mitteldeutsche-zeitung-sind-mantelpartner-der-neuen-berliner-redaktionsgesellschaft",
+   "was": "Überregionale Inhalte von der NBR seit Juli 2024"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Volksstimme",
+   "was": "Gründungsjahr, Geschichte"
+  }
+ ],
+ "notiz": "Neuere Preislisten verschickt der Verlag nur auf Anfrage.",
+ "ivw": ["204"]
+}

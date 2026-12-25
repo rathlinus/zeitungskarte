@@ -1,0 +1,118 @@
+{
+ "id": "eichsfelder-tageblatt-tlz",
+ "name": "Eichsfelder Tageblatt",
+ "art": "lokalausgabe",
+ "gehoert_zu": "thueringische-landeszeitung",
+ "mantel": {
+  "von": "thueringische-landeszeitung",
+  "text": "Mantel der Thüringischen Landeszeitung, überregionale Seiten von der Funke Zentralredaktion"
+ },
+ "verlag": "FUNKE Medien Thüringen GmbH",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Heilbad Heiligenstadt",
+  "ags": "16061045"
+ },
+ "website": "https://www.tlz.de/lokales/eichsfeld/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1993,
+ "geschichte": "Unter diesem Titel erschien ab 1993 die Eichsfelder Ausgabe der Mitteldeutschen Allgemeinen. 1996 ging sie an die Thüringische Landeszeitung. Mit dem Eichsfelder Tageblatt aus Duderstadt hat sie nur den Namen gemeinsam.",
+ "format": "Satzspiegel 315 × 440 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "01TA2011",
+   "kern": ["16061001", "16061002", "16061003", "16061012", "16061014", "16061015", "16061017", "16061018", "16061019", "16061021", "16061023", "16061024", "16061026", "16061027", "16061031", "16061032", "16061033", "16061034", "16061035", "16061036", "16061037", "16061041", "16061044", "16061045", "16061047", "16061048", "16061056", "16061057", "16061058", "16061062", "16061063", "16061066", "16061069", "16061074", "16061075", "16061076", "16061078", "16061082", "16061083", "16061085", "16061086", "16061089", "16061094", "16061098", "16061101", "16061102", "16061103", "16061105", "16061107", "16061113", "16061114", "16061115", "16061116", "16061117", "16061118", "16061119"],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Die Dingelstädter Ortsteile Beberstedt, Bickenriede, Hüpstedt, Struth und Zella gehörten zum Kreis Mühlhausen und stehen dort. Die IVW meldet die Auflage nur gemeinsam für Thüringer Allgemeine und Thüringische Landeszeitung: 10.422 verkaufte Exemplare im 3. Quartal 2026."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 39",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 38a",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2026_FUNKEMediaSalesThueringen.pdf"
+  },
+  {
+   "titel": "BCN Preisliste 2026 Nr. 38a",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/Thueringen_Zeitungen_Preisliste_2026_BCN.pdf"
+  },
+  {
+   "titel": "Bundeskartellamt, Beschluss V-36/20 mit Verbreitungskarte des Verlags",
+   "gueltig_ab": "2021-09-28",
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.tlz.de/service/impressum/",
+   "was": "Verlag, Mantel"
+  },
+  {
+   "url": "https://zdb-katalog.de/list.xhtml?t=Eichsfelder+Tageblatt&key=tst",
+   "was": "Gründung, frühere Verlage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Th%C3%BCringische_Landeszeitung",
+   "was": "Übernahme 1996"
+  },
+  {
+   "url": "https://www.ikiosk.de/shop/epaper/eichsfeld-null/1647928.html",
+   "was": "Titelkopf der Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://kress.de/news/beitrag/122967-neuer-look-fuer-quot-thueringische-landeszeitung-quot.html",
+   "was": "Kopfausgabe der Thüringischen Landeszeitung"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Worbis",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Heiligenstadt",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_M%C3%BChlhausen",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  }
+ ],
+ "notiz": "Der eigene Titel steht groß im Kopf der Ausgabe vom 24. Dezember 2026, darüber der Name der Thüringischen Landeszeitung.",
+ "ivw": ["8263"],
+ "ivw_notiz": "Die IVW meldet die Auflage gemeinsam mit der Ausgabe Eichsfeld der Thüringer Allgemeinen: 10.422 verkaufte Exemplare im 3. Quartal 2026."
+}

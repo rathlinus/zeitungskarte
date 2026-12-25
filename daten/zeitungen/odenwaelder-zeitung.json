@@ -1,0 +1,78 @@
+{
+ "id": "odenwaelder-zeitung",
+ "name": "Odenwälder Zeitung",
+ "kuerzel": "OZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "weinheimer-nachrichten",
+ "mantel": {
+  "von": "mannheimer-morgen",
+  "text": "Überregionale Seiten vom Mannheimer Morgen"
+ },
+ "verlag": "DiesbachMedien GmbH",
+ "gruppe": "DiesbachMedien",
+ "sitz": {
+  "ort": "Fürth",
+  "ags": "06431007"
+ },
+ "website": "https://www.wnoz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1949,
+ "geschichte": "Die Zeitung erscheint seit dem 1. Oktober 1949 im Weinheimer Verlag Diesbach als Ausgabe der Weinheimer Nachrichten für den hessischen Odenwald.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06431001", "06431004", "06431007", "06431008", "06431009", "06431017", "06431019", "06431021"],
+   "rand": ["06431011", "06431015"],
+   "beleg": [
+    {
+     "titel": "WNOZ Mediadaten Nr. 66",
+     "url": "https://www.wnoz.de/downloads/03/7/3/0/3/0/WNOZ__Mediadaten_Nr._66.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "WNOZ Mediadaten Nr. 66",
+     "url": "https://www.wnoz.de/downloads/03/7/3/0/3/0/WNOZ__Mediadaten_Nr._66.pdf",
+     "seite": 4,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Preisliste nennt für diese acht Gemeinden im Kreis Bergstraße eigene Auflagen. Lindenfels und Heppenheim liegen auf der Karte im Gebiet, in der Liste sind sie nur unter „Sonstige Orte Kreis Bergstraße“ mit zusammen 183 Exemplaren enthalten."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "WNOZ Mediadaten, Preisliste Nr. 66",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.wnoz.de/downloads/03/7/3/0/3/0/WNOZ__Mediadaten_Nr._66.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.wnoz.de/downloads/03/7/3/0/3/0/WNOZ__Mediadaten_Nr._66.pdf",
+   "was": "Karte und Auflage nach Gemeinden"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=010195211",
+   "was": "Titel seit Oktober 1949"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Weinheimer_Nachrichten",
+   "was": "Verhältnis zu den Weinheimer Nachrichten, Mantel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Der Verlag sitzt in Weinheim. Die Preisliste nennt eine Beilagenauflage von 6.100 Exemplaren montags bis freitags und 6.300 samstags.",
+ "ivw": ["1318"],
+ "ivw_notiz": "Die IVW weist die Odenwälder Zeitung nur zusammen mit den Weinheimer Nachrichten aus, deshalb steht hier keine eigene Auflage. Gemeinsam verkauft: 15.692 Exemplare im 3. Quartal 2026."
+}

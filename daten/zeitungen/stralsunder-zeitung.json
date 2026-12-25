@@ -1,0 +1,101 @@
+{
+ "id": "stralsunder-zeitung",
+ "name": "Stralsunder Zeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "ostsee-zeitung",
+ "mantel": {
+  "von": "ostsee-zeitung",
+  "text": "Mantel der Ostsee-Zeitung mit überregionalen Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Ostsee-Zeitung GmbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Stralsund",
+  "ags": "13073088"
+ },
+ "website": "https://www.ostsee-zeitung.de/lokales/vorpommern-ruegen/stralsund/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Ostsee-Zeitung. Die Zeitschriftendatenbank führt den Namen vermutlich seit 1991.",
+ "format": "Berliner Format (Satzspiegel 280 × 430 mm)",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100198",
+   "kern": ["13073005", "13073020", "13073024", "13073034", "13073036", "13073037", "13073039", "13073041", "13073042", "13073044", "13073046", "13073054", "13073057", "13073060", "13073061", "13073066", "13073068", "13073076", "13073087", "13073088", "13073093", "13073096", "13073097", "13073099", "13073104"],
+   "auflage": {
+    "verkauft": 6498,
+    "verbreitet": 7058,
+    "gedruckt": 5846,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3. Quartal 2026, Ostsee-Zeitung Stralsund, Mo-Sa; darin 1.332 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Ostsee-Zeitung Karte stralsund",
+     "url": "https://oz.2027.mediadaten.online/wp-content/uploads/sites/10/2023/11/karte-oz-stralsund.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet stammt aus der Karte des Verlags für 2027. Sie wurde an der Küste und an den Kreisgrenzen auf die Gemeindegrenzen eingepasst."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6498,
+  "verbreitet": 7058,
+  "gedruckt": 5846,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Ostsee-Zeitung Stralsund, Mo-Sa; darin 1.332 E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verbreitungskarte 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/wp-content/uploads/sites/10/2023/11/karte-oz-stralsund.svg"
+  },
+  {
+   "titel": "Ausgaben und Auflagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/angebote/ostsee-zeitung/"
+  },
+  {
+   "titel": "Prospektbeilagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/prospekte-tageszeitung/"
+  },
+  {
+   "titel": "Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/leistungsdaten/verlagsangaben/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://oz.2027.mediadaten.online/angebote/ostsee-zeitung/",
+   "was": "Ausgaben und Auflagen 2027"
+  },
+  {
+   "url": "https://epaper.ostsee-zeitung.de/ausgaben/",
+   "was": "Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ostsee-Zeitung",
+   "was": "Geschichte und Eigentümer"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1391802918",
+   "was": "Titel und Beginn der Lokalausgabe"
+  }
+ ],
+ "notiz": "Ein sicheres Gründungsjahr der Lokalausgabe wurde nicht gefunden.",
+ "ivw": ["2121"]
+}

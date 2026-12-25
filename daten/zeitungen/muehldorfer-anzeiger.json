@@ -1,0 +1,96 @@
+{
+ "id": "muehldorfer-anzeiger",
+ "name": "Mühldorfer Anzeiger",
+ "art": "kopfblatt",
+ "gehoert_zu": "oberbayerisches-volksblatt",
+ "mantel": {
+  "von": "muenchner-merkur",
+  "text": "Der Mantelteil entsteht in Zusammenarbeit mit dem Münchner Merkur"
+ },
+ "verlag": "OVB GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Mühldorf am Inn",
+  "ags": "09183128"
+ },
+ "website": "https://www.ovb-online.de/muehldorf/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1871,
+ "geschichte": "Der Mühldorfer Anzeiger erscheint seit 1871. Von 1935 bis 1945 ging er in der Mühldorfer Zeitung auf, seit September 1949 kommt er wieder heraus. Er gehört zu den OVB Heimatzeitungen.",
+ "format": "Satzspiegel 324 × 474 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101337",
+   "kern": ["09171131", "09171132", "09171133", "09183112", "09183114", "09183120", "09183127", "09183128", "09183134", "09183135", "09183136", "09183138", "09183144", "09189115"],
+   "rand": ["09171111", "09171117", "09171121", "09171127", "09171135", "09171137"],
+   "beleg": [
+    {
+     "titel": "Mediadaten Nr. 78",
+     "url": "https://www.ovb-mediasales.de/wp-content/uploads/2022/11/2027_OVB_MediaSales_Mediadaten_Nr78-1.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Orte Region Mühldorf",
+     "url": "https://www.ovb-online.de/muehldorf/muehldorf/",
+     "seite": 1,
+     "art": "liste"
+    },
+    {
+     "url": "https://www.ovb-heimatzeitungen.de/?mut=MU",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Die Zuordnung folgt dem Ortsmenü auf ovb-online.de und den Lokalseiten der E-Paper-Ausgaben vom 11. bis 24. Dezember 2026. Der Lokalteil von Mühldorfer Anzeiger, Waldkraiburger Nachrichten und Neumarkter Anzeiger war in diesen Ausgaben gleich, nur die Titelseite ist verschieden. Winhöring, Pleiskirchen, Unterneukirchen, Kastl, Altötting und Garching liegen ganz oder überwiegend in der farbigen Fläche der Karte, haben aber keine eigene Lokalseite. Deshalb sind sie Randgebiet. Die Fläche endet kurz vor dem Ortspunkt von Altötting."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 13078,
+  "verbreitet": 13324,
+  "gedruckt": 9554,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Mühldorfer Anzeiger, Montag bis Samstag (gemeinsam mit den Waldkraiburger Nachrichten und dem Neumarkter Anzeiger)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nr. 78",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.ovb-mediasales.de/wp-content/uploads/2022/11/2027_OVB_MediaSales_Mediadaten_Nr78-1.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.ovb-heimatzeitungen.de/impressum",
+   "was": "Verlag, Erscheinen im Dezember 2026"
+  },
+  {
+   "url": "https://verlag.ovb-heimatzeitungen.de/%C3%BCber-uns/",
+   "was": "Sieben Regionalausgaben, Erscheinungstage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Oberbayerisches_Volksblatt",
+   "was": "Gesellschafter, Gebiete der Ausgaben, Mantel"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017725429",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  },
+  {
+   "url": "https://www.ovb-online.de/muehldorf/muehldorf/",
+   "was": "Orte der Lokalredaktion"
+  }
+ ],
+ "ivw": ["1611"],
+ "ivw_notiz": "Die IVW meldet eine gemeinsame Auflage für Mühldorfer Anzeiger, Waldkraiburger Nachrichten und Neumarkter Anzeiger: verkauft 13.078, verbreitet 13.324 im 3. Quartal 2026."
+}

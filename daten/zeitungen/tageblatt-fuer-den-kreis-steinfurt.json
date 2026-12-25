@@ -1,0 +1,126 @@
+{
+ "id": "tageblatt-fuer-den-kreis-steinfurt",
+ "name": "Tageblatt für den Kreis Steinfurt",
+ "art": "kopfblatt",
+ "gehoert_zu": "westfaelische-nachrichten",
+ "mantel": {
+  "von": "westfaelische-nachrichten",
+  "text": "Überregionale Seiten der Westfälischen Nachrichten aus Münster"
+ },
+ "verlag": "Aschendorff Medien GmbH & Co. KG",
+ "gruppe": "Rheinische Post Mediengruppe",
+ "sitz": {
+  "ort": "Ochtrup",
+  "ags": "05566068"
+ },
+ "website": "https://www.wn.de/muensterland/kreis-steinfurt/ochtrup",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1880,
+ "geschichte": "Die Zeitung geht auf den Ochtruper Anzeiger von 1880 zurück. Seit dem 2. Januar 2017 erscheint sie als Ausgabe der Westfälischen Nachrichten für Ochtrup und Metelen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "10370",
+   "kern": ["05566052", "05566068"],
+   "auflage": {
+    "verkauft": 2776,
+    "verbreitet": 2977,
+    "gedruckt": 2298,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 29,
+     "art": "liste"
+    },
+    {
+     "titel": "Westfälische Nachrichten, Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.wn.de/titles/",
+     "art": "titelkopf"
+    },
+    {
+     "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=idn%3D1123581010",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Titelkopf nennt „Ochtrup und Metelen“. Karte und Ortsverzeichnis der Preisliste führen Metelen dagegen bei der Belegung Steinfurt, die auch für die Münstersche Zeitung gilt. Die Ausgabe selbst berichtet täglich aus Metelen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 2776,
+  "verbreitet": 2977,
+  "gedruckt": 2298,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Westfälische Medien Solutions Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf"
+  },
+  {
+   "titel": "Zeitungsgruppe Münsterland Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.zgm-muensterland.de/wp-content/uploads/2026/12/ZGM_Mediadaten_2027_20261119.pdf"
+  },
+  {
+   "titel": "Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+   "gueltig_ab": "2026-12-24",
+   "url": "https://e-paper.wn.de/titles/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://e-paper.wn.de/titles/wnochtrup/11840",
+   "was": "Erscheint aktuell, Titelkopf vom 24.12.2026"
+  },
+  {
+   "url": "https://www.wn.de/service/impressum",
+   "was": "Verlag laut Impressum"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/04_16_2026_Rheinische_Post_WMH.html",
+   "was": "Freigabe der Übernahme durch die Rheinische Post Mediengruppe"
+  },
+  {
+   "url": "https://www.rheinischepostmediengruppe.de/ueber-uns/historie",
+   "was": "Übernahme 2026"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=idn%3D015616274",
+   "was": "Nachweis der Zeitschriftendatenbank 1953 bis 2016"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=idn%3D1123581010",
+   "was": "Seit 2017 Ausgabe der Westfälischen Nachrichten, Zeitung für Ochtrup und Metelen"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Tageblatt_f%C3%BCr_den_Kreis_Steinfurt",
+   "was": "Gründung"
+  }
+ ],
+ "notiz": "Im großen Titelkopf steht Westfälische Nachrichten, darunter „Tageblatt für den Kreis Steinfurt“. Das Gründungsjahr ist nicht belegt.",
+ "ivw": ["1355"],
+ "ivw_notiz": "In der IVW-Liste heißt die Belegung „WN Ochtrup (10370)“."
+}

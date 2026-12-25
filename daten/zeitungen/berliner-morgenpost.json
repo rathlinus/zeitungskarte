@@ -1,0 +1,94 @@
+{
+ "id": "berliner-morgenpost",
+ "name": "Berliner Morgenpost",
+ "kuerzel": "BM",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "funke",
+  "text": "Überregionale Seiten von der Funke Zentralredaktion"
+ },
+ "verlag": "FUNKE Medien Berlin GmbH",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Berlin",
+  "ags": "11000000"
+ },
+ "website": "https://www.morgenpost.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag gedruckt, sonntags digital",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1898,
+ "geschichte": "Leopold Ullstein gründete die Zeitung 1898. Nach dem Verbot 1945 erschien sie ab September 1952 wieder. Von 1959 bis 2014 gehörte sie zu Axel Springer, seit dem 1. Mai 2014 zur Funke Mediengruppe.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101005",
+   "kern": ["11000000", "12054000", "12060005", "12060020", "12060024", "12060034", "12060052", "12060154", "12060161", "12060181", "12060192", "12060198", "12060250", "12060269", "12060280", "12061020", "12061112", "12061217", "12061260", "12061332", "12061433", "12061444", "12061540", "12061572", "12063036", "12063056", "12063080", "12063148", "12063208", "12063273", "12063357", "12064029", "12064053", "12064136", "12064153", "12064205", "12064222", "12064227", "12064336", "12064380", "12064408", "12064428", "12064472", "12065036", "12065096", "12065136", "12065144", "12065165", "12065180", "12065193", "12065198", "12065225", "12065251", "12065256", "12065332", "12067024", "12067124", "12067144", "12067173", "12067201", "12067408", "12067413", "12067440", "12067469", "12067481", "12067520", "12067544", "12069017", "12069249", "12069304", "12069306", "12069397", "12069454", "12069590", "12069596", "12069604", "12069616", "12069656", "12072017", "12072120", "12072240", "12072340", "12072426", "12072477"],
+   "auflage": {
+    "verkauft": 27034,
+    "verbreitet": 28522,
+    "gedruckt": 29101,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE MediaSales Berlin Preisliste Nr. 5 2027",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesBerlin.pdf",
+     "seite": 13,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE MediaSales Berlin Preisliste Nr. 5 2027",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesBerlin.pdf",
+     "seite": 27,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zeigt Berlin und das Umland innerhalb einer gemeinsamen Grenze, die Grenze folgt den Gemeinden. Berlin ist auf der Karte grau hervorgehoben. Wie viele Exemplare ins Umland gehen, nennt der Verlag nicht. Lokalausgaben gibt es nicht. Die fünf Teilbelegungen der Preisliste (Westen, Osten, Gebiete I bis III) gelten nur für Beilagen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 27034,
+  "verbreitet": 28522,
+  "gedruckt": 29101,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "FUNKE MediaSales Berlin Preisliste Nr. 5",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesBerlin.pdf"
+  },
+  {
+   "titel": "FUNKE MediaSales Berlin Preisliste 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2026_FUNKEMediaSalesBerlin.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.morgenpost.de/service/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.morgenpost.de/berlin/article407876980/wir-muessen-jeden-tag-die-welt-ein-stueck-neu-erfinden.html",
+   "was": "Umstellung auf das Rheinische Format am 18. Dezember 2024"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Berliner_Morgenpost",
+   "was": "Gründung, Eigentümer, Mantel"
+  }
+ ],
+ "ivw": ["1010"]
+}

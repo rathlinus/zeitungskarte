@@ -1,0 +1,71 @@
+{
+ "id": "schwetzinger-zeitung",
+ "name": "Schwetzinger Zeitung",
+ "kuerzel": "SZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "mannheimer-morgen",
+ "mantel": {
+  "von": "mannheimer-morgen",
+  "text": "Überregionaler Teil vom Mannheimer Morgen"
+ },
+ "verlag": "Schwetzinger Zeitungsverlag GmbH & Co. KG",
+ "gruppe": "HAAS Mediengruppe",
+ "sitz": {
+  "ort": "Schwetzingen",
+  "ags": "08226084"
+ },
+ "website": "https://www.schwetzinger-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag, sonntags als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1880,
+ "geschichte": "Die Zeitung erscheint nach Angaben des Verlags seit 1880. Seit 2001 gehört sie zur heutigen HAAS Mediengruppe.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["08226009", "08226037", "08226062", "08226063", "08226084"],
+   "beleg": [
+    {
+     "titel": "Schwetzinger Zeitung Preisliste Nr. 64",
+     "url": "https://www.haas.media/mediadaten/sz_mediadaten/",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt Schwetzinger Zeitung und Hockenheimer Tageszeitung als ein Gebiet mit einer gemeinsamen Belegung. Die Aufteilung auf die beiden Titel ist aus der Lage zu Schwetzingen und Hockenheim abgeleitet, eine Karte der einzelnen Titel gibt es nicht."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 10246,
+  "verbreitet": 10323,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 64, Seite 3 (mit Hockenheimer Tageszeitung)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Schwetzinger Zeitung, Preisliste Nr. 64",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.haas.media/mediadaten/sz_mediadaten/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.haas.media/marke/schwetzinger-zeitung/",
+   "was": "Beginn 1880, Schwestertitel"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Mannheimer_Morgen",
+   "was": "Mantel vom Mannheimer Morgen, seit 2001 in der Mediengruppe"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1286"],
+ "ivw_notiz": "Die IVW weist Schwetzinger Zeitung und Hockenheimer Tageszeitung nur zusammen aus."
+}

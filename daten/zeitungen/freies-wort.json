@@ -1,0 +1,241 @@
+{
+ "id": "freies-wort",
+ "name": "Freies Wort",
+ "kuerzel": "FW",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "stuttgarter-nachrichten",
+  "text": "Überregionale Inhalte in Zusammenarbeit mit den Stuttgarter Nachrichten"
+ },
+ "verlag": "Suhler Verlagsgesellschaft mbH & Co. KG",
+ "gruppe": "Südwestdeutsche Medienholding (SWMH), Regionalgruppe Hof/Coburg/Suhl",
+ "sitz": {
+  "ort": "Suhl",
+  "ags": "16054000"
+ },
+ "website": "https://www.insuedthueringen.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Dienstag bis Samstag, montags nur als E-Paper",
+  "nur_epaper": ["Mo"]
+ },
+ "gegruendet": 1952,
+ "geschichte": "Die Zeitung erschien ab dem 15. August 1952 als Organ der SED im Bezirk Suhl, zunächst unter dem Namen Das Freie Wort. 1991 kauften der Süddeutsche Verlag und die SPD-Medienholding ddvg den Verlag. Seit Januar 2025 gibt es die Montagsausgabe nur noch digital.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "suhl-zella-mehlis",
+   "name": "Suhl / Zella-Mehlis",
+   "belegung": "101516",
+   "kern": ["16054000", "16066092"],
+   "auflage": {
+    "verkauft": 4328,
+    "verbreitet": 4485,
+    "gedruckt": 3990,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Dienstag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 66,
+     "art": "karte"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 69,
+     "art": "liste"
+    },
+    {
+     "titel": "E-Paper Ausgabenliste inSüdthüringen",
+     "url": "https://zeitung.insuedthueringen.de/",
+     "seite": 1,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeigt Gemeindegrenzen und wurde auf die heutigen Grenzen gelegt, die Abweichung liegt meist unter 300 Metern. Auf der Karte liegt Zella-Mehlis im Feld Schmalkalden, der Verlag nennt die Ausgabe aber Suhl / Zella-Mehlis. Danach richtet sich die Zuordnung."
+  },
+  {
+   "id": "hildburghausen-sonneberg",
+   "name": "Hildburghausen / Sonneberg / Thüringer Wald",
+   "belegung": "105816",
+   "kern": ["16069001", "16069003", "16069004", "16069006", "16069008", "16069009", "16069011", "16069012", "16069016", "16069017", "16069021", "16069024", "16069025", "16069026", "16069028", "16069035", "16069037", "16069041", "16069042", "16069043", "16069044", "16069046", "16069047", "16069049", "16069051", "16069052", "16069053", "16069056", "16069058", "16069061", "16069062", "16069063", "16072006", "16072011", "16072013", "16072015", "16072018", "16072019", "16072023", "16072024"],
+   "auflage": {
+    "verkauft": 7931,
+    "verbreitet": 8207,
+    "gedruckt": 7708,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Dienstag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 66,
+     "art": "karte"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 69,
+     "art": "liste"
+    },
+    {
+     "titel": "E-Paper Ausgabenliste inSüdthüringen",
+     "url": "https://zeitung.insuedthueringen.de/",
+     "seite": 1,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Verlagskarte zeigt Gemeindegrenzen und wurde auf die heutigen Grenzen gelegt, die Abweichung liegt meist unter 300 Metern. Lichte und Piesau, seit 2019 Ortsteile von Neuhaus am Rennweg, liegen außerhalb der Karte."
+  },
+  {
+   "id": "ilm-kreis",
+   "name": "Ilm-Kreis",
+   "belegung": "101692",
+   "kern": ["16070011", "16070029", "16070034", "16070057", "16070058"],
+   "teile": [
+    {
+     "gemeinde": "16070043",
+     "teil": "Neusiß"
+    },
+    {
+     "gemeinde": "16054000",
+     "teil": "Gehlberg, Schmiedefeld am Rennsteig"
+    }
+   ],
+   "auflage": {
+    "verkauft": 3133,
+    "verbreitet": 3276,
+    "gedruckt": 3068,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Dienstag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 66,
+     "art": "karte"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 69,
+     "art": "liste"
+    },
+    {
+     "titel": "E-Paper Ausgabenliste inSüdthüringen",
+     "url": "https://zeitung.insuedthueringen.de/",
+     "seite": 1,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Verlagskarte zeigt Gemeindegrenzen und wurde auf die heutigen Grenzen gelegt, die Abweichung liegt meist unter 300 Metern. Die Karte umfasst den Süden des Ilm-Kreises um Ilmenau, nicht Arnstadt und Stadtilm. Von Geratal fehlt der Norden mit Frankenhain. In der Preisliste heißt die Ausgabe Freies Wort Ilmenau."
+  },
+  {
+   "id": "schmalkalden-meiningen",
+   "name": "Schmalkalden / Meiningen",
+   "belegung": "105818",
+   "kern": ["16066005", "16066012", "16066013", "16066015", "16066016", "16066017", "16066018", "16066019", "16066022", "16066023", "16066024", "16066025", "16066038", "16066039", "16066041", "16066042", "16066045", "16066047", "16066049", "16066052", "16066056", "16066057", "16066058", "16066059", "16066061", "16066063", "16066064", "16066065", "16066069", "16066074", "16066076", "16066079", "16066081", "16066086", "16066093", "16066094"],
+   "teile": [
+    {
+     "gemeinde": "16066095",
+     "teil": "Aschenhausen, Kaltensundheim, Kaltenwestheim, Melpers, Mittelsdorf, Oberkatz, Unterweid"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 66,
+     "art": "karte"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 69,
+     "art": "liste"
+    },
+    {
+     "titel": "E-Paper Ausgabenliste inSüdthüringen",
+     "url": "https://zeitung.insuedthueringen.de/",
+     "seite": 1,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeigt Gemeindegrenzen und wurde auf die heutigen Grenzen gelegt, die Abweichung liegt meist unter 300 Metern. Kaltennordheim liegt mit dem Hauptort im Bereich Bad Salzungen, die südlichen Ortsteile gehören zu Meiningen. Die IVW meldet Freies Wort, Südthüringer Zeitung und Meininger Tageblatt hier gemeinsam: 10.660 verkaufte Exemplare im 3. Quartal 2026."
+  },
+  {
+   "id": "bad-salzungen",
+   "name": "Bad Salzungen",
+   "belegung": "101759",
+   "kern": ["16063003", "16063004", "16063011", "16063015", "16063023", "16063032", "16063033", "16063051", "16063062", "16063068", "16063078", "16063082", "16063084", "16063086", "16063099", "16063101", "16066095"],
+   "beleg": [
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 66,
+     "art": "karte"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 69,
+     "art": "liste"
+    },
+    {
+     "titel": "E-Paper Ausgabenliste inSüdthüringen",
+     "url": "https://zeitung.insuedthueringen.de/",
+     "seite": 1,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeigt Gemeindegrenzen und wurde auf die heutigen Grenzen gelegt, die Abweichung liegt meist unter 300 Metern. Kaltennordheim liegt mit dem Hauptort im Bereich Bad Salzungen, die südlichen Ortsteile gehören zu Meiningen. Die IVW meldet Freies Wort und Südthüringer Zeitung in Bad Salzungen gemeinsam: 6.750 verkaufte Exemplare im 3. Quartal 2026."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027, Südthüringer Presse Plus Nr. 34",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf"
+  },
+  {
+   "titel": "Liste der E-Paper-Ausgaben",
+   "gueltig_ab": "2026-12-25",
+   "url": "https://zeitung.insuedthueringen.de/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.insuedthueringen.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://zeitung.insuedthueringen.de/",
+   "was": "Ausgaben am 25. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Freies_Wort",
+   "was": "Gründung, Geschichte, Mantel"
+  },
+  {
+   "url": "https://www.hcs-medienwerk.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  }
+ ],
+ "notiz": "In Bad Salzungen und Schmalkalden erscheint im selben Gebiet auch die Südthüringer Zeitung, in Meiningen das Meininger Tageblatt. Der Verlag führt alle drei in seiner Ausgabenliste nebeneinander.",
+ "ivw": ["571"],
+ "ivw_notiz": "Südthüringer Presse Plus Hauptausgabe (571) fasst Freies Wort, Südthüringer Zeitung und Meininger Tageblatt zusammen: 32.802 verkaufte Exemplare im 3. Quartal 2026, Dienstag bis Samstag. Freies Wort allein wird nur für Suhl, den Ilm-Kreis und Sonneberg/Hildburghausen gemeldet."
+}

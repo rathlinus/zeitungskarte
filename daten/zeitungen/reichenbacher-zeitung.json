@@ -1,0 +1,136 @@
+{
+ "id": "reichenbacher-zeitung",
+ "name": "Reichenbacher Zeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "freie-presse",
+ "mantel": {
+  "von": "freie-presse",
+  "text": "Überregionale Seiten der Freien Presse aus Chemnitz"
+ },
+ "verlag": "Chemnitzer Verlag und Druck GmbH & Co. KG",
+ "gruppe": "Medien Union (Ludwigshafen)",
+ "sitz": {
+  "ort": "Reichenbach im Vogtland",
+  "ags": "14523340"
+ },
+ "website": "https://www.freiepresse.de/vogtland/reichenbach",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Freien Presse für Reichenbach, Lengenfeld, Netzschkau und Umgebung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Reichenbacher Zeitung",
+   "belegung": "644",
+   "kern": ["14523150", "14523170", "14523190", "14523260", "14523280", "14523340"],
+   "rand": ["16076022"],
+   "auflage": {
+    "verkauft": 5556,
+    "stand": "2026-Q3",
+    "quelle": "Mediadaten Nr. 44, Ausgabenübersicht 2027, Seite 1; darin 1.746 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Freie Presse Karte und Titelseiten",
+     "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2026/Karte_und_Mockup_Freie_Presse.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Freie Presse Mediadaten Nr. 41",
+     "url": "https://www.freiepresse.de/FILES/ANZEIGEN/FreiePresseMediadaten_Nr41_01012024.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.freiepresse.de/vogtland/reichenbach",
+     "art": "web"
+    },
+    {
+     "titel": "Freie Presse Ortsmenü Reichenbacher Zeitung (HTML-Auszug)",
+     "url": "https://www.freiepresse.de/vogtland/reichenbach",
+     "art": "web"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Greiz in Thüringen steht am Rand: Die Website berichtet im Teil Reichenbach regelmäßig aus der Stadt und führt eine eigene Ortsseite. Auf der Karte des Verlags liegt Greiz außerhalb des Gebiets, und eine regelmäßige Zustellung der gedruckten Zeitung ist nicht belegt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 5556,
+  "stand": "2026-Q3",
+  "beleg": "Mediadaten Nr. 44, Ausgabenübersicht 2027, Seite 1; darin 1.746 E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nr. 44, Ausgabenübersicht 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/Freie_Presse_Ausgaben_Auflagen_IVWIII_26_2027_Website_NLM.pdf"
+  },
+  {
+   "titel": "Mediadaten Nr. 44, Orts- und Grundpreise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/FP_Orts-und_Grundpreise_2027_Website_NLM.pdf"
+  },
+  {
+   "titel": "Mediadaten Nr. 44, Beilagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/FP_Beilagen_2027_Website_NLM_NEU.pdf"
+  },
+  {
+   "titel": "Mediadaten Freie Presse 2027 (Webseite)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/mediadaten/freie-presse/2027/"
+  },
+  {
+   "titel": "Karte der Lokalausgaben",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2026/Karte_und_Mockup_Freie_Presse.png"
+  },
+  {
+   "titel": "Mediadaten Nr. 41",
+   "gueltig_ab": "2024-01-01",
+   "url": "https://www.freiepresse.de/FILES/ANZEIGEN/FreiePresseMediadaten_Nr41_01012024.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.freiepresse.de/verlag/reichenbacher-zeitung-artikel11411446",
+   "was": "Name der Lokalausgabe, Lokalredaktion"
+  },
+  {
+   "url": "https://www.freiepresse.de/vogtland/reichenbach",
+   "was": "Lokalteil der Website: welche Orte die Redaktion betreut (Stand Dezember 2026)"
+  },
+  {
+   "url": "https://www.freiepresse.de/sitemaps/articles_last2months.xml",
+   "was": "Zuordnung der Orte zu den Lokalteilen"
+  },
+  {
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/Freie_Presse_Ausgaben_Auflagen_IVWIII_26_2027_Website_NLM.pdf",
+   "was": "Ausgabe, Belegungsnummer und Auflage"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  },
+  {
+   "url": "https://www.freiepresse.de/impressum",
+   "was": "Verlag und Herausgeber"
+  },
+  {
+   "url": "https://web.archive.org/web/20260813061626/https://pryntad.com/de/zeitungen/freie-presse-reichenbach",
+   "was": "Gemeinden mit den meisten Exemplaren, berechnet auf Basis IVW 2. Quartal 2024 (Archivkopie)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Freie_Presse",
+   "was": "Format"
+  }
+ ],
+ "notiz": "Gründungsjahr der Lokalausgabe nicht gefunden.",
+ "ivw": ["2759"],
+ "ivw_notiz": "Die IVW weist die Ausgabe als „Freie Presse Reichenbach“ mit 4.882 verkauften Exemplaren aus. Die Zahl des Verlags ist höher, weil er die E-Paper-Abos aller Ausgaben anteilig auf die Lokalausgaben verteilt."
+}

@@ -1,0 +1,82 @@
+{
+ "id": "bonner-rundschau",
+ "name": "Bonner Rundschau",
+ "art": "lokalausgabe",
+ "gehoert_zu": "koelnische-rundschau",
+ "mantel": {
+  "von": "koelnische-rundschau",
+  "text": "Mantel der Kölnischen Rundschau, die seit April 2026 bei Kölner Stadt-Anzeiger Medien entsteht"
+ },
+ "verlag": "M. DuMont Schauberg Expedition der Kölnischen Zeitung GmbH & Co. KG",
+ "gruppe": "DuMont",
+ "sitz": {
+  "ort": "Bonn",
+  "ags": "05314000"
+ },
+ "website": "https://www.rundschau-online.de/region/bonn",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Bonner Rundschau ist die Ausgabe der Kölnischen Rundschau für Bonn und Umgebung. Die Kölnische Rundschau erschien erstmals am 19. März 1946 im Heinen-Verlag und gehört heute ganz zu DuMont.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Bonn und Umgebung",
+   "belegung": "HS",
+   "kern": ["05314000", "05382004", "05382008", "05382012", "05382024", "05382032", "05382048", "05382064", "05382072"],
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.rundschau-online.de/region/bonn",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt nur die ganze Hauptausgabe Süd, in der drei Titel erscheinen: Bonn und den gesamten Rhein-Sieg-Kreis. Die Aufteilung zwischen Bonner Rundschau und Rhein-Sieg Rundschau folgt den Ortsrubriken von rundschau-online.de."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf"
+  },
+  {
+   "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/8b7e82b7-cb7f-4b7e-ba18-88e2196cfebe/KStAM-Mediadaten-2026-final.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+   "was": "Ausgaben, Titel und Gebiete ab 1. Januar 2027"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Bonner_Rundschau",
+   "was": "Gründungsjahr und Gebiet"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kölnische_Rundschau",
+   "was": "Geschichte und Titel der Lokalausgaben"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2026/dumont-uebernimmt-marke-koelnische-rundschau",
+   "was": "DuMont führt die Marke seit 1. April 2026 allein"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026, erscheint montags bis samstags"
+  }
+ ],
+ "ivw": ["12672"],
+ "ivw_notiz": "IVW-Belegung Zeitungsgruppe Köln HS Hauptausgabe Süd: 13.579 verkaufte Exemplare im 3. Quartal 2026, Bonner Rundschau, Rhein-Sieg-Anzeiger und Rhein-Sieg-Rundschau zusammen. Die Belegung Hauptausgabe Bonn (102214) mit 22.326 Exemplaren umfasst zusätzlich den Kreis Euskirchen."
+}

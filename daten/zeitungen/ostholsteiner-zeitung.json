@@ -1,0 +1,117 @@
+{
+ "id": "ostholsteiner-zeitung",
+ "name": "Ostholsteiner Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "kieler-nachrichten",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Kieler Zeitung Verlags- und Druckerei KG-GmbH & Co.",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Plön",
+  "ags": "01057057"
+ },
+ "website": "https://www.kn-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Regionalausgabe der Kieler Nachrichten für den Kreis Plön und Teile Ostholsteins. Der Name steht unter dem Titel der Kieler Nachrichten.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100010",
+   "kern": ["01055007", "01055012", "01055021", "01055028", "01055032", "01055033", "01055041", "01057001", "01057002", "01057003", "01057004", "01057005", "01057006", "01057007", "01057009", "01057010", "01057011", "01057012", "01057013", "01057015", "01057016", "01057017", "01057018", "01057020", "01057021", "01057022", "01057023", "01057025", "01057026", "01057027", "01057028", "01057029", "01057030", "01057031", "01057032", "01057033", "01057034", "01057035", "01057037", "01057038", "01057039", "01057040", "01057041", "01057042", "01057043", "01057044", "01057045", "01057046", "01057047", "01057048", "01057049", "01057050", "01057051", "01057052", "01057053", "01057054", "01057055", "01057056", "01057057", "01057058", "01057059", "01057060", "01057062", "01057063", "01057065", "01057066", "01057067", "01057069", "01057070", "01057072", "01057073", "01057074", "01057076", "01057077", "01057078", "01057079", "01057080", "01057081", "01057082", "01057084", "01057085", "01057086", "01057087", "01057088", "01057089", "01057090", "01057091", "01060080"],
+   "auflage": {
+    "verkauft": 8310,
+    "verbreitet": 8381,
+    "gedruckt": 9264,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, E-Paper nicht einzeln ausgewiesen"
+   },
+   "beleg": [
+    {
+     "titel": "Kieler Nachrichten Anzeigenpreise 2027",
+     "url": "https://kn.2027.mediadaten.online/angebote/kieler-nachrichten/",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Kieler Nachrichten Karte Gesamtausgabe",
+     "url": "https://kn.2027.mediadaten.online/wp-content/uploads/sites/6/2023/11/karte-kn-gesamtausgabe.svg",
+     "art": "karte"
+    },
+    {
+     "titel": "Kieler Nachrichten Beilagen Preise und Auflagen 2027",
+     "url": "https://kn.2027.mediadaten.online/beilagen-tageszeitung/",
+     "art": "auflage"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Eigene Karte des Verlags für 2027. In Ostholstein sind nur Malente, Eutin, Bosau, Süsel, Neustadt, Oldenburg und Heiligenhafen eingefärbt, daher die getrennten Teile. Stocksee gehört zum Kreis Segeberg, liegt aber im Gebiet dieser Ausgabe."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 8310,
+  "verbreitet": 8381,
+  "gedruckt": 9264,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, E-Paper nicht einzeln ausgewiesen"
+ },
+ "mediadaten": [
+  {
+   "titel": "Kieler Nachrichten Anzeigenpreise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/angebote/kieler-nachrichten/"
+  },
+  {
+   "titel": "Kieler Nachrichten Beilagen, Preise und Auflagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/beilagen-tageszeitung/"
+  },
+  {
+   "titel": "Kieler Nachrichten Verbreitungsgebiete 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/leistungsdaten/verbreitungsgebiete/"
+  },
+  {
+   "titel": "Kieler Nachrichten Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/leistungsdaten/verlagsangaben/"
+  },
+  {
+   "titel": "Kieler Nachrichten Karte Gesamtausgabe",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/wp-content/uploads/sites/6/2023/11/karte-kn-gesamtausgabe.svg"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.kn-online.de/ausgaben/",
+   "was": "Titelkopf und Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://kn.2027.mediadaten.online/leistungsdaten/verlagsangaben/",
+   "was": "Verlag, Sitz der Redaktionen"
+  },
+  {
+   "url": "https://kn.2027.mediadaten.online/leistungsdaten/technische-angaben/",
+   "was": "Format"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungstage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/RND_Redaktionsnetzwerk_Deutschland",
+   "was": "Mantel"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ließ sich nicht belegen.",
+ "ivw": ["1924"]
+}

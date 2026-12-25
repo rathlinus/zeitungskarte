@@ -1,0 +1,114 @@
+{
+ "id": "pinneberger-tageblatt",
+ "name": "Pinneberger Tageblatt",
+ "kuerzel": "PIT",
+ "art": "kopfblatt",
+ "gehoert_zu": "flensburger-tageblatt",
+ "mantel": {
+  "von": "neue-osnabruecker-zeitung",
+  "text": "Überregionale Seiten aus der gemeinsamen Zentralredaktion von NOZ und sh:z in Osnabrück"
+ },
+ "verlag": "A. Beig Druckerei und Verlag GmbH & Co. KG",
+ "gruppe": "NOZ/mh:n Medien",
+ "sitz": {
+  "ort": "Pinneberg",
+  "ags": "01056039"
+ },
+ "website": "https://www.shz.de/lokales/pinneberger-tageblatt/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1858,
+ "geschichte": "Die Zeitung erschien ab 1858 als Pinneberger Wochenblatt und heißt seit 1907 Pinneberger Tageblatt.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100823",
+   "kern": ["01056001", "01056005", "01056009", "01056013", "01056018", "01056021", "01056032", "01056039", "01056040", "01056043", "01056047"],
+   "auflage": {
+    "verkauft": 6645,
+    "mo_fr": 6552,
+    "sa": 7092,
+    "stand": "2025-Q2",
+    "quelle": "Mediadaten sh:z 2026, Seite 3 (Verlagsangabe, gedruckt und digital)"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten A. Beig 2026",
+     "url": "https://noz-mhn.de/app/uploads/2023/08/Beig-Mediadaten_2026_Stand06012026.pdf",
+     "seite": 15,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten sh:z 2026",
+     "url": "https://noz-mhn.de/app/uploads/2026/03/26-0265-Mediadaten-shz-2026_WEB-005.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten A. Beig 2026",
+     "url": "https://noz-mhn.de/app/uploads/2023/08/Beig-Mediadaten_2026_Stand06012026.pdf",
+     "seite": 16,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt nur die Südausgabe des Kreises Pinneberg als Ganzes, ohne Grenzen zwischen den Titeln. Schenefeld und das Gebiet um Wedel grenzt die Karte der Wochenblätter ab. Hasloh nennt das Pinneberger Tageblatt als Bekanntmachungsblatt (Satzung von 2012). Die Auflage enthält Quickborner und Schenefelder Tageblatt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6645,
+  "mo_fr": 6552,
+  "sa": 7092,
+  "stand": "2025-Q2",
+  "beleg": "Mediadaten sh:z 2026, Seite 3 (Verlagsangabe, gedruckt und digital)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten A. Beig 2026, Preisliste Nr. 45",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://noz-mhn.de/app/uploads/2023/08/Beig-Mediadaten_2026_Stand06012026.pdf"
+  },
+  {
+   "titel": "Mediadaten sh:z 2026, Preisliste Nr. 39",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://noz-mhn.de/app/uploads/2026/03/26-0265-Mediadaten-shz-2026_WEB-005.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://noz-mhn.de/vermarktung/shz-mediadaten/",
+   "was": "Mediadaten, Erscheinungsweise, Gebiet in Stichworten"
+  },
+  {
+   "url": "https://mein.shz.de/epaper",
+   "was": "Erscheint weiter im E-Paper-Angebot (Stand 24. Dezember 2026)"
+  },
+  {
+   "url": "https://www.shz.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.newsroom.de/news/aktuelle-meldungen/vermischtes-3/nicht-von-der-stange-wie-nozmhn-zeitung-neu-produziert-975444/",
+   "was": "Mantel aus der Zentralredaktion in Osnabrück"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/A._Beig_Druckerei_und_Verlag",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://www.quickborn.de/Ver%C3%B6ffentlichungen/Hasloh/Bekanntmachungen/Bekanntmachung+der+3_+Nachtragssatzung+zur+Hauptsatzung+der+Gemeinde+Hasloh.html",
+   "was": "Bekanntmachungsblatt der Gemeinde Hasloh"
+  }
+ ],
+ "ivw": ["1360"],
+ "ivw_notiz": "Die IVW-Zahl enthält laut Preisliste auch Quickborner und Schenefelder Tageblatt. Die IVW-Zahlen für das 3. Quartal 2026 weisen E-Paper bei den Einzelausgaben nicht aus und sind deshalb viel niedriger als die Verlagsangabe."
+}

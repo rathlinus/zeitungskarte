@@ -1,0 +1,118 @@
+{
+ "id": "osterburger-volksstimme",
+ "name": "Osterburger Volksstimme",
+ "art": "lokalausgabe",
+ "gehoert_zu": "volksstimme",
+ "mantel": {
+  "von": "volksstimme",
+  "text": "Mantel der Volksstimme aus Barleben, Politik und Wirtschaft mit Inhalten der Neuen Berliner Redaktionsgesellschaft (NBR)"
+ },
+ "verlag": "Mitteldeutsche Verlags- und Druckhaus GmbH",
+ "gruppe": "Bauer Media Group / Mediengruppe Mitteldeutschland",
+ "sitz": {
+  "ort": "Osterburg (Altmark)",
+  "ags": "15090415"
+ },
+ "website": "https://www.volksstimme.de/lokal/osterburg",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der 1890 in Magdeburg gegründeten Volksstimme, die seit 1991 zur Bauer Media Group gehört. Der Lokalteil hieß 2010 „Biese-Aland-Kurier“.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101575",
+   "kern": ["15090003", "15090007", "15090008", "15090010", "15090135", "15090180", "15090220", "15090245", "15090270", "15090415", "15090435", "15090520", "15090610", "15090635"],
+   "auflage": {
+    "gedruckt": 3900,
+    "stand": "2025",
+    "quelle": "Mediadaten 2025, Seite 35: Beilagenauflage Print, Montag bis Freitag"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2025 Sachsen-Anhalt (wiederhergestellte Archivkopie)",
+     "url": "https://web.archive.org/web/20250709115620id_/https://www.media-mitteldeutschland.de/uploads/J0aPOUxP/Media-Daten-MM-Sachsen-Anhalt-2025.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 1c 2024",
+     "url": "https://web.archive.org/web/20240622033805id_/https://www.media-mitteldeutschland.de/uploads/fpOH8GJS/Preisliste-Nr-1c__ab08_06_2024__KLEIN.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.volksstimme.de/sachsen-anhalt/das-verbreitungsgebiet-der-volksstimme-387714",
+     "art": "text"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Kreis_Osterburg",
+     "art": "text"
+    },
+    {
+     "url": "https://www.volksstimme.de/lokal/osterburg/mehr-zuzuge-als-wegzuge-in-der-verbandsgemeinde-arneburg-goldbeck-3537383",
+     "art": "text"
+    },
+    {
+     "url": "https://www.volksstimme.de/lokal/osterburg/geruchte-um-burgfolkfestival-in-arneburg-aus-der-welt-geschafft-4105873",
+     "art": "text"
+    },
+    {
+     "url": "https://www.volksstimme.de/lokal/osterburg/burger-entscheiden-uber-windpark-rochau-gemeinderat-will-sich-an-umfrage-halten-4033176",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags zeigt nur die Belegung Stendal, Osterburg/Havelberg mit genauer Außengrenze. Die Aufteilung im Inneren folgt der Aussage des Verlags, dass die Ausgaben den früheren und heutigen Landkreisen folgen. Arneburg, Eichstedt, Hassel und der größte Teil von Rochau gehörten zum früheren Kreis Stendal. Seit einigen Jahren stehen Berichte über Arneburg, Rochau und die ganze Verbandsgemeinde Arneburg-Goldbeck aber im Lokalteil Osterburg, danach richtet sich die Zuordnung."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2025 Sachsen-Anhalt (wiederhergestellte Archivkopie)",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://web.archive.org/web/20250709115620id_/https://www.media-mitteldeutschland.de/uploads/J0aPOUxP/Media-Daten-MM-Sachsen-Anhalt-2025.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 1c",
+   "gueltig_ab": "2024-06-08",
+   "url": "https://web.archive.org/web/20240622033805id_/https://www.media-mitteldeutschland.de/uploads/fpOH8GJS/Preisliste-Nr-1c__ab08_06_2024__KLEIN.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.volksstimme.de/dashboard.act",
+   "was": "Erscheint aktuell (Ausgabe vom 24.12.2026)"
+  },
+  {
+   "url": "https://www.volksstimme.de/general/kontakt-1111909",
+   "was": "Lokalausgaben und zuständige Lokalredaktionen, Verlag"
+  },
+  {
+   "url": "https://www.volksstimme.de/sachsen-anhalt/das-verbreitungsgebiet-der-volksstimme-387714",
+   "was": "18 Lokalausgaben und ihre Lokalteil-Titel (2010)"
+  },
+  {
+   "url": "https://taz.de/Die-Volksstimme-in-Sachsen-Anhalt/!6202696/",
+   "was": "18 Lokalausgaben, Eigentümer (August 2026)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2024/volksstimme-und-mitteldeutsche-zeitung-sind-mantelpartner-der-neuen-berliner-redaktionsgesellschaft",
+   "was": "Überregionale Inhalte von der NBR seit Juli 2024"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Volksstimme",
+   "was": "Gründungsjahr, Geschichte"
+  }
+ ],
+ "notiz": "Neuere Preislisten verschickt der Verlag nur auf Anfrage.",
+ "ivw": ["12652"],
+ "ivw_notiz": "Die IVW weist die Belegung „Volksstimme Stendal, Osterburg/Havelberg“ nur zusammen mit den Ausgaben Stendal und Havelberg aus: 15.869 verkaufte und 16.778 verbreitete Exemplare im 3. Quartal 2026, Montag bis Samstag."
+}

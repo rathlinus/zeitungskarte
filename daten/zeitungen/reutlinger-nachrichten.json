@@ -1,0 +1,89 @@
+{
+ "id": "reutlinger-nachrichten",
+ "name": "Reutlinger Nachrichten",
+ "weitere_namen": ["Pfullinger Zeitung"],
+ "art": "kopfblatt",
+ "gehoert_zu": "suedwest-presse",
+ "mantel": {
+  "von": "suedwest-presse",
+  "text": "Überregionale Seiten von der Südwest Presse in Ulm"
+ },
+ "verlag": "SÜDWEST PRESSE Neckar-Alb GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Reutlingen",
+  "ags": "08415061"
+ },
+ "website": "https://www.swp.de/lokales/reutlingen/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Reutlinger Nachrichten erschienen ab 1946 als Ausgabe des Schwäbischen Tagblatts und ab 1949 als eigener Titel. Seit 1980 steht die Pfullinger Zeitung mit im Titel.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Reutlinger Nachrichten",
+   "belegung": "551",
+   "kern": ["08415019", "08415059", "08415060", "08415061", "08415080", "08415087", "08415091", "08415092"],
+   "beleg": [
+    {
+     "titel": "Neckar-Alb 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Neckar-Alb 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Südwest Presse Gesamt und Teilausgaben 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Zeitungskarte zeigt nur das gemeinsame Gebiet von Metzinger-Uracher Volksblatt und Reutlinger Nachrichten. Die Trennung folgt der Karte der Wochenblätter auf Seite 6. Dort liegt Eningen knapp außerhalb des Reutlinger Gebiets; es steht hier, weil es nicht zum Ermstal gehört. Pfullingen gehört dazu, weil die Pfullinger Zeitung keine eigene Ausgabe mehr ist. Sonnenbühl zeigt der Verlag in anderen Listen auch für den Alb Boten."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Südwest Presse Neckar-Alb, Preisliste Nr. 77",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf"
+  },
+  {
+   "titel": "Partnerverbund Gesamt- und Teilbelegung, Preisliste Nr. 65",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.swp.de/",
+   "was": "aktuelle Ausgabenliste"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCdwest_Presse",
+   "was": "Eigentümer, Geschichte, Verbund"
+  },
+  {
+   "url": "https://www.swp.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3Dreutlinger+and+tit%3Dnachrichten",
+   "was": "Titelgeschichte (Zeitschriftendatenbank)"
+  }
+ ],
+ "notiz": "Gemeinsame Auflage mit dem Metzinger-Uracher Volksblatt: 8.306 verkaufte Exemplare (IVW II/2026, Preisliste Nr. 65, Seite 5).",
+ "ivw": ["1266"],
+ "ivw_notiz": "Die IVW meldet die Zeitung nur zusammen mit dem Metzinger-Uracher Volksblatt und der Pfullinger Zeitung."
+}

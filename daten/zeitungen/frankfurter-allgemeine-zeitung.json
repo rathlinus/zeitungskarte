@@ -1,0 +1,195 @@
+{
+ "id": "frankfurter-allgemeine-zeitung",
+ "name": "Frankfurter Allgemeine Zeitung",
+ "kuerzel": "F.A.Z.",
+ "art": "ueberregional",
+ "lokalteil": true,
+ "verlag": "Frankfurter Allgemeine Zeitung GmbH",
+ "gruppe": "Frankfurter Allgemeine Zeitung GmbH",
+ "sitz": {
+  "ort": "Frankfurt am Main",
+  "ags": "06412000"
+ },
+ "website": "https://www.faz.net/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1949,
+ "geschichte": "Die erste Ausgabe erschien am 1. November 1949. Der Verlag gehört zu 93,7 Prozent der gemeinnützigen Fazit-Stiftung. Im Rhein-Main-Gebiet liegt der Regionalteil Rhein-Main-Zeitung bei.",
+ "format": "Nordisches Format",
+ "ausgaben": [
+  {
+   "id": "deutschland",
+   "name": "Deutschlandausgabe",
+   "belegung": "ZIS 100130",
+   "bundesweit": true,
+   "beleg": [
+    {
+     "titel": "REPUBLIC F.A.Z. F.A.S. Mediadaten 2027",
+     "url": "https://www.republic.de/fileadmin/07_Mediadaten/REPUBLIC_FAZ_FAS_Mediadaten_2027.pdf",
+     "seite": 3,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "frankfurt",
+   "name": "Rhein-Main-Zeitung Frankfurt",
+   "belegung": "ZIS 104780 (gemeinsam)",
+   "kern": ["06412000"],
+   "beleg": [
+    {
+     "titel": "RheinMain.Media Preisliste Nr. 24a 2019",
+     "url": "https://web.archive.org/web/20191026094344id_/https://www.rmm.de/fileadmin/user_upload/RMM_Preisliste_2019__Stand_2019-07_interaktiv.pdf",
+     "seite": 10,
+     "art": "karte"
+    },
+    {
+     "titel": "RMM Mediadaten 2027",
+     "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA",
+     "seite": 11,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet aus der Preisliste 2019 von RheinMain.Media, die jede Ausgabe einzeln zeigt. Die Karte 2027 hat denselben Umriss, aber keine Ausgaben mehr. Die Fläche gilt für die gemeinsame Belegung mit der Frankfurter Rundschau und den Titeln der Frankfurter Neuen Presse."
+  },
+  {
+   "id": "main-taunus",
+   "name": "Rhein-Main-Zeitung Main-Taunus",
+   "belegung": "ZIS 104781 (gemeinsam)",
+   "kern": ["06414000", "06436001", "06436002", "06436003", "06436004", "06436005", "06436006", "06436007", "06436008", "06436009", "06436010", "06436011", "06436012", "06439001", "06439002", "06439003", "06439004", "06439005", "06439006", "06439007", "06439008", "06439009", "06439010", "06439011", "06439012", "06439013", "06439014", "06439015", "06439016", "06439017", "07315000"],
+   "beleg": [
+    {
+     "titel": "RheinMain.Media Preisliste Nr. 24a 2019",
+     "url": "https://web.archive.org/web/20191026094344id_/https://www.rmm.de/fileadmin/user_upload/RMM_Preisliste_2019__Stand_2019-07_interaktiv.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "RMM Mediadaten 2027",
+     "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA",
+     "seite": 11,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Gebiet aus der Preisliste 2019 von RheinMain.Media, die jede Ausgabe einzeln zeigt. Die Karte 2027 hat denselben Umriss, aber keine Ausgaben mehr. Die Fläche gilt für die gemeinsame Belegung mit der Frankfurter Rundschau und den Titeln der Frankfurter Neuen Presse. Die Preisliste nennt dazu die westlichen Frankfurter Stadtteile, die auch zur Ausgabe Frankfurt gehören."
+  },
+  {
+   "id": "hochtaunus",
+   "name": "Rhein-Main-Zeitung Hochtaunus",
+   "belegung": "ZIS 104782 (gemeinsam)",
+   "kern": ["06434001", "06434002", "06434003", "06434004", "06434005", "06434006", "06434007", "06434008", "06434009", "06434010", "06434011", "06434012", "06434013"],
+   "beleg": [
+    {
+     "titel": "RheinMain.Media Preisliste Nr. 24a 2019",
+     "url": "https://web.archive.org/web/20191026094344id_/https://www.rmm.de/fileadmin/user_upload/RMM_Preisliste_2019__Stand_2019-07_interaktiv.pdf",
+     "seite": 14,
+     "art": "karte"
+    },
+    {
+     "titel": "RMM Mediadaten 2027",
+     "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA",
+     "seite": 11,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet aus der Preisliste 2019 von RheinMain.Media, die jede Ausgabe einzeln zeigt. Die Karte 2027 hat denselben Umriss, aber keine Ausgaben mehr. Die Fläche gilt für die gemeinsame Belegung mit der Frankfurter Rundschau und den Titeln der Frankfurter Neuen Presse."
+  },
+  {
+   "id": "wetterau-main-kinzig",
+   "name": "Rhein-Main-Zeitung Wetterau/Main-Kinzig",
+   "belegung": "ZIS 104775 (gemeinsam)",
+   "kern": ["06415000", "06435001", "06435002", "06435003", "06435004", "06435005", "06435006", "06435007", "06435008", "06435009", "06435010", "06435011", "06435012", "06435013", "06435015", "06435016", "06435017", "06435018", "06435019", "06435020", "06435021", "06435022", "06435023", "06435024", "06435025", "06435026", "06435027", "06435028", "06435029", "06440001", "06440002", "06440003", "06440004", "06440005", "06440006", "06440007", "06440008", "06440009", "06440010", "06440011", "06440012", "06440013", "06440014", "06440015", "06440016", "06440017", "06440018", "06440019", "06440020", "06440021", "06440022", "06440023", "06440024", "06440025"],
+   "beleg": [
+    {
+     "titel": "RheinMain.Media Preisliste Nr. 24a 2019",
+     "url": "https://web.archive.org/web/20191026094344id_/https://www.rmm.de/fileadmin/user_upload/RMM_Preisliste_2019__Stand_2019-07_interaktiv.pdf",
+     "seite": 16,
+     "art": "karte"
+    },
+    {
+     "titel": "RMM Mediadaten 2027",
+     "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA",
+     "seite": 11,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet aus der Preisliste 2019 von RheinMain.Media, die jede Ausgabe einzeln zeigt. Die Karte 2027 hat denselben Umriss, aber keine Ausgaben mehr. Die Fläche gilt für die gemeinsame Belegung mit der Frankfurter Rundschau und den Titeln der Frankfurter Neuen Presse."
+  },
+  {
+   "id": "offenbach-darmstadt",
+   "name": "Rhein-Main-Zeitung Offenbach/Darmstadt",
+   "belegung": "ZIS 104776 (gemeinsam)",
+   "kern": ["06411000", "06413000", "06432001", "06432002", "06432003", "06432004", "06432005", "06432006", "06432007", "06432008", "06432009", "06432010", "06432011", "06432012", "06432013", "06432014", "06432015", "06432016", "06432017", "06432018", "06432019", "06432020", "06432021", "06432022", "06432023", "06433001", "06433002", "06433003", "06433004", "06433005", "06433006", "06433007", "06433008", "06433009", "06433010", "06433011", "06433012", "06433013", "06433014", "06438001", "06438002", "06438003", "06438004", "06438005", "06438006", "06438007", "06438008", "06438009", "06438010", "06438011", "06438012", "06438013", "09661000", "09671111", "09671112", "09671113", "09671114", "09671119", "09671120", "09671121", "09671122", "09671124", "09671126", "09671127", "09671128", "09671130", "09671133", "09671134", "09671135", "09671136", "09671138", "09671139", "09671140", "09671141", "09671143", "09671148", "09671150", "09671152", "09671153", "09671155", "09671156", "09671157", "09671159", "09671160", "09671162"],
+   "beleg": [
+    {
+     "titel": "RheinMain.Media Preisliste Nr. 24a 2019",
+     "url": "https://web.archive.org/web/20191026094344id_/https://www.rmm.de/fileadmin/user_upload/RMM_Preisliste_2019__Stand_2019-07_interaktiv.pdf",
+     "seite": 18,
+     "art": "karte"
+    },
+    {
+     "titel": "RMM Mediadaten 2027",
+     "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA",
+     "seite": 11,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Gebiet aus der Preisliste 2019 von RheinMain.Media, die jede Ausgabe einzeln zeigt. Die Karte 2027 hat denselben Umriss, aber keine Ausgaben mehr. Die Fläche gilt für die gemeinsame Belegung mit der Frankfurter Rundschau und den Titeln der Frankfurter Neuen Presse."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 163663,
+  "verbreitet": 165852,
+  "gedruckt": 124731,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3/2026, ZIS 100130"
+ },
+ "mediadaten": [
+  {
+   "titel": "REPUBLIC F.A.Z. F.A.S. Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.republic.de/fileadmin/07_Mediadaten/REPUBLIC_FAZ_FAS_Mediadaten_2027.pdf"
+  },
+  {
+   "titel": "F.A.Z. Objektprofil 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.republic.de/fileadmin/02_Print/FAZ/REPUBLIC_FAZ_Objektprofil_2027.pdf"
+  },
+  {
+   "titel": "RMM Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA"
+  },
+  {
+   "titel": "RheinMain.Media Preisliste Nr. 24a 2019",
+   "gueltig_ab": "2019-07-01",
+   "url": "https://web.archive.org/web/20191026094344id_/https://www.rmm.de/fileadmin/user_upload/RMM_Preisliste_2019__Stand_2019-07_interaktiv.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Frankfurter_Allgemeine_Zeitung",
+   "was": "Gründung, Eigentümer, Regionalausgabe"
+  },
+  {
+   "url": "https://www.republic.de/faz",
+   "was": "Mediadaten"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, Ausgaben der Rhein-Main-Zeitung"
+  }
+ ],
+ "notiz": "Sonntags erscheint die Frankfurter Allgemeine Sonntagszeitung. Die Preisliste 2019 stammt aus dem Internet Archive.",
+ "ivw": ["1056"],
+ "ivw_notiz": "Die Rhein-Main-Zeitung hat keine eigene Zahl. Sie steckt in den Belegungseinheiten von RheinMain.Media (4240 ff.) zusammen mit Frankfurter Rundschau und Frankfurter Neuer Presse."
+}

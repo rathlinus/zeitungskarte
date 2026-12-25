@@ -1,0 +1,88 @@
+{
+ "id": "dithmarscher-landeszeitung",
+ "name": "Dithmarscher Landeszeitung",
+ "weitere_namen": ["Heider Anzeiger"],
+ "kuerzel": "DLZ",
+ "art": "hauptzeitung",
+ "verlag": "Boyens Medien GmbH & Co. KG",
+ "gruppe": "Boyens",
+ "sitz": {
+  "ort": "Heide",
+  "ags": "01051044"
+ },
+ "website": "https://www.boyens-medien.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1870,
+ "geschichte": "Die Zeitung begann am 1. Januar 1870 als Heider Anzeiger. 1935 übernahm der Verlag die Dithmarscher Landeszeitung aus Meldorf, deren Vorgänger 1849 gegründet wurde, und nahm später deren Namen an.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "104093",
+   "kern": ["01051001", "01051002", "01051004", "01051005", "01051008", "01051013", "01051014", "01051015", "01051017", "01051019", "01051020", "01051023", "01051027", "01051028", "01051030", "01051033", "01051035", "01051036", "01051038", "01051039", "01051043", "01051044", "01051045", "01051047", "01051048", "01051049", "01051050", "01051052", "01051053", "01051054", "01051058", "01051060", "01051061", "01051063", "01051065", "01051067", "01051068", "01051069", "01051071", "01051074", "01051075", "01051078", "01051079", "01051080", "01051081", "01051082", "01051083", "01051084", "01051085", "01051086", "01051087", "01051088", "01051092", "01051093", "01051096", "01051098", "01051099", "01051100", "01051102", "01051104", "01051105", "01051107", "01051108", "01051109", "01051113", "01051114", "01051117", "01051120", "01051121", "01051122", "01051125", "01051126", "01051127", "01051128", "01051129", "01051130", "01051131", "01051132", "01051133", "01051134", "01051135", "01051136", "01051137", "01051138", "01051139", "01051140", "01051141"],
+   "beleg": [
+    {
+     "titel": "Boyens Medien Gesamtpreisliste 2027",
+     "url": "https://www.boyens-medien.de/fileadmin/inhalte/anzeigen/mediadaten/Boyens_Medien_Gesamtpreisliste_2027_01.pdf",
+     "seite": 16,
+     "art": "karte"
+    },
+    {
+     "titel": "Boyens Medien AGB Print-Abo, Ausgabe je Gemeinde",
+     "url": "https://www.boyens-medien.de/agb.html",
+     "seite": 2,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Geschäftsbedingungen des Verlags ordnen jedes Amt und jede Stadt einer Ausgabe zu, die Karte zeigt dasselbe. Die Auflage gibt es nur für alle vier Titel zusammen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 15334,
+  "verbreitet": 15453,
+  "gedruckt": 12371,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Boyens Medien Gesamtpreisliste 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.boyens-medien.de/fileadmin/inhalte/anzeigen/mediadaten/Boyens_Medien_Gesamtpreisliste_2027_01.pdf"
+  },
+  {
+   "titel": "Boyens Medien AGB Print-Abo, Ausgabe je Gemeinde",
+   "url": "https://www.boyens-medien.de/agb.html"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.boyens-medien.de/index.php",
+   "was": "Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://www.boyens-medien.de/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.boyens-medien.de/fileadmin/inhalte/anzeigen/mediadaten/Boyens_Medien_Gesamtpreisliste_2027_01.pdf",
+   "was": "Erscheinungstage, Format, Gebiet"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Dithmarscher_Landeszeitung",
+   "was": "Geschichte, Kopfblätter"
+  }
+ ],
+ "ivw": ["6661"],
+ "ivw_notiz": "Die IVW weist die vier Titel des Verlags nur zusammen aus."
+}

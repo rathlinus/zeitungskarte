@@ -1,0 +1,91 @@
+{
+ "id": "der-tagesspiegel",
+ "name": "Der Tagesspiegel",
+ "kuerzel": "TSP",
+ "art": "hauptzeitung",
+ "verlag": "Verlag Der Tagesspiegel GmbH",
+ "gruppe": "DvH Medien (Dieter von Holtzbrinck)",
+ "sitz": {
+  "ort": "Berlin",
+  "ags": "11000000"
+ },
+ "website": "https://www.tagesspiegel.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag gedruckt, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1945,
+ "geschichte": "Die erste Ausgabe erschien am 27. September 1945 mit einer Lizenz der amerikanischen Militärregierung. 1992 übernahm die Verlagsgruppe Georg von Holtzbrinck die Mehrheit, 2009 wechselte der Verlag zu DvH Medien. Die gedruckte Sonntagsausgabe endete am 31. März 2024.",
+ "format": "Tabloid",
+ "ausgaben": [
+  {
+   "id": "berlin",
+   "name": "Hauptausgabe Berlin",
+   "belegung": "101925",
+   "kern": ["11000000"],
+   "beleg": [
+    {
+     "titel": "Tagesspiegel Prospektbeilagen",
+     "url": "https://impact.tagesspiegel.de/wp-content/uploads/2026/06/Prospektbeilagen_gueltig-ab-Oktober2025_Stand11022025-1.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Tagesspiegel Prospektbeilagen",
+     "url": "https://impact.tagesspiegel.de/wp-content/uploads/2026/06/Prospektbeilagen_gueltig-ab-Oktober2025_Stand11022025-1.pdf",
+     "seite": 4,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags zeigt das ganze Stadtgebiet mit sieben Teilgebieten für Beilagen: Nord, West, Zentrum, Süd-West, Süd, Süd-Ost und Ost. Dazu kommen Abonnements im Berliner Umland, werktags rund 9.400 Exemplare mit E-Paper. Welche Gemeinden dazugehören, nennt der Verlag nicht. In Potsdam erscheinen die Potsdamer Neuesten Nachrichten. Ein kleiner Teil der Auflage wird bundesweit verkauft."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 96865,
+  "verbreitet": 101625,
+  "gedruckt": 55231,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper, zusammen mit den Potsdamer Neuesten Nachrichten",
+  "mo_fr": 95963,
+  "sa": 101439
+ },
+ "mediadaten": [
+  {
+   "titel": "Standardpreisliste Print Tagesspiegel 2026 (Nr. 67a)",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://impact.tagesspiegel.de/wp-content/uploads/2026/06/Standardpreisliste-Print-Tagesspiegel-2026_Stand_30062026.pdf"
+  },
+  {
+   "titel": "Tagesspiegel Prospektbeilagen 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://impact.tagesspiegel.de/wp-content/uploads/2026/06/Prospektbeilagen_gueltig-ab-Oktober2025_Stand11022025-1.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://impact.tagesspiegel.de/portfolio/print/mediadaten/",
+   "was": "Mediadaten"
+  },
+  {
+   "url": "https://www.tagesspiegel.de/impressum-tagesspiegel-online-471039.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2026/holtzbrinck-buendelt-handelsblatt-tagesspiegel-und-dvh-medien",
+   "was": "Eigentümer und Bündelung zu Holtzbrinck Media ab 2027"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Der_Tagesspiegel",
+   "was": "Gründung, Eigentümer, Format, Erscheinungstage"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Ab 1. Januar 2027 sollen Tagesspiegel, Handelsblatt Media Group und DvH Medien zur Gruppe Holtzbrinck Media gehören.",
+ "ivw": ["3294"],
+ "ivw_notiz": "Die IVW weist die Auflage des Tagesspiegels seit 2015 zusammen mit den Potsdamer Neuesten Nachrichten aus."
+}

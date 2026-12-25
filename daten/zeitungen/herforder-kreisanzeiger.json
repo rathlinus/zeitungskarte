@@ -1,0 +1,110 @@
+{
+ "id": "herforder-kreisanzeiger",
+ "name": "Herforder Kreisanzeiger",
+ "weitere_namen": ["Herford und Enger / Spenge"],
+ "art": "lokalausgabe",
+ "gehoert_zu": "neue-westfaelische",
+ "mantel": {
+  "von": "neue-westfaelische",
+  "text": "Überregionale Seiten von der Neuen Westfälischen in Bielefeld"
+ },
+ "verlag": "Zeitungsverlag Neue Westfälische GmbH & Co. KG",
+ "gruppe": "Zeitungsverlag Neue Westfälische",
+ "sitz": {
+  "ort": "Herford",
+  "ags": "05758012"
+ },
+ "website": "https://www.nw.de/lokal/kreis_herford/herford",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1967,
+ "geschichte": "Die Lokalausgabe erscheint seit dem 3. Juli 1967 in der Neuen Westfälischen, davor gab es die Herforder Tageszeitung der Freien Presse. Im Juli 2021 wurde sie mit der Ausgabe Enger/Spenge zusammengelegt.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Herford und Enger / Spenge",
+   "belegung": "124",
+   "kern": ["05758008", "05758012", "05758016", "05758032"],
+   "auflage": {
+    "verkauft": 8322,
+    "verbreitet": 8904,
+    "gedruckt": 5460,
+    "stand": "2026-Q3",
+    "mo_fr": 8196,
+    "sa": 8963,
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 6,
+     "art": "liste"
+    },
+    {
+     "titel": "Preise Traueranzeigen Einzelbelegung",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/Preise_Trauer_Einzelbelegung-ab-Januar-2027.pdf",
+     "seite": 1,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Seite 6 und 7 der Preisliste nennen die Gemeinden der Ausgabe. Die Liste gilt für die gemeinsame Belegung mit dem Westfalen-Blatt. Vlotho gehörte früher zu dieser Ausgabe. In der Preisliste 2027 steht es bei Bad Oeynhausen und Löhne."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 8322,
+  "verbreitet": 8904,
+  "gedruckt": 5460,
+  "stand": "2026-Q3",
+  "mo_fr": 8196,
+  "sa": 8963,
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "OWL Media Solutions Preisliste Nr. 5",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf"
+  },
+  {
+   "titel": "Preise Traueranzeigen Einzelbelegung",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/Preise_Trauer_Einzelbelegung-ab-Januar-2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.nw.de/",
+   "was": "Ausgabenliste und Titelkopf des E-Papers, 24. Dezember 2026, Erscheinungstage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_Westf%C3%A4lische",
+   "was": "Lokalausgaben und Gemeinden"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1060717-1",
+   "was": "Erscheinungsverlauf 1967 bis 2021, Zusammenlegung"
+  },
+  {
+   "url": "https://de.readkong.com/page/preisliste-nr-57-neue-westfalische-5029511",
+   "was": "Frühere Zuordnung von Vlotho"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "notiz": "Seit Juli 2021 steht im Titelkopf „Herford und Enger / Spenge“ statt „Herforder Kreisanzeiger“. Die IVW führt die Ausgabe weiter unter dem alten Namen.",
+ "ivw": ["1526"]
+}

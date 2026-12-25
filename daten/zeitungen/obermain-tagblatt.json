@@ -1,0 +1,97 @@
+{
+ "id": "obermain-tagblatt",
+ "name": "Obermain-Tagblatt",
+ "kuerzel": "OT",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "main-post",
+  "text": "Überregionale Seiten von der Main-Post, seit 1. Oktober 2012"
+ },
+ "verlag": "MPO Medien GmbH",
+ "gruppe": "pd media (bis November 2026 Mediengruppe Pressedruck)",
+ "sitz": {
+  "ort": "Lichtenfels",
+  "ags": "09478139"
+ },
+ "website": "https://www.mainpost.de/obermain",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1857,
+ "geschichte": "Erschien ab dem 1. April 1857 als „Lichtenfelser Wochenblatt“, ab 1865 als „Lichtenfelser Tagblatt“. In den 1970er Jahren wurde es mit dem „Staffelsteiner Tagblatt“ zum „Obermain-Tagblatt“ vereinigt. Seit dem 1. April 2012 gehört es zur Main-Post.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["09478111", "09478116", "09478120", "09478127", "09478139", "09478143", "09478144", "09478145", "09478155", "09478165", "09478176"],
+   "auflage": {
+    "verkauft": 7880,
+    "verbreitet": 7978,
+    "gedruckt": 6692,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Obermain Tagblatt"
+   },
+   "beleg": [
+    {
+     "titel": "Titelseite Obermain-Tagblatt 20261224",
+     "url": "https://epaper.mainpost.de/mps/download/MAINGDRHGNIK/d3d87836-0176-4352-b553-9ca6db6c1f3e/MAINPOST_20261224_OT_2/THUMBNAIL_1-x_75_300.webp",
+     "art": "titelseite"
+    },
+    {
+     "titel": "markt Mediadaten 2027 Lokalpreise",
+     "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Mediadaten-markt-Lokalpreisliste-2027.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Zeitungskopf nennt das Gebiet: „Heimatzeitung für den gesamten Landkreis Lichtenfels“. Die Karte der Anzeigenblätter zeigt für den Obermain-Service desselben Verlags ebenfalls den Landkreis. Die Internetseite hat auch Ortsseiten für Nachbarorte wie Itzgrund, Weidhausen, Küps, Mainleus und Zapfendorf, eine regelmäßige Verbreitung dort ist nicht belegt."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027 Grundpreise",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf"
+  },
+  {
+   "titel": "Mediadaten 2027 Lokalpreise",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Lokalpreise.pdf"
+  },
+  {
+   "titel": "Titelseite Obermain-Tagblatt 20261224",
+   "url": "https://epaper.mainpost.de/mps/download/MAINGDRHGNIK/d3d87836-0176-4352-b553-9ca6db6c1f3e/MAINPOST_20261224_OT_2/THUMBNAIL_1-x_75_300.webp"
+  },
+  {
+   "titel": "markt Mediadaten 2027 Lokalpreise",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Mediadaten-markt-Lokalpreisliste-2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mainpost.de/obermain",
+   "was": "Lokalseite"
+  },
+  {
+   "url": "https://www.mainpost.de/unternehmen/impressum-108915064",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.mainpost.de/dashboard.act",
+   "was": "Erscheint im E-Paper-Angebot, Ausgabe vom 24. Dezember 2026 (Obermain-Tagblatt)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Obermain-Tagblatt",
+   "was": "Gründung, Geschichte und Mantel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1203"]
+}

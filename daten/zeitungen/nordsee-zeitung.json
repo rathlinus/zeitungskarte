@@ -1,0 +1,92 @@
+{
+ "id": "nordsee-zeitung",
+ "name": "Nordsee-Zeitung",
+ "kuerzel": "NZ",
+ "art": "hauptzeitung",
+ "verlag": "NORDSEE-ZEITUNG GmbH",
+ "gruppe": "Nordsee-Zeitung",
+ "sitz": {
+  "ort": "Bremerhaven",
+  "ags": "04012000"
+ },
+ "website": "https://www.nordsee-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1895,
+ "geschichte": "Die erste Ausgabe erschien am 11. August 1895 unter dem Namen Nordwestdeutsche Zeitung. Die Redaktion produziert auch die Mantelseiten für mehrere Zeitungen zwischen Elbe und Weser.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03352032", "03352050", "03352059", "03352060", "03352061", "03352062", "04012000"],
+   "beleg": [
+    {
+     "titel": "Nordsee-Zeitung Verbreitungskarte aus Preisliste Nr. 72",
+     "url": "https://de.readkong.com/page/media-daten-und-preisliste-nr-72-g-ltigab1-januar2022-5848266",
+     "art": "karte"
+    },
+    {
+     "titel": "Nexus Media Nord Mediadaten",
+     "url": "https://www.nordsee-zeitung.de/media/mediadaten-nmn.pdf",
+     "seite": 42,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die neuen Mediadaten enthalten keine Karte. Grundlage ist die letzte auffindbare Verbreitungskarte des Verlags, gespeichert bei readkong.com. Sie ist schematisch, es zählen die benannten Orte. Die Website hat für genau diese Gemeinden eigene Bereiche, dazu einen für Cuxhaven."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 27474,
+  "verbreitet": 39748,
+  "gedruckt": 26845,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, Gesamtausgabe mit Kreiszeitung Wesermarsch und Zevener Zeitung"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nexus Media Nord",
+   "url": "https://www.nordsee-zeitung.de/media/mediadaten-nmn.pdf"
+  },
+  {
+   "titel": "Verbreitungskarte aus der Preisliste Nr. 72",
+   "gueltig_ab": "2022-01-01",
+   "url": "https://de.readkong.com/page/media-daten-und-preisliste-nr-72-g-ltigab1-januar2022-5848266"
+  },
+  {
+   "titel": "Verbreitungskarte der Gesamtausgabe aus der Preisliste Nr. 71",
+   "gueltig_ab": "2021-01-01",
+   "url": "https://de.readkong.com/page/media-daten-und-preisliste-nr-71-g-ltigab1-januar2021-5055130"
+  },
+  {
+   "titel": "Verbreitungskarte Nordsee-Zeitung und Zevener Zeitung aus der Preisliste Nr. 71",
+   "gueltig_ab": "2021-01-01",
+   "url": "https://de.readkong.com/page/media-daten-und-preisliste-nr-71-g-ltigab1-januar2021-5055130"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Nordsee-Zeitung",
+   "was": "Gründung, Geschichte und Redaktionsgemeinschaft Nordsee"
+  },
+  {
+   "url": "https://www.nordsee-zeitung.de/",
+   "was": "Lokale Bereiche der Website"
+  },
+  {
+   "url": "https://www.nordsee-zeitung.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Der Verlag beliefert mit der Nordsee-Zeitung laut Mediadaten 23.000 Beilagen von Montag bis Freitag und 28.000 am Samstag.",
+ "ivw": ["1337"],
+ "ivw_notiz": "Die IVW führt die Nordsee-Zeitung nur als Gesamtausgabe mit der Kreiszeitung Wesermarsch und der Zevener Zeitung."
+}

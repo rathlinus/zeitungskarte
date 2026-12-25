@@ -1,0 +1,105 @@
+{
+ "id": "greifswalder-zeitung",
+ "name": "Greifswalder Zeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "ostsee-zeitung",
+ "mantel": {
+  "von": "ostsee-zeitung",
+  "text": "Mantel der Ostsee-Zeitung mit überregionalen Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Ostsee-Zeitung GmbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Greifswald",
+  "ags": "13075039"
+ },
+ "website": "https://www.ostsee-zeitung.de/lokales/vorpommern-greifswald/greifswald/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1994,
+ "geschichte": "Unter diesem Namen seit dem 22. Januar 1994, vorher Ausgabe Greifswald der Ostsee-Zeitung (seit August 1952).",
+ "format": "Berliner Format (Satzspiegel 280 × 430 mm)",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101624",
+   "kern": ["13075006", "13075008", "13075018", "13075025", "13075027", "13075039", "13075040", "13075041", "13075044", "13075046", "13075050", "13075059", "13075060", "13075076", "13075081", "13075083", "13075091", "13075097", "13075102", "13075120", "13075141", "13075142", "13075145", "13075146", "13075154", "13075156"],
+   "auflage": {
+    "verkauft": 5970,
+    "verbreitet": 6597,
+    "gedruckt": 5221,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3. Quartal 2026, Ostsee-Zeitung Greifswald, Mo-Sa; darin 1.382 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Ostsee-Zeitung Karte greifswald",
+     "url": "https://oz.2027.mediadaten.online/wp-content/uploads/sites/10/2023/11/karte-oz-greifswald.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet stammt aus der Karte des Verlags für 2027. Sie wurde an der Küste und an den Kreisgrenzen auf die Gemeindegrenzen eingepasst. Katzow und Rubenow schneidet die Karte. Beide Hauptorte gehörten zum früheren Kreis Greifswald und stehen hier; Groß Ernsthof und Voddow liegen auf der Karte im Gebiet Usedom-Peene."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 5970,
+  "verbreitet": 6597,
+  "gedruckt": 5221,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Ostsee-Zeitung Greifswald, Mo-Sa; darin 1.382 E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verbreitungskarte 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/wp-content/uploads/sites/10/2023/11/karte-oz-greifswald.svg"
+  },
+  {
+   "titel": "Ausgaben und Auflagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/angebote/ostsee-zeitung/"
+  },
+  {
+   "titel": "Prospektbeilagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/prospekte-tageszeitung/"
+  },
+  {
+   "titel": "Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/leistungsdaten/verlagsangaben/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://oz.2027.mediadaten.online/angebote/ostsee-zeitung/",
+   "was": "Ausgaben und Auflagen 2027"
+  },
+  {
+   "url": "https://epaper.ostsee-zeitung.de/ausgaben/",
+   "was": "Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ostsee-Zeitung",
+   "was": "Geschichte und Eigentümer"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017265347",
+   "was": "Titel und Beginn der Lokalausgabe"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Greifswald",
+   "was": "Zugehörigkeit der Gemeinden an der Ausgabengrenze"
+  }
+ ],
+ "ivw": ["2124"]
+}

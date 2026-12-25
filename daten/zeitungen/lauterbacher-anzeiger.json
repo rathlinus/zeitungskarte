@@ -1,0 +1,86 @@
+{
+ "id": "lauterbacher-anzeiger",
+ "name": "Lauterbacher Anzeiger",
+ "kuerzel": "LA",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "giessener-allgemeine",
+  "text": "Überregionale Seiten wie in der Gießener Allgemeinen (Titelseiten vom 24. Dezember 2026)"
+ },
+ "verlag": "Verlagsgesellschaft Vogelsberg GmbH & Co. KG",
+ "gruppe": "Mittelhessische Druck- und Verlagshaus (MDV), mit der Ippen-Gruppe verbunden",
+ "sitz": {
+  "ort": "Lauterbach",
+  "ags": "06535011"
+ },
+ "website": "https://www.lauterbacher-anzeiger.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1834,
+ "geschichte": "Die Zeitung erschien am 4. Januar 1834 erstmals als Lauterbacher Wochenblatt und heißt seit Ende 1848 Lauterbacher Anzeiger. Seit Januar 2024 gehört sie zum Verlag der Gießener Allgemeinen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06535004", "06535007", "06535008", "06535011", "06535012", "06535018", "06535019"],
+   "auflage": {
+    "verkauft": 4156,
+    "verbreitet": 4258,
+    "gedruckt": 3938,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Tageszeitungen 2026 (Stand Oktober)",
+     "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf",
+     "seite": 17,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Website führt auch Schlitz. Auf der Karte des Verlags fehlt die Stadt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4156,
+  "verbreitet": 4258,
+  "gedruckt": 3938,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Lauterbacher Anzeiger, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Tageszeitungen 2026, Stand Oktober",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.lauterbacher-anzeiger.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.kreis-anzeiger.de/epaper/ausgaben/",
+   "was": "Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Lauterbacher_Anzeiger",
+   "was": "Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Oberhessische_Zeitung_(Alsfeld)",
+   "was": "Übernahme zum 1. Januar 2024"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "ivw": ["1575"]
+}

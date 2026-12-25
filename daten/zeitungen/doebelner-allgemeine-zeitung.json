@@ -1,0 +1,112 @@
+{
+ "id": "doebelner-allgemeine-zeitung",
+ "name": "Döbelner Allgemeine Zeitung",
+ "weitere_namen": ["Döbelner Allgemeine"],
+ "kuerzel": "DAZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Partner im RedaktionsNetzwerk Deutschland (Madsack), überregionale Seiten von dort"
+ },
+ "verlag": "Döbelner Medien GmbH",
+ "gruppe": "Verlegerfamilie Pfingsten (Cellesche Zeitung)",
+ "sitz": {
+  "ort": "Döbeln",
+  "ags": "14522080"
+ },
+ "website": "https://www.dnn.de/lokales/mittelsachsen/doebeln/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag, sonntags als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1991,
+ "geschichte": "Die Zeitung erscheint seit dem 1. August 1991 unter diesem Titel, zuerst als Lokalausgabe der Leipziger Volkszeitung. Madsack verkaufte sie zum 1. Mai 2024 an die Verleger der Celleschen Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "DAZ / ZIS 101122",
+   "kern": ["14522080", "14522220", "14522250", "14522275", "14522310", "14522510", "14522570"],
+   "teile": [
+    {
+     "gemeinde": "14522190",
+     "teil": "Holzhausen, Neuwallwitz, Hoyersdorf"
+    }
+   ],
+   "auflage": {
+    "verkauft": 2789,
+    "verbreitet": 3919,
+    "gedruckt": 3020,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 101122"
+   },
+   "beleg": [
+    {
+     "titel": "Doebeln Plus Karte",
+     "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2024/11/karte-doebeln-plus.svg",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Leipziger Volkszeitung Karte Gesamtausgabe",
+     "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2023/11/karte-lvz-gesamtausgabe.svg",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt. Die Karte ist dieselbe für Döbelner Anzeiger und Döbelner Allgemeine Zeitung. Aus Geringswalde gehören nur die genannten Ortsteile zur Fläche. Bei Kriebstein widersprechen sich zwei Karten des Vermarkters, der Nordrand der Gemeinde ist deshalb nicht eingetragen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 2789,
+  "verbreitet": 3919,
+  "gedruckt": 3020,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3/2026, ZIS 101122"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste 2027, Döbeln Plus",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/ausgaben/doebeln-plus/"
+  },
+  {
+   "titel": "Karte Döbeln Plus, Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2024/11/karte-doebeln-plus.svg"
+  },
+  {
+   "titel": "Preisliste 2027, LVZ-Gesamtausgabe mit DAZ",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/ausgaben/leipziger-volkszeitung-gesamtausgabe/"
+  },
+  {
+   "titel": "Prospektbeilagen, Preise 2027 und Auflagen 2026",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/startseite/beilagen-tageszeitung/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://epaper.dnn.de/ausgaben/",
+   "was": "Ausgabe vom 24. Dezember 2026, Sonntagsausgabe vom 20. Dezember 2026 als E-Paper"
+  },
+  {
+   "url": "https://archiv.nw-ihk.de/2024/04/madsack-sachsen/",
+   "was": "Verkauf an die Gesellschafter der Celleschen Zeitung zum 1. Mai 2024"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=016768647",
+   "was": "Beginn am 1. August 1991, Vorgänger"
+  }
+ ],
+ "notiz": "Die IVW nennt die Döbelner Medien GmbH als Verlag. Sie gehört denselben Gesellschaftern wie die Dresdener Medien GmbH, der Verlag der Dresdner Neuesten Nachrichten.",
+ "ivw": ["2708"]
+}

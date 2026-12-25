@@ -1,0 +1,549 @@
+[
+ {
+  "id": "madsack",
+  "name": "Madsack Mediengruppe",
+  "auch": ["Madsack"],
+  "sitz": "Hannover",
+  "website": "https://www.madsack.de",
+  "auflage": 646309
+ },
+ {
+  "id": "ippen",
+  "name": "Ippen-Gruppe",
+  "auch": ["Ippen"],
+  "sitz": "München",
+  "website": "https://www.ippen.media",
+  "auflage": 725201
+ },
+ {
+  "id": "npg",
+  "name": "Neue Pressegesellschaft (NPG)",
+  "auch": ["Neue Pressegesellschaft"],
+  "sitz": "Ulm",
+  "website": "https://neue-pressegesellschaft.de",
+  "auflage": 430424
+ },
+ {
+  "id": "noz-mhn",
+  "name": "NOZ/mh:n Medien",
+  "sitz": "Osnabrück",
+  "website": "https://noz-mhn.de",
+  "auflage": 306729
+ },
+ {
+  "id": "medien-union",
+  "name": "Medien Union",
+  "auch": ["Medien Union (Ludwigshafen)"],
+  "sitz": "Ludwigshafen am Rhein",
+  "auflage": 350803
+ },
+ {
+  "id": "bauer",
+  "name": "Bauer Media Group",
+  "auch": ["Bauer Media Group / Mediengruppe Mitteldeutschland"],
+  "sitz": "Hamburg",
+  "website": "https://mediengruppe-mitteldeutschland.de",
+  "auflage": 215303
+ },
+ {
+  "id": "mediengruppe-bayern",
+  "name": "Mediengruppe Bayern",
+  "sitz": "Passau",
+  "website": "https://www.mediengruppe-bayern.de",
+  "auflage": 320672
+ },
+ {
+  "id": "sv-gruppe",
+  "name": "SV Gruppe",
+  "auch": ["SV Gruppe (Schwäbischer Verlag)"],
+  "sitz": "Ravensburg",
+  "website": "https://schwaebisch-media.de",
+  "auflage": 177209
+ },
+ {
+  "id": "pd-media",
+  "name": "pd media",
+  "auch": ["pd media (bis November 2026 Mediengruppe Pressedruck)", "Mediengruppe Pressedruck"],
+  "sitz": "Augsburg",
+  "website": "https://pd-media.de",
+  "auflage": 340427
+ },
+ {
+  "id": "funke",
+  "name": "Funke Mediengruppe",
+  "sitz": "Essen",
+  "website": "https://www.funkemedien.de",
+  "auflage": 593225
+ },
+ {
+  "id": "rheinische-post",
+  "name": "Rheinische Post Mediengruppe",
+  "sitz": "Düsseldorf",
+  "website": "https://www.rheinischepostmediengruppe.de",
+  "auflage": 519717
+ },
+ {
+  "id": "attenkofer",
+  "name": "Mediengruppe Attenkofer",
+  "sitz": "Straubing",
+  "website": "https://www.mediengruppe-attenkofer.de",
+  "auflage": 140579
+ },
+ {
+  "id": "vrm",
+  "name": "VRM",
+  "sitz": "Mainz",
+  "website": "https://vrm.de",
+  "auflage": 171363
+ },
+ {
+  "id": "dumont",
+  "name": "DuMont",
+  "sitz": "Köln",
+  "website": "https://dumont.de",
+  "auflage": 154624
+ },
+ {
+  "id": "neue-westfaelische",
+  "name": "Zeitungsverlag Neue Westfälische",
+  "sitz": "Bielefeld",
+  "website": "https://www.nw.de",
+  "auflage": 96447
+ },
+ {
+  "id": "bremer-tageszeitungen",
+  "name": "Bremer Tageszeitungen",
+  "sitz": "Bremen",
+  "website": "https://www.weser-kurier.de",
+  "auflage": 85537
+ },
+ {
+  "id": "mdv",
+  "name": "Mittelhessische Druck- und Verlagshaus (MDV)",
+  "auch": ["Mittelhessische Druck- und Verlagshaus (MDV), mit der Ippen-Gruppe verbunden"],
+  "sitz": "Gießen",
+  "website": "https://www.giessener-allgemeine.de",
+  "auflage": 60607
+ },
+ {
+  "id": "lensing",
+  "name": "Lensing Media",
+  "sitz": "Dortmund",
+  "website": "https://www.lensingmedia.de",
+  "auflage": 151644
+ },
+ {
+  "id": "swmh",
+  "name": "Südwestdeutsche Medienholding (SWMH)",
+  "auch": ["Südwestdeutsche Medienholding (SWMH), Regionalgruppe Hof/Coburg/Suhl"],
+  "sitz": "Stuttgart",
+  "website": "https://www.swmh.de",
+  "auflage": 299698
+ },
+ {
+  "id": "krause",
+  "name": "Verlegerfamilie Krause",
+  "auch": ["Karl Krause"],
+  "sitz": "Stade und Goslar",
+  "auflage": 34748
+ },
+ {
+  "id": "pfingsten",
+  "name": "Verlegerfamilie Pfingsten",
+  "auch": ["Verlegerfamilie Pfingsten (Cellesche Zeitung)"],
+  "sitz": "Celle",
+  "website": "https://www.cellesche-zeitung.de",
+  "auflage": 30541
+ },
+ {
+  "id": "berliner-verlag",
+  "name": "Berliner Verlag",
+  "auch": ["Berliner Verlag / Holger Friedrich"],
+  "sitz": "Berlin",
+  "website": "https://www.berliner-zeitung.de",
+  "auflage": 0
+ },
+ {
+  "id": "bg-medien",
+  "name": "B&G Medien",
+  "auch": ["B&G Medien (Bruns und Giesdorf)"],
+  "sitz": "Minden und Detmold",
+  "auflage": 42503
+ },
+ {
+  "id": "dvh-medien",
+  "name": "DvH Medien",
+  "auch": ["DvH Medien (Dieter von Holtzbrinck)"],
+  "sitz": "Stuttgart",
+  "website": "https://www.dvhmedien.de",
+  "auflage": 205983
+ },
+ {
+  "id": "bnn",
+  "name": "Badische Neueste Nachrichten",
+  "auch": ["Badische Neueste Nachrichten Badendruck"],
+  "sitz": "Karlsruhe",
+  "website": "https://www.bnn.de",
+  "auflage": 123284
+ },
+ {
+  "id": "a-miller",
+  "name": "A. Miller",
+  "auflage": 14133
+ },
+ {
+  "id": "allgaeuer-zeitungsverlag",
+  "name": "Allgäuer Zeitungsverlag",
+  "auflage": 70970
+ },
+ {
+  "id": "altmeppen",
+  "name": "Altmeppen",
+  "auflage": 15873
+ },
+ {
+  "id": "axel-springer",
+  "name": "Axel Springer",
+  "auflage": 988200
+ },
+ {
+  "id": "b-boll-mediengruppe",
+  "name": "B. Boll Mediengruppe",
+  "auflage": 21697
+ },
+ {
+  "id": "bz-medien",
+  "name": "BZ.medien",
+  "auflage": 98297
+ },
+ {
+  "id": "bollmann",
+  "name": "Bollmann",
+  "auflage": 5324
+ },
+ {
+  "id": "borgardt",
+  "name": "Borgardt",
+  "auflage": 4565
+ },
+ {
+  "id": "boyens",
+  "name": "Boyens",
+  "auflage": 15334
+ },
+ {
+  "id": "braun-elbel",
+  "name": "Braun & Elbel",
+  "auflage": 6278
+ },
+ {
+  "id": "cuxhaven-niederelbe",
+  "name": "Cuxhaven-Niederelbe",
+  "auflage": 12328
+ },
+ {
+  "id": "dv-medienhaus-bietigheim",
+  "name": "DV Medienhaus Bietigheim",
+  "auflage": 7140
+ },
+ {
+  "id": "diesbachmedien",
+  "name": "DiesbachMedien",
+  "auflage": 15692
+ },
+ {
+  "id": "domowina-verlag",
+  "name": "Domowina-Verlag",
+  "auflage": 0
+ },
+ {
+  "id": "druckerei-fuchs",
+  "name": "Druckerei Fuchs",
+  "auflage": 0
+ },
+ {
+  "id": "egro-mediengruppe",
+  "name": "EGRO Mediengruppe",
+  "auflage": 7773
+ },
+ {
+  "id": "erhardt",
+  "name": "Erhardt",
+  "auflage": 4278
+ },
+ {
+  "id": "fahner",
+  "name": "Fahner",
+  "auflage": 6517
+ },
+ {
+  "id": "flensborg-avis",
+  "name": "Flensborg Avis",
+  "auflage": 4360
+ },
+ {
+  "id": "frankfurter-allgemeine-zeitung-gmbh",
+  "name": "Frankfurter Allgemeine Zeitung GmbH",
+  "auflage": 163663
+ },
+ {
+  "id": "fraenkische-landeszeitung",
+  "name": "Fränkische Landeszeitung",
+  "auflage": 30249
+ },
+ {
+  "id": "go-verlag",
+  "name": "GO Verlag",
+  "auflage": 10470
+ },
+ {
+  "id": "gandersheimer-kreisblatt",
+  "name": "Gandersheimer Kreisblatt",
+  "auflage": 2188
+ },
+ {
+  "id": "geier-druck-verlag",
+  "name": "Geier-Druck-Verlag",
+  "auflage": 0
+ },
+ {
+  "id": "genossenschaft-junge-welt",
+  "name": "Genossenschaft junge Welt",
+  "auflage": 0
+ },
+ {
+  "id": "gerstenberg",
+  "name": "Gerstenberg",
+  "auflage": 24825
+ },
+ {
+  "id": "girardet",
+  "name": "Girardet",
+  "auflage": 32223
+ },
+ {
+  "id": "grafschafter-nachrichten",
+  "name": "Grafschafter Nachrichten",
+  "auflage": 16888
+ },
+ {
+  "id": "gronemann",
+  "name": "Gronemann",
+  "auflage": 9436
+ },
+ {
+  "id": "gunzenheimer",
+  "name": "Gunzenheimer",
+  "auflage": 0
+ },
+ {
+  "id": "haas-mediengruppe",
+  "name": "HAAS Mediengruppe",
+  "auflage": 73437
+ },
+ {
+  "id": "heidenheimer-zeitung",
+  "name": "Heidenheimer Zeitung",
+  "auflage": 20749
+ },
+ {
+  "id": "hitzeroth",
+  "name": "Hitzeroth",
+  "auflage": 24844
+ },
+ {
+  "id": "hofmann",
+  "name": "Hofmann",
+  "auflage": 2725
+ },
+ {
+  "id": "holterdorf",
+  "name": "Holterdorf",
+  "auflage": 35090
+ },
+ {
+  "id": "holzer",
+  "name": "Holzer",
+  "auflage": 6017
+ },
+ {
+  "id": "horstmann",
+  "name": "Horstmann",
+  "auflage": 6589
+ },
+ {
+  "id": "koehring",
+  "name": "Köhring",
+  "auflage": 9285
+ },
+ {
+  "id": "laumanns",
+  "name": "Laumanns",
+  "auflage": 18323
+ },
+ {
+  "id": "main-echo",
+  "name": "Main-Echo",
+  "auflage": 47768
+ },
+ {
+  "id": "mediahuis",
+  "name": "Mediahuis",
+  "auflage": 52928
+ },
+ {
+  "id": "medienhaus-lueneburg",
+  "name": "Medienhaus Lüneburg",
+  "auflage": 24527
+ },
+ {
+  "id": "medya-presse-und-werbeagentur",
+  "name": "Medya Presse- und Werbeagentur",
+  "auflage": 0
+ },
+ {
+  "id": "mergelsberg",
+  "name": "Mergelsberg",
+  "auflage": 12834
+ },
+ {
+  "id": "mittelrhein-verlag",
+  "name": "Mittelrhein-Verlag",
+  "auflage": 103145
+ },
+ {
+  "id": "mundschenk",
+  "name": "Mundschenk",
+  "auflage": 6451
+ },
+ {
+  "id": "niemeyer",
+  "name": "Niemeyer",
+  "auflage": 17842
+ },
+ {
+  "id": "nordbayerischer-kurier-zeitungsverlag",
+  "name": "Nordbayerischer Kurier Zeitungsverlag",
+  "auflage": 19103
+ },
+ {
+  "id": "nordsee-zeitung",
+  "name": "Nordsee-Zeitung",
+  "auflage": 27474
+ },
+ {
+  "id": "om-mediengruppe",
+  "name": "OM-Mediengruppe",
+  "auflage": 35439
+ },
+ {
+  "id": "oberpfalz-medien",
+  "name": "Oberpfalz Medien",
+  "auflage": 53367
+ },
+ {
+  "id": "ostheimer",
+  "name": "Ostheimer",
+  "auflage": 0
+ },
+ {
+  "id": "pz-media",
+  "name": "PZ Media",
+  "auflage": 29776
+ },
+ {
+  "id": "parzeller",
+  "name": "Parzeller",
+  "auflage": 25185
+ },
+ {
+  "id": "reiff-medien",
+  "name": "Reiff Medien",
+  "auflage": 33188
+ },
+ {
+  "id": "remsdruckerei",
+  "name": "Remsdruckerei",
+  "auflage": 9357
+ },
+ {
+  "id": "reutlinger-general-anzeiger",
+  "name": "Reutlinger General-Anzeiger",
+  "auflage": 31832
+ },
+ {
+  "id": "rhein-neckar-zeitung",
+  "name": "Rhein-Neckar-Zeitung",
+  "auflage": 65010
+ },
+ {
+  "id": "roehm",
+  "name": "Röhm",
+  "auflage": 9995
+ },
+ {
+  "id": "ruettgerodt",
+  "name": "Rüttgerodt",
+  "auflage": 5064
+ },
+ {
+  "id": "sdz-mediengruppe",
+  "name": "SDZ Mediengruppe",
+  "auflage": 33211
+ },
+ {
+  "id": "senner",
+  "name": "Senner",
+  "auflage": 14590
+ },
+ {
+  "id": "stimme-mediengruppe",
+  "name": "Stimme Mediengruppe",
+  "auflage": 55106
+ },
+ {
+  "id": "theodor-koerner",
+  "name": "Theodor Körner",
+  "auflage": 9033
+ },
+ {
+  "id": "ungeheuer-ulmer",
+  "name": "Ungeheuer + Ulmer",
+  "auflage": 33202
+ },
+ {
+  "id": "verlag-nuernberger-presse",
+  "name": "Verlag Nürnberger Presse",
+  "auflage": 137147
+ },
+ {
+  "id": "vorlaender-rothmaler",
+  "name": "Vorländer & Rothmaler",
+  "auflage": 31487
+ },
+ {
+  "id": "wm-gruppe",
+  "name": "WM Gruppe",
+  "auflage": 0
+ },
+ {
+  "id": "zeitungsverlag-waiblingen",
+  "name": "Zeitungsverlag Waiblingen",
+  "auflage": 32601
+ },
+ {
+  "id": "ivz-medien",
+  "name": "ivz.medien",
+  "auflage": 13947
+ },
+ {
+  "id": "nd-genossenschaft",
+  "name": "nd.Genossenschaft",
+  "auflage": 0
+ },
+ {
+  "id": "taz-verlagsgenossenschaft",
+  "name": "taz Verlagsgenossenschaft",
+  "auflage": 43696
+ }
+]

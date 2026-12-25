@@ -1,0 +1,115 @@
+{
+ "id": "ahlener-zeitung",
+ "name": "Ahlener Zeitung",
+ "kuerzel": "AZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "westfaelische-nachrichten",
+ "mantel": {
+  "von": "westfaelische-nachrichten",
+  "text": "Überregionale Seiten der Westfälischen Nachrichten aus Münster"
+ },
+ "verlag": "Aschendorff Medien GmbH & Co. KG",
+ "gruppe": "Rheinische Post Mediengruppe",
+ "sitz": {
+  "ort": "Ahlen",
+  "ags": "05570004"
+ },
+ "website": "https://www.wn.de/muensterland/kreis-warendorf/ahlen",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1898,
+ "geschichte": "Die Zeitung erschien erstmals am 31. März 1898 als „Ahlener Volkszeitung“ und heißt seit 1998 Ahlener Zeitung. 2004 kaufte Aschendorff den Verlag Sommer, seit 2017 erscheint sie als Ausgabe der Westfälischen Nachrichten.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "10200",
+   "kern": ["05570004"],
+   "auflage": {
+    "verkauft": 3606,
+    "verbreitet": 4018,
+    "gedruckt": 3428,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 29,
+     "art": "liste"
+    },
+    {
+     "titel": "Westfälische Nachrichten, Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.wn.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Im Ortsverzeichnis und im Titelkopf stehen Ahlen, Dolberg und Vorhelm."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3606,
+  "verbreitet": 4018,
+  "gedruckt": 3428,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Westfälische Medien Solutions Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf"
+  },
+  {
+   "titel": "Zeitungsgruppe Münsterland Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.zgm-muensterland.de/wp-content/uploads/2026/12/ZGM_Mediadaten_2027_20261119.pdf"
+  },
+  {
+   "titel": "Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+   "gueltig_ab": "2026-12-24",
+   "url": "https://e-paper.wn.de/titles/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://e-paper.wn.de/titles/wnahlen/11836",
+   "was": "Erscheint aktuell, Titelkopf vom 24.12.2026"
+  },
+  {
+   "url": "https://www.wn.de/service/impressum",
+   "was": "Verlag laut Impressum"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/04_16_2026_Rheinische_Post_WMH.html",
+   "was": "Freigabe der Übernahme durch die Rheinische Post Mediengruppe"
+  },
+  {
+   "url": "https://www.rheinischepostmediengruppe.de/ueber-uns/historie",
+   "was": "Übernahme 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ahlener_Zeitung",
+   "was": "Gründung, Geschichte, Verlag"
+  }
+ ],
+ "notiz": "Im großen Titelkopf steht Westfälische Nachrichten, darunter „Ahlener Zeitung, für Ahlen, Dolberg, Vorhelm“. Herausgeber ist nach Wikipedia seit 2010 Aschendorff, nicht mehr der Verlag E. Sommer.",
+ "ivw": ["990"],
+ "ivw_notiz": "In der IVW-Liste heißt die Belegung „WN Ahlen (10200)“."
+}

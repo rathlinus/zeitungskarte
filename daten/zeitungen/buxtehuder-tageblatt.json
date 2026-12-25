@@ -1,0 +1,81 @@
+{
+ "id": "buxtehuder-tageblatt",
+ "name": "Buxtehuder Tageblatt",
+ "art": "kopfblatt",
+ "gehoert_zu": "stader-tageblatt",
+ "mantel": {
+  "von": "nordsee-zeitung",
+  "text": "Überregionale Seiten von der Redaktionsgemeinschaft Nordsee bei der Nordsee-Zeitung in Bremerhaven"
+ },
+ "verlag": "Zeitungsverlag Krause GmbH & Co. KG",
+ "gruppe": "Verlegerfamilie Krause",
+ "sitz": {
+  "ort": "Buxtehude",
+  "ags": "03359010"
+ },
+ "website": "https://www.tageblatt.de/Nachrichten/Buxtehude",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1854,
+ "geschichte": "Die Zeitung erschien erstmals am 1. April 1854 als Buxtehuder Wochenblatt. Später kaufte sie der Verlag des Stader Tageblatts.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100912",
+   "kern": ["03359003", "03359006", "03359010", "03359037"],
+   "rand": ["03353026"],
+   "auflage": {
+    "verkauft": 6068,
+    "verbreitet": 6306,
+    "gedruckt": 5509,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, gemeinsam mit dem Altländer Tageblatt"
+   },
+   "beleg": [
+    {
+     "titel": "Tageblatt Preisliste Nr. 73",
+     "url": "https://www.tageblatt.de/Uploads/Anzeigen/Preisliste/mediadaten-preisliste-tageblatt-2027.pdf",
+     "seite": 14,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt Buxtehuder und Altländer Tageblatt als eine Fläche. Jork ist dem Altländer Tageblatt zugeordnet. Neu Wulmstorf liegt im auslaufenden Farbrand der Karte."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6068,
+  "verbreitet": 6306,
+  "gedruckt": 5509,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, gemeinsam mit dem Altländer Tageblatt"
+ },
+ "mediadaten": [
+  {
+   "titel": "Tageblatt Preisliste Nr. 73",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.tageblatt.de/Uploads/Anzeigen/Preisliste/mediadaten-preisliste-tageblatt-2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.tageblatt.de/Verlag/wir-ueber-uns",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Stader_Tageblatt",
+   "was": "Mantel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "ivw": ["1012"],
+ "ivw_notiz": "Die IVW weist Buxtehuder und Altländer Tageblatt gemeinsam aus."
+}

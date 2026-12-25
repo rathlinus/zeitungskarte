@@ -1,0 +1,136 @@
+{
+ "id": "schweriner-volkszeitung",
+ "name": "Schweriner Volkszeitung",
+ "weitere_namen": ["Zeitung für die Landeshauptstadt"],
+ "kuerzel": "SVZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "nordkurier",
+  "text": "Seit April 2024 publizistische Einheit mit dem Nordkurier; die überregionalen Seiten sind weitgehend dieselben"
+ },
+ "verlag": "Nordkurier Mediengruppe GmbH & Co. KG",
+ "gruppe": "SV Gruppe (Schwäbischer Verlag)",
+ "sitz": {
+  "ort": "Schwerin",
+  "ags": "13004000"
+ },
+ "website": "https://www.nordkurier.de/regional/schwerin/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Dienstag bis Sonntag gedruckt, zugestellt am Vorabend; montags nur als E-Paper",
+  "nur_epaper": ["Mo"]
+ },
+ "gegruendet": 1946,
+ "geschichte": "Erschien zuerst am 10. April 1946 als „Landes-Zeitung“ der SED und heißt seit August 1952 Schweriner Volkszeitung. 1991 kaufte Burda die Zeitung, 2005 der Schleswig-Holsteinische Zeitungsverlag, 2016 kam sie zur NOZ-Gruppe. Seit Januar 2024 gehört sie zum Schwäbischen Verlag.",
+ "format": "Berliner Format (Satzspiegel 281,5 × 439 mm)",
+ "ausgaben": [
+  {
+   "id": "schwerin",
+   "name": "Schwerin und Umland",
+   "belegung": "100677",
+   "kern": ["13004000", "13074001", "13074012", "13074014", "13074015", "13074025", "13074038", "13074048", "13074062", "13074075", "13074088", "13076005", "13076007", "13076023", "13076024", "13076025", "13076029", "13076033", "13076036", "13076044", "13076063", "13076071", "13076080", "13076082", "13076086", "13076107", "13076112", "13076113", "13076117", "13076118", "13076121", "13076130", "13076133", "13076134", "13076140", "13076141", "13076147", "13076154", "13076158", "13076163"],
+   "teile": [
+    {
+     "gemeinde": "13076038",
+     "teil": "Ruthenbeck"
+    }
+   ],
+   "auflage": {
+    "verkauft": 8927,
+    "verbreitet": 9087,
+    "gedruckt": 8033,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3. Quartal 2026, Schweriner Volkszeitung Schwerin, Mo-Sa; darin 1.801 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
+     "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2026",
+     "url": "https://a.storyblok.com/f/293255839257592/x/42ffec4cb6/agentur-pl-nordkurier-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 50 Nordkurier und SVZ 2025",
+     "url": "https://www.nordkurier-mediengruppe.de/wp-content/uploads/2025/03/Preisliste-NK_SVZ_2025.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
+     "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+     "seite": 5,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet stammt aus der Karte der Preisliste 2027. Weil deren Bild klein ist, wurden die Grenzen an der größeren, inhaltsgleichen Karte der Preisliste 2025 gemessen und auf die Gemeindegrenzen eingepasst. Die übrigen Lokalausgaben haben eigene Namen und eigene Einträge. Bei Hoort und Alt Zachun verdeckt ein Schriftzug die Grenze. Nach der Zeichnung aus der Preisliste 2026 gehören beide zum Hagenower Kreisblatt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 30282,
+  "verbreitet": 31039,
+  "gedruckt": 28961,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Nordkurier Gesamtausgabe West, Mo-Sa; darin 5.197 E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Agenturpreisliste Nr. 52",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf"
+  },
+  {
+   "titel": "Ortspreisliste Nr. 52",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/0f58f56b5d/lokale_ortspreisliste_nordkuriermediengruppe_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 50",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://www.nordkurier-mediengruppe.de/wp-content/uploads/2025/03/Preisliste-NK_SVZ_2025.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 51",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/42ffec4cb6/agentur-pl-nordkurier-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mediasales.sv-gruppe.de/preislisten",
+   "was": "Preislisten 2027"
+  },
+  {
+   "url": "https://epaper.nordkurier.de/titles/",
+   "was": "Aktuelle E-Paper-Ausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.nordkurier.de/regional/mecklenburg-vorpommern/mit-diesem-verfahren-koennen-wir-die-gedruckte-zeitung-auch-in-zehn-jahren-noch-zustellen-4758328",
+   "was": "Umstellung auf Dienstag bis Sonntag und Zustellung am Vorabend"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Schweriner_Volkszeitung",
+   "was": "Geschichte, Eigentümer, Verbreitungsgebiet"
+  },
+  {
+   "url": "https://www.nordkurier.de/regional/schwerin/wo-die-zeitung-von-morgen-entsteht-leser-blicken-hinter-die-kulissen-der-neuen-druckerei-4891416",
+   "was": "Zustellung am Vorabend seit Ende September 2026"
+  },
+  {
+   "url": "https://www.nordkurier.de/regional/schwerin/schwerin/das-sind-wir-die-schweriner-svz-lokalredaktion-im-dienst-fuer-ihre-leser-4917543",
+   "was": "Gebiet der Schweriner Redaktion"
+  }
+ ],
+ "ivw": ["357", "376"],
+ "ivw_notiz": "357 ist die „Nordkurier Gesamtausgabe West“ mit allen Lokalausgaben, Prignitzer und Norddeutschen Neuesten Nachrichten. 376 ist die Ausgabe Schwerin. Die IVW führt die Titel noch als Montag bis Samstag."
+}

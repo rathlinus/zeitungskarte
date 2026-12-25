@@ -1,0 +1,99 @@
+{
+ "id": "pforzheimer-kurier",
+ "name": "Pforzheimer Kurier",
+ "art": "kopfblatt",
+ "gehoert_zu": "badische-neueste-nachrichten",
+ "mantel": {
+  "von": "badische-neueste-nachrichten",
+  "text": "Überregionaler Teil der Badischen Neuesten Nachrichten"
+ },
+ "verlag": "Badische Neueste Nachrichten Badendruck GmbH",
+ "gruppe": "Badische Neueste Nachrichten Badendruck",
+ "sitz": {
+  "ort": "Pforzheim",
+  "ags": "08231000"
+ },
+ "website": "https://bnn.de/pforzheim",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1948,
+ "geschichte": "Der Titel erscheint seit August 1948 und löste die Pforzheimer Ausgabe der Badischen Neuesten Nachrichten ab. Der Pforzheimer Anzeiger ging in ihm auf.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "150",
+   "kern": ["08231000", "08235065", "08235073", "08236004", "08236011", "08236013", "08236030", "08236031", "08236043", "08236044", "08236046", "08236050", "08236062", "08236065", "08236068", "08236070", "08236071", "08236072", "08236073", "08236074", "08236075", "08236076"],
+   "teile": [
+    {
+     "gemeinde": "08236040",
+     "teil": "Enzberg"
+    }
+   ],
+   "auflage": {
+    "verkauft": 2839,
+    "verbreitet": 2940,
+    "gedruckt": 2596,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 78b Print und Digital 2027",
+     "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet BNN mit Auflage",
+     "url": "https://service.bnn.de/wp-content/uploads/2023/12/Verbreitungsgebiet_BNN_mit_Auflage.pdf",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Von Mühlacker nennt die Karte nur Enzberg. Auf bnn.de gibt es auch Meldungen aus Sternenfels und Mönsheim, die Karte nennt beide nicht."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 2466,
+  "verbreitet": 2566,
+  "stand": "2025-Q2",
+  "beleg": "Preisliste Nr. 78b, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 78b, Print und Digital 2027",
+   "gueltig_ab": "2027-02-01",
+   "url": "https://service.bnn.de/wp-content/uploads/2026/12/BNN_Preisliste_78b_Print_und_Digital_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 78, Print und Digital 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://service.bnn.de/wp-content/uploads/2025/09/BNN_Preisliste_78_2026_Print_und_Digital.pdf"
+  },
+  {
+   "titel": "Verbreitungsgebiet BNN mit Auflage",
+   "url": "https://service.bnn.de/wp-content/uploads/2023/12/Verbreitungsgebiet_BNN_mit_Auflage.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ld.zdb-services.de/resource/383486-4",
+   "was": "Beginn und Vorgänger"
+  },
+  {
+   "url": "https://service.bnn.de/geschaeftsstellen",
+   "was": "Titelname an der Geschäftsstelle, abgerufen am 25.12.2026"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1656"]
+}

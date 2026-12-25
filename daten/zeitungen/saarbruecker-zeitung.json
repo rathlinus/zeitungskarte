@@ -1,0 +1,294 @@
+{
+ "id": "saarbruecker-zeitung",
+ "name": "Saarbrücker Zeitung",
+ "kuerzel": "SZ",
+ "art": "hauptzeitung",
+ "verlag": "Saarbrücker Zeitung Medienhaus GmbH",
+ "gruppe": "Rheinische Post Mediengruppe",
+ "sitz": {
+  "ort": "Saarbrücken",
+  "ags": "10041100"
+ },
+ "website": "https://www.saarbruecker-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1761,
+ "geschichte": "Die Zeitung geht auf das 1761 gegründete Nassau-Saarbrückische Wochenblatt zurück und heißt seit 1861 Saarbrücker Zeitung. 1969 beschloss der Landtag die Privatisierung, 49 Prozent gingen an Holtzbrinck. Seit 2013 hält die Rheinische Post Mediengruppe 56 Prozent.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "regionalverband-saarbruecken",
+   "name": "Regionalverband Saarbrücken",
+   "belegung": "K100",
+   "kern": ["10041100", "10041511", "10041512", "10041513", "10041514", "10041515", "10041516", "10041517", "10041518", "10041519"],
+   "auflage": {
+    "stand": "2026-Q3",
+    "quelle": "Mediadaten Nr. 75, Seite 25",
+    "mo_fr": 18211,
+    "sa": 19916
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 25,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 30,
+     "art": "liste"
+    },
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 41,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "saarlouis-dillingen",
+   "name": "Saarlouis/Dillingen",
+   "belegung": "210",
+   "kern": ["10044111", "10044112", "10044113", "10044114", "10044115", "10044116", "10044117", "10044118", "10044119", "10044120", "10044121", "10044122", "10044123"],
+   "auflage": {
+    "stand": "2026-Q3",
+    "quelle": "Mediadaten Nr. 75, Seite 25",
+    "mo_fr": 12023,
+    "sa": 13033
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 25,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 30,
+     "art": "liste"
+    },
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 41,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "merzig-wadern",
+   "name": "Merzig-Wadern",
+   "belegung": "300",
+   "kern": ["10042111", "10042112", "10042113", "10042114", "10042115", "10042116", "10042117"],
+   "auflage": {
+    "stand": "2026-Q3",
+    "quelle": "Mediadaten Nr. 75, Seite 25",
+    "mo_fr": 6241,
+    "sa": 6572
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 25,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 30,
+     "art": "liste"
+    },
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 41,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "st-wendel",
+   "name": "St. Wendel",
+   "belegung": "400",
+   "kern": ["10046111", "10046112", "10046113", "10046114", "10046115", "10046116", "10046117", "10046118"],
+   "auflage": {
+    "stand": "2026-Q3",
+    "quelle": "Mediadaten Nr. 75, Seite 25",
+    "mo_fr": 6130,
+    "sa": 6460
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 25,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 30,
+     "art": "liste"
+    },
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 41,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "neunkirchen",
+   "name": "Neunkirchen",
+   "belegung": "500",
+   "kern": ["10043111", "10043112", "10043113", "10043114", "10043115", "10043116", "10043117"],
+   "auflage": {
+    "stand": "2026-Q3",
+    "quelle": "Mediadaten Nr. 75, Seite 25",
+    "mo_fr": 7662,
+    "sa": 8205
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 25,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 30,
+     "art": "liste"
+    },
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 41,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "homburg",
+   "name": "Homburg",
+   "belegung": "610",
+   "kern": ["10045111", "10045114", "10045115"],
+   "auflage": {
+    "stand": "2026-Q3",
+    "quelle": "Mediadaten Nr. 75, Seite 25",
+    "mo_fr": 4026,
+    "sa": 4249
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 25,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 30,
+     "art": "liste"
+    },
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 41,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "st-ingbert",
+   "name": "St. Ingbert",
+   "belegung": "620",
+   "kern": ["10045112", "10045113", "10045116", "10045117"],
+   "teile": [
+    {
+     "gemeinde": "10041100",
+     "teil": "Ensheim"
+    }
+   ],
+   "auflage": {
+    "stand": "2026-Q3",
+    "quelle": "Mediadaten Nr. 75, Seite 25",
+    "mo_fr": 5634,
+    "sa": 6067
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 25,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 30,
+     "art": "liste"
+    },
+    {
+     "titel": "Mediadaten Saarbrücker Zeitung Nr. 75",
+     "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+     "seite": 41,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Saarbrücker Stadtteil Ensheim steht in der Beilagenliste bei dieser Ausgabe (100 Abonnenten), in der Beschreibung des Regionalverbands ebenfalls bei Saarbrücken."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nr. 75",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf"
+  },
+  {
+   "titel": "Preisliste Privatanzeigen Nr. 31",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/305/3048407_bc97ca2ffee4953f6f1357493b789a45.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://leserservice.saarbruecker-zeitung.de/data/file/default/308/3070529_c14d09146d74878ae1fdb377ff481115.pdf",
+   "was": "Ausgaben, Karte, Ortslisten und Auflage 2027"
+  },
+  {
+   "url": "https://www.saarbruecker-zeitung.de/info/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Saarbr%C3%BCcker_Zeitung",
+   "was": "Gründung, Vorläufer, Gesellschafter, Format"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  }
+ ],
+ "notiz": "Buchbar sind auch die Kombinationen Saarland West (K230: 210 und 300) und Saarland Ost (K850: 400, 500, 610, 620 und Pfälzischer Merkur).",
+ "ivw": ["12813"],
+ "ivw_notiz": "Saarlandausgabe ohne den Pfälzischen Merkur. Die Gesamtausgabe mit dem Merkur hat die IVW-Nummer 1272."
+}

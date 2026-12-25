@@ -1,0 +1,349 @@
+{
+ "id": "saechsische-zeitung",
+ "name": "Sächsische Zeitung",
+ "kuerzel": "SZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Partner im RedaktionsNetzwerk Deutschland (Madsack), Landespolitik und Wirtschaft in Sachsen gemeinsam mit der Leipziger Volkszeitung"
+ },
+ "verlag": "DDV Mediengruppe GmbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Dresden",
+  "ags": "14612000"
+ },
+ "website": "https://www.saechsische.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erschien erstmals am 13. April 1946 und war bis 1989 Organ der SED im Raum Dresden. 1991 wurde der Verlag privatisiert, danach gehörte er mehrheitlich Gruner + Jahr und später Bertelsmann. Seit dem 1. Mai 2024 gehört er zu Madsack.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "dresden",
+   "name": "Dresden",
+   "belegung": "SDDP / ZIS 105837",
+   "kern": ["14612000"],
+   "auflage": {
+    "verkauft": 26022,
+    "verbreitet": 28875,
+    "stand": "2026-Q3",
+    "quelle": "Berechnet aus IVW 3/2026: Dresden Stadt Plus / Radeberg (ZIS 105837) abzüglich Radeberg-Rödertal (101123) und Dresdner Neueste Nachrichten (100398)"
+   },
+   "beleg": [
+    {
+     "titel": "Saechsische Zeitung Karte Dresden-Radeberg",
+     "url": "https://dresden.2027.mediadaten.online/wp-content/uploads/sites/23/2024/11/karte-sz-dresden-radeberg-plus.svg",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter. Buchbar nur zusammen mit Radeberg und den Dresdner Neuesten Nachrichten."
+  },
+  {
+   "id": "radeberg-roedertal",
+   "name": "Radeberg-Rödertal",
+   "belegung": "SRABG / ZIS 101123",
+   "kern": ["14625010", "14625430", "14625480", "14625600"],
+   "auflage": {
+    "verkauft": 2509,
+    "verbreitet": 2562,
+    "gedruckt": 2192,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 101123"
+   },
+   "beleg": [
+    {
+     "titel": "Saechsische Zeitung Karte Radeberg-Roedertal",
+     "url": "https://dresden.2027.mediadaten.online/wp-content/uploads/sites/23/2024/11/karte-sz-radeberg.svg",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter."
+  },
+  {
+   "id": "freital-dippoldiswalde",
+   "name": "Freital/Dippoldiswalde",
+   "belegung": "SDIFR / ZIS 105835",
+   "kern": ["14628010", "14628050", "14628060", "14628090", "14628110", "14628130", "14628150", "14628170", "14628205", "14628220", "14628300", "14628400", "14628410"],
+   "auflage": {
+    "verkauft": 7803,
+    "verbreitet": 7975,
+    "gedruckt": 6591,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 105835"
+   },
+   "beleg": [
+    {
+     "titel": "Saechsische Zeitung Karte Freital-Dippoldiswalde",
+     "url": "https://dresden.2027.mediadaten.online/wp-content/uploads/sites/23/2024/11/karte-sz-freital-dippoldiswalde.svg",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter."
+  },
+  {
+   "id": "meissen-radebeul",
+   "name": "Meißen/Radebeul",
+   "belegung": "SMERL / ZIS 105833",
+   "kern": ["14627010", "14627020", "14627080", "14627100", "14627130", "14627140", "14627150", "14627170", "14627180", "14627210", "14627220", "14627310"],
+   "teile": [
+    {
+     "gemeinde": "14627260",
+     "teil": "Ibanitz"
+    }
+   ],
+   "auflage": {
+    "verkauft": 9592,
+    "verbreitet": 9841,
+    "gedruckt": 8122,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 105833"
+   },
+   "beleg": [
+    {
+     "titel": "Saechsische Zeitung Karte Meissen-Radebeul",
+     "url": "https://dresden.2027.mediadaten.online/wp-content/uploads/sites/23/2024/11/karte-sz-meissen-radebeul.svg",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt. Die Karte ist vereinfacht gezeichnet. Einzelne Orte direkt an der Gebietsgrenze lassen sich daraus nicht sicher zuordnen."
+  },
+  {
+   "id": "riesa-grossenhain",
+   "name": "Riesa/Großenhain",
+   "belegung": "SRIGR / ZIS 105481",
+   "kern": ["14627030", "14627040", "14627050", "14627060", "14627070", "14627110", "14627190", "14627200", "14627230", "14627240", "14627250", "14627260", "14627270", "14627290", "14627340", "14627360"],
+   "teile": [
+    {
+     "gemeinde": "14627020",
+     "teil": "Niederlommatzsch"
+    },
+    {
+     "gemeinde": "14627170",
+     "teil": "Großdobritz"
+    }
+   ],
+   "auflage": {
+    "verkauft": 6715,
+    "verbreitet": 6941,
+    "gedruckt": 5755,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 105481"
+   },
+   "beleg": [
+    {
+     "titel": "Saechsische Zeitung Karte Riesa-Grossenhain",
+     "url": "https://dresden.2027.mediadaten.online/wp-content/uploads/sites/23/2024/11/karte-sz-riesa-grossenhain.svg",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt. Die Karte ist vereinfacht gezeichnet. Einzelne Orte direkt an der Gebietsgrenze lassen sich daraus nicht sicher zuordnen."
+  },
+  {
+   "id": "pirna-sebnitz",
+   "name": "Pirna/Sebnitz",
+   "belegung": "SPISE / ZIS 105480",
+   "kern": ["14628020", "14628030", "14628040", "14628070", "14628080", "14628100", "14628140", "14628160", "14628190", "14628210", "14628230", "14628240", "14628250", "14628260", "14628270", "14628310", "14628320", "14628330", "14628340", "14628360", "14628370", "14628380", "14628390"],
+   "auflage": {
+    "verkauft": 8999,
+    "verbreitet": 9194,
+    "gedruckt": 7664,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 105480"
+   },
+   "beleg": [
+    {
+     "titel": "Saechsische Zeitung Karte Pirna-Sebnitz",
+     "url": "https://dresden.2027.mediadaten.online/wp-content/uploads/sites/23/2024/11/karte-sz-pirna-sebnitz.svg",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter."
+  },
+  {
+   "id": "bautzen-bischofswerda-kamenz",
+   "name": "Bautzen/Bischofswerda/Kamenz",
+   "belegung": "SBABK / ZIS 105834",
+   "kern": ["14625020", "14625030", "14625040", "14625060", "14625080", "14625090", "14625100", "14625110", "14625130", "14625140", "14625150", "14625160", "14625170", "14625180", "14625190", "14625200", "14625220", "14625230", "14625250", "14625270", "14625280", "14625290", "14625300", "14625320", "14625340", "14625350", "14625360", "14625370", "14625380", "14625390", "14625410", "14625420", "14625440", "14625450", "14625460", "14625470", "14625490", "14625500", "14625510", "14625525", "14625530", "14625550", "14625560", "14625580", "14625590", "14625610", "14625630"],
+   "auflage": {
+    "verkauft": 13881,
+    "verbreitet": 14362,
+    "gedruckt": 11765,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 105834"
+   },
+   "beleg": [
+    {
+     "titel": "Saechsische Zeitung Karte Bautzen-Bischofswerda-Kamenz",
+     "url": "https://dresden.2027.mediadaten.online/wp-content/uploads/sites/23/2024/11/karte-sz-bautzen-bischofswerda-kamenz.svg",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter. Der Bernsdorfer Ortsteil Heide liegt in der Karte im Gebiet Hoyerswerda."
+  },
+  {
+   "id": "loebau-zittau",
+   "name": "Löbau/Zittau",
+   "belegung": "SLOZI / ZIS 105479",
+   "kern": ["14626020", "14626030", "14626050", "14626070", "14626085", "14626140", "14626150", "14626170", "14626180", "14626210", "14626245", "14626270", "14626280", "14626290", "14626310", "14626350", "14626390", "14626400", "14626410", "14626420", "14626430", "14626470", "14626500", "14626510", "14626530", "14626610"],
+   "teile": [
+    {
+     "gemeinde": "14626450",
+     "teil": "Zoblitz, Obersohland"
+    }
+   ],
+   "auflage": {
+    "verkauft": 8872,
+    "verbreitet": 9028,
+    "gedruckt": 7809,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 105479"
+   },
+   "beleg": [
+    {
+     "titel": "Saechsische Zeitung Karte Loebau-Zittau",
+     "url": "https://dresden.2027.mediadaten.online/wp-content/uploads/sites/23/2024/11/karte-sz-loebau-zittau.svg",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter."
+  },
+  {
+   "id": "goerlitz-niesky",
+   "name": "Görlitz/Niesky",
+   "belegung": "SGONI / ZIS 102925",
+   "kern": ["14626110", "14626160", "14626190", "14626200", "14626230", "14626240", "14626300", "14626320", "14626330", "14626370", "14626440", "14626450", "14626480", "14626520", "14626570", "14626580"],
+   "auflage": {
+    "verkauft": 7391,
+    "verbreitet": 7645,
+    "gedruckt": 6195,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 102925"
+   },
+   "beleg": [
+    {
+     "titel": "Saechsische Zeitung Karte Goerlitz-Niesky",
+     "url": "https://dresden.2027.mediadaten.online/wp-content/uploads/sites/23/2024/11/karte-sz-goerlitz-niesky.svg",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter."
+  },
+  {
+   "id": "weisswasser",
+   "name": "Weißwasser",
+   "belegung": "SHOWE / ZIS 105482",
+   "kern": ["14626010", "14626060", "14626100", "14626120", "14626250", "14626260", "14626460", "14626490", "14626560", "14626590", "14626600"],
+   "beleg": [
+    {
+     "titel": "Saechsische Zeitung Karte Hoyerswerda-Weisswasser",
+     "url": "https://dresden.2027.mediadaten.online/wp-content/uploads/sites/23/2024/11/karte-sz-hoyerswerda-weisswasser.svg",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Saechsische Zeitung E-Paper Ausgabenliste",
+     "url": "https://epaper.saechsische.de/ausgaben/",
+     "seite": 1,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter. Die Karte zeigt Hoyerswerda und Weißwasser als eine Fläche. Getrennt wurde an der Grenze der Landkreise Bautzen und Görlitz, weil der Verlag zwei Ausgaben herausgibt und Weißwasser auf seiner Website im Landkreis Görlitz führt. Eine einzelne Auflage weist die IVW nicht aus, die Beilagenliste 2026 nennt 850 Exemplare von Montag bis Freitag und 985 am Samstag."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 99289,
+  "verbreitet": 104197,
+  "stand": "2026-Q3",
+  "beleg": "Berechnet aus IVW 3/2026: Gesamt Plus (ZIS 105323) abzüglich Dresdner Neueste Nachrichten (100398), einschließlich Döbelner Anzeiger und Hoyerswerdaer Tageblatt"
+ },
+ "mediadaten": [
+  {
+   "titel": "Sächsische Zeitung, Ausgabenübersicht 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/angebote/saechsische-zeitung/"
+  },
+  {
+   "titel": "Preisliste 2027, Gesamt Plus",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/ausgaben/saechsische-zeitung-gesamt-plus/"
+  },
+  {
+   "titel": "Prospektbeilagen, Preise 2027 und Auflagen 2026",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/startseite/prospektbeilagen-tageszeitung-preise-und-auflagen/"
+  },
+  {
+   "titel": "Preisliste 2027, Dresden Stadt Plus / Radeberg",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/ausgaben/saechsische-zeitung-dresden-stadt-plus-radeberg/"
+  },
+  {
+   "titel": "Preisliste 2027, Hoyerswerda/Weißwasser",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/ausgaben/saechsische-zeitung-hoyerswerda-weisswasser/"
+  },
+  {
+   "titel": "Karte Gesamt Plus, Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/wp-content/uploads/sites/23/2024/11/karte-sz-gesamt-plus.svg"
+  },
+  {
+   "titel": "Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://dresden.2027.mediadaten.online/startseite/leistungsdaten-tageszeitungen/verlagsangaben/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://dresden.2027.mediadaten.online/startseite/leistungsdaten-tageszeitungen/verlagsangaben/",
+   "was": "Verlag, Erscheinungsweise"
+  },
+  {
+   "url": "https://epaper.saechsische.de/ausgaben/",
+   "was": "Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/S%C3%A4chsische_Zeitung",
+   "was": "Gründung, Geschichte, Zusammenarbeit mit der Leipziger Volkszeitung"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/DDV_Mediengruppe",
+   "was": "Gesellschafter"
+  },
+  {
+   "url": "https://archiv.nw-ihk.de/2024/04/madsack-sachsen/",
+   "was": "Verkauf an die Gesellschafter der Celleschen Zeitung zum 1. Mai 2024"
+  }
+ ],
+ "notiz": "Eigene Einträge haben die Ausgaben mit eigenem Titel: Döbelner Anzeiger und Hoyerswerdaer Tageblatt.",
+ "ivw": ["11672"],
+ "ivw_notiz": "Die Einheit Gesamt Plus (109.117 verkaufte Exemplare) enthält auch die Dresdner Neuesten Nachrichten (2699), dazu die eigenen Ausgaben Döbelner Anzeiger und Hoyerswerdaer Tageblatt. Die Döbelner Allgemeine Zeitung ist nach der Summe der Einzelausgaben nicht enthalten."
+}

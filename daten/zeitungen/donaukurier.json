@@ -1,0 +1,162 @@
+{
+ "id": "donaukurier",
+ "name": "Donaukurier",
+ "kuerzel": "DK",
+ "art": "hauptzeitung",
+ "verlag": "Donaukurier GmbH",
+ "gruppe": "Mediengruppe Bayern",
+ "sitz": {
+  "ort": "Ingolstadt",
+  "ags": "09161000"
+ },
+ "website": "https://www.donaukurier.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Die erste Ausgabe erschien am 11. Dezember 1945. Seit 2016 gehört die Zeitung zur Verlagsgruppe Passau, heute Mediengruppe Bayern.",
+ "ausgaben": [
+  {
+   "id": "ingolstadt",
+   "name": "Hauptausgabe Ingolstadt",
+   "belegung": "01",
+   "kern": ["09161000", "09176116", "09176118", "09176124", "09176126", "09176129", "09176131", "09176139", "09176143", "09176147", "09176150", "09176153", "09176161", "09176167", "09186113", "09186116", "09186137", "09186139", "09186147", "09186158"],
+   "auflage": {
+    "verbreitet": 19416,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 67, Seite 6 (IVW II/2026, Montag bis Samstag); einschließlich der Ausgabe Neuburg"
+   },
+   "beleg": [
+    {
+     "titel": "Donaukurier Preisliste Nr. 67",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PL_DK_Nr67_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Donaukurier Preisliste Nr. 67",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PL_DK_Nr67_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Portfolio Mediengruppe Bayern 2026",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf",
+     "seite": 8,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Vohburg, Münchsmünster und Ernsgaden sind auf der Karte schraffiert: Dort gibt es auch den Pfaffenhofener Kurier."
+  },
+  {
+   "id": "neuburg",
+   "name": "Donaukurier Neuburg",
+   "kern": ["09185118", "09185139", "09185140", "09185149", "09185163", "09185168"],
+   "beleg": [
+    {
+     "titel": "Donaukurier Preisliste Nr. 67",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PL_DK_Nr67_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Donaukurier Preisliste Nr. 67",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PL_DK_Nr67_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Portfolio Mediengruppe Bayern 2026",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf",
+     "seite": 8,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.donaukurier.de/service/zeitungstitel/donaukurier-neuburg",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Eigene Ausgabe im E-Paper, in der Preisliste Teil der Belegung 01. Zugeordnet sind die Gemeinden des Landkreises Neuburg-Schrobenhausen aus der Belegung 01, denn laut Verlag berichtet die Ausgabe aus dem nördlichen Teil dieses Landkreises."
+  },
+  {
+   "id": "beilngries-riedenburg",
+   "name": "Ausgabe Beilngries-Riedenburg",
+   "belegung": "05",
+   "kern": ["09176112", "09176114", "09273164", "09373121"],
+   "auflage": {
+    "verbreitet": 3944,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 67, Seite 6 (IVW II/2026, Montag bis Samstag)"
+   },
+   "beleg": [
+    {
+     "titel": "Donaukurier Preisliste Nr. 67",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PL_DK_Nr67_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Donaukurier Preisliste Nr. 67",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PL_DK_Nr67_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Portfolio Mediengruppe Bayern 2026",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf",
+     "seite": 8,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Verlag nennt auf der Titelseite auch Mindelstetten als Kernort. Auf der Karte gehört Mindelstetten zur Hauptausgabe Ingolstadt."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 66031,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 67, Seite 6 (IVW II/2026, Montag bis Samstag); einschließlich aller Lokalausgaben, der Aichacher Zeitung und 13.677 E-Paper-Flatabos"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 67",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PL_DK_Nr67_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 66a",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Preisliste_DK_Nr66a_2026.pdf"
+  },
+  {
+   "titel": "Portfolio Mediengruppe Bayern 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.donaukurier.de/",
+   "was": "Ausgabe erscheint aktuell (Auswahl im E-Paper, 25.12.2026)"
+  },
+  {
+   "url": "https://www.mediengruppe-bayern.de/mediengruppe/konzernstruktur/donaukurier-gruppe/",
+   "was": "Verlag und Konzern"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=idn%3D019706189",
+   "was": "Titelgeschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://www.mediengruppe-bayern.de/mediengruppe/geschichte/",
+   "was": "Übernahme 2016"
+  }
+ ],
+ "notiz": "Die Aichacher Zeitung ist in der Preisliste die Ausgabe 07 des Donaukurier. Sie hat einen eigenen Eintrag.",
+ "ivw": ["1349"],
+ "ivw_notiz": "Die IVW-Meldung „Donaukurier Gesamt“ enthält auch die Kopfblätter und die Aichacher Zeitung."
+}

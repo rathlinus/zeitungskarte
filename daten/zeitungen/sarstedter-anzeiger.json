@@ -1,0 +1,69 @@
+{
+ "id": "sarstedter-anzeiger",
+ "name": "Sarstedter Anzeiger",
+ "art": "lokalausgabe",
+ "gehoert_zu": "hildesheimer-allgemeine-zeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Gebrüder Gerstenberg GmbH & Co. KG",
+ "gruppe": "Gerstenberg",
+ "sitz": {
+  "ort": "Hildesheim",
+  "ags": "03254021"
+ },
+ "website": "https://www.hildesheimer-allgemeine.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Hildesheimer Allgemeinen Zeitung für Sarstedt.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Sarstedter Anzeiger",
+   "belegung": "400",
+   "kern": ["03254028"],
+   "auflage": {
+    "verbreitet": 1122,
+    "stand": "2025-Q3",
+    "quelle": "Mediadaten Nr. 67, Seite 4"
+   },
+   "beleg": [
+    {
+     "titel": "Hildesheimer Allgemeine Zeitung Mediadaten Nr. 67 Fassung 3",
+     "url": "https://www.hildesheimer-allgemeine.de/fileadmin/content/documents/vermarktung/HAZ_Mediadaten_2026_3.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 1122,
+  "stand": "2025-Q3",
+  "beleg": "Mediadaten Nr. 67, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "Hildesheimer Allgemeine Zeitung Mediadaten Nr. 67 Fassung 3",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.hildesheimer-allgemeine.de/fileadmin/content/documents/vermarktung/HAZ_Mediadaten_2026_3.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.hildesheimer-allgemeine.de/fileadmin/content/documents/vermarktung/HAZ_Mediadaten_2026_3.pdf",
+   "was": "Ausgabe, Auflage und Gebiet"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Gründungsjahr nicht gefunden.",
+ "ivw": ["3152"]
+}

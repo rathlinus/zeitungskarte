@@ -1,0 +1,114 @@
+{
+ "id": "germersheimer-rundschau",
+ "name": "Germersheimer Rundschau",
+ "art": "lokalausgabe",
+ "gehoert_zu": "die-rheinpfalz",
+ "mantel": {
+  "von": "die-rheinpfalz",
+  "text": "Überregionale Seiten der Rheinpfalz aus Ludwigshafen"
+ },
+ "verlag": "RHEINPFALZ Verlag und Druckerei GmbH & Co. KG",
+ "gruppe": "Medien Union (Ludwigshafen)",
+ "sitz": {
+  "ort": "Germersheim",
+  "ags": "07334007"
+ },
+ "website": "https://www.rheinpfalz.de/lokal/kreis-germersheim.html",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 2020,
+ "geschichte": "Lange war die Germersheimer Rundschau ein Lokalteil im Pfälzer Tageblatt. Seit Mai 2020 wird sie als 13. Ausgabe der Rheinpfalz gedruckt, mit den Germersheimer Seiten vorn.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Germersheimer Rundschau",
+   "kern": ["07334001", "07334002", "07334004", "07334005", "07334006", "07334007", "07334008", "07334009", "07334011", "07334012", "07334013", "07334014", "07334015", "07334016", "07334018", "07334020", "07334021", "07334022", "07334023", "07334024", "07334025", "07334027", "07334030", "07334031", "07334032", "07334033", "07334034", "07334036", "07334501"],
+   "beleg": [
+    {
+     "titel": "Germersheim ganz vorne: 13. Ausgabe",
+     "url": "https://www.rheinpfalz.de/lokal/kreis-germersheim_artikel,-germersheim-ganz-vorne-_arid,5062291.html",
+     "seite": 1,
+     "art": "text"
+    },
+    {
+     "titel": "Die Rheinpfalz Verbreitungskarte 2026",
+     "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2025/12/RHEINPFALZ-Verbreitungskarte-2026.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Die Rheinpfalz Beilagen-Belegungskarte 2026",
+     "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/04/BBE-Verbreitungskarte_gueltig-ab-April-2026.pdf",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Laut Verlag bekommen die Abonnenten im Landkreis Germersheim diese Ausgabe. Auf den Karten ist sie nicht eingezeichnet, sie gehört dort zum Pfälzer Tageblatt. Das Gebiet ist der Teil des Landkreises, der auf den Karten zum Pfälzer Tageblatt zählt. Lingenfeld und Schwegenheim liegen dort bei der Speyerer Rundschau."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Artikel zum Start der 13. Ausgabe",
+   "url": "https://www.rheinpfalz.de/lokal/kreis-germersheim_artikel,-germersheim-ganz-vorne-_arid,5062291.html"
+  },
+  {
+   "titel": "E-Paper: Liste der Lokalausgaben",
+   "url": "https://epaper.rheinpfalz.de/"
+  },
+  {
+   "titel": "Verbreitungskarte 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2025/12/RHEINPFALZ-Verbreitungskarte-2026.pdf"
+  },
+  {
+   "titel": "Beilagen-Belegungskarte ab April 2026",
+   "gueltig_ab": "2026-04-01",
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/04/BBE-Verbreitungskarte_gueltig-ab-April-2026.pdf"
+  },
+  {
+   "titel": "Ortsliste der Lokalausgaben (Stand November 2022)",
+   "url": "https://www.rheinpfalz.de/REST/frontend/download/b2IvNDAwMC8yMDAwMDMyXzFfb3J0c2xpc3RlLnBkZg,,/ortsliste.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2025/12/RHEINPFALZ-Verbreitungskarte-2026.pdf",
+   "was": "Verbreitungskarte mit den zwölf Lokalausgaben (Stand Januar 2026)"
+  },
+  {
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/04/BBE-Verbreitungskarte_gueltig-ab-April-2026.pdf",
+   "was": "Orte je Lokalausgabe und Beilagengebiet"
+  },
+  {
+   "url": "https://www.rheinpfalz.de/REST/frontend/download/b2IvNDAwMC8yMDAwMDMyXzFfb3J0c2xpc3RlLnBkZg,,/ortsliste.pdf",
+   "was": "Zuordnung der Orte zu den Lokalausgaben"
+  },
+  {
+   "url": "https://epaper.rheinpfalz.de/",
+   "was": "Lokalausgabe erscheint aktuell (25.12.2026)"
+  },
+  {
+   "url": "https://www.rheinpfalz.de/impressum.html",
+   "was": "Verlag und Herausgeber"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  },
+  {
+   "url": "https://www.rheinpfalz.de/lokal/kreis-germersheim_artikel,-germersheim-ganz-vorne-_arid,5062291.html",
+   "was": "Start der eigenen Ausgabe im Mai 2020, Empfänger im Landkreis Germersheim"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1209907666",
+   "was": "Bestandsnachweis ab 7. Mai 2020"
+  }
+ ],
+ "notiz": "Die Ausgabe steht im E-Paper-Angebot des Verlags als eigener Titel.",
+ "ivw_notiz": "Die IVW und der Verlag weisen die Ausgabe nicht einzeln aus. Ihre Exemplare sind in der Zahl des Pfälzer Tageblatts enthalten (IVW-Nummer 1569)."
+}

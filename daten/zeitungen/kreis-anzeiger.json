@@ -1,0 +1,91 @@
+{
+ "id": "kreis-anzeiger",
+ "name": "Kreis-Anzeiger",
+ "weitere_namen": ["Kreis-Anzeiger für Wetterau und Vogelsberg"],
+ "kuerzel": "KA",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "giessener-allgemeine",
+  "text": "Überregionale Seiten wie in der Gießener Allgemeinen (Titelseiten vom 24. Dezember 2026)"
+ },
+ "verlag": "Verlag Wetterau und Vogelsberg GmbH",
+ "gruppe": "Mittelhessische Druck- und Verlagshaus (MDV), mit der Ippen-Gruppe verbunden",
+ "sitz": {
+  "ort": "Nidda",
+  "ags": "06440016"
+ },
+ "website": "https://www.kreis-anzeiger.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1792,
+ "geschichte": "Die Zeitung wurde 1792 gegründet und bis etwa 1957 in Büdingen gedruckt. Seit Oktober 2021 gehört sie zum Verlag der Gießener Allgemeinen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06440001", "06440004", "06440009", "06440010", "06440011", "06440013", "06440014", "06440016", "06440019", "06440020", "06535016"],
+   "auflage": {
+    "verkauft": 7139,
+    "verbreitet": 7306,
+    "gedruckt": 6779,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Tageszeitungen 2026 (Stand Oktober)",
+     "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf",
+     "seite": 25,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.kreis-anzeiger.de/lokales/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Fläche von Schotten reicht auf der Karte etwas nach Ulrichstein hinein. Da der Ort dort nicht genannt ist, gilt das als Ungenauigkeit der Karte. Die Website führt auch Echzell und Florstadt, die auf der Karte außerhalb liegen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7139,
+  "verbreitet": 7306,
+  "gedruckt": 6779,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Kreis-Anzeiger, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Tageszeitungen 2026, Stand Oktober",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.kreis-anzeiger.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.kreis-anzeiger.de/epaper/ausgaben/",
+   "was": "Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis-Anzeiger_(Wetterau_und_Vogelsberg)",
+   "was": "Gründung, Eigentümer"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Gie%C3%9Fener_Anzeiger",
+   "was": "Übernahme 2021"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "ivw": ["1421"]
+}

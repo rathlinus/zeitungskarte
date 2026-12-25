@@ -1,0 +1,100 @@
+{
+ "id": "geislinger-zeitung",
+ "name": "Geislinger Zeitung",
+ "kuerzel": "GZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "suedwest-presse",
+ "mantel": {
+  "von": "suedwest-presse",
+  "text": "Überregionale Seiten von der Südwest Presse in Ulm"
+ },
+ "verlag": "Geislinger Zeitung Verlagsgesellschaft mbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Geislingen an der Steige",
+  "ags": "08117024"
+ },
+ "website": "https://www.swp.de/lokales/geislingen/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1884,
+ "geschichte": "Die Zeitschriftendatenbank verzeichnet die Geislinger Zeitung ab 1884. Heute ist sie eine Ausgabe der Südwest Presse mit eigenem Verlag in Geislingen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Geislinger Zeitung",
+   "belegung": "20",
+   "kern": ["08117006", "08117007", "08117010", "08117014", "08117016", "08117024", "08117025", "08117031", "08117033", "08117035", "08117058", "08425008", "08425075", "08425084", "08425134"],
+   "auflage": {
+    "verkauft": 7393,
+    "verbreitet": 7411,
+    "gedruckt": 6908,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 65, Seite 5"
+   },
+   "beleg": [
+    {
+     "titel": "Geislinger Zeitung 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/d9ea2c36-43ed-4b83-b518-fd3a52984fd7.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "NWZ Göppingen 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/28aad3d4-36bf-4611-8945-d22977ef8655.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Maßgeblich ist die Karte der eigenen Preisliste. Die Göppinger Liste zeigt Lonsee und Nellingen nicht. Amstetten, Lonsee und Nellingen gehören laut Ulmer Preisliste auch zur Ausgabe Ulm. Der Bad Ditzenbacher Ortsteil Auendorf zählt zur NWZ."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7393,
+  "verbreitet": 7411,
+  "gedruckt": 6908,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 65, Seite 5"
+ },
+ "mediadaten": [
+  {
+   "titel": "Geislinger Zeitung, Preisliste Nr. 53",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/d9ea2c36-43ed-4b83-b518-fd3a52984fd7.pdf"
+  },
+  {
+   "titel": "NWZ Göppingen, Preisliste Nr. 83",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/28aad3d4-36bf-4611-8945-d22977ef8655.pdf"
+  },
+  {
+   "titel": "Partnerverbund Gesamt- und Teilbelegung, Preisliste Nr. 65",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.swp.de/",
+   "was": "aktuelle Ausgabenliste"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCdwest_Presse",
+   "was": "Eigentümer, Geschichte, Verbund"
+  },
+  {
+   "url": "https://www.swp.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3Dgeislinger+and+tit%3Dzeitung",
+   "was": "Titelgeschichte (Zeitschriftendatenbank)"
+  }
+ ],
+ "ivw": ["1071"]
+}

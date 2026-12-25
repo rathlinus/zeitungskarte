@@ -1,0 +1,107 @@
+{
+ "id": "solinger-morgenpost",
+ "name": "Solinger Morgenpost",
+ "kuerzel": "SM",
+ "art": "kopfblatt",
+ "gehoert_zu": "rheinische-post",
+ "mantel": {
+  "von": "rheinische-post",
+  "text": "Überregionale Seiten der Rheinischen Post aus Düsseldorf"
+ },
+ "verlag": "Rheinische Post Verlagsgesellschaft mbH",
+ "gruppe": "Rheinische Post Mediengruppe",
+ "sitz": {
+  "ort": "Solingen",
+  "ags": "05122000"
+ },
+ "website": "https://rp-online.de/nrw/staedte/solingen/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Zeitung ist die Ausgabe der Rheinischen Post in Solingen, die Zeitschriftendatenbank weist sie unter diesem Namen seit 1994 nach. Seit Januar 2019 erscheint sie gemeinsam mit der Remscheider Ausgabe der Bergischen Morgenpost.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Solingen",
+   "belegung": "105305",
+   "kern": ["05122000"],
+   "auflage": {
+    "verkauft": 2151,
+    "verbreitet": 2401,
+    "gedruckt": 2034,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, Solingen und Remscheid zusammen"
+   },
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    },
+    {
+     "url": "https://epaper.rp-online.de/titles/solingermorgenpost/14716",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Belegung SM-RS Solingen-Remscheid, Titelkopf „Solinger/Bergische Morgenpost“ (SG/RS). Remscheid steht bei der Bergischen Morgenpost, weil der Verlag es im E-Paper dort führt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 2151,
+  "verbreitet": 2401,
+  "gedruckt": 2034,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, Solingen und Remscheid zusammen"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027, Preisliste Nr. 91",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf"
+  },
+  {
+   "titel": "Reichweite und Auflagen (Webseite)",
+   "url": "https://rp-media.de/mediadaten/auflagen-und-leser"
+  },
+  {
+   "titel": "Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+   "gueltig_ab": "2026-12-24",
+   "url": "https://epaper.rp-online.de/titles/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.rp-online.de/titles/solingermorgenpost/14716",
+   "was": "Erscheint aktuell, Titelkopf"
+  },
+  {
+   "url": "https://rp-online.de/info/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=idn%3D021957754",
+   "was": "Nachweis der Zeitschriftendatenbank seit 1994"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=idn%3D1174770805",
+   "was": "Gemeinsame Ausgabe mit Remscheid seit 2. Januar 2019"
+  }
+ ],
+ "notiz": "Ein eigenes Gründungsjahr ist nicht belegt.",
+ "ivw": ["1703"],
+ "ivw_notiz": "Die IVW weist Solingen und Remscheid nur gemeinsam aus (SM-RS): 2.151 verkaufte und 2.401 verbreitete Exemplare im 3. Quartal 2026."
+}

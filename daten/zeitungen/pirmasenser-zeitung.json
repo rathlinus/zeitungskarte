@@ -1,0 +1,96 @@
+{
+ "id": "pirmasenser-zeitung",
+ "name": "Pirmasenser Zeitung",
+ "kuerzel": "PZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Woher die überregionalen Seiten kommen, ist nicht belegt. Der Verlag gehört der Rheinpfalz, gedruckt wird im Oggersheimer Druckzentrum in Ludwigshafen."
+ },
+ "verlag": "Adolf Deil GmbH & Co. KG",
+ "gruppe": "Medien Union (Ludwigshafen)",
+ "sitz": {
+  "ort": "Pirmasens",
+  "ags": "07317000"
+ },
+ "website": "https://www.pirmasenser-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1831,
+ "geschichte": "Die Zeitung begann 1831 als Pirmasenser Wochen-Blatt und trägt seit 1884 ihren heutigen Namen. Nach dem Krieg erscheint sie seit dem 1. November 1949 wieder. Seit dem 21. Februar 2022 gehört der Verlag der Rheinpfalz.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["07317000", "07340001", "07340002", "07340003", "07340004", "07340005", "07340006", "07340007", "07340008", "07340009", "07340010", "07340011", "07340012", "07340014", "07340015", "07340016", "07340017", "07340018", "07340019", "07340020", "07340021", "07340022", "07340023", "07340024", "07340025", "07340026", "07340027", "07340028", "07340029", "07340030", "07340031", "07340032", "07340033", "07340034", "07340035", "07340036", "07340037", "07340038", "07340039", "07340040", "07340041", "07340042", "07340043", "07340044", "07340045", "07340047", "07340048", "07340049", "07340050", "07340051", "07340052", "07340053", "07340054", "07340055", "07340057", "07340205", "07340206", "07340207", "07340210", "07340214", "07340215", "07340217", "07340219", "07340220", "07340221", "07340222", "07340224", "07340225", "07340226", "07340501", "07340502"],
+   "auflage": {
+    "verkauft": 6779,
+    "stand": "2025-Q1",
+    "quelle": "Anzeigenpreisliste Nr. 56, Seite 2"
+   },
+   "beleg": [
+    {
+     "titel": "Anzeigenpreisliste Nr. 56",
+     "url": "https://service.pirmasenser-zeitung.de/dokumente/anzeigenpreisliste_56.pdf",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet der PZ, Ortsliste",
+     "url": "https://service.pirmasenser-zeitung.de/verbreitungsgebiet-der-pz/",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Karte und Ortsliste stimmen bis auf den Nordwesten überein: Contwig, Dimbach, Hettenhausen, Knopp-Labach, Obernheim-Kirchenarnbach, Saalstadt, Schauerberg, Steinalben, Wallhalben und Walshausen stehen nur auf der Karte. Contwig und Obernheim-Kirchenarnbach liegen dort genau am Rand."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6779,
+  "stand": "2025-Q1",
+  "beleg": "Anzeigenpreisliste Nr. 56, Seite 2"
+ },
+ "mediadaten": [
+  {
+   "titel": "Anzeigenpreisliste Nr. 56",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://service.pirmasenser-zeitung.de/dokumente/anzeigenpreisliste_56.pdf"
+  },
+  {
+   "titel": "Verbreitungsgebiet der PZ, Ortsliste",
+   "url": "https://service.pirmasenser-zeitung.de/verbreitungsgebiet-der-pz/"
+  },
+  {
+   "titel": "Verbreitungskarte (2022)",
+   "gueltig_ab": "2022-08-01",
+   "url": "https://service.pirmasenser-zeitung.de/wp-content/uploads/2022/08/pz-verbreitungsgebiet.png"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://service.pirmasenser-zeitung.de/dokumente/anzeigenpreisliste_56.pdf",
+   "was": "Verbreitungskarte, Auflage, Verlag"
+  },
+  {
+   "url": "https://service.pirmasenser-zeitung.de/verbreitungsgebiet-der-pz/",
+   "was": "Ortsliste des Verbreitungsgebiets"
+  },
+  {
+   "url": "https://service.pirmasenser-zeitung.de/impressum/",
+   "was": "Verlag, Erscheinen werktäglich, Druckerei"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Pirmasenser_Zeitung",
+   "was": "Gründungsjahr, Namen, Übernahme durch die Rheinpfalz"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  }
+ ],
+ "notiz": "Am Samstag liegt „PZ am Sonntag“ bei. Das Format ist nicht angegeben, der Satzspiegel beträgt 320 × 485 mm. Preisliste Nr. 57 für 2027 war am 25.12.2026 noch nicht online.",
+ "ivw": ["1256"]
+}

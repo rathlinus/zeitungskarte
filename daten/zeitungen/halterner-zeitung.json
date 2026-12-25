@@ -1,0 +1,102 @@
+{
+ "id": "halterner-zeitung",
+ "name": "Halterner Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "ruhr-nachrichten",
+ "mantel": {
+  "von": "ruhr-nachrichten",
+  "text": "Überregionale Seiten der Ruhr Nachrichten"
+ },
+ "verlag": "Verlag Lensing-Wolff GmbH & Co. KG",
+ "gruppe": "Lensing Media",
+ "sitz": {
+  "ort": "Haltern am See",
+  "ags": "05562016"
+ },
+ "website": "https://www.halternerzeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1899,
+ "geschichte": "Vorgänger war der seit 1899 belegte Halterner Anzeiger. 1949 kam die Zeitung zum Verlag Lensing-Wolff und erschien danach als Ausgabe der Ruhr Nachrichten.",
+ "format": "Bis zur Umstellung Satzspiegel 315 x 450 mm, voraussichtlich ab Frühjahr 2027 Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Haltern",
+   "belegung": "4320",
+   "kern": ["05562016"],
+   "rand": ["05558036", "05562012", "05562024"],
+   "auflage": {
+    "verkauft": 5649,
+    "verbreitet": 7450,
+    "gedruckt": 3604,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, mgw Ruhr Nachrichten 4320 Haltern"
+   },
+   "beleg": [
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "mgw Tageszeitungen: Erscheinungsgebiete",
+     "url": "https://mgw.de/tageszeitungen/",
+     "art": "liste"
+    },
+    {
+     "titel": "mgw Preisliste Tageszeitungen national 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-National-2027-final-02122026.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet folgt der Karte der Preisliste 2027, abgeglichen mit den Gemeindegrenzen, sie zeigt nur Haltern. Auf seiner Website nennt der Verlag außerdem „angrenzende Gebiete wie Dorsten, Marl und Olfen“. Dort hat er eigene Ausgaben, deshalb stehen diese Orte als Randgebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 5721,
+  "stand": "2026-Q2",
+  "beleg": "mgw Preisliste regional 2027, Seite 9"
+ },
+ "mediadaten": [
+  {
+   "titel": "mgw Preisliste Tageszeitungen regional Nr. 6a",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf"
+  },
+  {
+   "titel": "mgw Preisliste Tageszeitungen national 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-National-2027-final-02122026.pdf"
+  },
+  {
+   "titel": "mgw Tageszeitungen: Erscheinungsgebiete",
+   "url": "https://mgw.de/tageszeitungen/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Halterner%20Zeitung%22",
+   "was": "Vorgänger"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Lensing_Media",
+   "was": "Verlagsgeschichte"
+  },
+  {
+   "url": "https://www.halternerzeitung.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["5062"]
+}

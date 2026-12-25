@@ -1,0 +1,128 @@
+{
+ "id": "bergische-morgenpost",
+ "name": "Bergische Morgenpost",
+ "kuerzel": "BM",
+ "art": "kopfblatt",
+ "gehoert_zu": "rheinische-post",
+ "mantel": {
+  "von": "rheinische-post",
+  "text": "Überregionale Seiten der Rheinischen Post aus Düsseldorf"
+ },
+ "verlag": "Rheinische Post Verlagsgesellschaft mbH",
+ "gruppe": "Rheinische Post Mediengruppe",
+ "sitz": {
+  "ort": "Wermelskirchen",
+  "ags": "05378032"
+ },
+ "website": "https://rp-online.de/nrw/staedte/wermelskirchen/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Zeitung ist die Ausgabe der Rheinischen Post im Bergischen Land, die Zeitschriftendatenbank weist sie seit 1980 nach. In Remscheid erscheint sie seit Januar 2019 gemeinsam mit der Solinger Morgenpost.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "wermelskirchen-hueckeswagen-radevormwald",
+   "name": "Wermelskirchen, Hückeswagen, Radevormwald",
+   "belegung": "105304",
+   "kern": ["05374016", "05374036", "05378032"],
+   "auflage": {
+    "verkauft": 3477,
+    "verbreitet": 3606,
+    "gedruckt": 3031,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Titelkopf: WK/HU/RA."
+  },
+  {
+   "id": "remscheid",
+   "name": "Remscheid",
+   "belegung": "105305",
+   "kern": ["05120000"],
+   "beleg": [
+    {
+     "titel": "Rheinische Post Mediadaten 2027, Preisliste Nr. 91",
+     "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Rheinische Post, Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://epaper.rp-online.de/titles/",
+     "art": "titelkopf"
+    },
+    {
+     "url": "https://epaper.rp-online.de/titles/bergischemorgenpost/14719",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gemeinsame Ausgabe mit der Solinger Morgenpost, der Titelkopf lautet „Solinger/Bergische Morgenpost“ (SG/RS). Im E-Paper führt der Verlag Remscheid unter der Bergischen Morgenpost und Solingen unter der Solinger Morgenpost, danach ist das Gebiet hier aufgeteilt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3477,
+  "verbreitet": 3606,
+  "gedruckt": 3031,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, ohne Remscheid"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027, Preisliste Nr. 91",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://rp-media.de/file/5932/RP-Mediadaten-2027-Nr.-91.pdf"
+  },
+  {
+   "titel": "Reichweite und Auflagen (Webseite)",
+   "url": "https://rp-media.de/mediadaten/auflagen-und-leser"
+  },
+  {
+   "titel": "Titelköpfe aller 34 E-Paper-Ausgaben vom 24.12.2026",
+   "gueltig_ab": "2026-12-24",
+   "url": "https://epaper.rp-online.de/titles/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.rp-online.de/titles/bergischemorgenpost/14720",
+   "was": "Erscheint aktuell, Titelkopf"
+  },
+  {
+   "url": "https://rp-online.de/info/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026, Ort Wermelskirchen"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=idn%3D021957525",
+   "was": "Nachweis der Zeitschriftendatenbank seit 1980"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=idn%3D1174770805",
+   "was": "Gemeinsame Ausgabe Solingen-Remscheid seit 2. Januar 2019"
+  }
+ ],
+ "notiz": "Ein eigenes Gründungsjahr ist nicht belegt, der Titelkopf zählt die Jahrgänge der Rheinischen Post seit 1946 weiter.",
+ "ivw": ["8521", "1703"],
+ "ivw_notiz": "Erste Kennung: Wermelskirchen, Hückeswagen und Radevormwald. Die IVW weist Solingen und Remscheid nur gemeinsam aus (SM-RS): 2.151 verkaufte und 2.401 verbreitete Exemplare im 3. Quartal 2026."
+}

@@ -1,0 +1,88 @@
+{
+ "id": "haller-kreisblatt",
+ "name": "Haller Kreisblatt",
+ "kuerzel": "HK",
+ "art": "kopfblatt",
+ "gehoert_zu": "neue-westfaelische",
+ "mantel": {
+  "von": "neue-westfaelische",
+  "text": "Überregionale Seiten von der Neuen Westfälischen in Bielefeld"
+ },
+ "verlag": "Haller Kreisblatt Verlags-GmbH",
+ "gruppe": "Zeitungsverlag Neue Westfälische",
+ "sitz": {
+  "ort": "Halle (Westf.)",
+  "ags": "05754012"
+ },
+ "website": "https://www.haller-kreisblatt.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1882,
+ "geschichte": "Das Haller Kreisblatt wurde 1882 gegründet und war bis Ende 2020 ein Familienbetrieb. Seit dem 1. Januar 2021 gehört es zur Neuen Westfälischen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Haller Kreisblatt",
+   "belegung": "301",
+   "kern": ["05754004", "05754012", "05754040", "05754048", "05754052"],
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 6,
+     "art": "liste"
+    },
+    {
+     "titel": "Preise Traueranzeigen Einzelbelegung",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/Preise_Trauer_Einzelbelegung-ab-Januar-2027.pdf",
+     "seite": 1,
+     "art": "liste"
+    },
+    {
+     "url": "https://epaper.nw.de/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Titelkopf nennt Borgholzhausen, Halle, Steinhagen, Versmold und Werther, dieselben Orte wie die Preisliste (Altkreis Halle)."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "OWL Media Solutions Preisliste Nr. 5",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf"
+  },
+  {
+   "titel": "Preise Traueranzeigen Einzelbelegung",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/Preise_Trauer_Einzelbelegung-ab-Januar-2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.nw.de/",
+   "was": "Titelkopf vom 24. Dezember 2026, Erscheinungstage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Haller_Kreisblatt",
+   "was": "Gründung, Übernahme, Mantel"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/648810-9",
+   "was": "Titel und Unterzeilen"
+  }
+ ],
+ "notiz": "Die Preisliste nennt für den Altkreis Halle 11.253 verkaufte Exemplare (2. Quartal 2026), aber zusammen mit dem Westfalen-Blatt. Die Zeitung erscheint mit eigenem Titelkopf, hat aber keine eigenen überregionalen Seiten.",
+ "ivw_notiz": "Seit 2021 meldet das Haller Kreisblatt keine eigene Auflage mehr an die IVW."
+}

@@ -1,0 +1,249 @@
+{
+ "id": "main-post",
+ "name": "Main-Post",
+ "kuerzel": "MP",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "augsburger-allgemeine",
+  "text": "Politik, Wirtschaft, Sport und Journal liefert die Redaktion der Augsburger Allgemeinen zu"
+ },
+ "verlag": "Main-Post GmbH",
+ "gruppe": "pd media (bis November 2026 Mediengruppe Pressedruck)",
+ "sitz": {
+  "ort": "Würzburg",
+  "ags": "09663000"
+ },
+ "website": "https://www.mainpost.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Erschien zuerst am 24. November 1945 mit amerikanischer Lizenz. Vorläufer war der 1883 gegründete „Würzburger General-Anzeiger“. Seit 2011 gehört der Verlag zur Augsburger Mediengruppe, die heute pd media heißt.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "wuerzburg",
+   "name": "Würzburg",
+   "belegung": "90 / 9P",
+   "kern": ["09663000", "09679117", "09679126", "09679128", "09679130", "09679136", "09679137", "09679141", "09679142", "09679143", "09679146", "09679147", "09679153", "09679154", "09679155", "09679156", "09679161", "09679165", "09679167", "09679169", "09679174", "09679175", "09679176", "09679180", "09679185", "09679193", "09679194", "09679200", "09679201", "09679202", "09679204", "09679205", "09679206", "09679209"],
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027 Grundpreise",
+     "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Ausgabenkarte 2027. Die Linien der Karte folgen den Gemeindegrenzen. Erscheint neben dem Volksblatt. Die Belegung 90 umfasst alle Ausgaben im Wirtschaftsraum Würzburg, deshalb steht hier keine Auflage. Untertitel: Würzburger Neueste Nachrichten."
+  },
+  {
+   "id": "main-spessart",
+   "name": "Main-Spessart",
+   "belegung": "99N",
+   "kern": ["09677114", "09677116", "09677119", "09677120", "09677122", "09677125", "09677126", "09677127", "09677128", "09677129", "09677131", "09677132", "09677133", "09677135", "09677137", "09677142", "09677146", "09677148", "09677149", "09677151", "09677154", "09677155", "09677157", "09677159", "09677164", "09677165", "09677166", "09677169", "09677170", "09677172", "09677175", "09677177", "09677178", "09677181", "09677182", "09677186", "09677189", "09677193", "09677200", "09677203", "09679144", "09679149", "09679164", "09679177", "09679196"],
+   "auflage": {
+    "verkauft": 9342,
+    "verbreitet": 9499,
+    "gedruckt": 10226,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Main-Post 99N Main-Spessart"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027 Grundpreise",
+     "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Ausgabenkarte 2027. Die Linien der Karte folgen den Gemeindegrenzen. Fünf Gemeinden im Westen des Landkreises Würzburg liegen auf der Karte auf der Seite von Marktheidenfeld."
+  },
+  {
+   "id": "kitzingen",
+   "name": "Kitzingen",
+   "belegung": "9D",
+   "kern": ["09575157", "09575161", "09675111", "09675112", "09675113", "09675114", "09675116", "09675117", "09675127", "09675131", "09675139", "09675141", "09675142", "09675144", "09675146", "09675147", "09675148", "09675149", "09675150", "09675155", "09675156", "09675158", "09675161", "09675162", "09675165", "09675166", "09675167", "09675169", "09675170", "09675174", "09675177", "09675178", "09675179"],
+   "auflage": {
+    "verkauft": 8277,
+    "verbreitet": 8381,
+    "gedruckt": 8964,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Main-Post 9 D Main-Post + Kitzingen (Die Kitzinger eingerechnet)"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027 Grundpreise",
+     "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Ausgabenkarte 2027. Die Linien der Karte folgen den Gemeindegrenzen. Erscheint neben „Die Kitzinger“."
+  },
+  {
+   "id": "ochsenfurt",
+   "name": "Ochsenfurt und Uffenheim",
+   "belegung": "91",
+   "kern": ["09575127", "09575130", "09575134", "09575155", "09575163", "09575168", "09679114", "09679118", "09679122", "09679124", "09679131", "09679134", "09679135", "09679138", "09679170", "09679179", "09679182", "09679187", "09679188", "09679192"],
+   "auflage": {
+    "verkauft": 4421,
+    "verbreitet": 4530,
+    "gedruckt": 4821,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Main-Post 91 Ochsenfurt/Uffenheim plus Main-Tauber-Kreis (Main-Tauber eingerechnet)"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027 Grundpreise",
+     "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Ausgabenkarte 2027. Die Linien der Karte folgen den Gemeindegrenzen. Der Verlag verkauft Ochsenfurt, Uffenheim und Main-Tauber zusammen. Untertitel: Ochsenfurter Zeitung."
+  },
+  {
+   "id": "main-tauber",
+   "name": "Main-Tauber",
+   "belegung": "91",
+   "kern": ["08128007", "08128020", "08128039", "08128045", "08128047", "08128058", "08128064", "08128115", "08128126", "08128128", "08128131", "08128137", "08128139"],
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027 Grundpreise",
+     "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Ausgabenkarte 2027. Die Linien der Karte folgen den Gemeindegrenzen. Bad Mergentheim und Creglingen liegen nur zum Teil im Gebiet: Beide Städte gehören dazu, die Orte im Süden der Gemeinden nicht. Nach der Beilagentabelle nur rund 800 Exemplare. Die Auflage steht bei Ochsenfurt."
+  },
+  {
+   "id": "gerolzhofen",
+   "name": "Gerolzhofen",
+   "belegung": "34",
+   "kern": ["09678122", "09678124", "09678130", "09678134", "09678150", "09678153", "09678157", "09678164", "09678183"],
+   "auflage": {
+    "verkauft": 2457,
+    "verbreitet": 2496,
+    "gedruckt": 2588,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Main-Post 34 Gerolzhofen"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027 Grundpreise",
+     "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelseite Main-Post Gerolzhofen 20261224",
+     "url": "https://epaper.mainpost.de/mps/download/MAINGDRHGNIK/d3d87836-0176-4352-b553-9ca6db6c1f3e/MAINPOST_20261224_MPGEO_2/THUMBNAIL_1-x_75_300.webp",
+     "art": "titelseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Ausgabenkarte 2027. Die Linien der Karte folgen den Gemeindegrenzen. Untertitel: Volkszeitung und Steigerwald-Bote."
+  },
+  {
+   "id": "bad-kissingen",
+   "name": "Bad Kissingen",
+   "belegung": "1A",
+   "kern": ["09672111", "09672112", "09672113", "09672114", "09672117", "09672121", "09672122", "09672124", "09672126", "09672127", "09672131", "09672134", "09672135", "09672136", "09672138", "09672139", "09672140", "09672142", "09672143", "09672145", "09672149", "09672155", "09672157", "09672161", "09672163", "09672166"],
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027 Grundpreise",
+     "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Ausgabenkarte 2027. Die Linien der Karte folgen den Gemeindegrenzen. Die Belegung 1A gilt nur zusammen mit der Saale-Zeitung, die IVW meldet beide gemeinsam (11.283 verkaufte Exemplare). Untertitel: Tageszeitung für Rhön und Saale."
+  },
+  {
+   "id": "rhoen-grabfeld",
+   "name": "Rhön-Grabfeld",
+   "belegung": "3R",
+   "kern": ["09673113", "09673114", "09673116", "09673117", "09673123", "09673126", "09673127", "09673129", "09673130", "09673131", "09673133", "09673134", "09673135", "09673136", "09673141", "09673142", "09673146", "09673147", "09673149", "09673151", "09673153", "09673156", "09673160", "09673161", "09673162", "09673163", "09673167", "09673170", "09673171", "09673172", "09673173", "09673174", "09673175", "09673182", "09673183", "09673184", "09673186"],
+   "auflage": {
+    "verkauft": 4078,
+    "verbreitet": 4137,
+    "gedruckt": 4538,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Main-Post 9 B Rhön-Grabfeld"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027 Grundpreise",
+     "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelseite Main-Post Rhön-Grabfeld 20261224",
+     "url": "https://epaper.mainpost.de/mps/download/MAINGDRHGNIK/d3d87836-0176-4352-b553-9ca6db6c1f3e/MAINPOST_20261224_MPNES_2/THUMBNAIL_1-x_75_300.webp",
+     "art": "titelseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Ausgabenkarte 2027. Die Linien der Karte folgen den Gemeindegrenzen. Diese Ausgabe erscheint in Bad Neustadt und in Bad Königshofen, wo es früher den „Bote vom Grabfeld“ gab. Die Belegung 3R enthält auch Rhön- und Saalepost und Rhön- und Streubote."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027 Grundpreise",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf"
+  },
+  {
+   "titel": "Mediadaten 2027 Lokalpreise",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Lokalpreise.pdf"
+  },
+  {
+   "titel": "Titelseite Main-Post Gerolzhofen 20261224",
+   "url": "https://epaper.mainpost.de/mps/download/MAINGDRHGNIK/d3d87836-0176-4352-b553-9ca6db6c1f3e/MAINPOST_20261224_MPGEO_2/THUMBNAIL_1-x_75_300.webp"
+  },
+  {
+   "titel": "Titelseite Main-Post Rhön-Grabfeld 20261224",
+   "url": "https://epaper.mainpost.de/mps/download/MAINGDRHGNIK/d3d87836-0176-4352-b553-9ca6db6c1f3e/MAINPOST_20261224_MPNES_2/THUMBNAIL_1-x_75_300.webp"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mainpost.de/unternehmen/impressum-108915064",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.mainpost.de/dashboard.act",
+   "was": "Liste der Ausgaben im E-Paper, Stand 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Main-Post",
+   "was": "Gründung, Geschichte und Herkunft des überregionalen Teils"
+  },
+  {
+   "url": "https://pd-media.de/geschichte/",
+   "was": "Gründung und Eigentümer"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Bote_vom_Grabfeld",
+   "was": "Übernahme des Bote vom Grabfeld 1999"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Haßberge und der Raum Schweinfurt haben Ausgaben mit eigenem Zeitungskopf und stehen dort. Die Werntal-Zeitung aus Arnstein erscheint nur freitags und ist deshalb nicht aufgenommen.",
+ "ivw": ["1710"],
+ "ivw_notiz": "Die Gesamtzahl (Ausgabe 50) enthält auch Volksblatt, Schweinfurter Tagblatt, Volkszeitung, Die Kitzinger, Haßfurter Tagblatt und Bote vom Haßgau."
+}

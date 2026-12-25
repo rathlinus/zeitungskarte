@@ -1,0 +1,84 @@
+{
+ "id": "brunsbuetteler-zeitung",
+ "name": "Brunsbütteler Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "dithmarscher-landeszeitung",
+ "mantel": {
+  "von": "dithmarscher-landeszeitung",
+  "text": "Gemeinsame Seiten mit der Dithmarscher Landeszeitung"
+ },
+ "verlag": "Boyens Medien GmbH & Co. KG",
+ "gruppe": "Boyens",
+ "sitz": {
+  "ort": "Brunsbüttel",
+  "ags": "01051011"
+ },
+ "website": "https://www.boyens-medien.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1888,
+ "geschichte": "Vorläufer war die seit 1888 erscheinende Kanal-Zeitung. 1962 kam die Zeitung zum Verlag Boyens in Heide.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["01051003", "01051011", "01051022", "01051024", "01051064"],
+   "beleg": [
+    {
+     "titel": "Boyens Medien Gesamtpreisliste 2027",
+     "url": "https://www.boyens-medien.de/fileadmin/inhalte/anzeigen/mediadaten/Boyens_Medien_Gesamtpreisliste_2027_01.pdf",
+     "seite": 16,
+     "art": "karte"
+    },
+    {
+     "titel": "Boyens Medien AGB Print-Abo, Ausgabe je Gemeinde",
+     "url": "https://www.boyens-medien.de/agb.html",
+     "seite": 2,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Averlak, Dingen, Eddelak und Kuden sind auf der Karte ein Mischgebiet mit dem Dithmarscher Kurier. Dort liefert der Verlag die Brunsbütteler Zeitung auf Wunsch, sonst den Kurier."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Boyens Medien Gesamtpreisliste 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.boyens-medien.de/fileadmin/inhalte/anzeigen/mediadaten/Boyens_Medien_Gesamtpreisliste_2027_01.pdf"
+  },
+  {
+   "titel": "Boyens Medien AGB Print-Abo, Ausgabe je Gemeinde",
+   "url": "https://www.boyens-medien.de/agb.html"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.boyens-medien.de/index.php",
+   "was": "Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://www.boyens-medien.de/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.boyens-medien.de/fileadmin/inhalte/anzeigen/mediadaten/Boyens_Medien_Gesamtpreisliste_2027_01.pdf",
+   "was": "Erscheinungstage, Format, Gebiet"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Dithmarscher_Landeszeitung",
+   "was": "Geschichte, Kopfblätter"
+  }
+ ],
+ "notiz": "Das Gründungsjahr ist das des Vorläufers Kanal-Zeitung.",
+ "ivw": ["6661"],
+ "ivw_notiz": "Die IVW weist die vier Titel des Verlags nur zusammen aus."
+}

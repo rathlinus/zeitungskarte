@@ -1,0 +1,77 @@
+{
+ "id": "nahe-zeitung",
+ "name": "Nahe-Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "rhein-zeitung",
+ "mantel": {
+  "von": "rhein-zeitung",
+  "text": "Überregionale Seiten der Rhein-Zeitung aus Koblenz"
+ },
+ "verlag": "Mittelrhein-Verlag GmbH",
+ "gruppe": "Mittelrhein-Verlag",
+ "sitz": {
+  "ort": "Idar-Oberstein",
+  "ags": "07134045"
+ },
+ "website": "https://www.rhein-zeitung.de/lokales/nahe-zeitung/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1969,
+ "geschichte": "Die Nahe-Zeitung entstand am 2. Juni 1969 aus den Idar-Obersteiner Nachrichten, der Birkenfelder Zeitung und dem Stadt- und Landboten Baumholder. Sie ist die Heimatausgabe der Rhein-Zeitung für den Kreis Birkenfeld.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Nahe-Zeitung",
+   "belegung": "L",
+   "kern": ["07134001", "07134002", "07134003", "07134004", "07134005", "07134006", "07134007", "07134008", "07134009", "07134010", "07134011", "07134012", "07134013", "07134014", "07134015", "07134016", "07134017", "07134018", "07134019", "07134020", "07134021", "07134022", "07134023", "07134024", "07134025", "07134026", "07134027", "07134028", "07134029", "07134030", "07134031", "07134032", "07134033", "07134034", "07134035", "07134036", "07134037", "07134038", "07134039", "07134040", "07134041", "07134042", "07134043", "07134044", "07134045", "07134046", "07134047", "07134048", "07134049", "07134050", "07134051", "07134052", "07134053", "07134054", "07134055", "07134056", "07134057", "07134058", "07134059", "07134060", "07134061", "07134062", "07134063", "07134064", "07134065", "07134066", "07134067", "07134068", "07134069", "07134070", "07134071", "07134072", "07134073", "07134074", "07134075", "07134076", "07134077", "07134078", "07134079", "07134080", "07134081", "07134082", "07134083", "07134084", "07134085", "07134086", "07134087", "07134088", "07134089", "07134090", "07134091", "07134092", "07134093", "07134094", "07134095", "07134502"],
+   "auflage": {
+    "stand": "2026-Q2",
+    "quelle": "Anzeigenpreisliste Nr. 86, Seite 15; samstags, mit E-Paper",
+    "sa": 7317
+   },
+   "beleg": [
+    {
+     "titel": "Anzeigenpreisliste Nr. 86",
+     "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf",
+     "seite": 15,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Anzeigenpreisliste Nr. 86",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://rz-media.de/wp-content/uploads/2026/12/Anzeigenpreisliste_Nr_86_RheinZeitung_2027_11.pdf",
+   "was": "Ausgaben, Karte und Auflage 2027"
+  },
+  {
+   "url": "https://epaper.rhein-zeitung.de/titles/preferred/choose",
+   "was": "Liste der aktuellen Ausgaben (25.12.2026)"
+  },
+  {
+   "url": "https://www.rhein-zeitung.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Rhein-Zeitung",
+   "was": "Geschichte der Ausgaben, Format"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  }
+ ],
+ "ivw": ["1539"]
+}

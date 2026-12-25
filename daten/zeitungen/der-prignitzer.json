@@ -1,0 +1,114 @@
+{
+ "id": "der-prignitzer",
+ "name": "Der Prignitzer",
+ "art": "kopfblatt",
+ "gehoert_zu": "schweriner-volkszeitung",
+ "mantel": {
+  "von": "schweriner-volkszeitung",
+  "text": "Mantel der Schweriner Volkszeitung mit eigenen Seiten für Brandenburg"
+ },
+ "verlag": "Nordkurier Mediengruppe GmbH & Co. KG",
+ "gruppe": "SV Gruppe (Schwäbischer Verlag)",
+ "sitz": {
+  "ort": "Perleberg",
+  "ags": "12070296"
+ },
+ "website": "https://www.nordkurier.de/regional/prignitz/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Gedruckt Dienstag bis Sonntag, zugestellt jeweils am Vorabend. Das E-Paper erscheint an sieben Tagen.",
+  "nur_epaper": ["Mo"]
+ },
+ "geschichte": "Die Prignitz um Perleberg gehörte bis 1990 zum Bezirk Schwerin und damit zum Gebiet der Schweriner Volkszeitung. Deren Brandenburger Ausgabe erscheint unter eigenem Namen. Zum 1. Januar 2024 kam der Titel mit dem Zeitungsverlag Schwerin von NOZ/mh:n zur SV Gruppe.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Der Prignitzer",
+   "belegung": "100129",
+   "kern": ["12070008", "12070028", "12070052", "12070060", "12070125", "12070145", "12070173", "12070236", "12070241", "12070244", "12070246", "12070296", "12070300", "12070302", "12070348", "12070416", "12070424"],
+   "auflage": {
+    "verkauft": 3090,
+    "verbreitet": 3195,
+    "gedruckt": 3105,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
+     "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+     "seite": 26,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2026",
+     "url": "https://a.storyblok.com/f/293255839257592/x/42ffec4cb6/agentur-pl-nordkurier-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027",
+     "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+     "seite": 5,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Umrisse der Karte in der Preisliste 2027 decken sich mit den Gemeindegrenzen. Pritzwalk, Putlitz, Meyenburg und Gumtow liegen außerhalb."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3090,
+  "verbreitet": 3195,
+  "gedruckt": 3105,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Agenturpreisliste Nordkurier Mediengruppe 2027 (Nr. 52)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf"
+  },
+  {
+   "titel": "Ortspreisliste Nordkurier Mediengruppe 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/0f58f56b5d/lokale_ortspreisliste_nordkuriermediengruppe_2027.pdf"
+  },
+  {
+   "titel": "Agenturpreisliste Nordkurier Mediengruppe 2026 (Nr. 51)",
+   "gueltig_ab": "2026-09-29",
+   "url": "https://a.storyblok.com/f/293255839257592/x/42ffec4cb6/agentur-pl-nordkurier-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://a.storyblok.com/f/293255839257592/x/03ec2e8623/agenturpreisliste_nordkuriermediengruppe_2027.pdf",
+   "was": "Ausgaben, Verlag, Erscheinungstage"
+  },
+  {
+   "url": "https://www.nordkurier.de/regional/mecklenburg-vorpommern/mit-diesem-verfahren-koennen-wir-die-gedruckte-zeitung-auch-in-zehn-jahren-noch-zustellen-4758328",
+   "was": "Umstellung auf Dienstag bis Sonntag und Zustellung am Vorabend"
+  },
+  {
+   "url": "https://epaper.nordkurier.de/titles/",
+   "was": "Ausgabenliste des E-Papers"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Schweriner_Volkszeitung",
+   "was": "Stellung zur Schweriner Volkszeitung, Mantel"
+  },
+  {
+   "url": "https://www.nordkurier-mediengruppe.de/en/meldungen/bundeskartellamt-genehmigt-uebernahme-des-zeitungsverlages-schwerin/",
+   "was": "Übernahme zum 1. Januar 2024"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Gründungsjahr nicht belegt. Titelkopf mit dem Zusatz \"Brandenburger Allgemeine\". Die IVW wies die Ausgabe im 3. Quartal 2026 noch mit Montag bis Samstag aus.",
+ "ivw": ["518"],
+ "ivw_notiz": "Die IVW führt die Ausgabe als \"Schweriner Volkszeitung Perleberg/Der Prignitzer\"."
+}

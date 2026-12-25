@@ -1,0 +1,109 @@
+{
+ "id": "der-bote",
+ "name": "Der Bote",
+ "weitere_namen": ["Der Bote für Nürnberg-Land"],
+ "kuerzel": "DB",
+ "art": "kopfblatt",
+ "gehoert_zu": "nuernberger-nachrichten",
+ "mantel": {
+  "von": "nuernberger-nachrichten",
+  "text": "Mantel von den Nürnberger Nachrichten"
+ },
+ "verlag": "Verlag „Der Bote“ Hanns Bollmann GmbH & Co.",
+ "gruppe": "Bollmann",
+ "sitz": {
+  "ort": "Feucht",
+  "ags": "09574123"
+ },
+ "website": "https://www.nn.de/region/nuernberger-land",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1851,
+ "geschichte": "Vorläufer ist der seit 1851 in Altdorf erschienene Bote von Altdorf und Umgebung. Seit 1939 heißt die Zeitung Der Bote für Nürnberg-Land.",
+ "format": "Satzspiegel 280 × 438 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "31",
+   "kern": ["09574112", "09574117", "09574123", "09574139", "09574157", "09574164"],
+   "teile": [
+    {
+     "gemeinde": "09564000",
+     "teil": "Altenfurt, Brunn, Fischbach, Moorenbrunn"
+    },
+    {
+     "gemeinde": "09574145",
+     "teil": "Püscheldorf"
+    }
+   ],
+   "auflage": {
+    "verkauft": 6421,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 69, Seite 6"
+   },
+   "beleg": [
+    {
+     "titel": "Der Bote Mediadaten 2026",
+     "url": "https://vnp.de/wp-content/uploads/DB_Mediadaten2026.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die eigene Karte nennt auch die Nürnberger Stadtteile Altenfurt, Brunn, Fischbach und Moorenbrunn sowie Püscheldorf in der Gemeinde Offenhausen. Das übrige Offenhausen gehört zum Gebiet der Hersbrucker Zeitung."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6421,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 69, Seite 6"
+ },
+ "mediadaten": [
+  {
+   "titel": "Der Bote, Mediadaten 2026 (Nr. 58)",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://vnp.de/wp-content/uploads/DB_Mediadaten2026.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 68",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://vnp.de/wp-content/uploads/25-557_Preisliste_Gesamt_2026_IA_neu_web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://d-nb.info/017764491",
+   "was": "Titelgeschichte seit 1939"
+  },
+  {
+   "url": "https://d-nb.info/981142397",
+   "was": "Vorgänger seit 1851"
+  },
+  {
+   "url": "https://vnp.de/downloads/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Der Verlag ist ein eigenständiges Unternehmen und arbeitet mit dem Verlag Nürnberger Presse zusammen. Mediadaten 2027 waren noch nicht online.",
+ "ivw": ["2437"],
+ "ivw_notiz": "Zusammen mit der Nordbayerischen Zeitung gemeldet."
+}

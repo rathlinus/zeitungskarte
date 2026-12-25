@@ -1,0 +1,86 @@
+{
+ "id": "abendzeitung",
+ "name": "Abendzeitung",
+ "kuerzel": "AZ",
+ "art": "boulevard",
+ "verlag": "Abendzeitung München Verlags-GmbH",
+ "gruppe": "Mediengruppe Attenkofer",
+ "sitz": {
+  "ort": "München",
+  "ags": "09162000"
+ },
+ "website": "https://www.abendzeitung-muenchen.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1948,
+ "geschichte": "Werner Friedmann gründete die Zeitung, die erste Ausgabe erschien am 16. Juni 1948. Nach der Insolvenz gehört sie seit 2014 zur Mediengruppe Attenkofer aus Straubing.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "ZIS 105279",
+   "kern": ["09162000", "09174111", "09174113", "09174115", "09174118", "09174121", "09174122", "09174126", "09174131", "09174135", "09174136", "09174137", "09174141", "09174143", "09174146", "09174147", "09174150", "09174151", "09175111", "09175112", "09175113", "09175114", "09175115", "09175116", "09175118", "09175119", "09175121", "09175122", "09175123", "09175124", "09175127", "09175128", "09175131", "09175132", "09175133", "09175135", "09175136", "09175137", "09175139", "09177112", "09177113", "09177114", "09177115", "09177116", "09177117", "09177118", "09177119", "09177120", "09177121", "09177122", "09177123", "09177124", "09177126", "09177127", "09177130", "09177131", "09177133", "09177134", "09177135", "09177137", "09177138", "09177139", "09177142", "09177143", "09177144", "09178113", "09178115", "09178116", "09178120", "09178122", "09178123", "09178124", "09178125", "09178129", "09178130", "09178132", "09178133", "09178136", "09178137", "09178138", "09178140", "09178142", "09178143", "09178144", "09178145", "09178150", "09178155", "09178156", "09178157", "09179111", "09179113", "09179114", "09179117", "09179118", "09179119", "09179121", "09179123", "09179125", "09179126", "09179128", "09179130", "09179131", "09179132", "09179134", "09179136", "09179137", "09179138", "09179140", "09179142", "09179145", "09179147", "09179149", "09184112", "09184113", "09184114", "09184118", "09184119", "09184120", "09184121", "09184122", "09184123", "09184127", "09184129", "09184130", "09184131", "09184132", "09184134", "09184135", "09184136", "09184137", "09184138", "09184139", "09184140", "09184141", "09184142", "09184144", "09184145", "09184146", "09184147", "09184148", "09184149", "09188113", "09188117", "09188118", "09188120", "09188121", "09188124", "09188126", "09188127", "09188132", "09188137", "09188139", "09188141", "09188144", "09188145", "09261000"],
+   "rand": ["09273113", "09273115", "09273147", "09273163", "09273178", "09273181", "09274111", "09274113", "09274114", "09274118", "09274120", "09274121", "09274124", "09274126", "09274128", "09274132", "09274134", "09274141", "09274146", "09274154", "09274165", "09274172", "09274182", "09274183", "09274184", "09274185", "09274187", "09274193", "09274194"],
+   "beleg": [
+    {
+     "titel": "Abendzeitung Verbreitungsgebiet",
+     "url": "https://werben.abendzeitung-muenchen.de/wp-content/uploads/2024/12/Verbreitungsgebiet.png",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Abendzeitung Mediadaten Print",
+     "url": "https://werben.abendzeitung-muenchen.de/print/",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Verlag nennt München und die umliegenden Landkreise. Seine Karte zeigt die Städte München und Landshut rot, das Münchner Umland dunkelgrau und den Raum Landshut mit Mainburg hellgrau. Das Hellgraue steht hier als Randgebiet, eine Legende hat die Karte nicht. Sie ist vereinfacht gezeichnet: Um München folgen die Grenzen den Landkreisen, im Raum Landshut sind die Gemeinden durch Abgleich mit den Gemeindegrenzen bestimmt und am Rand unsicher."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 25966,
+  "verbreitet": 28447,
+  "gedruckt": 32793,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3/2026, ZIS 105279"
+ },
+ "mediadaten": [
+  {
+   "titel": "Abendzeitung Mediadaten Print",
+   "gueltig_ab": "2026-12-25",
+   "url": "https://werben.abendzeitung-muenchen.de/print/"
+  },
+  {
+   "titel": "Abendzeitung Preisliste Print",
+   "gueltig_ab": "2026-12-25",
+   "url": "https://werben.abendzeitung-muenchen.de/print/preisliste/"
+  },
+  {
+   "titel": "Abendzeitung Verbreitungsgebiet",
+   "gueltig_ab": "2026-12-25",
+   "url": "https://werben.abendzeitung-muenchen.de/wp-content/uploads/2024/12/Verbreitungsgebiet.png"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Abendzeitung",
+   "was": "Gründung, Eigentümer"
+  },
+  {
+   "url": "https://werben.abendzeitung-muenchen.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "notiz": "Der Verlag nennt auf seiner Mediaseite kein Gültigkeitsdatum für die Preise.",
+ "ivw": ["11330"]
+}

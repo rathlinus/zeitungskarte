@@ -1,0 +1,87 @@
+{
+ "id": "neckar-und-enzbote",
+ "name": "Neckar- und Enzbote",
+ "art": "kopfblatt",
+ "gehoert_zu": "ludwigsburger-kreiszeitung",
+ "mantel": {
+  "von": "ludwigsburger-kreiszeitung",
+  "text": "Überregionale Seiten der Ludwigsburger Kreiszeitung"
+ },
+ "verlag": "Ungeheuer + Ulmer KG GmbH + Co.",
+ "gruppe": "Ungeheuer + Ulmer",
+ "sitz": {
+  "ort": "Besigheim",
+  "ags": "08118007"
+ },
+ "website": "https://www.lkz.de/lokales/landkreis-ludwigsburg/besigheim.html",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1836,
+ "geschichte": "Die Zeitung erschien zuerst am 21. März 1836 als Wochenblatt aus Besigheim. Seit 1933 gehört sie zum Verlag der Ludwigsburger Kreiszeitung.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100413",
+   "kern": ["08118007", "08118010", "08118015", "08118016", "08118018", "08118028", "08118040", "08118047", "08118053", "08118074", "08125066"],
+   "auflage": {
+    "verkauft": 2965,
+    "verbreitet": 2984,
+    "gedruckt": 3471,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 100413"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Ludwigsburger Kreiszeitung 2026",
+     "url": "https://www.lkz.de/REST/frontend/download/b2IvNS8yNjg1XzJfMjAyNl9NZWRpYWRhdGVuLUxLWi5wZGY,/2026_Mediadaten-LKZ.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Ludwigsburger Kreiszeitung 2026",
+     "url": "https://www.lkz.de/REST/frontend/download/b2IvNS8yNjg1XzJfMjAyNl9NZWRpYWRhdGVuLUxLWi5wZGY,/2026_Mediadaten-LKZ.pdf",
+     "seite": 15,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Neckarwestheim liegt auf der Karte des Verbreitungsgebiets (Seite 3) in dieser Ausgabe und hat auf der Verlagsseite eine eigene Ortsrubrik. Auf der vereinfachten Karte der Anzeigenkombination (Seite 15) ist der Ort nicht eingefärbt."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 5298,
+  "stand": "2025-Q2",
+  "beleg": "Mediadaten 2026, Seiten 3 und 15"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Ludwigsburger Kreiszeitung 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.lkz.de/REST/frontend/download/b2IvNS8yNjg1XzJfMjAyNl9NZWRpYWRhdGVuLUxLWi5wZGY,/2026_Mediadaten-LKZ.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.lkz.de/service/mediadaten.html",
+   "was": "Mediadaten 2026"
+  },
+  {
+   "url": "https://www.lkz.de/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ludwigsburger_Kreiszeitung",
+   "was": "Gründung, Titelgeschichte, eigene Mantelredaktion, Neckar- und Enzbote"
+  },
+  {
+   "url": "https://www.lkz.de/lokales/landkreis-ludwigsburg/neckarwestheim.html",
+   "was": "Ortsrubrik Neckarwestheim"
+  }
+ ],
+ "ivw": ["1000"],
+ "ivw_notiz": "Die IVW weist für diese Ausgabe kein E-Paper aus, daher liegt die Zahl unter der Verlagsangabe."
+}

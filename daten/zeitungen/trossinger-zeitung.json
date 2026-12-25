@@ -1,0 +1,91 @@
+{
+ "id": "trossinger-zeitung",
+ "name": "Trossinger Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "schwaebische-zeitung",
+ "mantel": {
+  "von": "schwaebische-zeitung",
+  "text": "Überregionale Seiten von der Zentralredaktion der Schwäbischen Zeitung in Ravensburg"
+ },
+ "verlag": "Schwäbischer Verlag GmbH & Co. KG Drexler, Gessler",
+ "gruppe": "SV Gruppe (Schwäbischer Verlag)",
+ "sitz": {
+  "ort": "Trossingen",
+  "ags": "08327049"
+ },
+ "website": "https://www.schwaebische.de/regional/tuttlingen/trossingen",
+ "erscheint": {
+  "tage": ["Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Gedruckt Dienstag bis Sonntag, das E-Paper erscheint jeweils einen Tag früher",
+  "nur_epaper": []
+ },
+ "gegruendet": 1896,
+ "geschichte": "Erscheint seit dem 19. März 1896 und hieß zwischen 1907 und 1945 „Allgemeines Volksblatt“. 1950 kehrte der alte Name zurück, seit 1961 ist sie eine Lokalausgabe der Schwäbischen Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "58",
+   "kern": ["08327012", "08327020", "08327048", "08327049"],
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nr. 80",
+     "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags zeigt Gränzbote, Heuberger Bote und Trossinger Zeitung als ein Gebiet (Belegung 58) und trennt die drei Titel darin nur mit einer feinen Linie, die zum Teil unter der Beschriftung liegt."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Agenturpreisliste Nr. 81",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf"
+  },
+  {
+   "titel": "Ortspreisliste 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/3f425b8060/lokale_ortspreisliste_schwabischmedia_2027.pdf"
+  },
+  {
+   "titel": "Agenturpreisliste Nr. 80",
+   "gueltig_ab": "2026-11-03",
+   "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=tit+all+\"Trossinger+Zeitung\"",
+   "was": "Gründung und Namen (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Trossingen",
+   "was": "Geschichte, Verwaltungsgemeinschaft"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Landkreis_Tuttlingen",
+   "was": "Verwaltungsgemeinschaften als Grundlage der Aufteilung"
+  },
+  {
+   "url": "https://schwaebisch-media.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Zeile"
+  }
+ ],
+ "notiz": "Der Verlag nennt nur die gemeinsame Auflage der drei Titel: 12.298 verkauft, 12.444 verbreitet (IVW 2/2026). Laut den Preislisten Nr. 80 (gültig ab 3. November 2026) und Nr. 81 erscheint die gedruckte Zeitung Dienstag bis Sonntag, nur die Ostalb-Ausgaben kommen werktäglich. Die IVW führt für das 3. Quartal 2026 noch Montag bis Samstag.",
+ "ivw": ["1717"],
+ "ivw_notiz": "Die IVW meldet Gränzbote, Heuberger Bote und Trossinger Zeitung zusammen."
+}

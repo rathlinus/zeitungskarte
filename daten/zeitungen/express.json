@@ -1,0 +1,75 @@
+{
+ "id": "express",
+ "name": "Express",
+ "art": "boulevard",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Inhalte vom RedaktionsNetzwerk Deutschland (Madsack), seit Oktober 2018"
+ },
+ "verlag": "M. DuMont Schauberg Expedition der Kölnischen Zeitung GmbH & Co. KG",
+ "gruppe": "DuMont",
+ "sitz": {
+  "ort": "Köln",
+  "ags": "05315000"
+ },
+ "website": "https://www.express.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Sonntag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1964,
+ "geschichte": "Die erste Ausgabe erschien am 29. Februar 1964. Die Ausgabe für Bonn wurde im April 2017 eingestellt, seitdem gibt es Köln/Bonn und Düsseldorf. Seit 2021 gehört auch die Düsseldorfer Ausgabe ganz DuMont.",
+ "ausgaben": [
+  {
+   "id": "koeln-bonn",
+   "name": "Köln/Bonn",
+   "belegung": "EXKB / ZIS 100616",
+   "kern": ["05314000", "05315000", "05316000", "05362004", "05362008", "05362012", "05362016", "05362020", "05362024", "05362028", "05362032", "05362036", "05362040", "05366004", "05366008", "05366012", "05366016", "05366020", "05366024", "05366028", "05366032", "05366036", "05366040", "05366044", "05374004", "05374008", "05374012", "05374020", "05374024", "05374028", "05374032", "05374040", "05374044", "05374048", "05374052", "05378004", "05378008", "05378012", "05378016", "05378020", "05378024", "05378028", "05382004", "05382008", "05382012", "05382016", "05382020", "05382024", "05382028", "05382032", "05382036", "05382040", "05382044", "05382048", "05382052", "05382056", "05382060", "05382064", "05382068", "05382072", "05382076"],
+   "auflage": {
+    "verkauft": 17226,
+    "verbreitet": 17299,
+    "gedruckt": 29446,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 100616"
+   },
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte ist vereinfacht gezeichnet, nennt aber fast jede Gemeinde. Radevormwald, Hückeswagen und Wermelskirchen liegen außerhalb. Weilerswist ist nicht beschriftet, liegt aber in der eingefärbten Fläche. Außerhalb dieses Gebiets, etwa in Aachen und Duisburg, ist die Zeitung laut Wikipedia ohne eigenen Lokalteil erhältlich."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 23358,
+  "verbreitet": 23438,
+  "gedruckt": 36673,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3/2026, ZIS 100348"
+ },
+ "mediadaten": [
+  {
+   "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Express_(deutsche_Zeitung)",
+   "was": "Gründung, Mantel, Ausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Verlag und Auflage"
+  }
+ ],
+ "notiz": "Die Düsseldorfer Ausgabe steht als eigener Titel. Sonntags erscheint sie als Sonntag Express.",
+ "ivw": ["1193"],
+ "ivw_notiz": "Die Zahl gilt für alle Ausgaben mit E-Paper, also mit Express Düsseldorf. Köln/Bonn allein hat die Nummer 1947."
+}

@@ -1,0 +1,51 @@
+{
+ "id": "nd",
+ "name": "nd",
+ "weitere_namen": ["neues deutschland", "nd.DerTag", "nd.DieWoche"],
+ "art": "ueberregional",
+ "verlag": "nd.Genossenschaft eG",
+ "gruppe": "nd.Genossenschaft",
+ "sitz": {
+  "ort": "Berlin",
+  "ags": "11000000"
+ },
+ "website": "https://www.nd-aktuell.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag, gedruckt nur freitags",
+  "nur_epaper": ["Mo", "Di", "Mi", "Do", "Sa"]
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erschien erstmals am 23. April 1946 als Neues Deutschland und war bis 1989 das Zentralorgan der SED. Seit dem 1. Januar 2022 gibt sie eine Genossenschaft heraus. Die letzte gedruckte Tageszeitung erschien am 31. März 2026.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "bundesweit": true,
+   "beleg": [
+    {
+     "url": "https://mmm.verdi.de/medienwirtschaft/tschuess-papier-hallo-pixel-107205",
+     "art": "text"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Nd",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Wikipedia nennt eine Bundesausgabe und eine Regionalausgabe für Berlin und Brandenburg. Ob es diese Trennung seit dem Umstieg auf die App noch gibt, ist nicht belegt, deshalb steht hier nur eine Ausgabe."
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Nd",
+   "was": "Gründung, Umstellung, Genossenschaft"
+  },
+  {
+   "url": "https://mmm.verdi.de/medienwirtschaft/tschuess-papier-hallo-pixel-107205",
+   "was": "Ende der gedruckten Tageszeitung"
+  }
+ ],
+ "notiz": "Montags bis donnerstags und samstags erscheint die Zeitung nur in der eigenen App. Gedruckt gibt es die Wochenendausgabe nd.DieWoche am Freitag.",
+ "ivw_notiz": "Nicht in der IVW. Im ersten Quartal 2023 waren es laut Wikipedia 12.309 Abonnements."
+}

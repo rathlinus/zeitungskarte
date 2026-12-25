@@ -1,0 +1,96 @@
+{
+ "id": "peiner-allgemeine-zeitung",
+ "name": "Peiner Allgemeine Zeitung",
+ "kuerzel": "PAZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Madsack Medien Ostniedersachsen GmbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Peine",
+  "ags": "03157006"
+ },
+ "website": "https://www.paz-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1848,
+ "geschichte": "Die erste Ausgabe erschien am 21. Juni 1848.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03157001", "03157002", "03157005", "03157006", "03157007", "03157008", "03157009"],
+   "teile": [
+    {
+     "gemeinde": "03241011",
+     "teil": "Hämelerwald, Sievershausen"
+    },
+    {
+     "gemeinde": "03241018",
+     "teil": "Eltze"
+    }
+   ],
+   "auflage": {
+    "verkauft": 9386,
+    "verbreitet": 12562,
+    "gedruckt": 7657,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Peiner Allgemeine Zeitung Karte",
+     "url": "https://paz.2027.mediadaten.online/wp-content/uploads/sites/11/2023/11/karte-paz.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte beschriftet auch die Lehrter Ortsteile Hämelerwald und Sievershausen und den Uetzer Ortsteil Eltze."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9386,
+  "verbreitet": 12562,
+  "gedruckt": 7657,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Peiner Allgemeine Zeitung Karte",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://paz.2027.mediadaten.online/wp-content/uploads/sites/11/2023/11/karte-paz.svg"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://paz.2027.mediadaten.online/angebote/peiner-allgemeine-zeitung/",
+   "was": "Ausgaben und Karte 2027"
+  },
+  {
+   "url": "https://paz.2027.mediadaten.online/leistungsdaten/verlagsangaben/",
+   "was": "Verlag, Erscheinungsweise"
+  },
+  {
+   "url": "https://epaper.paz-online.de/ausgaben/",
+   "was": "Ausgaben vom Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Peiner_Allgemeine_Zeitung",
+   "was": "Gründung, Format"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Das E-Paper-Portal der Zeitung enthält zusätzlich die Regionalausgaben Anzeiger Burgdorf und Anzeiger Lehrte der hannoverschen Zeitungen.",
+ "ivw": ["1253"]
+}

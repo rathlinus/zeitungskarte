@@ -1,0 +1,148 @@
+{
+ "id": "naumburger-tageblatt",
+ "name": "Naumburger Tageblatt",
+ "weitere_namen": ["Naumburger Tageblatt Mitteldeutsche Zeitung"],
+ "kuerzel": "NT",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "mitteldeutsche-zeitung",
+  "text": "Mantel der Mitteldeutschen Zeitung aus Halle"
+ },
+ "verlag": "Zeitungsverlag Naumburg Nebra GmbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Naumburg (Saale)",
+  "ags": "15084355"
+ },
+ "website": "https://www.mz.de/lokal/naumburg",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1990,
+ "geschichte": "Der Name geht auf eine Tageszeitung zurück, die von 1912 bis 1944 erschien und aus dem 1821 gegründeten Naumburger Kreisblatt hervorging. 1990 wurde der Titel wiederbelebt. Der eigene Verlag gehört mehrheitlich zu Madsack, eine Minderheit hält die Bauer-Gruppe.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100643",
+   "kern": ["15084012", "15084015", "15084025", "15084125", "15084132", "15084133", "15084135", "15084150", "15084246", "15084250", "15084282", "15084285", "15084335", "15084341", "15084355", "15084360", "15084445", "15084560"],
+   "auflage": {
+    "verkauft": 7538,
+    "verbreitet": 8252,
+    "gedruckt": 6974,
+    "stand": "2026-Q3",
+    "mo_fr": 7495,
+    "sa": 7794,
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2025 Sachsen-Anhalt (wiederhergestellte Archivkopie)",
+     "url": "https://web.archive.org/web/20250709115620id_/https://www.media-mitteldeutschland.de/uploads/J0aPOUxP/Media-Daten-MM-Sachsen-Anhalt-2025.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 1c 2024",
+     "url": "https://web.archive.org/web/20240622033805id_/https://www.media-mitteldeutschland.de/uploads/fpOH8GJS/Preisliste-Nr-1c__ab08_06_2024__KLEIN.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.northdata.de/Zeitungsverlag%20Naumburg%20Nebra%20Verwaltungs%20GmbH,%20Naumburg%20(Saale)/Amtsgericht%20Stendal%20HRB%20210473",
+     "art": "text"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Kreis_Naumburg",
+     "art": "text"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Kreis_Nebra",
+     "art": "text"
+    },
+    {
+     "titel": "MZ Preisliste Nr. 27",
+     "url": "https://www.abschied-nehmen.de/data/66/editor/file/Preisliste27-MZ-web.pdf",
+     "seite": 15,
+     "art": "karte"
+    },
+    {
+     "titel": "Belegungskarte Super Sonntag Juli 2022 (Bild aus Archivkopie)",
+     "url": "https://web.archive.org/web/20230207084612id_/https://www.media-mitteldeutschland.de/uploads/pRDT6GzV/KarteWS-Sued_SuSo_ab07.2022.pdf",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet aus den Karten des Verlags: Einzelkarte des Naumburger Tageblatts (Preisliste 2015) und gemeindegenaue Karte des Anzeigenblatts Super Sonntag (Juli 2022). Dazu passt der Unternehmensgegenstand des Verlags: eine Tageszeitung für die Kreise Naumburg und Nebra in den Grenzen vom 1. Januar 1994. Die gröbere Übersichtskarte von 2024 weicht im Norden ab, dort liegen Nebra und Gleina im Gebiet Merseburg/Querfurt. Stößen gehörte nicht zu diesen Kreisen und liegt auf den Karten von 2015 und 2024 im Gebiet Weißenfels, nur auf der des Anzeigenblatts bei Naumburg. Goseck gehört zum Gebiet Weißenfels, Osterfeld und Meineweh gehören zum Gebiet Zeitz."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7538,
+  "verbreitet": 8252,
+  "gedruckt": 6974,
+  "stand": "2026-Q3",
+  "mo_fr": 7495,
+  "sa": 7794,
+  "beleg": "IVW 3. Quartal 2026, Naumburger Tageblatt Mitteldeutsche Zeitung, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preise für gewerbliche Firmennachrufe 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://web.archive.org/web/20260216225438id_/https://www.media-mitteldeutschland.de/uploads/6waFMaA8/Anlage1gewerblicheFirmennachrufe2026_MZ-NTB-SuSo.pdf"
+  },
+  {
+   "titel": "Mediadaten 2025 Sachsen-Anhalt (wiederhergestellte Archivkopie)",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://web.archive.org/web/20250709115620id_/https://www.media-mitteldeutschland.de/uploads/J0aPOUxP/Media-Daten-MM-Sachsen-Anhalt-2025.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 1c",
+   "gueltig_ab": "2024-06-08",
+   "url": "https://web.archive.org/web/20240622033805id_/https://www.media-mitteldeutschland.de/uploads/fpOH8GJS/Preisliste-Nr-1c__ab08_06_2024__KLEIN.pdf"
+  },
+  {
+   "titel": "MZ Preisliste Nr. 27",
+   "gueltig_ab": "2015-01-01",
+   "url": "https://www.abschied-nehmen.de/data/66/editor/file/Preisliste27-MZ-web.pdf"
+  },
+  {
+   "titel": "Belegungskarte Super Sonntag Juli 2022 (Bild aus Archivkopie)",
+   "gueltig_ab": "2022-07-01",
+   "url": "https://web.archive.org/web/20230207084612id_/https://www.media-mitteldeutschland.de/uploads/pRDT6GzV/KarteWS-Sued_SuSo_ab07.2022.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.northdata.de/Zeitungsverlag%20Naumburg%20Nebra%20Verwaltungs%20GmbH,%20Naumburg%20(Saale)/Amtsgericht%20Stendal%20HRB%20210473",
+   "was": "Verlag, Unternehmensgegenstand, Gesellschafter Madsack und Bauer (Meldungen vom März 2026)"
+  },
+  {
+   "url": "https://germany.mom-gmr.org/de/owners/companies/company/mediengruppe-madsack-113280/",
+   "was": "Anteil von Madsack (75,1 Prozent)"
+  },
+  {
+   "url": "https://zs.thulb.uni-jena.de/receive/jportal_jpjournal_00001266",
+   "was": "Geschichte, Vorläufer, Wiederbelebung 1990"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Mitteldeutsche_Zeitung",
+   "was": "Verhältnis zur Mitteldeutschen Zeitung"
+  },
+  {
+   "url": "https://www.mz.de/lokal/naumburg",
+   "was": "Lokalteil im Netz (NT.de)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die frühere Adresse naumburger-tageblatt.de ist abgeschaltet, die Berichte stehen auf mz.de. Neuere Preislisten verschickt der Vermarkter nur auf Anfrage.",
+ "ivw": ["2586"],
+ "ivw_notiz": "Die IVW nennt als meldenden Verlag die Mitteldeutsche Verlags- und Druckhaus GmbH."
+}

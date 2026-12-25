@@ -1,0 +1,144 @@
+{
+ "id": "bielefelder-tageblatt",
+ "name": "Bielefelder Tageblatt",
+ "art": "lokalausgabe",
+ "gehoert_zu": "neue-westfaelische",
+ "mantel": {
+  "von": "neue-westfaelische",
+  "text": "Überregionale Seiten der Neuen Westfälischen"
+ },
+ "verlag": "Zeitungsverlag Neue Westfälische GmbH & Co. KG",
+ "gruppe": "Zeitungsverlag Neue Westfälische",
+ "sitz": {
+  "ort": "Bielefeld",
+  "ags": "05711000"
+ },
+ "website": "https://www.nw.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1876,
+ "geschichte": "Der Titel ist seit 1876 belegt, ab 1883 als Untertitel der Westfälischen Zeitung. Diese ging am 3. Juli 1967 mit der Freien Presse in der Neuen Westfälischen auf, deren Bielefelder Ausgabe den Namen weiterführt.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "bielefeld",
+   "name": "Bielefeld",
+   "belegung": "110",
+   "kern": ["05711000"],
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "liste"
+    },
+    {
+     "url": "https://epaper.nw.de/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Laut Preisliste gehören alle Stadtbezirke dazu."
+  },
+  {
+   "id": "oerlinghausen-leopoldshoehe",
+   "name": "Bielefeld/Oerlinghausen/Leopoldshöhe",
+   "belegung": "111",
+   "kern": ["05766048", "05766056"],
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "liste"
+    },
+    {
+     "url": "https://epaper.nw.de/",
+     "art": "webseite"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 7,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "steinhagen-werther",
+   "name": "Bielefeld/Steinhagen/Werther",
+   "kern": ["05754040", "05754052"],
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "liste"
+    },
+    {
+     "url": "https://epaper.nw.de/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Eigene Ausgabe im E-Paper-Portal. In beiden Orten erscheint auch das Haller Kreisblatt, das in der Preisliste (Belegung 301) als Ausgabe des Altkreises Halle geführt wird."
+  },
+  {
+   "id": "schloss-holte-stukenbrock",
+   "name": "Schloß Holte-Stukenbrock",
+   "belegung": "111",
+   "kern": ["05754036"],
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "liste"
+    },
+    {
+     "url": "https://epaper.nw.de/",
+     "art": "webseite"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 6,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Zeitschriftendatenbank führt die Ausgabe unter dem Namen „Tageblatt für Schloß Holte-Stukenbrock“. In der Preisliste gehört sie zum Großraum Bielefeld."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "OWL Media Solutions Preisliste Nr. 5",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Bielefelder%20Tageblatt%22",
+   "was": "Titel, Vorgänger, Ausgaben"
+  },
+  {
+   "url": "https://epaper.nw.de/",
+   "was": "Ausgaben und Erscheinungstage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_Westf%C3%A4lische",
+   "was": "Lokalausgaben und Verbreitungsgebiete"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["12043"],
+ "ivw_notiz": "Die IVW weist nur den Wirtschaftsraum Bielefeld (Belegung 152) aus. Darin stecken auch die Gütersloher Zeitung und das Haller Kreisblatt."
+}

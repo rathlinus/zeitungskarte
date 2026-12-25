@@ -1,0 +1,146 @@
+{
+ "id": "stassfurter-volksstimme",
+ "name": "Staßfurter Volksstimme",
+ "art": "lokalausgabe",
+ "gehoert_zu": "volksstimme",
+ "mantel": {
+  "von": "volksstimme",
+  "text": "Mantel der Volksstimme aus Barleben, Politik und Wirtschaft mit Inhalten der Neuen Berliner Redaktionsgesellschaft (NBR)"
+ },
+ "verlag": "Mitteldeutsche Verlags- und Druckhaus GmbH",
+ "gruppe": "Bauer Media Group / Mediengruppe Mitteldeutschland",
+ "sitz": {
+  "ort": "Staßfurt",
+  "ags": "15089310"
+ },
+ "website": "https://www.volksstimme.de/lokal/stassfurt",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der 1890 in Magdeburg gegründeten Volksstimme, die seit 1991 zur Bauer Media Group gehört. Der Lokalteil hieß 2010 „Salzland-Kurier“.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100700",
+   "kern": ["15089041", "15089043", "15089045", "15089075", "15089130", "15089165", "15089175", "15089310", "15089365"],
+   "auflage": {
+    "verkauft": 4870,
+    "verbreitet": 5271,
+    "gedruckt": 4648,
+    "stand": "2026-Q3",
+    "mo_fr": 4756,
+    "sa": 5463,
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2025 Sachsen-Anhalt (wiederhergestellte Archivkopie)",
+     "url": "https://web.archive.org/web/20250709115620id_/https://www.media-mitteldeutschland.de/uploads/J0aPOUxP/Media-Daten-MM-Sachsen-Anhalt-2025.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 1c 2024",
+     "url": "https://web.archive.org/web/20240622033805id_/https://www.media-mitteldeutschland.de/uploads/fpOH8GJS/Preisliste-Nr-1c__ab08_06_2024__KLEIN.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Kreis_Staßfurt",
+     "art": "text"
+    },
+    {
+     "url": "https://www.volksstimme.de/lokal/stassfurt/saale-wipper-chef-will-keine-hauptausschusse-mehr-3941585",
+     "art": "text"
+    },
+    {
+     "titel": "MZ Preisliste Nr. 27",
+     "url": "https://www.abschied-nehmen.de/data/66/editor/file/Preisliste27-MZ-web.pdf",
+     "seite": 13,
+     "art": "karte"
+    },
+    {
+     "titel": "MZ Preisliste Nr. 27",
+     "url": "https://www.abschied-nehmen.de/data/66/editor/file/Preisliste27-MZ-web.pdf",
+     "seite": 17,
+     "art": "karte"
+    },
+    {
+     "titel": "Belegungskarte Super Sonntag Juli 2022 (Bild aus Archivkopie)",
+     "url": "https://web.archive.org/web/20230207084612id_/https://www.media-mitteldeutschland.de/uploads/pRDT6GzV/KarteWS-Sued_SuSo_ab07.2022.pdf",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Grenzen aus der Karte des Verlags von 2024 und 2025. Schönebeck und Staßfurt haben dort dieselbe Farbe, sind in der PDF-Datei aber als getrennte Flächen gezeichnet. Güsten liegt auf dieser Karte knapp im Gebiet Bernburg der Mitteldeutschen Zeitung. Die genaueren Karten von 2015 und 2022 rechnen es nicht zur Mitteldeutschen Zeitung, es gehörte zum früheren Kreis Staßfurt, und der Lokalteil Staßfurt berichtet darüber. Deshalb steht es hier. Giersleben liegt auf der Karte von 2024 im Gebiet Staßfurt, auf denen von 2015 und 2022 im Gebiet Aschersleben der Mitteldeutschen Zeitung. Ilberstedt liegt auf allen Karten im Gebiet Bernburg. Brumby und Glöthe liegen im Gebiet Schönebeck."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4870,
+  "verbreitet": 5271,
+  "gedruckt": 4648,
+  "stand": "2026-Q3",
+  "mo_fr": 4756,
+  "sa": 5463,
+  "beleg": "IVW 3. Quartal 2026, Volksstimme Staßfurt, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2025 Sachsen-Anhalt (wiederhergestellte Archivkopie)",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://web.archive.org/web/20250709115620id_/https://www.media-mitteldeutschland.de/uploads/J0aPOUxP/Media-Daten-MM-Sachsen-Anhalt-2025.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 1c",
+   "gueltig_ab": "2024-06-08",
+   "url": "https://web.archive.org/web/20240622033805id_/https://www.media-mitteldeutschland.de/uploads/fpOH8GJS/Preisliste-Nr-1c__ab08_06_2024__KLEIN.pdf"
+  },
+  {
+   "titel": "MZ Preisliste Nr. 27",
+   "gueltig_ab": "2015-01-01",
+   "url": "https://www.abschied-nehmen.de/data/66/editor/file/Preisliste27-MZ-web.pdf"
+  },
+  {
+   "titel": "Belegungskarte Super Sonntag Juli 2022 (Bild aus Archivkopie)",
+   "gueltig_ab": "2022-07-01",
+   "url": "https://web.archive.org/web/20230207084612id_/https://www.media-mitteldeutschland.de/uploads/pRDT6GzV/KarteWS-Sued_SuSo_ab07.2022.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.volksstimme.de/dashboard.act",
+   "was": "Erscheint aktuell (Ausgabe vom 24.12.2026)"
+  },
+  {
+   "url": "https://www.volksstimme.de/general/kontakt-1111909",
+   "was": "Lokalausgaben und zuständige Lokalredaktionen, Verlag"
+  },
+  {
+   "url": "https://www.volksstimme.de/sachsen-anhalt/das-verbreitungsgebiet-der-volksstimme-387714",
+   "was": "18 Lokalausgaben und ihre Lokalteil-Titel (2010)"
+  },
+  {
+   "url": "https://taz.de/Die-Volksstimme-in-Sachsen-Anhalt/!6202696/",
+   "was": "18 Lokalausgaben, Eigentümer (August 2026)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2024/volksstimme-und-mitteldeutsche-zeitung-sind-mantelpartner-der-neuen-berliner-redaktionsgesellschaft",
+   "was": "Überregionale Inhalte von der NBR seit Juli 2024"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Volksstimme",
+   "was": "Gründungsjahr, Geschichte"
+  }
+ ],
+ "notiz": "Neuere Preislisten verschickt der Verlag nur auf Anfrage.",
+ "ivw": ["252"]
+}

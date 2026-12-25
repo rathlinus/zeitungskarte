@@ -1,0 +1,171 @@
+{
+ "id": "passauer-neue-presse",
+ "name": "Passauer Neue Presse",
+ "kuerzel": "PNP",
+ "art": "hauptzeitung",
+ "verlag": "Passauer Neue Presse GmbH",
+ "gruppe": "Mediengruppe Bayern",
+ "sitz": {
+  "ort": "Passau",
+  "ags": "09262000"
+ },
+ "website": "https://www.pnp.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erscheint seit dem 5. Februar 1946 mit einer Lizenz der US-Militärregierung. Ihr Verlag baute die heutige Mediengruppe Bayern auf.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "passau",
+   "name": "Stadt und Landkreis Passau",
+   "belegung": "02",
+   "kern": ["09262000", "09272119", "09275111", "09275118", "09275119", "09275121", "09275122", "09275126", "09275128", "09275133", "09275134", "09275135", "09275137", "09275144", "09275146", "09275148", "09275150", "09275151", "09275152", "09275153", "09275156", "09275160"],
+   "auflage": {
+    "verbreitet": 17110,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 71, Seite 4 (IVW II/2026, Montag bis Samstag)"
+   },
+   "beleg": [
+    {
+     "titel": "Portfolio Mediengruppe Bayern 2026",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Passauer Neue Presse Preisliste Nr. 71",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_71_2027.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "pfarrkirchen-simbach",
+   "name": "Pfarrkirchen, Simbach",
+   "belegung": "03",
+   "kern": ["09277113", "09277114", "09277117", "09277118", "09277127", "09277128", "09277138", "09277139", "09277140", "09277145", "09277147", "09277148", "09277149", "09277152", "09277154"],
+   "auflage": {
+    "verbreitet": 7683,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 71, Seite 4 (IVW II/2026, Montag bis Samstag)"
+   },
+   "beleg": [
+    {
+     "titel": "Portfolio Mediengruppe Bayern 2026",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Passauer Neue Presse Preisliste Nr. 71",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_71_2027.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "freyung-waldkirchen",
+   "name": "Freyung, Waldkirchen",
+   "belegung": "04",
+   "kern": ["09272116", "09272118", "09272119", "09272120", "09272121", "09272122", "09272126", "09272127", "09272128", "09272129", "09272134", "09272136", "09272138", "09272139", "09272140", "09272141", "09272142", "09272143", "09272145", "09272146", "09272147", "09272149", "09272150", "09272151", "09272152"],
+   "auflage": {
+    "verbreitet": 8932,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 71, Seite 4 (IVW II/2026, Montag bis Samstag); gemeinsam mit dem Grafenauer Anzeiger"
+   },
+   "beleg": [
+    {
+     "titel": "Portfolio Mediengruppe Bayern 2026",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Passauer Neue Presse Preisliste Nr. 71",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_71_2027.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Auf der Karte ist der Landkreis Freyung-Grafenau eine Belegung (04) für diese Ausgabe und den Grafenauer Anzeiger. Der Verlag veröffentlicht keine Grenze zwischen den beiden, deshalb steht der ganze Landkreis bei beiden. Fürsteneck ist schraffiert und gehört auch zur Ausgabe Passau."
+  },
+  {
+   "id": "pocking-griesbach",
+   "name": "Pocking, Griesbach",
+   "belegung": "05",
+   "kern": ["09275116", "09275124", "09275125", "09275130", "09275131", "09275132", "09275141", "09275143", "09275145", "09275149", "09277112"],
+   "auflage": {
+    "verbreitet": 6536,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 71, Seite 4 (IVW II/2026, Montag bis Samstag)"
+   },
+   "beleg": [
+    {
+     "titel": "Portfolio Mediengruppe Bayern 2026",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Passauer Neue Presse Preisliste Nr. 71",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_71_2027.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Bayerbach im Landkreis Rottal-Inn gehört auf der Karte ebenfalls dazu."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 125756,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 71, Seite 4 (IVW II/2026, Montag bis Samstag); einschließlich aller Kopfblätter und 19.779 E-Paper-Flatabos"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 71",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_71_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 70",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_70_2026.pdf"
+  },
+  {
+   "titel": "Portfolio Mediengruppe Bayern 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.pnp.de/",
+   "was": "Ausgabe erscheint aktuell (Auswahl im E-Paper, 25.12.2026)"
+  },
+  {
+   "url": "https://www.mediengruppe-bayern.de/mediengruppe/geschichte/",
+   "was": "Verlag und Konzern"
+  },
+  {
+   "url": "https://www.mediengruppe-bayern.de/mediengruppe/geschichte/",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=idn%3D1017873836",
+   "was": "Titelgeschichte (Zeitschriftendatenbank)"
+  }
+ ],
+ "ivw": ["1254"],
+ "ivw_notiz": "Die IVW-Meldung „Passauer Neue Presse Gesamt“ enthält auch alle Kopfblätter."
+}

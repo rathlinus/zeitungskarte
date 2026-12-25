@@ -1,0 +1,142 @@
+{
+ "id": "allgemeine-zeitung-mainz",
+ "name": "Allgemeine Zeitung",
+ "weitere_namen": ["Allgemeine Zeitung Mainz"],
+ "kuerzel": "AZ",
+ "art": "hauptzeitung",
+ "verlag": "VRM GmbH & Co. KG",
+ "gruppe": "VRM",
+ "sitz": {
+  "ort": "Mainz",
+  "ags": "07315000"
+ },
+ "website": "https://www.allgemeine-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1850,
+ "geschichte": "Die Zeitung begann 1850 als Täglicher Straßenanzeiger und hieß später Mainzer Anzeiger. Seit Mai 1947 erscheint sie als Allgemeine Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "mainz-rheinhessen",
+   "name": "Mainz-Rheinhessen",
+   "belegung": "110E",
+   "kern": ["07315000", "07331056", "07331064", "07339006", "07339009", "07339010", "07339011", "07339012", "07339013", "07339015", "07339017", "07339018", "07339020", "07339024", "07339025", "07339026", "07339028", "07339031", "07339032", "07339033", "07339034", "07339035", "07339037", "07339039", "07339042", "07339043", "07339047", "07339049", "07339053", "07339054", "07339057", "07339059", "07339060", "07339064", "07339066", "07339067"],
+   "teile": [
+    {
+     "gemeinde": "07339030",
+     "teil": "Heidesheim, Heidenfahrt, Wackernheim"
+    },
+    {
+     "gemeinde": "06414000",
+     "teil": "Mainz-Amöneburg, Mainz-Kastel, Mainz-Kostheim"
+    }
+   ],
+   "auflage": {
+    "verkauft": 28879,
+    "verbreitet": 29191,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten 2027, Seite 26; davon 8.444 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "VRM Mediadaten 2027",
+     "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+     "seite": 23,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte hat keine Gemeindegrenzen, aber genaue Umrisse der Ausgaben. Sie wurde auf die Gemeindegrenzen gelegt. Danach gehören Partenheim und Udenheim zu dieser Ausgabe und nicht zu Alzey. Aus Ingelheim zählen die 2019 eingemeindeten Orte Heidesheim und Wackernheim dazu, aus Wiesbaden die rechtsrheinischen Orte Amöneburg, Kastel und Kostheim."
+  },
+  {
+   "id": "alzey",
+   "name": "Alzey",
+   "belegung": "130E",
+   "kern": ["07331001", "07331003", "07331004", "07331005", "07331007", "07331008", "07331010", "07331011", "07331012", "07331014", "07331017", "07331019", "07331020", "07331021", "07331022", "07331024", "07331025", "07331026", "07331027", "07331029", "07331031", "07331032", "07331033", "07331035", "07331039", "07331042", "07331043", "07331044", "07331050", "07331051", "07331052", "07331053", "07331058", "07331059", "07331060", "07331061", "07331062", "07331063", "07331065", "07331067", "07331068", "07331070", "07331072", "07331073", "07331075"],
+   "auflage": {
+    "verkauft": 5929,
+    "verbreitet": 6026,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten 2027, Seite 26; davon 1.547 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "VRM Mediadaten 2027",
+     "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+     "seite": 23,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte hat keine Gemeindegrenzen, aber genaue Umrisse der Ausgaben. Sie wurde auf die Gemeindegrenzen gelegt. Gau-Bickelheim liegt danach bei der Ausgabe Rheinhessen-Nahe, Partenheim und Udenheim bei Mainz-Rheinhessen. Hochborn und Hangen-Weisheim gehören zu Alzey und nicht zu Worms."
+  },
+  {
+   "id": "rheinhessen-nahe",
+   "name": "Rheinhessen-Nahe",
+   "belegung": "140E",
+   "kern": ["07133002", "07133003", "07133004", "07133006", "07133012", "07133013", "07133014", "07133015", "07133018", "07133019", "07133021", "07133022", "07133023", "07133025", "07133026", "07133027", "07133028", "07133030", "07133031", "07133032", "07133033", "07133035", "07133036", "07133037", "07133039", "07133040", "07133044", "07133045", "07133048", "07133050", "07133054", "07133056", "07133061", "07133064", "07133066", "07133068", "07133069", "07133070", "07133071", "07133072", "07133074", "07133075", "07133076", "07133078", "07133080", "07133085", "07133086", "07133087", "07133088", "07133089", "07133091", "07133093", "07133095", "07133098", "07133099", "07133100", "07133101", "07133102", "07133103", "07133104", "07133105", "07133106", "07133107", "07133108", "07133109", "07133110", "07133112", "07133114", "07133115", "07133116", "07133117", "07133501", "07331030", "07333050", "07339001", "07339002", "07339003", "07339004", "07339005", "07339007", "07339008", "07339016", "07339019", "07339021", "07339022", "07339029", "07339030", "07339036", "07339038", "07339040", "07339041", "07339044", "07339045", "07339046", "07339048", "07339050", "07339051", "07339056", "07339058", "07339062", "07339063", "07339065", "07339068", "07339202"],
+   "auflage": {
+    "verkauft": 10694,
+    "verbreitet": 10913,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten 2027, Seite 26; davon 2.818 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "VRM Mediadaten 2027",
+     "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+     "seite": 23,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte hat keine Gemeindegrenzen, aber genaue Umrisse der Ausgaben. Sie wurde auf die Gemeindegrenzen gelegt. Im Westen endet das Gebiet bei Bad Sobernheim, Nußbaum und Merxheim. Kirn und Meisenheim mit ihrer Umgebung sowie Monzingen, Auen, Rehbach, Kirschroth und Abtweiler liegen außerhalb der Linie. Niederhausen an der Appel im Donnersbergkreis liegt innerhalb. Bei diesen kleinen Orten am Rand kann die Karte ungenau sein."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 45502,
+  "verbreitet": 46130,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten 2027, Seite 26; Summe der drei Ausgaben"
+ },
+ "mediadaten": [
+  {
+   "titel": "VRM Mediadaten 2027, Preisliste Nr. 6",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf"
+  },
+  {
+   "titel": "VRM Mediadaten 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+   "was": "Ausgaben, Karte und Auflage 2027"
+  },
+  {
+   "url": "https://epaper.allgemeine-zeitung.de/dashboard.act",
+   "was": "Ausgabe vom 24.12.2026"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Allgemeine_Zeitung_(Mainz)",
+   "was": "Gründung, Vorläufer"
+  },
+  {
+   "url": "https://www.allgemeine-zeitung.de/lokales/",
+   "was": "Lokalteile der Website: Mainz, Bingen, Ingelheim, Alzey, Bad Kreuznach"
+  }
+ ],
+ "ivw": ["2530", "2532", "13052"],
+ "ivw_notiz": "Die IVW weist die drei Ausgaben Mainz-Rheinhessen, Alzey und Rheinhessen-Nahe einzeln aus. Eine Gesamtzahl ohne die Wormser Zeitung gibt es dort nicht."
+}

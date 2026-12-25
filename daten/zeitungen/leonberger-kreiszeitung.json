@@ -1,0 +1,100 @@
+{
+ "id": "leonberger-kreiszeitung",
+ "name": "Leonberger Kreiszeitung",
+ "kuerzel": "LKZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "stuttgarter-zeitung",
+ "mantel": {
+  "von": "stuttgarter-zeitung",
+  "text": "Überregionale Seiten von der Stuttgarter Zeitung"
+ },
+ "verlag": "Stuttgarter Zeitung Verlagsgesellschaft mbH",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Leonberg",
+  "ags": "08115028"
+ },
+ "website": "https://www.stuttgarter-zeitung.de/lokales/leonberg/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1949,
+ "geschichte": "Die Zeitung wurde am 23. Mai 1949 gegründet und war bis Ende 2004 selbstständig. Seit Januar 2005 erscheint sie als Kopfblatt der Stuttgarter Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Leonberger Kreiszeitung",
+   "belegung": "SZT-LEO",
+   "kern": ["08115028", "08115041", "08115042", "08115050", "08115052", "08118011", "08118019", "08118027", "08118080", "08236019", "08236025", "08236039", "08236067"],
+   "auflage": {
+    "verkauft": 15912,
+    "stand": "2025-Q2",
+    "quelle": "Preisliste Nr. 22b, Seite 5; Stuttgarter Zeitung und Stuttgarter Nachrichten im Gebiet eingeschlossen"
+   },
+   "beleg": [
+    {
+     "titel": "Leonberg und Strohgäu",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/c48c7f53-4b2d-4de8-a5d0-c6812c99c803.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Tarif Leonberg Preisliste Nr. 21",
+     "url": "https://swm-network.de/wp-content/uploads/2025/06/Master-Tarif-Leonberg-2025_170625.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Karte der eigenen Preisliste. Der Verlag bucht das Gebiet als „StZ/StN Leonberg Gesamt“ und beschreibt es 2025 als „Stuttgarter Zeitung / Nachrichten der Leonberger Kreiszeitung“. Das Strohgäu hat daneben die Ausgabe „Leonberg und Strohgäu mit Umgebung“."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Leonberger Kreiszeitung, Preisliste Nr. 22b",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/c48c7f53-4b2d-4de8-a5d0-c6812c99c803.pdf"
+  },
+  {
+   "titel": "Tarif Leonberg Preisliste Nr. 21",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://swm-network.de/wp-content/uploads/2025/06/Master-Tarif-Leonberg-2025_170625.pdf"
+  },
+  {
+   "titel": "Stuttgarter Zeitung Anzeigengemeinschaft, Preisliste Nr. 53a",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/2b958c5d-6d43-4b3c-822e-a9dea55c3063.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.stuttgarter-zeitung.de/",
+   "was": "aktuelle Ausgabenliste"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Leonberger_Kreiszeitung",
+   "was": "Gründung, Geschichte"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3Dleonberger+and+tit%3Dkreiszeitung",
+   "was": "Verlag und Titelgeschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://neue-pressegesellschaft.de/zeitungsgruppe-stuttgart/",
+   "was": "Eigentümer seit 2025"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_Pressegesellschaft",
+   "was": "Beteiligung an der Medienholding Süd"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Zeitungsgruppe_Stuttgart",
+   "was": "Lokalausgaben"
+  }
+ ],
+ "ivw": ["12339"],
+ "ivw_notiz": "Die IVW-Zahl gilt für „StZ/StN Leonberg Gesamt“, also mit Stuttgarter Zeitung und Stuttgarter Nachrichten im Gebiet."
+}

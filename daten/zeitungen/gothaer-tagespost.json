@@ -1,0 +1,114 @@
+{
+ "id": "gothaer-tagespost",
+ "name": "Gothaer Tagespost",
+ "art": "lokalausgabe",
+ "gehoert_zu": "thueringische-landeszeitung",
+ "mantel": {
+  "von": "thueringische-landeszeitung",
+  "text": "Mantel der Thüringischen Landeszeitung, überregionale Seiten von der Funke Zentralredaktion"
+ },
+ "verlag": "FUNKE Medien Thüringen GmbH",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Gotha",
+  "ags": "16067029"
+ },
+ "website": "https://www.tlz.de/lokales/gotha/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1990,
+ "geschichte": "Die Zeitung erschien ab 1990 in einem Eisenacher Verlag. Seit 1991 ist sie die Gothaer Ausgabe der Thüringischen Landeszeitung.",
+ "format": "Satzspiegel 315 × 440 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "01TA2009",
+   "kern": ["16067013", "16067016", "16067019", "16067022", "16067029", "16067044", "16067047", "16067053", "16067055", "16067059", "16067063", "16067064", "16067065", "16067068", "16067071", "16067072", "16067088", "16067089", "16067091", "16067092"],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Der Nordosten des Landkreises um Neudietendorf und Dachwig gehörte zum Kreis Erfurt-Land und steht bei Erfurt, Tonna bei Bad Langensalza. Die IVW meldet die Auflage nur gemeinsam für Thüringer Allgemeine und Thüringische Landeszeitung: 7.782 verkaufte Exemplare im 3. Quartal 2026."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 39",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 38a",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2026_FUNKEMediaSalesThueringen.pdf"
+  },
+  {
+   "titel": "BCN Preisliste 2026 Nr. 38a",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/Thueringen_Zeitungen_Preisliste_2026_BCN.pdf"
+  },
+  {
+   "titel": "Bundeskartellamt, Beschluss V-36/20 mit Verbreitungskarte des Verlags",
+   "gueltig_ab": "2021-09-28",
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.tlz.de/service/impressum/",
+   "was": "Verlag, Mantel"
+  },
+  {
+   "url": "https://zdb-katalog.de/list.xhtml?t=Gothaer+Tagespost&key=tst",
+   "was": "Gründung, frühere Verlage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Th%C3%BCringische_Landeszeitung",
+   "was": "Geschichte der Hauptzeitung"
+  },
+  {
+   "url": "https://www.ikiosk.de/shop/epaper/gotha-null/1647927.html",
+   "was": "Titelkopf der Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://kress.de/news/beitrag/122967-neuer-look-fuer-quot-thueringische-landeszeitung-quot.html",
+   "was": "Kopfausgabe der Thüringischen Landeszeitung"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Erfurt-Land",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Langensalza",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  }
+ ],
+ "notiz": "Der eigene Titel steht groß im Kopf der Ausgabe vom 24. Dezember 2026, darüber der Name der Thüringischen Landeszeitung.",
+ "ivw": ["2630"],
+ "ivw_notiz": "Die IVW meldet die Auflage gemeinsam mit der Ausgabe Gotha der Thüringer Allgemeinen: 7.782 verkaufte Exemplare im 3. Quartal 2026."
+}

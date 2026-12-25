@@ -1,0 +1,270 @@
+{
+ "id": "thueringische-landeszeitung",
+ "name": "Thüringische Landeszeitung",
+ "kuerzel": "TLZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "funke",
+  "text": "Überregionale Seiten in Zusammenarbeit mit der Funke Zentralredaktion in Berlin"
+ },
+ "verlag": "FUNKE Medien Thüringen GmbH",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Weimar",
+  "ags": "16055000"
+ },
+ "website": "https://www.tlz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Die Zeitung wurde im September 1945 in Weimar gegründet und war bis 1990 das Blatt der LDPD in Thüringen. 1996 übernahm sie die Thüringer Ausgaben der Hessischen/Niedersächsischen Allgemeinen. Heute gehört sie zur Funke Mediengruppe.",
+ "format": "Satzspiegel 315 × 440 mm",
+ "ausgaben": [
+  {
+   "id": "weimar",
+   "name": "Weimar",
+   "belegung": "01TA2026",
+   "kern": ["16055000", "16071001", "16071003", "16071004", "16071005", "16071008", "16071009", "16071013", "16071015", "16071017", "16071019", "16071022", "16071025", "16071027", "16071031", "16071032", "16071037", "16071046", "16071049", "16071053", "16071056", "16071059", "16071061", "16071064", "16071069", "16071071", "16071079", "16071083", "16071087", "16071089", "16071093", "16071095", "16071101", "16071102", "16071103"],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Klettbach und einige Ortsteile von Grammetal stehen bei Erfurt. Die IVW meldet die Auflage nur gemeinsam für Thüringer Allgemeine und Thüringische Landeszeitung: 10.937 verkaufte Exemplare im 3. Quartal 2026."
+  },
+  {
+   "id": "erfurt",
+   "name": "Erfurt",
+   "belegung": "01TA2005",
+   "kern": ["16051000", "16067004", "16067009", "16067011", "16067026", "16067033", "16067052", "16067082", "16067087", "16068001", "16068002", "16068007", "16068009", "16068014", "16068017", "16068021", "16068025", "16068032", "16068036", "16068037", "16068039", "16068044", "16068045", "16068048", "16068055", "16068057", "16068061", "16071043"],
+   "teile": [
+    {
+     "gemeinde": "16071103",
+     "teil": "Eichelborn, Hayn, Mönchenholzhausen, Obernissa, Sohnstedt"
+    },
+    {
+     "gemeinde": "16070028",
+     "teil": "Bechstedt-Wagd, Rockhausen"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Dazu gehört der frühere Kreis Erfurt-Land mit Orten, die heute in den Kreisen Sömmerda, Gotha, Weimarer Land und im Ilm-Kreis liegen. Die IVW meldet die Auflage nur gemeinsam für Thüringer Allgemeine und Thüringische Landeszeitung: 13.697 verkaufte Exemplare im 3. Quartal 2026."
+  },
+  {
+   "id": "gera",
+   "name": "Gera",
+   "belegung": "01TA2045",
+   "kern": ["16052000", "16076003", "16076006", "16076007", "16076008", "16076009", "16076012", "16076014", "16076017", "16076019", "16076023", "16076027", "16076028", "16076033", "16076034", "16076036", "16076042", "16076043", "16076044", "16076049", "16076055", "16076058", "16076059", "16076061", "16076062", "16076064", "16076067", "16076068", "16076069", "16076074", "16076079", "16076086", "16076088", "16076089"],
+   "teile": [
+    {
+     "gemeinde": "16076094",
+     "teil": "Wünschendorf/Elster, Mosen"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Dazu gehört der frühere Kreis Gera-Land mit Bad Köstritz, Ronneburg und Weida. Das Bundeskartellamt nennt 2021 für diese Zeitung nur die Stadt Gera, im Umland ist die Verbreitung deshalb unsicher. Die IVW meldet die Auflage nur gemeinsam für Ostthüringer Zeitung und Thüringische Landeszeitung: 9.679 verkaufte Exemplare im 3. Quartal 2026, einschließlich Schmölln."
+  },
+  {
+   "id": "jena",
+   "name": "Jena",
+   "belegung": "01TA2012",
+   "kern": ["16053000", "16074002", "16074004", "16074008", "16074011", "16074016", "16074019", "16074021", "16074026", "16074031", "16074032", "16074033", "16074034", "16074036", "16074042", "16074043", "16074044", "16074048", "16074051", "16074052", "16074054", "16074057", "16074063", "16074065", "16074076", "16074079", "16074087", "16074089", "16074095", "16074096", "16074112", "16074113", "16074114"],
+   "teile": [
+    {
+     "gemeinde": "16071008",
+     "teil": "Drößnitz, Wittersroda"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Dazu gehört der frühere Kreis Jena-Land mit Kahla, Dornburg, Camburg und Orlamünde. Das Bundeskartellamt nennt 2021 für diese Zeitung nur die Stadt Jena, im Umland ist die Verbreitung deshalb unsicher. Die IVW meldet die Auflage nur gemeinsam für Ostthüringer Zeitung und Thüringische Landeszeitung: 9.989 verkaufte Exemplare im 3. Quartal 2026."
+  },
+  {
+   "id": "unstrut-hainich",
+   "name": "Unstrut-Hainich",
+   "belegung": "01TA2014",
+   "kern": ["16064003", "16064004", "16064005", "16064007", "16064009", "16064019", "16064021", "16064022", "16064027", "16064032", "16064033", "16064037", "16064038", "16064043", "16064045", "16064046", "16064053", "16064061", "16064062", "16064064", "16064071", "16064074", "16064075", "16064076", "16064077", "16067067"],
+   "teile": [
+    {
+     "gemeinde": "16061118",
+     "teil": "Beberstedt, Bickenriede, Hüpstedt, Struth, Zella"
+    },
+    {
+     "gemeinde": "16063098",
+     "teil": "Behringen, Craula, Reichenbach, Tüngeda, Wolfsbehringen"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 39",
+     "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf",
+     "seite": 13,
+     "art": "liste"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss V-36/20 mit Verbreitungskarte",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeichnet die Kreise vor der Reform von 1994 nach. Sie wurde auf die heutigen Grenzen gelegt und mit den Gemeindelisten der früheren Kreise abgeglichen. Tonna und der Osten von Hörselberg-Hainich gehörten zum Kreis Langensalza. Die IVW meldet die Auflage nur gemeinsam für Thüringer Allgemeine und Thüringische Landeszeitung: 7.544 verkaufte Exemplare im 3. Quartal 2026."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 39",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2027_FUNKEMediaSalesThueringen.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 38a",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://funkemediasales.de/pdfs/PL_2026_FUNKEMediaSalesThueringen.pdf"
+  },
+  {
+   "titel": "BCN Preisliste 2026 Nr. 38a",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/Thueringen_Zeitungen_Preisliste_2026_BCN.pdf"
+  },
+  {
+   "titel": "Bundeskartellamt, Beschluss V-36/20 mit Verbreitungskarte des Verlags",
+   "gueltig_ab": "2021-09-28",
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.tlz.de/service/impressum/",
+   "was": "Verlag, Mantel"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Th%C3%BCringische_Landeszeitung",
+   "was": "Gründung, Geschichte"
+  },
+  {
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2021/V-36-20.pdf?__blob=publicationFile&v=2",
+   "was": "Verbreitungsgebiet nach Kreisen"
+  },
+  {
+   "url": "https://www.ikiosk.de/shop/epaper/thueringische-landeszeitung.html",
+   "was": "Ausgaben vom 24. Dezember 2026 und ihre Titelköpfe"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Erfurt-Land",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Jena-Land",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Gera-Land",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Langensalza",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_M%C3%BChlhausen",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreis_Weimar-Land",
+   "was": "Gemeinden des früheren Kreises, Zuordnung der Grenzorte"
+  }
+ ],
+ "notiz": "In Eisenach, Gotha und im Eichsfeld erscheint die Zeitung unter eigenen Titeln: Eisenacher Presse, Gothaer Tagespost und Eichsfelder Tageblatt. Die Lokalteile sind mit denen der Thüringer Allgemeinen und der Ostthüringer Zeitung weitgehend gleich, für Jena stellte das Bundeskartellamt 2021 eine Übereinstimmung von 92 Prozent fest.",
+ "ivw": ["2621"],
+ "ivw_notiz": "FUNKE Medien THÜ Gesamt (2621) fasst Thüringer Allgemeine, Ostthüringer Zeitung und Thüringische Landeszeitung zusammen: 120.060 verkaufte Exemplare im 3. Quartal 2026. Für die Thüringische Landeszeitung allein weist die IVW keine Auflage aus."
+}

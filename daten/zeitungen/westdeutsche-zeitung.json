@@ -1,0 +1,141 @@
+{
+ "id": "westdeutsche-zeitung",
+ "name": "Westdeutsche Zeitung",
+ "kuerzel": "WZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Überregionale Seiten aus eigenen Beiträgen, Seiten der Westfälischen Nachrichten und Inhalten vom RedaktionsNetzwerk Deutschland"
+ },
+ "verlag": "Westdeutsche Zeitung GmbH & Co. KG",
+ "gruppe": "Girardet",
+ "sitz": {
+  "ort": "Wuppertal",
+  "ags": "05124000"
+ },
+ "website": "https://www.wz.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1876,
+ "geschichte": "Die Zeitung geht auf den General-Anzeiger für Düsseldorf von 1876 zurück. 1971 wurden die Redaktionen der Düsseldorfer Nachrichten und des Wuppertaler General-Anzeigers vereinigt.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "wuppertal",
+   "name": "Region Wuppertal",
+   "belegung": "20270",
+   "kern": ["05124000", "05158008", "05158036", "05954028"],
+   "teile": [
+    {
+     "gemeinde": "05158032",
+     "teil": "Neviges"
+    }
+   ],
+   "auflage": {
+    "verkauft": 17645,
+    "verbreitet": 18096,
+    "gedruckt": 13500,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027, Preisliste Nr. 56",
+     "url": "https://onlinepdf.net/show.php?fid=504420261218103733",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Im Titelkopf steht zusätzlich „General-Anzeiger“. Aus Velbert nennt die Karte nur Neviges."
+  },
+  {
+   "id": "duesseldorf",
+   "name": "Region Düsseldorf",
+   "belegung": "20170",
+   "kern": ["05111000", "05158004", "05158016", "05158020", "05158024", "05158026", "05158028", "05162004", "05162008", "05162016", "05162020", "05162022", "05162024"],
+   "auflage": {
+    "verkauft": 4026,
+    "verbreitet": 4212,
+    "gedruckt": 4484,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027, Preisliste Nr. 56",
+     "url": "https://onlinepdf.net/show.php?fid=504420261218103733",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Im Titelkopf steht zusätzlich „Düsseldorfer Nachrichten“. Meerbusch ist auf der Karte gestreift und gehört zu den Regionen Düsseldorf und Krefeld. Rommerskirchen ist grau und gehört nicht dazu."
+  },
+  {
+   "id": "krefeld",
+   "name": "Region Krefeld",
+   "belegung": "20370",
+   "kern": ["05114000", "05116000", "05162012", "05162022", "05166004", "05166008", "05166012", "05166016", "05166020", "05166024", "05166028", "05166032", "05166036", "05370004", "05370020", "05370040"],
+   "auflage": {
+    "verkauft": 10552,
+    "verbreitet": 10846,
+    "gedruckt": 9720,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027, Preisliste Nr. 56",
+     "url": "https://onlinepdf.net/show.php?fid=504420261218103733",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Meerbusch ist auf der Karte gestreift und gehört zu den Regionen Düsseldorf und Krefeld."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 32223,
+  "verbreitet": 33154,
+  "gedruckt": 27704,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027, Preisliste Nr. 56",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://onlinepdf.net/show.php?fid=504420261218103733"
+  },
+  {
+   "titel": "Reichweiten, Auflagen, Leseranalysen 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://onlinepdf.net/show.php?fid=504420261218111733"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.wz.de/titles/",
+   "was": "Ausgaben und Titelköpfe, 24. Dezember 2026"
+  },
+  {
+   "url": "https://www.wz.de/info/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Westdeutsche_Zeitung",
+   "was": "Geschichte, Eigentümer, überregionale Seiten"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "notiz": "Das E-Paper teilt die drei Regionen weiter auf (Wuppertal, Mettmann-Ost, Düsseldorf, Mettmann-West, Neuss, Krefeld). Zum Gebiet dieser Unterausgaben gibt es keine genaue Angabe. Der Verlag gehört zur Familienholding Girardet, an der die Rheinische Post Mediengruppe laut Wikipedia 12,2 Prozent hält.",
+ "ivw": ["1034"]
+}

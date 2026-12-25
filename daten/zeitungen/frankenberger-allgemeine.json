@@ -1,0 +1,106 @@
+{
+ "id": "frankenberger-allgemeine",
+ "name": "Frankenberger Allgemeine",
+ "art": "lokalausgabe",
+ "gehoert_zu": "hna",
+ "mantel": {
+  "von": "hna",
+  "text": "Überregionale Seiten von der HNA in Kassel"
+ },
+ "verlag": "Verlag Dierichs GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Frankenberg (Eder)",
+  "ags": "06635011"
+ },
+ "website": "https://www.hna.de/lokales/frankenberg/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1963,
+ "geschichte": "Die Ausgabe heißt seit September 1963 Frankenberger Allgemeine. Vorher erschien sie als Frankenberger Nachrichten, in denen die Frankenberger Post aufgegangen war.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "3619",
+   "kern": ["06635001", "06635004", "06635006", "06635010", "06635011", "06635012", "06635013", "06635014", "06635017"],
+   "auflage": {
+    "verkauft": 7505,
+    "verbreitet": 7594,
+    "gedruckt": 5942,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "HNA Verbreitungsgebiet 2019",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "HNA Hauptpreisliste Nr. 68",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Grundlage ist die genaue Karte des Verlags von 2019, mit den Gemeindegrenzen abgeglichen. Die vereinfachte Karte in der Preisliste 2027 zeigt dieselbe Aufteilung der Ausgaben. Bromskirchen gehört heute zu Allendorf (Eder). Die Website nennt unter Frankenberg auch Orte im übrigen Kreis Waldeck-Frankenberg, die auf der Karte zur Waldeckischen Landeszeitung gehören."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7505,
+  "verbreitet": 7594,
+  "gedruckt": 5942,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, HNA Frankenberg, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "HNA Hauptpreisliste Nr. 68",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf"
+  },
+  {
+   "titel": "HNA Preisliste Prospekte Nr. 67",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/Preisliste_Prospekte_Nr_67_2026.pdf"
+  },
+  {
+   "titel": "HNA Verbreitungsgebiet 2019",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.hna.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.hna.de/titles/",
+   "was": "Eigene Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hessische/Nieders%C3%A4chsische_Allgemeine",
+   "was": "Lokalausgaben, Geschichte"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1064987-6",
+   "was": "Titel seit 2. September 1963"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1064985-2",
+   "was": "Vorgänger Frankenberger Nachrichten"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "ivw": ["1479"]
+}

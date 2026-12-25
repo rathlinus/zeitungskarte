@@ -1,0 +1,105 @@
+{
+ "id": "hertener-allgemeine",
+ "name": "Hertener Allgemeine",
+ "art": "kopfblatt",
+ "gehoert_zu": "recklinghaeuser-zeitung",
+ "mantel": {
+  "von": "recklinghaeuser-zeitung",
+  "text": "Überregionale Seiten der Recklinghäuser Zeitung"
+ },
+ "verlag": "Medienhaus Bauer GmbH & Co. KG",
+ "gruppe": "Lensing Media",
+ "sitz": {
+  "ort": "Herten",
+  "ags": "05562020"
+ },
+ "website": "https://www.hertener-allgemeine.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Recklinghäuser Zeitung für Herten, seit 1954 nachgewiesen. Der Verlag Medienhaus Bauer gehört seit 2020 ganz zu Lensing Media.",
+ "format": "Bis zur Umstellung Satzspiegel 315 x 450 mm, voraussichtlich ab Frühjahr 2027 Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Herten",
+   "belegung": "9260",
+   "kern": ["05562020"],
+   "auflage": {
+    "verkauft": 4815,
+    "verbreitet": 6758,
+    "gedruckt": 4390,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, mgw Hertener Allgemeine 9260"
+   },
+   "beleg": [
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 9,
+     "art": "tabelle"
+    },
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "mgw Tageszeitungen: Erscheinungsgebiete",
+     "url": "https://mgw.de/tageszeitungen/",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zeigt nur das Gesamtgebiet der Recklinghäuser Zeitung mit ihren Lokaltiteln. Auf seiner Website nennt der Verlag auch Nachbarstädte, für die er eigene Titel hat."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4901,
+  "stand": "2026-Q2",
+  "beleg": "mgw Preisliste regional 2027, Seite 9"
+ },
+ "mediadaten": [
+  {
+   "titel": "mgw Preisliste Tageszeitungen regional Nr. 6a",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf"
+  },
+  {
+   "titel": "mgw Preisliste Tageszeitungen national 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-National-2027-final-02122026.pdf"
+  },
+  {
+   "titel": "mgw Tageszeitungen: Erscheinungsgebiete",
+   "url": "https://mgw.de/tageszeitungen/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Hertener%20Allgemeine%22",
+   "was": "Erscheinungsverlauf"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Recklingh%C3%A4user_Zeitung",
+   "was": "Geschichte und Lokalausgaben"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Lensing_Media",
+   "was": "Verlagsgeschichte"
+  },
+  {
+   "url": "https://www.hertener-allgemeine.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Das Gründungsjahr ist nicht belegt.",
+ "ivw": ["3538"]
+}

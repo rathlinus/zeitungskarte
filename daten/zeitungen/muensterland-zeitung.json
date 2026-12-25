@@ -1,0 +1,108 @@
+{
+ "id": "muensterland-zeitung",
+ "name": "Münsterland Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "ruhr-nachrichten",
+ "mantel": {
+  "von": "ruhr-nachrichten",
+  "text": "Überregionale Seiten der Ruhr Nachrichten"
+ },
+ "verlag": "Verlag Lensing-Wolff GmbH & Co. KG",
+ "gruppe": "Lensing Media",
+ "sitz": {
+  "ort": "Ahaus",
+  "ags": "05554004"
+ },
+ "website": "https://www.muensterlandzeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "1919 übernahm der Verlag Lensing das Ahauser Kreisblatt. Nach dem Krieg erschien die Zeitung als Ausgabe der Ruhr Nachrichten für Ahaus, seit April 1993 heißt sie Münsterland Zeitung.",
+ "format": "Bis zur Umstellung Satzspiegel 315 x 450 mm, voraussichtlich ab Frühjahr 2027 Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Ahaus",
+   "belegung": "4010",
+   "kern": ["05554004", "05554024", "05554036", "05554056", "05554060", "05554068"],
+   "rand": ["05554020", "05554052"],
+   "auflage": {
+    "verkauft": 13309,
+    "verbreitet": 17154,
+    "gedruckt": 8612,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, mgw Münsterland Zeitung 4010 Ahaus"
+   },
+   "beleg": [
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 8,
+     "art": "karte"
+    },
+    {
+     "titel": "mgw Tageszeitungen: Erscheinungsgebiete",
+     "url": "https://mgw.de/tageszeitungen/",
+     "art": "liste"
+    },
+    {
+     "titel": "mgw Preisliste Tageszeitungen national 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-National-2027-final-02122026.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "BBV Mediadaten 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/12/BBV-Mediadaten-2027-Final-22122206.pdf",
+     "seite": 7,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die sechs Orte nennt der Verlag auf seiner Website, sie stehen auch in den Nebentiteln. Bei zwei Nachbarorten widersprechen sich die Karten des Verlags, deshalb stehen sie als Randgebiet: Die Preisliste 2027 färbt Gronau ein und lässt Schöppingen weg, die Karte in den Mediadaten des Bocholter-Borkener Volksblatts zeigt es umgekehrt. Für Schöppingen gibt es einen Lokalteil auf der Website."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 13475,
+  "stand": "2026-Q2",
+  "beleg": "mgw Preisliste regional 2027, Seite 8"
+ },
+ "mediadaten": [
+  {
+   "titel": "mgw Preisliste Tageszeitungen regional Nr. 6a",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf"
+  },
+  {
+   "titel": "mgw Preisliste Tageszeitungen national 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-National-2027-final-02122026.pdf"
+  },
+  {
+   "titel": "mgw Tageszeitungen: Erscheinungsgebiete",
+   "url": "https://mgw.de/tageszeitungen/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22M%C3%BCnsterland-Zeitung%22",
+   "was": "Titel seit 1993 und Nebentitel"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Lensing_Media",
+   "was": "Verlagsgeschichte"
+  },
+  {
+   "url": "https://www.muensterlandzeitung.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Das Gründungsjahr des Vorgängers Ahauser Kreisblatt ist nicht belegt.",
+ "ivw": ["1381"]
+}

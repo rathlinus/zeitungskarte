@@ -1,0 +1,78 @@
+{
+ "id": "berchtesgadener-anzeiger",
+ "name": "Berchtesgadener Anzeiger",
+ "kuerzel": "BA",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "traunsteiner-tagblatt",
+  "text": "Mantel vom Traunsteiner Tagblatt"
+ },
+ "verlag": "A. Miller Zeitungsverlag KG",
+ "gruppe": "A. Miller",
+ "sitz": {
+  "ort": "Berchtesgaden",
+  "ags": "09172116"
+ },
+ "website": "https://www.berchtesgadener-anzeiger.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1882,
+ "geschichte": "Die erste Ausgabe erschien am 6. Dezember 1882. Seit 2007 gehört die Zeitung der Familie Miller, die auch das Traunsteiner Tagblatt herausgibt.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["09172116", "09172117", "09172124", "09172129", "09172132"],
+   "beleg": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Anzeiger",
+     "art": "liste"
+    },
+    {
+     "titel": "Berchtesgadener Anzeiger Über uns",
+     "url": "https://web.archive.org/web/20261106032128/https://www.berchtesgadener-anzeiger.de/zeitung-ueber-uns.html",
+     "seite": 2,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Eine Verbreitungskarte des Verlags fehlt. Wikipedia nennt genau diese fünf Gemeinden, die zusammen den Talkessel um Berchtesgaden bilden. Der Verlag nennt das Blatt „Berchtesgadener Heimatzeitung“."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3670,
+  "verbreitet": 3721,
+  "gedruckt": 3751,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026"
+ },
+ "mediadaten": [
+  {
+   "titel": "Berchtesgadener Anzeiger, Über uns",
+   "url": "https://web.archive.org/web/20261106032128/https://www.berchtesgadener-anzeiger.de/zeitung-ueber-uns.html"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://web.archive.org/web/20261106032128/https://www.berchtesgadener-anzeiger.de/zeitung-ueber-uns.html",
+   "was": "Gründung, Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Anzeiger",
+   "was": "Gebiet, Mantel, Eigentümer"
+  },
+  {
+   "url": "https://web.archive.org/web/20261106060308/https://www.berchtesgadener-anzeiger.de/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Ausgewertet wurden nur archivierte Verlagsseiten vom Oktober und November 2026. Mediadaten gibt der Verlag nur auf Anfrage über ein Formular heraus.",
+ "ivw": ["1015"]
+}

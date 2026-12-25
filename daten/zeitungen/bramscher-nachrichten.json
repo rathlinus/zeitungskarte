@@ -1,0 +1,121 @@
+{
+ "id": "bramscher-nachrichten",
+ "name": "Bramscher Nachrichten",
+ "art": "kopfblatt",
+ "gehoert_zu": "neue-osnabruecker-zeitung",
+ "mantel": {
+  "von": "neue-osnabruecker-zeitung",
+  "text": "Überregionale Seiten von der Neuen Osnabrücker Zeitung"
+ },
+ "verlag": "Neue Osnabrücker Zeitung GmbH & Co. KG",
+ "gruppe": "NOZ/mh:n Medien",
+ "sitz": {
+  "ort": "Bramsche",
+  "ags": "03459014"
+ },
+ "website": "https://www.noz.de/bramscher-nachrichten",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1894,
+ "geschichte": "Der Verlag nennt 1894 als Gründungsjahr. Die Zeitung ist eine Regionalausgabe der Neuen Osnabrücker Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101032",
+   "kern": ["03459014", "03459031", "03460007"],
+   "auflage": {
+    "verkauft": 4185,
+    "verbreitet": 6739,
+    "gedruckt": 2965,
+    "stand": "2026-Q3",
+    "mo_fr": 4143,
+    "sa": 4391,
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Webseite Ausgabe bramscher-nachrichten",
+     "url": "https://www.noz-mediadaten.de/medienportfolio/tageszeitungen/anzeige-bramscher-nachrichten/",
+     "seite": 1,
+     "art": "liste"
+    },
+    {
+     "titel": "Verbreitungskarte Bramscher Nachrichten A4",
+     "url": "https://www.noz-mediadaten.de/wp-content/uploads/Bramscher_Nachrichten_Verbreitungskarte_A4.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Zahlen Daten Fakten Zeitungsgruppe Südwest-Niedersachsen 2027",
+     "url": "https://drive.google.com/uc?export=download&id=1ljhZAHVfXiJBmWDfoVTOOiYLTP9toIml",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungskarte Zeitungsgruppe Südwest-Niedersachsen",
+     "url": "https://drive.google.com/uc?export=download&id=1lHB0xSfFjnXtkw4Ebzcx6pzB8yqeDimp",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Verlag nennt Bramsche, Rieste und Neuenkirchen-Vörden als Erscheinungsgebiet. Neuenkirchen-Vörden steht nur in dieser Liste: Die Karte der Zeitung zeigt den Ort nicht, die Karte der Zeitungsgruppe ordnet ihn der Oldenburgischen Volkszeitung zu."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4185,
+  "verbreitet": 6739,
+  "gedruckt": 2965,
+  "stand": "2026-Q3",
+  "mo_fr": 4143,
+  "sa": 4391,
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Zahlen, Daten, Fakten 2027, Preisliste Nr. 62",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://drive.google.com/uc?export=download&id=1ljhZAHVfXiJBmWDfoVTOOiYLTP9toIml"
+  },
+  {
+   "titel": "Sonderwerbeformen Nr. 22",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://drive.google.com/uc?export=download&id=1QXhARdSDIu2N3pHt_2vFzaq1wyzGJwX2"
+  },
+  {
+   "titel": "Verbreitungskarte der Zeitungsgruppe Südwest-Niedersachsen",
+   "url": "https://drive.google.com/uc?export=download&id=1lHB0xSfFjnXtkw4Ebzcx6pzB8yqeDimp"
+  },
+  {
+   "titel": "Verlagsseite Bramscher Nachrichten",
+   "url": "https://www.noz-mediadaten.de/medienportfolio/tageszeitungen/anzeige-bramscher-nachrichten/"
+  },
+  {
+   "titel": "Verbreitungskarte Bramscher Nachrichten",
+   "url": "https://www.noz-mediadaten.de/wp-content/uploads/Bramscher_Nachrichten_Verbreitungskarte_A4.png"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.noz-mediadaten.de/medienportfolio/tageszeitungen/anzeige-bramscher-nachrichten/",
+   "was": "Erscheinungsgebiet, Gründungsjahr"
+  },
+  {
+   "url": "https://mein.noz.de/epaper",
+   "was": "Ausgabenliste des E-Papers, Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_Osnabr%C3%BCcker_Zeitung",
+   "was": "Geschichte, Kopfblätter"
+  },
+  {
+   "url": "https://www.noz.de/lokales",
+   "was": "Ortsmenü der Website"
+  }
+ ],
+ "ivw": ["1415"]
+}

@@ -1,0 +1,195 @@
+{
+ "id": "sueddeutsche-zeitung",
+ "name": "Süddeutsche Zeitung",
+ "kuerzel": "SZ",
+ "art": "ueberregional",
+ "lokalteil": true,
+ "verlag": "Süddeutsche Zeitung GmbH",
+ "gruppe": "Südwestdeutsche Medienholding (SWMH)",
+ "sitz": {
+  "ort": "München",
+  "ags": "09162000"
+ },
+ "website": "https://www.sueddeutsche.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Die erste Ausgabe erschien am 6. Oktober 1945 mit der ersten Zeitungslizenz in Bayern nach dem Krieg. Seit Februar 2008 gehört der Süddeutsche Verlag zu 81,25 Prozent der Südwestdeutschen Medienholding. Seit Mitte 2025 teilen sich die Landkreise um München einen gemeinsamen Lokalteil.",
+ "format": "Nordisches Format",
+ "ausgaben": [
+  {
+   "id": "deutschland",
+   "name": "Deutschlandausgabe",
+   "bundesweit": true,
+   "auflage": {
+    "verkauft": 147444,
+    "verbreitet": 150529,
+    "gedruckt": 109766,
+    "stand": "2026-Q3",
+    "quelle": "Berechnet aus IVW 3/2026: ZIS 101689 abzüglich 105585, 105589, 105892, 105891, 105890"
+   },
+   "beleg": [
+    {
+     "titel": "REPUBLIC Süddeutsche Zeitung Mediadaten 2027",
+     "url": "https://www.republic.de/fileadmin/07_Mediadaten/REPUBLIC_SZ_Mediadaten_2027.pdf",
+     "seite": 3,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Auflage ist die Gesamtzahl ohne München und die vier Ausgaben im Umland."
+  },
+  {
+   "id": "muenchen",
+   "name": "Stadt München",
+   "belegung": "ZIS 105585",
+   "kern": ["09162000"],
+   "auflage": {
+    "verkauft": 47142,
+    "verbreitet": 47924,
+    "gedruckt": 29207,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 105585"
+   },
+   "beleg": [
+    {
+     "titel": "SZ Media Bayern Preisliste Nr. 89 2027",
+     "url": "https://sz-media.sueddeutsche.de/service/downloads/SZPreisliste_89_2027.pdf",
+     "seite": 18,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags folgt den Landkreisgrenzen."
+  },
+  {
+   "id": "landkreis-muenchen",
+   "name": "Landkreis München",
+   "belegung": "ZIS 105589",
+   "kern": ["09184112", "09184113", "09184114", "09184118", "09184119", "09184120", "09184121", "09184122", "09184123", "09184127", "09184129", "09184130", "09184131", "09184132", "09184134", "09184135", "09184136", "09184137", "09184138", "09184139", "09184140", "09184141", "09184142", "09184144", "09184145", "09184146", "09184147", "09184148", "09184149"],
+   "auflage": {
+    "verkauft": 10763,
+    "verbreitet": 11395,
+    "gedruckt": 8920,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 105589"
+   },
+   "beleg": [
+    {
+     "titel": "SZ Media Bayern Preisliste Nr. 89 2027",
+     "url": "https://sz-media.sueddeutsche.de/service/downloads/SZPreisliste_89_2027.pdf",
+     "seite": 18,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags folgt den Landkreisgrenzen."
+  },
+  {
+   "id": "starnberg-wolfratshausen",
+   "name": "Starnberg/Wolfratshausen",
+   "belegung": "ZIS 105892",
+   "kern": ["09173111", "09173112", "09173113", "09173115", "09173118", "09173120", "09173123", "09173124", "09173126", "09173127", "09173130", "09173131", "09173133", "09173134", "09173135", "09173137", "09173140", "09173141", "09173142", "09173145", "09173147", "09188113", "09188117", "09188118", "09188120", "09188121", "09188124", "09188126", "09188127", "09188132", "09188137", "09188139", "09188141", "09188144", "09188145"],
+   "auflage": {
+    "verkauft": 8525,
+    "verbreitet": 9630,
+    "gedruckt": 7611,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 105892"
+   },
+   "beleg": [
+    {
+     "titel": "SZ Media Bayern Preisliste Nr. 89 2027",
+     "url": "https://sz-media.sueddeutsche.de/service/downloads/SZPreisliste_89_2027.pdf",
+     "seite": 18,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags folgt den Landkreisgrenzen."
+  },
+  {
+   "id": "fuerstenfeldbruck-dachau",
+   "name": "Fürstenfeldbruck/Dachau",
+   "belegung": "ZIS 105891",
+   "kern": ["09174111", "09174113", "09174115", "09174118", "09174121", "09174122", "09174126", "09174131", "09174135", "09174136", "09174137", "09174141", "09174143", "09174146", "09174147", "09174150", "09174151", "09179111", "09179113", "09179114", "09179117", "09179118", "09179119", "09179121", "09179123", "09179125", "09179126", "09179128", "09179130", "09179131", "09179132", "09179134", "09179136", "09179137", "09179138", "09179140", "09179142", "09179145", "09179147", "09179149"],
+   "auflage": {
+    "verkauft": 7692,
+    "verbreitet": 8777,
+    "gedruckt": 6627,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 105891"
+   },
+   "beleg": [
+    {
+     "titel": "SZ Media Bayern Preisliste Nr. 89 2027",
+     "url": "https://sz-media.sueddeutsche.de/service/downloads/SZPreisliste_89_2027.pdf",
+     "seite": 18,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags folgt den Landkreisgrenzen."
+  },
+  {
+   "id": "ebersberg-freising-erding",
+   "name": "Ebersberg/Freising/Erding",
+   "belegung": "ZIS 105890",
+   "kern": ["09175111", "09175112", "09175113", "09175114", "09175115", "09175116", "09175118", "09175119", "09175121", "09175122", "09175123", "09175124", "09175127", "09175128", "09175131", "09175132", "09175133", "09175135", "09175136", "09175137", "09175139", "09177112", "09177113", "09177114", "09177115", "09177116", "09177117", "09177118", "09177119", "09177120", "09177121", "09177122", "09177123", "09177124", "09177126", "09177127", "09177130", "09177131", "09177133", "09177134", "09177135", "09177137", "09177138", "09177139", "09177142", "09177143", "09177144", "09178113", "09178115", "09178116", "09178120", "09178122", "09178123", "09178124", "09178125", "09178129", "09178130", "09178132", "09178133", "09178136", "09178137", "09178138", "09178140", "09178142", "09178143", "09178144", "09178145", "09178150", "09178155", "09178156", "09178157"],
+   "auflage": {
+    "verkauft": 7413,
+    "verbreitet": 8357,
+    "gedruckt": 6444,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 105890"
+   },
+   "beleg": [
+    {
+     "titel": "SZ Media Bayern Preisliste Nr. 89 2027",
+     "url": "https://sz-media.sueddeutsche.de/service/downloads/SZPreisliste_89_2027.pdf",
+     "seite": 18,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags folgt den Landkreisgrenzen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 228979,
+  "verbreitet": 236612,
+  "gedruckt": 168575,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3/2026, ZIS 101689"
+ },
+ "mediadaten": [
+  {
+   "titel": "SZ Media Bayern Preisliste Nr. 89 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://sz-media.sueddeutsche.de/service/downloads/SZPreisliste_89_2027.pdf"
+  },
+  {
+   "titel": "REPUBLIC Süddeutsche Zeitung Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.republic.de/fileadmin/07_Mediadaten/REPUBLIC_SZ_Mediadaten_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCddeutsche_Zeitung",
+   "was": "Gründung, Eigentümer, Umbau der Lokalteile"
+  },
+  {
+   "url": "https://sz-media.sueddeutsche.de/home/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage der Ausgaben"
+  }
+ ],
+ "ivw": ["1221"]
+}

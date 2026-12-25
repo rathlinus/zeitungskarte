@@ -1,0 +1,106 @@
+{
+ "id": "rheiderland-zeitung",
+ "name": "Rheiderland Zeitung",
+ "weitere_namen": ["Rheiderland", "Zeitung Rheiderland"],
+ "kuerzel": "RZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "neue-osnabruecker-zeitung",
+  "text": "Überregionale Seiten von der Neuen Osnabrücker Zeitung"
+ },
+ "verlag": "H. Risius GmbH & Co. KG",
+ "gruppe": "NOZ/mh:n Medien",
+ "sitz": {
+  "ort": "Weener",
+  "ags": "03457021"
+ },
+ "website": "https://www.noz.de/lokales/rheiderland",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1860,
+ "geschichte": "Die Zeitung erscheint seit 1860 in Weener, lange unter dem Titel „Grenzlandzeitung Rheiderland“. Seit 2025 gehört sie zu NOZ/mh:n Medien.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100972",
+   "kern": ["03457012", "03457013", "03457021", "03457024"],
+   "auflage": {
+    "verkauft": 3541,
+    "verbreitet": 3765,
+    "gedruckt": 2958,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Rheiderland Zeitung 2026",
+     "url": "https://drive.google.com/uc?export=download&id=16WhzNOe2Fv1utf3eKXj-SV9u4BHP_2C_",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "titel": "Zahlen Daten Fakten Zeitungsgruppe Südwest-Niedersachsen 2027",
+     "url": "https://drive.google.com/uc?export=download&id=1ljhZAHVfXiJBmWDfoVTOOiYLTP9toIml",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungskarte Zeitungsgruppe Südwest-Niedersachsen",
+     "url": "https://drive.google.com/uc?export=download&id=1lHB0xSfFjnXtkw4Ebzcx6pzB8yqeDimp",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte der Zeitung hebt das Rheiderland und dazu die Stadt Leer hervor, in der auch der Rheiderländer Ort Bingum liegt. Die Karte der Zeitungsgruppe für 2027 ordnet Leer der Ostfriesen-Zeitung zu, weil sie jeden Ort nur einem Titel gibt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3541,
+  "verbreitet": 3765,
+  "gedruckt": 2958,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2026, Preisliste Nr. 60",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://drive.google.com/uc?export=download&id=16WhzNOe2Fv1utf3eKXj-SV9u4BHP_2C_"
+  },
+  {
+   "titel": "Zahlen, Daten, Fakten 2027, Preisliste Nr. 62",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://drive.google.com/uc?export=download&id=1ljhZAHVfXiJBmWDfoVTOOiYLTP9toIml"
+  },
+  {
+   "titel": "Verbreitungskarte der Zeitungsgruppe Südwest-Niedersachsen",
+   "url": "https://drive.google.com/uc?export=download&id=1lHB0xSfFjnXtkw4Ebzcx6pzB8yqeDimp"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Rheiderland-Zeitung",
+   "was": "Geschichte, Gründungsjahr, Mantel"
+  },
+  {
+   "url": "https://www.noz-mediadaten.de/medienportfolio/tageszeitungen/anzeige-rheiderlandzeitung/",
+   "was": "Gründungsjahr, Erscheinungsweise"
+  },
+  {
+   "url": "https://www.noz.de/lokales/rheiderland",
+   "was": "Aktuelle Website"
+  },
+  {
+   "url": "https://mein.noz.de/epaper",
+   "was": "Ausgabenliste des E-Papers, Ausgabe vom 24. Dezember 2026"
+  }
+ ],
+ "notiz": "Die Verlagsseite der NOZ nennt für die Zeitung 11.709 Exemplare. Das ist die Auflage der Ems-Zeitung und wurde offenbar versehentlich übernommen, hier steht der Wert der IVW.",
+ "ivw": ["1364"]
+}

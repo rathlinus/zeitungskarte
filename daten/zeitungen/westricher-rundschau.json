@@ -1,0 +1,124 @@
+{
+ "id": "westricher-rundschau",
+ "name": "Westricher Rundschau",
+ "art": "lokalausgabe",
+ "gehoert_zu": "die-rheinpfalz",
+ "mantel": {
+  "von": "die-rheinpfalz",
+  "text": "Überregionale Seiten der Rheinpfalz aus Ludwigshafen"
+ },
+ "verlag": "RHEINPFALZ Verlag und Druckerei GmbH & Co. KG",
+ "gruppe": "Medien Union (Ludwigshafen)",
+ "sitz": {
+  "ort": "Kusel",
+  "ags": "07336055"
+ },
+ "website": "https://www.rheinpfalz.de/lokal/kreis-kusel.html",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Rheinpfalz für den Kreis Kusel.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Westricher Rundschau",
+   "belegung": "9",
+   "kern": ["07133011", "07336001", "07336002", "07336003", "07336004", "07336005", "07336006", "07336008", "07336009", "07336010", "07336011", "07336012", "07336013", "07336014", "07336015", "07336016", "07336017", "07336018", "07336019", "07336021", "07336022", "07336023", "07336024", "07336025", "07336027", "07336029", "07336030", "07336031", "07336032", "07336033", "07336034", "07336035", "07336037", "07336038", "07336039", "07336040", "07336041", "07336042", "07336043", "07336044", "07336045", "07336046", "07336047", "07336048", "07336049", "07336050", "07336051", "07336052", "07336054", "07336055", "07336056", "07336057", "07336058", "07336060", "07336061", "07336062", "07336064", "07336065", "07336066", "07336067", "07336068", "07336069", "07336070", "07336071", "07336072", "07336073", "07336074", "07336075", "07336076", "07336077", "07336079", "07336081", "07336082", "07336084", "07336085", "07336086", "07336087", "07336088", "07336089", "07336090", "07336091", "07336092", "07336094", "07336095", "07336096", "07336097", "07336098", "07336099", "07336100", "07336101", "07336102", "07336103", "07336104", "07336105", "07336106", "07336107", "07336501"],
+   "auflage": {
+    "verkauft": 9880,
+    "stand": "2025-Q1",
+    "quelle": "MWS Mediadaten Nr. 4, Seite 6; mit E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Die Rheinpfalz Verbreitungskarte 2026",
+     "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2025/12/RHEINPFALZ-Verbreitungskarte-2026.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Die Rheinpfalz Beilagen-Belegungskarte 2026",
+     "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/04/BBE-Verbreitungskarte_gueltig-ab-April-2026.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Ortsliste der Lokalausgaben",
+     "url": "https://www.rheinpfalz.de/REST/frontend/download/b2IvNDAwMC8yMDAwMDMyXzFfb3J0c2xpc3RlLnBkZg,,/ortsliste.pdf",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Becherbach im Kreis Bad Kreuznach ist auf der Beilagenkarte und in der Ortsliste enthalten, auf der Verbreitungskarte liegt es knapp außerhalb."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9880,
+  "stand": "2025-Q1",
+  "beleg": "MWS Mediadaten Nr. 4, Seite 6; mit E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verbreitungskarte 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2025/12/RHEINPFALZ-Verbreitungskarte-2026.pdf"
+  },
+  {
+   "titel": "Beilagen-Belegungskarte ab April 2026",
+   "gueltig_ab": "2026-04-01",
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/04/BBE-Verbreitungskarte_gueltig-ab-April-2026.pdf"
+  },
+  {
+   "titel": "MWS Mediadaten Print Nr. 4",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/10/MWS-Mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Ortsliste der Lokalausgaben (Stand November 2022)",
+   "url": "https://www.rheinpfalz.de/REST/frontend/download/b2IvNDAwMC8yMDAwMDMyXzFfb3J0c2xpc3RlLnBkZg,,/ortsliste.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2025/12/RHEINPFALZ-Verbreitungskarte-2026.pdf",
+   "was": "Verbreitungskarte mit den zwölf Lokalausgaben (Stand Januar 2026)"
+  },
+  {
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/04/BBE-Verbreitungskarte_gueltig-ab-April-2026.pdf",
+   "was": "Orte je Lokalausgabe und Beilagengebiet"
+  },
+  {
+   "url": "https://www.rheinpfalz.de/REST/frontend/download/b2IvNDAwMC8yMDAwMDMyXzFfb3J0c2xpc3RlLnBkZg,,/ortsliste.pdf",
+   "was": "Zuordnung der Orte zu den Lokalausgaben"
+  },
+  {
+   "url": "https://epaper.rheinpfalz.de/",
+   "was": "Lokalausgabe erscheint aktuell (25.12.2026)"
+  },
+  {
+   "url": "https://www.rheinpfalz.de/impressum.html",
+   "was": "Verlag und Herausgeber"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1212728-0",
+   "was": "Laufzeit laut Zeitschriftendatenbank"
+  },
+  {
+   "url": "https://www.mediawerk-suedwest.de/wp-content/uploads/2026/10/MWS-Mediadaten-2026.pdf",
+   "was": "Ausgabe, ZIS-Nummer und Auflage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Die_Rheinpfalz",
+   "was": "Format, Lokalausgaben"
+  }
+ ],
+ "notiz": "Gründungsjahr der Lokalausgabe nicht gefunden.",
+ "ivw": ["1565"]
+}

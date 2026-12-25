@@ -1,0 +1,86 @@
+{
+ "id": "die-welt",
+ "name": "Die Welt",
+ "art": "ueberregional",
+ "verlag": "Axel Springer Deutschland GmbH",
+ "gruppe": "Axel Springer",
+ "sitz": {
+  "ort": "Berlin",
+  "ags": "11000000"
+ },
+ "website": "https://www.welt.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr"],
+  "text": "Montag bis Freitag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erschien erstmals am 2. April 1946 in Hamburg in der britischen Besatzungszone. 1953 übernahm sie Axel Springer. Die Samstagsausgabe endete am 4. September 2021, seitdem erscheint die Welt am Sonntag in einer Ausgabe für Samstag und einer für Sonntag.",
+ "format": "Nordisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "ZIS 104148",
+   "bundesweit": true,
+   "beleg": [
+    {
+     "titel": "WELT Preisliste Nr. 105 2027",
+     "url": "https://www.mediaimpact.de/wp-content/uploads/WELT_Preisliste_105.pdf",
+     "seite": 4,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Bundesweite Ausgabe. Die Zahlen der IVW enthalten auch die Belegung Hamburg."
+  },
+  {
+   "id": "hamburg",
+   "name": "DIE WELT Hamburg",
+   "belegung": "ZIS 104350",
+   "kern": ["02000000"],
+   "auflage": {
+    "verkauft": 9614,
+    "verbreitet": 10411,
+    "gedruckt": 15496,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 104350"
+   },
+   "beleg": [
+    {
+     "titel": "WELT Preisliste Nr. 105 2027",
+     "url": "https://www.mediaimpact.de/wp-content/uploads/WELT_Preisliste_105.pdf",
+     "seite": 8,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Verlag verkauft Anzeigen für Hamburg weiterhin getrennt, die IVW meldet dafür eine eigene Auflage. Die Hamburger Lokalausgabe mit eigenem Lokalteil endete laut Wikipedia am 31. Dezember 2019. Ob Orte im Umland dazugehören, sagt der Verlag nicht."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 87576,
+  "verbreitet": 114389,
+  "gedruckt": 62240,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3/2026, ZIS 104148"
+ },
+ "mediadaten": [
+  {
+   "titel": "WELT Preisliste Nr. 105 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediaimpact.de/wp-content/uploads/WELT_Preisliste_105.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Die_Welt",
+   "was": "Gründung, Erscheinungstage, Ende der Lokalausgabe"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "ivw": ["6751"]
+}

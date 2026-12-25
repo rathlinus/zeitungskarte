@@ -1,0 +1,87 @@
+{
+ "id": "weinheimer-nachrichten",
+ "name": "Weinheimer Nachrichten",
+ "kuerzel": "WN",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "mannheimer-morgen",
+  "text": "Überregionale Seiten des Mannheimer Morgens"
+ },
+ "verlag": "DiesbachMedien GmbH",
+ "gruppe": "DiesbachMedien",
+ "sitz": {
+  "ort": "Weinheim",
+  "ags": "08226096"
+ },
+ "website": "https://www.wnoz.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1863,
+ "geschichte": "Die Weinheimer Nachrichten erschienen zuerst 1863. Im selben Verlag erscheint für den hessischen Odenwald die Odenwälder Zeitung.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101598",
+   "kern": ["08226031", "08226040", "08226096", "08226107"],
+   "rand": ["08226028", "08226082"],
+   "beleg": [
+    {
+     "titel": "WNOZ Mediadaten Nr. 66",
+     "url": "https://www.wnoz.de/downloads/03/7/3/0/3/0/WNOZ__Mediadaten_Nr._66.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "WNOZ Mediadaten Nr. 66",
+     "url": "https://www.wnoz.de/downloads/03/7/3/0/3/0/WNOZ__Mediadaten_Nr._66.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Auflagentabelle (IVW-Verbreitungsanalyse 2024) nennt die vier Kerngemeinden mit zusammen 8.439 verkauften Exemplaren. Heddesheim und Schriesheim sind auf der Karte eingezeichnet, in der Tabelle aber nur unter den sonstigen Orten mit 136 Exemplaren enthalten. Auch die Ortsliste der Verlagsseite nennt beide nicht, deshalb stehen sie als Randgebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 16654,
+  "verbreitet": 17023,
+  "stand": "2025-Q2",
+  "beleg": "Preisliste Nr. 66, Seite 4 (mit Odenwälder Zeitung)"
+ },
+ "mediadaten": [
+  {
+   "titel": "WNOZ Mediadaten Nr. 66",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.wnoz.de/downloads/03/7/3/0/3/0/WNOZ__Mediadaten_Nr._66.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.wnoz.de/service/gewerbliche-anzeigen/",
+   "was": "Preisliste Nr. 66"
+  },
+  {
+   "url": "https://www.wnoz.de/impressum-38764.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://diesbachmedien.de/ueber-uns/",
+   "was": "Gründungsjahr"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Mannheimer_Morgen",
+   "was": "Mantel"
+  },
+  {
+   "url": "https://www.wnoz.de/themen/orte/",
+   "was": "Ortsliste der Verlagsseite"
+  }
+ ],
+ "notiz": "Eine Preisliste für 2027 war am 25. Dezember 2026 noch nicht auf der Verlagsseite. Die Odenwälder Zeitung ist ein eigener Eintrag.",
+ "ivw": ["1318"],
+ "ivw_notiz": "Die IVW weist Weinheimer Nachrichten und Odenwälder Zeitung gemeinsam aus."
+}

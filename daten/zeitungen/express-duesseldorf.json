@@ -1,0 +1,68 @@
+{
+ "id": "express-duesseldorf",
+ "name": "Express Düsseldorf",
+ "art": "boulevard",
+ "gehoert_zu": "express",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Inhalte vom RedaktionsNetzwerk Deutschland (Madsack), seit Oktober 2018"
+ },
+ "verlag": "M. DuMont Schauberg Expedition der Kölnischen Zeitung GmbH & Co. KG",
+ "gruppe": "DuMont",
+ "sitz": {
+  "ort": "Düsseldorf",
+  "ags": "05111000"
+ },
+ "website": "https://www.express.de/duesseldorf",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Sonntag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1967,
+ "geschichte": "Die Ausgabe startete im Oktober 1967 gemeinsam mit dem Verlag W. Girardet (Westdeutsche Zeitung). Seit 2021 gehört sie vollständig DuMont.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "EXD / ZIS 100281",
+   "kern": ["05111000", "05114000", "05116000", "05158004", "05158008", "05158016", "05158020", "05158024", "05158026", "05158028", "05158036", "05162004", "05162008", "05162012", "05162016", "05162020", "05162022", "05162024", "05162028", "05166008", "05166012", "05166016", "05166024", "05166028", "05166032", "05166036"],
+   "beleg": [
+    {
+     "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+     "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte ist vereinfacht gezeichnet, nennt aber jede Gemeinde. Heiligenhaus, Velbert, Brüggen und Niederkrüchten fehlen darauf und liegen nach dem Abgleich außerhalb der Fläche."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3720,
+  "verbreitet": 3727,
+  "gedruckt": 7227,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3/2026, ZIS 100281"
+ },
+ "mediadaten": [
+  {
+   "titel": "Kölner Stadt-Anzeiger Medien Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ksta-medien.de/wp-content/uploads/go-x/u/f4b0b1ee-a037-460b-b0f0-a7c79538f015/KStAM-Mediadaten-2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Express_(deutsche_Zeitung)",
+   "was": "Start, Eigentümer"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Verlag und Auflage"
+  }
+ ],
+ "notiz": "Laut Preisliste 2027 erscheint die Ausgabe auch sonntags, die IVW führt sie mit Montag bis Samstag.",
+ "ivw": ["1033"]
+}

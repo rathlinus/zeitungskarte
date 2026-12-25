@@ -1,0 +1,117 @@
+{
+ "id": "holsteiner-zeitung",
+ "name": "Holsteiner Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "kieler-nachrichten",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Kieler Zeitung Verlags- und Druckerei KG-GmbH & Co.",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Neumünster",
+  "ags": "01004000"
+ },
+ "website": "https://www.kn-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Regionalausgabe der Kieler Nachrichten für Neumünster, Rendsburg und das mittlere Holstein. Der Name steht unter dem Titel der Kieler Nachrichten.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100529",
+   "kern": ["01004000", "01051015", "01057008", "01057024", "01057068", "01057071", "01057083", "01058001", "01058007", "01058009", "01058011", "01058013", "01058014", "01058015", "01058016", "01058018", "01058019", "01058021", "01058022", "01058023", "01058025", "01058026", "01058027", "01058028", "01058033", "01058034", "01058038", "01058044", "01058045", "01058046", "01058049", "01058050", "01058053", "01058054", "01058059", "01058061", "01058063", "01058064", "01058065", "01058068", "01058071", "01058072", "01058073", "01058074", "01058075", "01058076", "01058077", "01058078", "01058085", "01058086", "01058091", "01058092", "01058093", "01058094", "01058098", "01058101", "01058103", "01058104", "01058105", "01058106", "01058108", "01058109", "01058113", "01058115", "01058117", "01058118", "01058119", "01058120", "01058122", "01058124", "01058126", "01058128", "01058130", "01058131", "01058132", "01058133", "01058134", "01058135", "01058138", "01058139", "01058140", "01058141", "01058143", "01058144", "01058145", "01058146", "01058147", "01058148", "01058151", "01058153", "01058155", "01058156", "01058159", "01058160", "01058163", "01058164", "01058167", "01058168", "01058169", "01058170", "01058171", "01058172", "01059024", "01059088"],
+   "auflage": {
+    "verkauft": 4676,
+    "verbreitet": 4738,
+    "gedruckt": 5218,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, E-Paper nicht einzeln ausgewiesen"
+   },
+   "beleg": [
+    {
+     "titel": "Kieler Nachrichten Anzeigenpreise 2027",
+     "url": "https://kn.2027.mediadaten.online/angebote/kieler-nachrichten/",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Kieler Nachrichten Karte Gesamtausgabe",
+     "url": "https://kn.2027.mediadaten.online/wp-content/uploads/sites/6/2023/11/karte-kn-gesamtausgabe.svg",
+     "art": "karte"
+    },
+    {
+     "titel": "Kieler Nachrichten Beilagen Preise und Auflagen 2027",
+     "url": "https://kn.2027.mediadaten.online/beilagen-tageszeitung/",
+     "art": "auflage"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Eigene Karte des Verlags für 2027. Dazu gehören Neumünster, fünf Gemeinden im Kreis Plön sowie Erfde, Tielen und Bunsoh westlich des Kreises. Weiße Lücken im Westen des Kreises Rendsburg-Eckernförde zeigt auch die Karte."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4676,
+  "verbreitet": 4738,
+  "gedruckt": 5218,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, E-Paper nicht einzeln ausgewiesen"
+ },
+ "mediadaten": [
+  {
+   "titel": "Kieler Nachrichten Anzeigenpreise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/angebote/kieler-nachrichten/"
+  },
+  {
+   "titel": "Kieler Nachrichten Beilagen, Preise und Auflagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/beilagen-tageszeitung/"
+  },
+  {
+   "titel": "Kieler Nachrichten Verbreitungsgebiete 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/leistungsdaten/verbreitungsgebiete/"
+  },
+  {
+   "titel": "Kieler Nachrichten Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/leistungsdaten/verlagsangaben/"
+  },
+  {
+   "titel": "Kieler Nachrichten Karte Gesamtausgabe",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://kn.2027.mediadaten.online/wp-content/uploads/sites/6/2023/11/karte-kn-gesamtausgabe.svg"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.kn-online.de/ausgaben/",
+   "was": "Titelkopf und Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://kn.2027.mediadaten.online/leistungsdaten/verlagsangaben/",
+   "was": "Verlag, Sitz der Redaktionen"
+  },
+  {
+   "url": "https://kn.2027.mediadaten.online/leistungsdaten/technische-angaben/",
+   "was": "Format"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungstage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/RND_Redaktionsnetzwerk_Deutschland",
+   "was": "Mantel"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ließ sich nicht belegen. Der Sitz richtet sich nach dem Verbreitungsgebiet, eine Redaktion in Neumünster nennt der Verlag für 2027 nicht.",
+ "ivw": ["1923"]
+}

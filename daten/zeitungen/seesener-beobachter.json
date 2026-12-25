@@ -1,0 +1,97 @@
+{
+ "id": "seesener-beobachter",
+ "name": "Seesener Beobachter",
+ "weitere_namen": ["Beobachter", "Seesener Tageszeitung", "Rhüdener Tageblatt"],
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Druckerei und Verlag H. Hofmann GmbH & Co. KG",
+ "gruppe": "Hofmann",
+ "sitz": {
+  "ort": "Seesen",
+  "ags": "03153012"
+ },
+ "website": "https://www.beobachter-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1875,
+ "geschichte": "Die Zeitung wurde 1875 gegründet und unter dem Verleger Heinrich Hofmann ab 1908 zur Tageszeitung. Von 1943 bis 1949 erschien sie nicht.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101348",
+   "kern": ["03153012", "03159002", "03254008"],
+   "teile": [
+    {
+     "gemeinde": "03153019",
+     "teil": "Lutter, Ostlutter, Bodenstein, Neuwallmoden, Hahausen, Neuekrug"
+    }
+   ],
+   "auflage": {
+    "verkauft": 3037,
+    "verbreitet": 3067,
+    "gedruckt": 2741,
+    "stand": "2025-Q2",
+    "quelle": "Preisliste Nr. 58, Seite 3"
+   },
+   "beleg": [
+    {
+     "titel": "Seesener Beobachter Preisliste Nr. 58",
+     "url": "https://www.beobachter-online.de/files/sb/sb_preisliste_2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Zuordnung nach den auf der Karte eingezeichneten Orten. Die Stadt Langelsheim selbst liegt außerhalb der Fläche."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3037,
+  "verbreitet": 3067,
+  "gedruckt": 2741,
+  "stand": "2025-Q2",
+  "beleg": "Preisliste Nr. 58, Seite 3"
+ },
+ "mediadaten": [
+  {
+   "titel": "Seesener Beobachter Preisliste Nr. 58",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.beobachter-online.de/files/sb/sb_preisliste_2026.pdf"
+  },
+  {
+   "titel": "Seesener Beobachter Lokales Ortsrubriken",
+   "url": "https://www.beobachter-online.de/lokales.html"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.beobachter-online.de/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.vnzv.de/seesener-beobachter-mit-sonderbeilage-zum-150-jaehrigen-bestehen/",
+   "was": "Gründung, Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Liste_deutscher_Zeitungen",
+   "was": "Format"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/RND_Redaktionsnetzwerk_Deutschland",
+   "was": "Mantel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "ivw": ["1361"]
+}

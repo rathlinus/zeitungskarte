@@ -1,0 +1,101 @@
+{
+ "id": "memminger-zeitung",
+ "name": "Memminger Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "allgaeuer-zeitung",
+ "mantel": {
+  "von": "augsburger-allgemeine",
+  "text": "Überregionale Seiten von der Augsburger Allgemeinen"
+ },
+ "verlag": "Allgäuer Zeitungsverlag GmbH",
+ "gruppe": "Allgäuer Zeitungsverlag",
+ "sitz": {
+  "ort": "Memmingen",
+  "ags": "09764000"
+ },
+ "website": "https://www.allgaeuer-zeitung.de/memmingen",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1804,
+ "geschichte": "Die erste Ausgabe des Vorgängers erschien am 3. Januar 1804, 1935 wurde die Zeitung eingestellt. Seit dem 15. November 1949 erscheint die heutige „Memminger Zeitung“. Anfang 2002 übernahm der Allgäuer Zeitungsverlag sie ganz.",
+ "format": "Satzspiegel 327 × 480 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "503",
+   "kern": ["09764000", "09778118", "09778119", "09778120", "09778123", "09778130", "09778136", "09778139", "09778144", "09778149", "09778150", "09778151", "09778161", "09778162", "09778163", "09778164", "09778165", "09778168", "09778171", "09778177", "09778186", "09778188", "09778196", "09778202", "09778205", "09778214", "09778218", "09778219"],
+   "auflage": {
+    "verkauft": 13933,
+    "verbreitet": 14301,
+    "gedruckt": 11575,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Memminger Zeitung"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten und Preise 2027",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten 2027 Allgäuer Zeitung V2",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/673/Mediadaten-2027_Allg%C3%A4uer-Zeitung_V2.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Verbreitungskarte 2027. Die Grenzen der Karte folgen den Gemeindegrenzen."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 14530,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten 2027 der Allgäuer Zeitung, Seite 5, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027 Allgäuer Zeitung V2",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/673/Mediadaten-2027_Allg%C3%A4uer-Zeitung_V2.pdf"
+  },
+  {
+   "titel": "Mediadaten und Preise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.allgaeuer-zeitung.de/memmingen",
+   "was": "Internetseite"
+  },
+  {
+   "url": "https://www.allgaeuer-zeitung.de/unternehmen/impressum-103571169",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://pd-media.de/ueber-uns/",
+   "was": "Gesellschafter und Herkunft des überregionalen Teils"
+  },
+  {
+   "url": "https://webepaper.allgaeuer-zeitung.de/dashboard.act",
+   "was": "Erscheint im E-Paper-Angebot, Ausgabe vom 24. Dezember 2026 (Memminger Zeitung)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Memminger_Zeitung",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Wikipedia nennt auch das württembergische Illertal als Verbreitungsgebiet. Die Karte 2027 des Verlags zeigt es nicht, deshalb fehlt es hier.",
+ "ivw": ["1229"]
+}

@@ -1,0 +1,104 @@
+{
+ "id": "vilsbiburger-zeitung",
+ "name": "Vilsbiburger Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "landshuter-zeitung",
+ "mantel": {
+  "von": "landshuter-zeitung",
+  "text": "Lokalausgabe mit dem Mantel der Landshuter Zeitung"
+ },
+ "verlag": "Cl. Attenkofer'sche Buch- und Kunstdruckerei Verlagsbuchhandlung Straubing KG",
+ "gruppe": "Mediengruppe Attenkofer",
+ "sitz": {
+  "ort": "Vilsbiburg",
+  "ags": "09274184"
+ },
+ "website": "https://www.idowa.de/regionen/landshut/vilsbiburg/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1955,
+ "geschichte": "Als Erstausgabe nennt der Verlag den 19. November 1955. Die Zeitung ist die Ausgabe der Landshuter Zeitung für Vilsbiburg und den östlichen Landkreis Landshut.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "114",
+   "kern": ["09177121", "09177139", "09183114", "09183115", "09183129", "09183132", "09183143", "09274112", "09274120", "09274134", "09274135", "09274145", "09274154", "09274179", "09274183", "09274184", "09274193", "09277121"],
+   "auflage": {
+    "verkauft": 7526,
+    "verbreitet": 7870,
+    "gedruckt": 5916,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Region SR/LA 2027",
+     "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf",
+     "seite": 26,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelseite vilsbiburger-zeitung Verbreitungsgebiet",
+     "url": "https://www.mediengruppe-attenkofer.de/vilsbiburger-zeitung/",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte der Mediadaten 2027 wurde als Vektorgrafik mit den Gemeindegrenzen abgeglichen; maßgeblich ist, in welchem nummerierten Gebiet der Ortspunkt des Hauptorts liegt. Die Karte schließt angrenzende Gemeinden in den Landkreisen Erding, Mühldorf und Rottal-Inn ein. Gangkofen und Hohenpolding liegen am Rand, die Ortspunkte aber innerhalb. Lohkirchen und Dorfen liegen außerhalb. Neumarkt-Sankt Veit liegt auf den Karten von 2016 und 2027 am Rand, der Ortspunkt aber jeweils innerhalb."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7526,
+  "verbreitet": 7870,
+  "gedruckt": 5916,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Region SR/LA 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf"
+  },
+  {
+   "titel": "Mediadaten Region SR/LA 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://markt.idowa.de/mediadaten/download/2026/01/22/mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 66",
+   "gueltig_ab": "2016-01-01",
+   "url": "https://web.archive.org/web/20160412104741id_/http://markt.idowa.de/mediadaten/download/2015/10/02/mediadaten-2016-zeitung.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 59",
+   "gueltig_ab": "2009-01-01",
+   "url": "https://web.archive.org/web/20090717103708id_/http://www.idowa.de:80/abo/mediadaten/download/index/dow/112.html"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf",
+   "was": "Verbreitungskarte, Ausgabennummern, Verlage, Erscheinungsweise, Format"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/vilsbiburger-zeitung/",
+   "was": "Erstausgabe und Beschreibung des Verbreitungsgebiets"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/impressum/",
+   "was": "Verlag"
+  }
+ ],
+ "ivw": ["1729"]
+}

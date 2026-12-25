@@ -1,0 +1,79 @@
+{
+ "id": "muensterlaendische-tageszeitung",
+ "name": "Münsterländische Tageszeitung",
+ "kuerzel": "MT",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "neue-osnabruecker-zeitung",
+  "text": "Mantelseiten von der Neuen Osnabrücker Zeitung"
+ },
+ "verlag": "OM-Medien GmbH & Co. KG",
+ "gruppe": "OM-Mediengruppe",
+ "sitz": {
+  "ort": "Cloppenburg",
+  "ags": "03453004"
+ },
+ "website": "https://www.om-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1881,
+ "geschichte": "Die Zeitung entstand im September 1881 als Wochenblatt für Stadt und Amt Cloppenburg und erscheint seit 1906 täglich unter dem heutigen Namen. Seit 2020 bildet sie mit der Oldenburgischen Volkszeitung die OM-Mediengruppe.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101336",
+   "kern": ["03453001", "03453002", "03453003", "03453004", "03453005", "03453006", "03453007", "03453008", "03453009", "03453010", "03453011", "03453012", "03453013"],
+   "auflage": {
+    "verkauft": 12035,
+    "verbreitet": 12120,
+    "gedruckt": 8050,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "OM-Medien Preisliste Nr. 8",
+     "url": "https://mein.om-online.de/files/om/om_medien_mediadaten_2026.pdf",
+     "seite": 12,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 12035,
+  "verbreitet": 12120,
+  "gedruckt": 8050,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 8",
+   "gueltig_ab": "2025-10-01",
+   "url": "https://mein.om-online.de/files/om/om_medien_mediadaten_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%BCnsterl%C3%A4ndische_Tageszeitung",
+   "was": "Gründungsjahr und Geschichte"
+  },
+  {
+   "url": "https://medien.epd.de/article/3304",
+   "was": "Mantelseiten von der Neuen Osnabrücker Zeitung ab Oktober 2025"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Eine Preisliste für 2027 war am 25. Dezember 2026 nicht online.",
+ "ivw": ["1027"]
+}

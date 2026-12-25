@@ -1,0 +1,156 @@
+{
+ "id": "neue-osnabruecker-zeitung",
+ "name": "Neue Osnabrücker Zeitung",
+ "weitere_namen": ["Neue OZ"],
+ "kuerzel": "NOZ",
+ "art": "hauptzeitung",
+ "verlag": "Neue Osnabrücker Zeitung GmbH & Co. KG",
+ "gruppe": "NOZ/mh:n Medien",
+ "sitz": {
+  "ort": "Osnabrück",
+  "ags": "03404000"
+ },
+ "website": "https://www.noz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag gedruckt, sonntags als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1967,
+ "geschichte": "Die Zeitung entstand 1967 aus dem Zusammenschluss von Osnabrücker Tageblatt und Neuer Tagespost.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "stadt",
+   "name": "noz Stadt",
+   "kern": ["03404000", "05566048", "05566056", "05566088", "05566092"],
+   "beleg": [
+    {
+     "titel": "Webseite Ausgabe neue-osnabruecker-zeitung",
+     "url": "https://www.noz-mediadaten.de/medienportfolio/tageszeitungen/anzeige-neue-osnabruecker-zeitung/",
+     "seite": 1,
+     "art": "liste"
+    },
+    {
+     "titel": "Verbreitungskarte Neue Osnabrücker Zeitung A1",
+     "url": "https://www.noz-mediadaten.de/wp-content/uploads/Neue_Osnabruecker_Zeitung_Verbreitungskarte_A1.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Zahlen Daten Fakten Zeitungsgruppe Südwest-Niedersachsen 2027",
+     "url": "https://drive.google.com/uc?export=download&id=1ljhZAHVfXiJBmWDfoVTOOiYLTP9toIml",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Verlagsseite nennt jede Gemeinde der Lokalausgabe. Die Mediadaten geben keine eigene Belegungsnummer und Auflage an, buchbar ist die Hauptausgabe A1 (ZIS 100411). Im E-Paper heißt die Ausgabe „Stadt Osnabrück“."
+  },
+  {
+   "id": "sued",
+   "name": "noz Süd",
+   "kern": ["03459004", "03459005", "03459006", "03459015", "03459019", "03459020", "03459021", "03459022", "03459034"],
+   "beleg": [
+    {
+     "titel": "Webseite Ausgabe neue-osnabruecker-zeitung",
+     "url": "https://www.noz-mediadaten.de/medienportfolio/tageszeitungen/anzeige-neue-osnabruecker-zeitung/",
+     "seite": 1,
+     "art": "liste"
+    },
+    {
+     "titel": "Verbreitungskarte Neue Osnabrücker Zeitung A1",
+     "url": "https://www.noz-mediadaten.de/wp-content/uploads/Neue_Osnabruecker_Zeitung_Verbreitungskarte_A1.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Zahlen Daten Fakten Zeitungsgruppe Südwest-Niedersachsen 2027",
+     "url": "https://drive.google.com/uc?export=download&id=1ljhZAHVfXiJBmWDfoVTOOiYLTP9toIml",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Verlagsseite nennt jede Gemeinde der Lokalausgabe. Die Mediadaten geben keine eigene Belegungsnummer und Auflage an, buchbar ist die Hauptausgabe A1 (ZIS 100411). Im E-Paper heißt die Ausgabe „Südkreis“."
+  },
+  {
+   "id": "nord",
+   "name": "noz Nord",
+   "kern": ["03459008", "03459012", "03459033"],
+   "beleg": [
+    {
+     "titel": "Webseite Ausgabe neue-osnabruecker-zeitung",
+     "url": "https://www.noz-mediadaten.de/medienportfolio/tageszeitungen/anzeige-neue-osnabruecker-zeitung/",
+     "seite": 1,
+     "art": "liste"
+    },
+    {
+     "titel": "Verbreitungskarte Neue Osnabrücker Zeitung A1",
+     "url": "https://www.noz-mediadaten.de/wp-content/uploads/Neue_Osnabruecker_Zeitung_Verbreitungskarte_A1.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Zahlen Daten Fakten Zeitungsgruppe Südwest-Niedersachsen 2027",
+     "url": "https://drive.google.com/uc?export=download&id=1ljhZAHVfXiJBmWDfoVTOOiYLTP9toIml",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Verlagsseite nennt jede Gemeinde der Lokalausgabe. Die Mediadaten geben keine eigene Belegungsnummer und Auflage an, buchbar ist die Hauptausgabe A1 (ZIS 100411). Im E-Paper heißt die Ausgabe „Wallenhorst - Belm - Bissendorf“."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 41379,
+  "verbreitet": 65776,
+  "gedruckt": 27841,
+  "stand": "2026-Q3",
+  "mo_fr": 40749,
+  "sa": 44585,
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Zahlen, Daten, Fakten 2027, Preisliste Nr. 62",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://drive.google.com/uc?export=download&id=1ljhZAHVfXiJBmWDfoVTOOiYLTP9toIml"
+  },
+  {
+   "titel": "Sonderwerbeformen Nr. 22",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://drive.google.com/uc?export=download&id=1QXhARdSDIu2N3pHt_2vFzaq1wyzGJwX2"
+  },
+  {
+   "titel": "Verbreitungskarte der Zeitungsgruppe Südwest-Niedersachsen",
+   "url": "https://drive.google.com/uc?export=download&id=1lHB0xSfFjnXtkw4Ebzcx6pzB8yqeDimp"
+  },
+  {
+   "titel": "Verlagsseite Neue Osnabrücker Zeitung",
+   "url": "https://www.noz-mediadaten.de/medienportfolio/tageszeitungen/anzeige-neue-osnabruecker-zeitung/"
+  },
+  {
+   "titel": "Verbreitungskarte Neue Osnabrücker Zeitung",
+   "url": "https://www.noz-mediadaten.de/wp-content/uploads/Neue_Osnabruecker_Zeitung_Verbreitungskarte_A1.png"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.noz-mediadaten.de/medienportfolio/tageszeitungen/anzeige-neue-osnabruecker-zeitung/",
+   "was": "Lokalausgaben, Gründung"
+  },
+  {
+   "url": "https://mein.noz.de/epaper",
+   "was": "Ausgabenliste des E-Papers, Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_Osnabr%C3%BCcker_Zeitung",
+   "was": "Geschichte, Kopfblätter"
+  },
+  {
+   "url": "https://www.noz-mediadaten.de/",
+   "was": "Aktuelle Preislisten"
+  }
+ ],
+ "notiz": "Die Auflage gilt nur für die Hauptausgabe A1. Die sieben Regionalausgaben mit eigenem Titel (A2 bis A5, B1 bis B3) haben eigene Einträge. Dass sonntags ein E-Paper erscheint, zeigt die Ausgabenliste („Stadt Osnabrück“, 20. Dezember 2026).",
+ "ivw": ["2002"],
+ "ivw_notiz": "Die IVW meldet zusätzlich die Kombination „Zeitungsgruppe Südwest-Niedersachsen Gesamt A-G“ (IVW-Kennung 11831). Sie enthält auch Zeitungen anderer Verlage."
+}

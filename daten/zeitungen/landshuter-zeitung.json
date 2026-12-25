@@ -1,0 +1,113 @@
+{
+ "id": "landshuter-zeitung",
+ "name": "Landshuter Zeitung",
+ "kuerzel": "LZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Gemeinsame Zeitungsgruppe mit dem Straubinger Tagblatt. Welche Redaktion die überregionalen Seiten macht, ist nicht belegt."
+ },
+ "verlag": "Josef Thomann'sche Buchdruckerei Verlag der Landshuter Zeitung KG",
+ "gruppe": "Mediengruppe Attenkofer",
+ "sitz": {
+  "ort": "Landshut",
+  "ags": "09261000"
+ },
+ "website": "https://www.idowa.de/regionen/landshut/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1849,
+ "geschichte": "Die erste Ausgabe erschien am 1. April 1849. 1951 erwarb der Verleger des Straubinger Tagblatts den Verlag; seitdem gehören beide Zeitungen zusammen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "111",
+   "kern": ["09261000", "09274111", "09274113", "09274114", "09274118", "09274119", "09274121", "09274124", "09274126", "09274127", "09274128", "09274132", "09274146", "09274153", "09274156", "09274165", "09274174", "09274182", "09274185", "09274187", "09274188", "09274191", "09274194"],
+   "auflage": {
+    "verkauft": 30334,
+    "verbreitet": 31579,
+    "gedruckt": 24325,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Region SR/LA 2027",
+     "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf",
+     "seite": 26,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelseite landshuter-zeitung Verbreitungsgebiet",
+     "url": "https://www.mediengruppe-attenkofer.de/landshuter-zeitung/",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte der Mediadaten 2027 wurde als Vektorgrafik mit den Gemeindegrenzen abgeglichen; maßgeblich ist, in welchem nummerierten Gebiet der Ortspunkt des Hauptorts liegt. Das Gebiet 111 gilt laut Mediadaten für „Landshuter Zeitung mit Moosburger Zeitung und Rottenburger Anzeiger“. Die beiden anderen Titel haben eigene Dateien. Neufahrn, Ergoldsbach und Bayerbach bleiben bei der Landshuter Zeitung, weil sie in Ergoldsbach eine Geschäftsstelle hat und die Gemeinden zum Altlandkreis Mallersdorf gehörten. Altfraunhofen und Baierbach lagen in den Karten von 2009 und 2016 noch im Gebiet der Vilsbiburger Zeitung, 2026 und 2027 liegen sie hier."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 30334,
+  "verbreitet": 31579,
+  "gedruckt": 24325,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Montag bis Samstag, gemeinsame Meldung"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Region SR/LA 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf"
+  },
+  {
+   "titel": "Mediadaten Region SR/LA 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://markt.idowa.de/mediadaten/download/2026/01/22/mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 66",
+   "gueltig_ab": "2016-01-01",
+   "url": "https://web.archive.org/web/20160412104741id_/http://markt.idowa.de/mediadaten/download/2015/10/02/mediadaten-2016-zeitung.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 59",
+   "gueltig_ab": "2009-01-01",
+   "url": "https://web.archive.org/web/20090717103708id_/http://www.idowa.de:80/abo/mediadaten/download/index/dow/112.html"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf",
+   "was": "Verbreitungskarte, Ausgabennummern, Verlage, Erscheinungsweise, Format"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/landshuter-zeitung/",
+   "was": "Erstausgabe und Beschreibung des Verbreitungsgebiets"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/unternehmen/",
+   "was": "Geschichte der Zeitungsgruppe"
+  },
+  {
+   "url": "https://www.landkreis-landshut.de/media/1055/gemeinden-vor-der-gebietsreform-der-landkreise.pdf",
+   "was": "Gemeinden der früheren Landkreise Landshut, Rottenburg, Vilsbiburg, Mainburg und Mallersdorf"
+  }
+ ],
+ "ivw": ["1950"],
+ "ivw_notiz": "Gemeinsam gemeldet mit der Moosburger Zeitung und dem Rottenburger Anzeiger (ZIS 100251). Die Landshuter Zeitung Gesamt (IVW 1208) umfasst auch die Hallertauer und die Vilsbiburger Zeitung."
+}

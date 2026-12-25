@@ -1,0 +1,78 @@
+{
+ "id": "gandersheimer-kreisblatt",
+ "name": "Gandersheimer Kreisblatt",
+ "kuerzel": "GK",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Gandersheimer Kreisblatt GmbH & Co. KG",
+ "gruppe": "Gandersheimer Kreisblatt",
+ "sitz": {
+  "ort": "Bad Gandersheim",
+  "ags": "03155001"
+ },
+ "website": "https://www.gandersheimer-kreisblatt.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1833,
+ "geschichte": "Die erste Ausgabe erschien am 3. Juli 1833. Gedruckt wird die Zeitung vom Mitgesellschafter Heinrich Rüttgerodt in Einbeck.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03155001", "03155006"],
+   "teile": [
+    {
+     "gemeinde": "03155013",
+     "teil": "Kreiensen, Greene, Ahlshausen, Sievershausen, Bartshausen, Bentierode, Beulshausen, Billerbeck, Bruchhof, Brunsen, Erzhausen, Garlebsen, Haieshausen, Hallensen, Holtershausen, Ippensen, Naensen, Olxheim, Opperhausen, Rittierode, Stroit, Voldagsen, Wenzen, Rimmerode, Siedlung Leinetal, Orxhausen"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Gandersheimer Kreisblatt Preisliste 2026",
+     "url": "https://www.gandersheimer-kreisblatt.de/files/gk/gk_preisliste_2026.pdf",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Preisliste nennt Bad Gandersheim, Kreiensen/Greene und Kalefeld mit allen Ortsteilen und zeigt weitere Dörfer im Norden von Einbeck."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Gandersheimer Kreisblatt Preisliste 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.gandersheimer-kreisblatt.de/files/gk/gk_preisliste_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.gandersheimer-kreisblatt.de/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://firmeneintrag.creditreform.de/37581/2130016419/GANDERSHEIMER_KREISBLATT_GMBH_CO_KG",
+   "was": "Gründung, Druck"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Liste_deutscher_Zeitungen",
+   "was": "Format"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/RND_Redaktionsnetzwerk_Deutschland",
+   "was": "Mantel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "ivw": ["1065"]
+}

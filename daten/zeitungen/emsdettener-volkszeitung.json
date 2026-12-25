@@ -1,0 +1,89 @@
+{
+ "id": "emsdettener-volkszeitung",
+ "name": "Emsdettener Volkszeitung",
+ "kuerzel": "EV",
+ "art": "kopfblatt",
+ "gehoert_zu": "muensterlaendische-volkszeitung",
+ "mantel": {
+  "von": "westfaelische-nachrichten",
+  "text": "Überregionale Seiten von den Westfälischen Nachrichten (Aschendorff, Münster), Zeitungsgruppe Münsterland"
+ },
+ "verlag": "Altmeppen Verlag GmbH & Co. KG",
+ "gruppe": "Altmeppen",
+ "sitz": {
+  "ort": "Emsdetten",
+  "ags": "05566008"
+ },
+ "website": "https://www.mv-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1897,
+ "geschichte": "Die Zeitung nennt 1897 als Gründungsjahr. Seit 1989 erscheint sie im Altmeppen-Verlag in Rheine.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "364",
+   "kern": ["05566008"],
+   "auflage": {
+    "verkauft": 4376,
+    "verbreitet": 4453,
+    "gedruckt": 3688,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Tarif 2026",
+     "url": "https://www.borkenerzeitung.de/Uploads/pdf/bz-tarif-2026.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte der Zeitungsgruppe Münsterland im Tarif der Borkener Zeitung wurde an den Gemeindegrenzen ausgerichtet. Die Belegung 364 deckt sich dort mit der Stadt Emsdetten. Saerbeck gehört auf der Karte zu Greven."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4376,
+  "verbreitet": 4453,
+  "gedruckt": 3688,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Tarif 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.borkenerzeitung.de/Uploads/pdf/bz-tarif-2026.pdf"
+  },
+  {
+   "titel": "Mediadaten Münsterländische Volkszeitung (Kopie, um 2020)",
+   "url": "https://de.readkong.com/page/mv-munsterlandische-volkszeitung-altmeppen-verlag-6554369"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mv-online.de/epaper",
+   "was": "Eigener Titel im E-Paper"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2678630-8",
+   "was": "Gründungsjahr laut Unterzeile"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1031695-4",
+   "was": "Verlag seit 1989"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "notiz": "Aktuelle eigene Mediadaten hat der Verlag nicht veröffentlicht.",
+ "ivw": ["1342"]
+}

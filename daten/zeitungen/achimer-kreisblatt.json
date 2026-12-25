@@ -1,0 +1,97 @@
+{
+ "id": "achimer-kreisblatt",
+ "name": "Achimer Kreisblatt",
+ "art": "kopfblatt",
+ "gehoert_zu": "kreiszeitung-syke",
+ "mantel": {
+  "von": "kreiszeitung-syke",
+  "text": "Überregionale Seiten von der Kreiszeitung in Syke"
+ },
+ "verlag": "Kreiszeitung Verlagsgesellschaft mbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Achim",
+  "ags": "03361001"
+ },
+ "website": "https://www.kreiszeitung.de/lokales/verden/achim-ort44553/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1878,
+ "geschichte": "Vorläufer war ab 1878 das Neue Wochenblatt für die Amtsbezirke Achim und Thedinghausen, das 1885 zum Kreisblatt für den Kreis Achim wurde. Den heutigen Namen trägt die Zeitung seit 1912, in den 1970er Jahren kam sie zur Kreiszeitung in Syke.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03361001", "03361008", "03361009"],
+   "beleg": [
+    {
+     "titel": "Mediadaten Tageszeitungen 2027",
+     "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Tageszeitungen 2027",
+     "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf",
+     "seite": 15,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte stimmt mit den Gemeindegrenzen überein. Das Achimer Kreisblatt wird mit der Thedinghäuser Zeitung als C1 (4S1031) verkauft. Das Gebiet um Thedinghausen steht dort."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 21836,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten 2027, Seite 15, Ausgabe C1 zusammen mit der Thedinghäuser Zeitung. Darin sind die 16.839 E-Paper aller Ausgaben der Kreiszeitung enthalten."
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Tageszeitungen 2027, Preisliste Nr. 53",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf"
+  },
+  {
+   "titel": "Mediadaten Tageszeitungen 2026, Preisliste Nr. 52",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-kreiszeitung.de/files/mediadaten/Mediadaten_MK%20Tageszeitungen%202026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.kreiszeitung.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.mediengruppe-kreiszeitung.de/uberuns",
+   "was": "Verlagsgeschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreiszeitung",
+   "was": "Geschichte, Kopfblätter, Eigentümer"
+  },
+  {
+   "url": "https://epaper.kreiszeitung.de/titles/",
+   "was": "Eigene Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1416070-5",
+   "was": "Titel seit 1912"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1416057-2",
+   "was": "Vorläufer ab 1878"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "ivw": ["2039"],
+ "ivw_notiz": "Die IVW meldet Achimer Kreisblatt, Thedinghäuser Zeitung und Verdener Aller-Zeitung zusammen, ohne E-Paper."
+}

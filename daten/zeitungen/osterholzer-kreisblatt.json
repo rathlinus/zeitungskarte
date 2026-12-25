@@ -1,0 +1,100 @@
+{
+ "id": "osterholzer-kreisblatt",
+ "name": "Osterholzer Kreisblatt",
+ "art": "lokalausgabe",
+ "gehoert_zu": "weser-kurier",
+ "mantel": {
+  "von": "weser-kurier",
+  "text": "Mantelteil vom Weser-Kurier"
+ },
+ "verlag": "Bremer Tageszeitungen AG",
+ "gruppe": "Bremer Tageszeitungen",
+ "sitz": {
+  "ort": "Osterholz-Scharmbeck",
+  "ags": "03356007"
+ },
+ "website": "https://www.weser-kurier.de/regionalausgaben/osterholzer-kreisblatt/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1875,
+ "geschichte": "Das Blatt erschien erstmals am 18. Dezember 1875 als Osterholz-Scharmbecker Wochenblatt. 1971 übernahmen die Gesellschafter des Weser-Kuriers die Mehrheit.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100049",
+   "kern": ["03352059", "03352060", "03356001", "03356003", "03356004", "03356006", "03356007", "03356008", "03356010", "03357016"],
+   "auflage": {
+    "verkauft": 7826,
+    "verbreitet": 8315,
+    "gedruckt": 6299,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Weser-Kurier Preisliste und Mediadaten Nr. 81",
+     "url": "https://pageeditor.weser-kurier.de/filemanager/WK_Preisliste_2027_81_A4_09_Digital.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Weser-Kurier Preisliste und Mediadaten Nr. 80",
+     "url": "https://verlag.weser-kurier.de/media/Mediadaten/weser-kurier-preisliste-und-mediadaten-nr-80.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelkoepfe der Regionalausgaben 2",
+     "url": "https://ezeitung.weser-kurier.de/titles",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Verlag nennt Beverstedt im Titelkopf und in der Ortsliste von 2026. Auf seinen Karten von 2026 und 2027 ist die Gemeinde nicht eingefärbt. Ritterhude ordnet der Verlag auch der Norddeutschen zu."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7826,
+  "verbreitet": 8315,
+  "gedruckt": 6299,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste und Mediadaten Nr. 81",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://pageeditor.weser-kurier.de/filemanager/WK_Preisliste_2027_81_A4_09_Digital.pdf"
+  },
+  {
+   "titel": "Preisliste und Mediadaten Nr. 80",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://verlag.weser-kurier.de/media/Mediadaten/weser-kurier-preisliste-und-mediadaten-nr-80.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Osterholzer_Kreisblatt",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Bremer_Tageszeitungen",
+   "was": "Geschichte und Ausgaben"
+  },
+  {
+   "url": "https://ezeitung.weser-kurier.de/titles",
+   "was": "Erscheint am 24. Dezember 2026 als eigene Ausgabe"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Als Verlag ist die Bremer Tageszeitungen AG angegeben, wie bei der IVW und auf der Website des Weser-Kuriers. Der BDZV führt die Osterholzer Zeitungsverlag GmbH, an der der Weser-Kurier seit 1971 die Mehrheit hält.",
+ "ivw": ["1246"]
+}

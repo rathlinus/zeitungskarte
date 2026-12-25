@@ -1,0 +1,94 @@
+{
+ "id": "wormser-zeitung",
+ "name": "Wormser Zeitung",
+ "kuerzel": "WZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "allgemeine-zeitung-mainz",
+ "mantel": {
+  "von": "allgemeine-zeitung-mainz",
+  "text": "Überregionale Seiten der VRM aus Mainz"
+ },
+ "verlag": "VRM GmbH & Co. KG",
+ "gruppe": "VRM",
+ "sitz": {
+  "ort": "Worms",
+  "ags": "07319000"
+ },
+ "website": "https://www.allgemeine-zeitung.de/lokales/worms/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1776,
+ "geschichte": "Die Zeitung erschien zuerst am 4. Januar 1776 als Reichsstadt Wormsisches privilegiertes Intelligenzblatt, seit 1814 unter ihrem heutigen Namen. 1941 wurde sie eingestellt. Ab 1947 erschien sie gemeinsam mit der Allgemeinen Zeitung aus Mainz, seit 1956 wieder als Wormser Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Wormser Zeitung",
+   "belegung": "120E",
+   "kern": ["06431003", "07319000", "07331002", "07331006", "07331009", "07331015", "07331018", "07331023", "07331028", "07331034", "07331036", "07331037", "07331038", "07331041", "07331045", "07331046", "07331047", "07331048", "07331049", "07331054", "07331055", "07331066", "07331071", "07339201"],
+   "teile": [
+    {
+     "gemeinde": "06431013",
+     "teil": "Hofheim, Rosengarten"
+    }
+   ],
+   "auflage": {
+    "verkauft": 7678,
+    "verbreitet": 7824,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten 2027, Seite 26; davon 1.821 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "VRM Mediadaten 2027",
+     "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+     "seite": 23,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte hat keine Gemeindegrenzen, aber genaue Umrisse der Ausgaben. Sie wurde auf die Gemeindegrenzen gelegt. Rechts des Rheins schließt sie Biblis und die Lampertheimer Stadtteile Hofheim und Rosengarten ein, dort ist die Grenze nur grob ablesbar. Hochborn und Hangen-Weisheim liegen bei der Ausgabe Alzey der Allgemeinen Zeitung."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7678,
+  "verbreitet": 7824,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten 2027, Seite 26; davon 1.821 E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "VRM Mediadaten 2027, Preisliste Nr. 6",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf"
+  },
+  {
+   "titel": "VRM Mediadaten 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+   "was": "Ausgaben, Karte und Auflage 2027"
+  },
+  {
+   "url": "https://epaper.allgemeine-zeitung.de/dashboard.act",
+   "was": "Ausgabe vom 24.12.2026"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Wormser_Zeitung",
+   "was": "Gründung, Namen, Unterbrechung"
+  }
+ ],
+ "notiz": "Die frühere Website wormser-zeitung.de war am 25.12.2026 nicht erreichbar, die Wormser Nachrichten stehen auf allgemeine-zeitung.de.",
+ "ivw": ["2531"]
+}

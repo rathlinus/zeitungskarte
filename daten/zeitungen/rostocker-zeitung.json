@@ -1,0 +1,118 @@
+{
+ "id": "rostocker-zeitung",
+ "name": "Rostocker Zeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "ostsee-zeitung",
+ "mantel": {
+  "von": "ostsee-zeitung",
+  "text": "Mantel der Ostsee-Zeitung mit überregionalen Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Ostsee-Zeitung GmbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Rostock",
+  "ags": "13003000"
+ },
+ "website": "https://www.ostsee-zeitung.de/lokales/rostock/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1993,
+ "geschichte": "Unter diesem Namen seit dem 18. September 1993, vorher Ausgabe Rostock der Ostsee-Zeitung (seit August 1952).",
+ "format": "Berliner Format (Satzspiegel 280 × 430 mm)",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "102929",
+   "kern": ["13003000", "13072011", "13072012", "13072015", "13072018", "13072019", "13072021", "13072027", "13072029", "13072030", "13072032", "13072034", "13072036", "13072037", "13072057", "13072062", "13072064", "13072072", "13072076", "13072077", "13072080", "13072081", "13072087", "13072088", "13072091", "13072095", "13072097", "13072098", "13072102", "13072105", "13072107", "13072108", "13072112", "13072116", "13072118", "13072121"],
+   "teile": [
+    {
+     "gemeinde": "13072046",
+     "teil": "Klein Sprenz, Neu Woland"
+    },
+    {
+     "gemeinde": "13072090",
+     "teil": "Göldenitz"
+    }
+   ],
+   "auflage": {
+    "verkauft": 22391,
+    "verbreitet": 24153,
+    "gedruckt": 18965,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3. Quartal 2026, Ostsee-Zeitung Wirtschaftszentrum Rostock, Mo-Sa; darin 6.549 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Ostsee-Zeitung Karte gesamt",
+     "url": "https://oz.2027.mediadaten.online/wp-content/uploads/sites/10/2024/02/karte-oz-gesamt.svg",
+     "art": "karte"
+    },
+    {
+     "titel": "Ostsee-Zeitung Karte wirtschaftszentrum-rostock",
+     "url": "https://oz.2027.mediadaten.online/wp-content/uploads/sites/10/2023/10/karte-oz-wirtschaftszentrum-rostock.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet stammt aus der Karte des Verlags für 2027. Sie wurde an der Küste und an den Kreisgrenzen auf die Gemeindegrenzen eingepasst. Der Südrand ist auf der Karte vereinfacht. Er schneidet Hohen Sprenz und Rukieten, dort sind die Orte innerhalb der Linie genannt. Von Laage liegen die Stadt und der Norden innerhalb, Diekhof und die übrigen südlichen Ortsteile außerhalb."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 22391,
+  "verbreitet": 24153,
+  "gedruckt": 18965,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Ostsee-Zeitung Wirtschaftszentrum Rostock, Mo-Sa; darin 6.549 E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verbreitungskarte 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/wp-content/uploads/sites/10/2024/02/karte-oz-gesamt.svg"
+  },
+  {
+   "titel": "Ausgaben und Auflagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/angebote/ostsee-zeitung/"
+  },
+  {
+   "titel": "Prospektbeilagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/prospekte-tageszeitung/"
+  },
+  {
+   "titel": "Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://oz.2027.mediadaten.online/leistungsdaten/verlagsangaben/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://oz.2027.mediadaten.online/angebote/ostsee-zeitung/",
+   "was": "Ausgaben und Auflagen 2027"
+  },
+  {
+   "url": "https://epaper.ostsee-zeitung.de/ausgaben/",
+   "was": "Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ostsee-Zeitung",
+   "was": "Geschichte und Eigentümer"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=019227922",
+   "was": "Titel und Beginn der Lokalausgabe"
+  }
+ ],
+ "notiz": "Die IVW-Zahl gilt für das „Wirtschaftszentrum Rostock“. Laut Karte des Verlags umfasst diese Belegung auch das Gebiet Bad Doberan.",
+ "ivw": ["5934"],
+ "ivw_notiz": "IVW-Belegung 102929 „Wirtschaftszentrum Rostock“."
+}

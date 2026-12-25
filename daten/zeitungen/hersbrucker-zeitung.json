@@ -1,0 +1,103 @@
+{
+ "id": "hersbrucker-zeitung",
+ "name": "Hersbrucker Zeitung",
+ "kuerzel": "HZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "nuernberger-nachrichten",
+ "mantel": {
+  "von": "nuernberger-nachrichten",
+  "text": "Mantel von den Nürnberger Nachrichten"
+ },
+ "verlag": "Hersbrucker Zeitung GmbH Verlag und Medienservice",
+ "gruppe": "Verlag Nürnberger Presse",
+ "sitz": {
+  "ort": "Hersbruck",
+  "ags": "09574132"
+ },
+ "website": "https://n-land.de/lokales/nuernberger-land",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1848,
+ "geschichte": "Die Zeitung erschien erstmals am 28. Oktober 1848 als Wochenblatt. Seit 1998 arbeitet sie mit Pegnitz-Zeitung und Der Bote zusammen, seit Januar 2022 gehört der Verlag zur Gruppe des Verlags Nürnberger Presse.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Hersbruck",
+   "belegung": "34",
+   "kern": ["09371128", "09371140", "09371157", "09574111", "09574120", "09574128", "09574129", "09574131", "09574132", "09574135", "09574145", "09574147", "09574150", "09574160", "09574161"],
+   "rand": ["09574140"],
+   "auflage": {
+    "verkauft": 4023,
+    "verbreitet": 4133,
+    "gedruckt": 4367,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Hersbrucker Zeitung 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_HZ_2027.pdf",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Verlag schraffiert auf seiner Karte Neuhaus und den westlichen Rand des Landkreises Amberg-Sulzbach mit Etzelwang, Hirschbach und Weigendorf, weil dort auch andere Zeitungen verbreitet sind. Neuhaus liegt auf der Gesamtkarte im Gebiet der Ausgabe Pegnitz und ist deshalb Randgebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4878,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 69, Seite 6"
+ },
+ "mediadaten": [
+  {
+   "titel": "Hersbrucker Zeitung, Preisliste Nr. 56",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_HZ_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 68",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://vnp.de/wp-content/uploads/25-557_Preisliste_Gesamt_2026_IA_neu_web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/N%C3%BCrnberger_Nachrichten",
+   "was": "Mantel, Kopfblätter"
+  },
+  {
+   "url": "https://vnp.de/downloads/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://d-nb.info/017772230",
+   "was": "Titelgeschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hersbrucker_Zeitung",
+   "was": "Gründung, Geschichte, Eigentümer"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["2444"],
+ "ivw_notiz": "Die IVW-Zahl enthält die Nordbayerische Zeitung, die im selben Gebiet erscheint."
+}

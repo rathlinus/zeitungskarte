@@ -1,0 +1,106 @@
+{
+ "id": "rotenburg-bebraer-allgemeine",
+ "name": "Rotenburg-Bebraer Allgemeine",
+ "art": "lokalausgabe",
+ "gehoert_zu": "hna",
+ "mantel": {
+  "von": "hna",
+  "text": "Überregionale Seiten von der HNA in Kassel"
+ },
+ "verlag": "Verlag Dierichs GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Rotenburg",
+  "ags": "06632018"
+ },
+ "website": "https://www.hna.de/lokales/rotenburg-bebra/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1966,
+ "geschichte": "Die Ausgabe Rotenburg der Hessischen Allgemeinen gibt es seit dem 31. Dezember 1966, seit 1974 heißt sie Rotenburg-Bebra. Vorgänger war der Fulda-Bote.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "3660",
+   "kern": ["06632001", "06632003", "06632005", "06632012", "06632013", "06632017", "06632018", "06632020"],
+   "auflage": {
+    "verkauft": 4931,
+    "verbreitet": 4978,
+    "gedruckt": 4180,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "HNA Verbreitungsgebiet 2019",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "HNA Hauptpreisliste Nr. 68",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Grundlage ist die genaue Karte des Verlags von 2019, mit den Gemeindegrenzen abgeglichen. Die vereinfachte Karte in der Preisliste 2027 zeigt dieselbe Aufteilung der Ausgaben. Ludwigsau ist auf der Karte schraffiert und gehört dort zugleich zur Hersfelder Zeitung."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4931,
+  "verbreitet": 4978,
+  "gedruckt": 4180,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, HNA Rotenburg/Bebra, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "HNA Hauptpreisliste Nr. 68",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf"
+  },
+  {
+   "titel": "HNA Preisliste Prospekte Nr. 67",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/Preisliste_Prospekte_Nr_67_2026.pdf"
+  },
+  {
+   "titel": "HNA Verbreitungsgebiet 2019",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.hna.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.hna.de/titles/",
+   "was": "Eigene Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hessische/Nieders%C3%A4chsische_Allgemeine",
+   "was": "Lokalausgaben, Geschichte"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1064917-7",
+   "was": "Ausgabe seit 31. Dezember 1966"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1064914-1",
+   "was": "Vorgänger Fulda-Bote"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "ivw": ["1676"]
+}

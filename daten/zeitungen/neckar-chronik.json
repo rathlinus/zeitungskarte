@@ -1,0 +1,95 @@
+{
+ "id": "neckar-chronik",
+ "name": "Neckar-Chronik",
+ "kuerzel": "NC",
+ "art": "kopfblatt",
+ "gehoert_zu": "suedwest-presse",
+ "mantel": {
+  "von": "suedwest-presse",
+  "text": "Überregionale Seiten von der Südwest Presse in Ulm"
+ },
+ "verlag": "Neckar-Chronik GmbH",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Horb am Neckar",
+  "ags": "08237040"
+ },
+ "website": "https://www.swp.de/lokales/horb/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1949,
+ "geschichte": "Die Zeitschriftendatenbank verzeichnet die Neckar-Chronik ab 1949, lange im Verlag des Schwäbischen Tagblatts. Die Südwest Presse Neckar-Alb, eine Tochter der Neuen Pressegesellschaft, übernahm den Verlag zum 1. August 2026.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Neckar-Chronik",
+   "belegung": "3",
+   "kern": ["08237019", "08237024", "08237027", "08237028", "08237030", "08237040", "08237045", "08237061", "08237074", "08325012", "08325057", "08325061"],
+   "rand": ["08237002"],
+   "teile": [
+    {
+     "gemeinde": "08235046",
+     "teil": "Hochdorf, Vollmaringen, Gündringen, Schietingen"
+    }
+   ],
+   "auflage": {
+    "verkauft": 3029,
+    "verbreitet": 3138,
+    "gedruckt": 3140,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 65, Seite 5"
+   },
+   "beleg": [
+    {
+     "titel": "Südwest Presse Gesamt und Teilausgaben 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.swp.de/lokales/horb/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Verlag zeigt das Gebiet nur auf der vereinfachten Karte der Gesamtausgabe. Sie wurde über die Kreisgrenzen eingepasst. Der Lokalteil auf swp.de und der Untertitel „Heimatzeitung für Horb, Sulz, Freudenstadt und Umgebung“ passen dazu. Im Kreis Calw ist nur der Süden von Nagold eingefärbt. Alpirsbach kommt im Lokalteil vor, der Hauptort liegt auf der Karte aber außerhalb. Bei Baiersbronn schneidet die Kartengrenze den Ort knapp, deshalb fehlt die Gemeinde hier."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3029,
+  "verbreitet": 3138,
+  "gedruckt": 3140,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 65, Seite 5"
+ },
+ "mediadaten": [
+  {
+   "titel": "Partnerverbund Gesamt- und Teilbelegung, Preisliste Nr. 65",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.swp.de/",
+   "was": "aktuelle Ausgabenliste"
+  },
+  {
+   "url": "https://www.swp.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2026/npg-uebernimmt-neckar-chronik",
+   "was": "Eigentümer seit August 2026"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3Dneckar-chronik",
+   "was": "Titelgeschichte und Untertitel (Zeitschriftendatenbank)"
+  }
+ ],
+ "ivw": ["1096"]
+}

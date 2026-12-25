@@ -1,0 +1,117 @@
+{
+ "id": "luebecker-nachrichten",
+ "name": "Lübecker Nachrichten",
+ "weitere_namen": ["Lübecker General-Anzeiger"],
+ "kuerzel": "LN",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Lübecker Nachrichten GmbH",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Lübeck",
+  "ags": "01003000"
+ },
+ "website": "https://www.ln-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Dienstag bis Sonntag, montags nur als E-Paper",
+  "nur_epaper": ["Mo"]
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erscheint seit dem 3. April 1946 und ging aus dem 1882 gegründeten Lübecker General-Anzeiger hervor. Madsack ist seit 2009 Mehrheitseigner.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "luebeck",
+   "name": "Hansestadt Lübeck",
+   "belegung": "101445",
+   "kern": ["01003000"],
+   "auflage": {
+    "verkauft": 17937,
+    "verbreitet": 18771,
+    "gedruckt": 13710,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Dienstag bis Sonntag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Lübecker Nachrichten Karte Gesamt",
+     "url": "https://ln.2027.mediadaten.online/wp-content/uploads/sites/7/2023/11/karte-ln-gesamt.svg",
+     "art": "karte"
+    },
+    {
+     "titel": "Lübecker Nachrichten Beilagen Preise und Auflagen 2027",
+     "url": "https://ln.2027.mediadaten.online/beilagen-tageszeitung/",
+     "art": "auflage"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 44008,
+  "verbreitet": 45572,
+  "gedruckt": 34748,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Dienstag bis Sonntag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Lübecker Nachrichten Anzeigenpreise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ln.2027.mediadaten.online/angebote/luebecker-nachrichten/"
+  },
+  {
+   "titel": "Lübecker Nachrichten Beilagen, Preise und Auflagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ln.2027.mediadaten.online/beilagen-tageszeitung/"
+  },
+  {
+   "titel": "Lübecker Nachrichten Verbreitungsgebiete 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ln.2027.mediadaten.online/leistungsdaten/verbreitungsgebiete/"
+  },
+  {
+   "titel": "Lübecker Nachrichten Karte Gesamt",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ln.2027.mediadaten.online/wp-content/uploads/sites/7/2023/11/karte-ln-gesamt.svg"
+  },
+  {
+   "titel": "Lübecker Nachrichten Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ln.2027.mediadaten.online/leistungsdaten/verlagsangaben/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.ln-online.de/ausgaben/",
+   "was": "Titelkopf und Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://ln.2027.mediadaten.online/leistungsdaten/verlagsangaben/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ln.2027.mediadaten.online/leistungsdaten/formate/",
+   "was": "Format"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungstage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/L%C3%BCbecker_Nachrichten",
+   "was": "Montags als E-Paper, Beteiligung von Madsack, Mantel"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/RND_Redaktionsnetzwerk_Deutschland",
+   "was": "Mantel"
+  }
+ ],
+ "notiz": "Die Ausgaben mit eigenem Namen (Bad Schwartauer, Ostholsteiner, Segeberger, Stormarner, Lauenburgische und Mecklenburger Nachrichten) haben eigene Einträge. Die Mecklenburger Nachrichten führt der Verlag für 2027 nur noch mit 200 E-Paper-Exemplaren.",
+ "ivw": ["1214"],
+ "ivw_notiz": "1214 ist die Gesamtausgabe, die Ausgabe Hansestadt Lübeck hat die Nummer 2263."
+}

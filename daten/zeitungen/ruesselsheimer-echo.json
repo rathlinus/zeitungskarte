@@ -1,0 +1,94 @@
+{
+ "id": "ruesselsheimer-echo",
+ "name": "Rüsselsheimer Echo",
+ "art": "kopfblatt",
+ "gehoert_zu": "darmstaedter-echo",
+ "mantel": {
+  "von": "allgemeine-zeitung-mainz",
+  "text": "Überregionale Seiten aus der Zentralredaktion der VRM"
+ },
+ "verlag": "VRM GmbH & Co. KG",
+ "gruppe": "VRM",
+ "sitz": {
+  "ort": "Rüsselsheim am Main",
+  "ags": "06433012"
+ },
+ "website": "https://www.echo-online.de/lokales/kreis-gross-gerau/ruesselsheim/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1956,
+ "geschichte": "Der Verlag des Darmstädter Echos gründete die Zeitung 1956. Aus kartellrechtlichen Gründen ging sie 2015 an die Frankfurter Societät und kam Anfang 2022 zurück. Seitdem ist sie inhaltlich gleich mit der Main-Spitze.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Rüsselsheimer Echo",
+   "belegung": "488E",
+   "kern": ["06433002", "06433005", "06433009", "06433010", "06433012", "06433014", "06436004"],
+   "beleg": [
+    {
+     "titel": "VRM Mediadaten 2027",
+     "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+     "seite": 23,
+     "art": "karte"
+    },
+    {
+     "titel": "VRM Preisliste Nr. 2 2023",
+     "url": "https://anzeigenblatt-kompakt.de/wp-content/uploads/2007_5720_7021_7080_7520_Tarif_2023_A5.pdf",
+     "seite": 20,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte nennt nur größere Orte, ihre Umrisse folgen aber den Gemeindegrenzen. Sie wurde auf die Gemeindegrenzen gelegt. Flörsheim liegt auf der Karte in dieser Ausgabe. Kelsterbach liegt außerhalb. Der Verlag zeigt nur das gemeinsame Gebiet mit der Main-Spitze. Wo welcher der beiden Titel überwiegt, ist nicht veröffentlicht."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "VRM Mediadaten 2027, Preisliste Nr. 6",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf"
+  },
+  {
+   "titel": "VRM Mediadaten 2026, Preisliste Nr. 5a",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2026.pdf"
+  },
+  {
+   "titel": "VRM Preisliste Nr. 2 von 2023",
+   "gueltig_ab": "2023-01-01",
+   "url": "https://anzeigenblatt-kompakt.de/wp-content/uploads/2007_5720_7021_7080_7520_Tarif_2023_A5.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+   "was": "Ausgaben, Karte, Belegungsnummern"
+  },
+  {
+   "url": "https://www.vrm-abo.de/",
+   "was": "Titel im Abo-Shop im Dezember 2026"
+  },
+  {
+   "url": "https://www.echo-online.de/lokales/kreis-gross-gerau/",
+   "was": "Lokale Rubriken der Gemeinden"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=015093204",
+   "was": "Titel seit 1956"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Echo_Zeitungen",
+   "was": "Geschichte und Titel der Echo-Zeitungen"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["10934"],
+ "ivw_notiz": "Main-Spitze und Rüsselsheimer Echo sind seit 2022 inhaltlich gleich. IVW und Mediadaten weisen beide nur zusammen aus (488E), deshalb steht hier keine eigene Auflage. Gemeinsam verkauft: 6.027 Exemplare im 3. Quartal 2026."
+}

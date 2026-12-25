@@ -1,0 +1,154 @@
+{
+ "id": "augsburger-allgemeine",
+ "name": "Augsburger Allgemeine",
+ "kuerzel": "AA",
+ "art": "hauptzeitung",
+ "verlag": "Presse-Druck- und Verlags-GmbH",
+ "gruppe": "pd media (bis November 2026 Mediengruppe Pressedruck)",
+ "sitz": {
+  "ort": "Augsburg",
+  "ags": "09761000"
+ },
+ "website": "https://www.augsburger-allgemeine.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Erschien ab dem 30. Oktober 1945 als „Schwäbische Landeszeitung“ mit amerikanischer Lizenz und heißt seit dem 1. November 1959 „Augsburger Allgemeine“. Um sie herum entstand ein Verbund von Heimatzeitungen in Schwaben und im westlichen Oberbayern.",
+ "format": "Satzspiegel 290 × 440 mm",
+ "ausgaben": [
+  {
+   "id": "stadt",
+   "name": "Stadtgebiet Augsburg",
+   "belegung": "301",
+   "kern": ["09761000"],
+   "beleg": [
+    {
+     "titel": "Mediadaten und Preise 2027",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten und Preise 2027",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+     "seite": 15,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Eigene Belegung für das Stadtgebiet. Im E-Paper Ausgabe AS."
+  },
+  {
+   "id": "land-nord",
+   "name": "Augsburger Land Nord",
+   "belegung": "308",
+   "kern": ["09772111", "09772114", "09772115", "09772121", "09772126", "09772134", "09772136", "09772137", "09772145", "09772147", "09772156", "09772166", "09772171", "09772177", "09772185", "09772207", "09772216", "09772217"],
+   "auflage": {
+    "verkauft": 8682,
+    "verbreitet": 8833,
+    "gedruckt": 7444,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Augsburger Land Nord"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten und Preise 2027",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste 2027 Augsburg Land",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/629/AL_PL_2027_DINA4_wickelfalz_web.pdf",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Verbreitungskarte 2027. Die Grenzen der Karte folgen den Gemeindegrenzen. Untertitel der Ausgabe: Gersthofer Zeitung, Meitinger Nachrichten."
+  },
+  {
+   "id": "land-west",
+   "name": "Augsburger Land West",
+   "belegung": "309",
+   "kern": ["09772117", "09772130", "09772131", "09772141", "09772148", "09772159", "09772167", "09772184", "09772202", "09772211", "09772223"],
+   "auflage": {
+    "verkauft": 10624,
+    "verbreitet": 10782,
+    "gedruckt": 9061,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Augsburger Land West"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten und Preise 2027",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste 2027 Augsburg Land",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/629/AL_PL_2027_DINA4_wickelfalz_web.pdf",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Verbreitungskarte 2027. Die Grenzen der Karte folgen den Gemeindegrenzen. Untertitel der Ausgabe: Neusässer Zeitung, Stadtberger Zeitung."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 163785,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten und Preise 2027, Seite 4: Nordausgabe mit allen Heimatzeitungen, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten und Preise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf"
+  },
+  {
+   "titel": "Preisliste 2027 Augsburg Land",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/629/AL_PL_2027_DINA4_wickelfalz_web.pdf"
+  },
+  {
+   "titel": "Mediadaten Bayernkombi 2026",
+   "gueltig_ab": "2026-06-22",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/548/Mediadaten-Bayernkombi-PDV-MP_V1_2026_einzel.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.augsburger-allgemeine.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.augsburger-allgemeine.de/dashboard.act",
+   "was": "Liste der Ausgaben im E-Paper, Stand 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Augsburger_Allgemeine",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://pd-media.de/geschichte/",
+   "was": "Geschichte der Verlagsgruppe"
+  },
+  {
+   "url": "https://pd-media.de/aus-mediengruppe-pressedruck-wird-pd-media/",
+   "was": "Neuer Name der Gruppe"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Alle Lokalausgaben mit eigenem Zeitungskopf stehen als eigene Titel. Zur Hauptausgabe (Nr. 300) gehören neben den drei Ausgaben hier auch Aichacher Nachrichten, Friedberger Allgemeine, Schwabmünchner Allgemeine und Königsbrunner Zeitung.",
+ "ivw": ["1767"],
+ "ivw_notiz": "Die Zahl der Nordausgabe enthält die Augsburger Allgemeine und alle Heimatzeitungen zwischen Nördlingen und Landsberg. Die Hauptausgabe rund um Augsburg hat die IVW-Nummer 995. Die Gesamtausgabe mit der Allgäuer Zeitung hat die Nummer 1766. Für das Stadtgebiet Augsburg allein gibt es keine eigene Meldung."
+}

@@ -1,0 +1,87 @@
+{
+ "id": "alsfelder-allgemeine",
+ "name": "Alsfelder Allgemeine",
+ "kuerzel": "AAZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "giessener-allgemeine",
+ "mantel": {
+  "von": "giessener-allgemeine",
+  "text": "Überregionale Seiten wie in der Gießener Allgemeinen (Titelseiten vom 24. Dezember 2026)"
+ },
+ "verlag": "Mittelhessische Druck- und Verlagshaus GmbH & Co. KG",
+ "gruppe": "Mittelhessische Druck- und Verlagshaus (MDV), mit der Ippen-Gruppe verbunden",
+ "sitz": {
+  "ort": "Alsfeld",
+  "ags": "06535001"
+ },
+ "website": "https://www.giessener-allgemeine.de/vogelsbergkreis/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung hieß bis 1965 Alsfelder Freie Presse und seit 1966 Alsfelder Allgemeine. Ihre Jahrgänge zählt sie ab 1946.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["06535001", "06535002", "06535003", "06535005", "06535009", "06535010", "06535013", "06535014", "06535017", "06535018"],
+   "beleg": [
+    {
+     "titel": "Preisliste Tageszeitungen 2026 (Stand Oktober)",
+     "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf",
+     "seite": 12,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Tageszeitungen 2026 (Stand Oktober)",
+     "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf",
+     "seite": 15,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Tageszeitungen 2026 (Stand Oktober)",
+     "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf",
+     "seite": 16,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.giessener-allgemeine.de/vogelsbergkreis/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Eine eigene Karte gibt es nicht. Das Gebiet folgt aus drei Karten der Preisliste: Die Alsfeld-Kombi aus Alsfelder Allgemeiner und Oberhessischer Zeitung umfasst auch Mücke und Ulrichstein, die im Gebiet der Oberhessischen Zeitung fehlen. Grebenau steht nur auf Karten mit der Oberhessischen Zeitung und zählt deshalb nicht dazu."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste Tageszeitungen 2026, Stand Oktober",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.giessener-allgemeine.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.giessener-allgemeine.de/epaper/ausgaben/",
+   "was": "Eigene Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/974242-6",
+   "was": "Vorgänger Alsfelder Freie Presse bis 1965"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Eine eigene Auflage nennt der Verlag nicht.",
+ "ivw": ["1842"],
+ "ivw_notiz": "Die IVW meldet Gießener Allgemeine und Alsfelder Allgemeine zusammen als Hauptausgabe GAZ/AAZ."
+}

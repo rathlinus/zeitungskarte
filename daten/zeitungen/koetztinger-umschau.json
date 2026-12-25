@@ -1,0 +1,90 @@
+{
+ "id": "koetztinger-umschau",
+ "name": "Kötztinger Umschau",
+ "art": "kopfblatt",
+ "gehoert_zu": "mittelbayerische-zeitung",
+ "mantel": {
+  "von": "mittelbayerische-zeitung",
+  "text": "Überregionaler Teil von der Mittelbayerischen Zeitung"
+ },
+ "verlag": "Mittelbayerische Zeitung GmbH",
+ "gruppe": "Mediengruppe Bayern",
+ "sitz": {
+  "ort": "Bad Kötzting",
+  "ags": "09372137"
+ },
+ "website": "https://www.mittelbayerische.de/verlag/zeitungstitel/koetztinger-umschau",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1949,
+ "geschichte": "Unter diesem Namen erscheint die Ausgabe seit dem 16. Juli 1949. Zuvor war sie die Ausgabe H der Mittelbayerischen Zeitung.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "15000",
+   "kern": ["09372113", "09372115", "09372117", "09372124", "09372130", "09372135", "09372137", "09372138", "09372143", "09372144", "09372151", "09372177", "09372178"],
+   "beleg": [
+    {
+     "titel": "Mittelbayerische Zeitung Preisliste Nr. 80",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/MZ_Preisliste_Nr_80_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Zeitungstitel Kötztinger Umschau",
+     "url": "https://www.mittelbayerische.de/verlag/zeitungstitel/koetztinger-umschau",
+     "seite": 1,
+     "art": "webseite"
+    },
+    {
+     "url": "https://www.territorial.de/bayern/koetztin/gem1945.htm",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "niedrig",
+   "notiz": "Die Karte zeigt Bayerwald-Echo und Kötztinger Umschau als eine Belegung für den ganzen Landkreis Cham. Der Verlag nennt für die Umschau Bad Kötzting, Blaibach, Lam, Lohberg, Zandt, Neukirchen beim Heiligen Blut und umliegende Gemeinden. Die übrigen Gemeinden sind nach dem früheren Landkreis Kötzting ergänzt; am wenigsten sicher sind Chamerau und Eschlkam."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 80",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/MZ_Preisliste_Nr_80_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 79",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/MZ_Preisliste_Nr_79_2026.pdf"
+  },
+  {
+   "titel": "Portfolio Mediengruppe Bayern 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.mittelbayerische.de/",
+   "was": "Ausgabe erscheint aktuell (Auswahl im E-Paper, 25.12.2026)"
+  },
+  {
+   "url": "https://www.mediengruppe-bayern.de/mediengruppe/konzernstruktur/mittelbayerische-zeitung/",
+   "was": "Verlag und Konzern"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=idn%3D017761077",
+   "was": "Titelgeschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://www.territorial.de/bayern/koetztin/gem1945.htm",
+   "was": "Gemeinden des früheren Landkreises Kötzting"
+  }
+ ],
+ "ivw": ["1427"],
+ "ivw_notiz": "Gemeinsame IVW-Meldung „Mittelb. Ztg. Bayerwald“ für Bayerwald-Echo und Kötztinger Umschau: 5.880 verbreitete Exemplare (Montag bis Samstag, III/2026)."
+}

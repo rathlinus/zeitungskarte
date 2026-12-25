@@ -1,0 +1,110 @@
+{
+ "id": "isar-loisachbote",
+ "name": "Isar-Loisachbote",
+ "art": "kopfblatt",
+ "gehoert_zu": "muenchner-merkur",
+ "mantel": {
+  "von": "muenchner-merkur",
+  "text": "Überregionaler Teil vom Münchner Merkur"
+ },
+ "verlag": "Münchener Zeitungs-Verlag GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Wolfratshausen",
+  "ags": "09173147"
+ },
+ "website": "https://www.merkur.de/lokales/wolfratshausen/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1866,
+ "geschichte": "Der Isar-Loisachbote geht auf das Wolfratshauser Wochenblatt zurück und feierte 2016 sein 150-jähriges Bestehen. Von 1924 bis 1945 hieß die Zeitung Wolfratshauser Tagblatt, den heutigen Namen trägt sie seit November 1948.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100706",
+   "kern": ["09173118", "09173120", "09173123", "09173130", "09173134", "09173137", "09173147"],
+   "beleg": [
+    {
+     "titel": "Karte Isar-Loisachbote und Geretsrieder Merkur",
+     "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Wolfratshausen.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Verbreitungsgebiet Isar-Loisachbote und Geretsrieder Merkur",
+     "url": "https://merkurtz.media/isar-loisachbote-und-geretsrieder-merkur/",
+     "seite": 1,
+     "art": "text"
+    },
+    {
+     "url": "https://web.archive.org/web/20130709063654/http://www.merkur-online.de/lokales/wolfratshausen/geretsried",
+     "art": "webseite"
+    },
+    {
+     "url": "https://web.archive.org/web/2020/http://www.merkur-online.de/lokales/wolfratshausen/geretsried/grosse-umfrage-geretsrieder-merkur-mitmachen-traumwochenende-gewinnen-2798109.html",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "niedrig",
+   "notiz": "Der Verlag zeigt nur das gemeinsame Gebiet von Isar-Loisachbote und Geretsrieder Merkur ohne Grenze dazwischen. Die Aufteilung ist geschätzt: Geretsried beim Geretsrieder Merkur, die übrigen Gemeinden beim Isar-Loisachboten. In seiner Leserumfrage von 2013 fragte der Geretsrieder Merkur nur nach Themen aus Geretsried. Nachbarorte wie Königsdorf können dazugehören."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7052,
+  "verbreitet": 8003,
+  "gedruckt": 5665,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Isar-Loisachbote/Geretsrieder Merkur, Montag bis Samstag (gemeinsam mit dem Geretsrieder Merkur)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Allgemeine Preisliste Nr. 83",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://merkurtz.media/wp-content/uploads/2026/12/MerkurtzMEDIA_Allgemeine-Preisliste-Nr.-83_2027.pdf"
+  },
+  {
+   "titel": "Karte des Verbreitungsgebiets",
+   "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-Wolfratshausen.png"
+  },
+  {
+   "titel": "Seite zum Verbreitungsgebiet",
+   "url": "https://merkurtz.media/isar-loisachbote-und-geretsrieder-merkur/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.merkur.de/titles/",
+   "was": "Ausgabe erscheint im Dezember 2026"
+  },
+  {
+   "url": "https://www.merkur.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%BCnchner_Merkur",
+   "was": "Lokalausgaben und Eigentümer"
+  },
+  {
+   "url": "https://produkte.merkur.de/abopreise/",
+   "was": "Erscheinungstage"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=017770572",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  },
+  {
+   "url": "https://web.archive.org/web/2020/http://www.merkur.de/lokales/wolfratshausen/isar-loisachbote-feiert-geburtstag-150-jahre-spiegelbild-region-6544053.html",
+   "was": "Geschichte und Gründung (150 Jahre im Jahr 2016)"
+  }
+ ],
+ "ivw": ["1754"],
+ "ivw_notiz": "Die IVW meldet eine gemeinsame Auflage für Isar-Loisachbote und Geretsrieder Merkur: verkauft 7.052, verbreitet 8.003 im 3. Quartal 2026."
+}

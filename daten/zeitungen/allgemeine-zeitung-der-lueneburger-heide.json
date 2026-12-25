@@ -1,0 +1,88 @@
+{
+ "id": "allgemeine-zeitung-der-lueneburger-heide",
+ "name": "Allgemeine Zeitung der Lüneburger Heide",
+ "kuerzel": "AZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Laut Wikipedia kommen die überregionalen Seiten von der Redaktionsgemeinschaft in Lüneburg (Landeszeitung). Eine aktuelle Quelle dafür fehlt."
+ },
+ "verlag": "C. Beckers Buchdruckerei GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Uelzen",
+  "ags": "03360025"
+ },
+ "website": "https://www.az-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1849,
+ "geschichte": "Die Zeitung erschien erstmals 1849 und blieb bis 1978 im Besitz der Familie Becker. Seitdem gehört sie mehrheitlich zur Ippen-Gruppe. 1990 gründete der Verlag die Altmark Zeitung.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101919",
+   "kern": ["03360001", "03360002", "03360003", "03360004", "03360005", "03360006", "03360007", "03360008", "03360009", "03360010", "03360011", "03360012", "03360013", "03360014", "03360015", "03360016", "03360017", "03360018", "03360019", "03360020", "03360022", "03360023", "03360024", "03360025", "03360026", "03360029", "03360030"],
+   "auflage": {
+    "verkauft": 12133,
+    "verbreitet": 12592,
+    "gedruckt": 8900,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste AZ Gesamt 2026",
+     "url": "https://az-online.de/content/az-online-de/downloads/pdf/Preisliste_AZ_Gesamt_2026_Druck_6.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.az-online.de/uelzen/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte ist vereinfacht, zeigt aber den ganzen Landkreis Uelzen und nennt die Hauptorte aller Samtgemeinden, der Gemeinde Bienenbüttel und der Stadt Uelzen. Das Ortsmenü der Website nennt dieselben Orte."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 12133,
+  "verbreitet": 12592,
+  "gedruckt": 8900,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Allgemeine Zeitung d. Lüneburger Heide 06, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 70, AZ Gesamt",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://az-online.de/content/az-online-de/downloads/pdf/Preisliste_AZ_Gesamt_2026_Druck_6.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.az-online.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.az-online.de/titles/",
+   "was": "Eigene Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Allgemeine_Zeitung_der_L%C3%BCneburger_Heide",
+   "was": "Gründungsjahr, Geschichte, Eigentümer, Mantel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Eine Preisliste für 2027 war im Dezember 2026 noch nicht online. Isenhagener Kreisblatt und Altmark Zeitung stehen in eigenen Dateien.",
+ "ivw": ["1304"]
+}

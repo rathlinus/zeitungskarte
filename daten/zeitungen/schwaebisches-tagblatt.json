@@ -1,0 +1,105 @@
+{
+ "id": "schwaebisches-tagblatt",
+ "name": "Schwäbisches Tagblatt",
+ "weitere_namen": ["Rottenburger Post", "Steinlach-Bote"],
+ "kuerzel": "ST",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "suedwest-presse",
+  "text": "Überregionaler Mantel von der Südwest Presse in Ulm"
+ },
+ "verlag": "SÜDWEST PRESSE Neckar-Alb GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Tübingen",
+  "ags": "08416041"
+ },
+ "website": "https://www.swp.de/lokales/tuebingen/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Erscheint seit dem 15. September 1945 in Tübingen als Nachfolgerin der „Tübinger Chronik“ (1845 bis 1945). Seit dem 1. Januar 2024 gehört der Verlag ganz zur Neuen Pressegesellschaft.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Kreisausgabe Tübingen",
+   "belegung": "540",
+   "kern": ["08416006", "08416009", "08416011", "08416015", "08416018", "08416022", "08416023", "08416025", "08416026", "08416031", "08416036", "08416041", "08416048", "08416049", "08416050"],
+   "auflage": {
+    "verkauft": 23997,
+    "verbreitet": 24249,
+    "gedruckt": 23690,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten 2027 Neckar-Alb, Seite 5 (IVW II/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Neckar-Alb 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Südwest Presse Gesamt und Teilausgaben 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Eingepasst (mittlere Abweichung 0,6 km) deckt sich das Gebiet genau mit dem Landkreis Tübingen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 23997,
+  "verbreitet": 24249,
+  "gedruckt": 23690,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten 2027 Neckar-Alb, Seite 5"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027 Südwest Presse Neckar-Alb, Preisliste Nr. 77",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf"
+  },
+  {
+   "titel": "Südwest Presse Partnerverbund, Gesamt- und Teilbelegung 2027, Preisliste Nr. 65",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf",
+   "was": "Verlag, Karte, Auflage"
+  },
+  {
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf",
+   "was": "Titel mit Rottenburger Post und Steinlach-Bote"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Schw%C3%A4bisches_Tagblatt",
+   "was": "Gründung, Mantel, Eigentümer"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1003413331",
+   "was": "E-Paper-Ausgaben Rottenburger Post und Steinlach-Bote am 30. September 2024 aufgegangen"
+  },
+  {
+   "url": "https://epaper.swp.de/",
+   "was": "Nur eine Ausgabe im E-Paper"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Kennung"
+  }
+ ],
+ "notiz": "Rottenburger Post und Steinlach-Bote sind Namen im Untertitel. Der Verlag verkauft nur eine Kreisausgabe, und die beiden E-Paper-Ausgaben sind seit dem 30. September 2024 darin aufgegangen.",
+ "ivw": ["1299"],
+ "ivw_notiz": "Die IVW-Zahl enthält neben Tübingen, Rottenburg und Mössingen auch die Neckar-Chronik in Horb."
+}

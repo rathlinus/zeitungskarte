@@ -1,0 +1,105 @@
+{
+ "id": "koetztinger-zeitung",
+ "name": "Kötztinger Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "straubinger-tagblatt",
+ "mantel": {
+  "von": "straubinger-tagblatt",
+  "text": "Lokalausgabe mit dem Mantel des Straubinger Tagblatts"
+ },
+ "verlag": "Cl. Attenkofer'sche Buch- und Kunstdruckerei Verlagsbuchhandlung Straubing KG",
+ "gruppe": "Mediengruppe Attenkofer",
+ "sitz": {
+  "ort": "Bad Kötzting",
+  "ags": "09372137"
+ },
+ "website": "https://www.idowa.de/regionen/badkoetzting/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1929,
+ "geschichte": "Als Erstausgabe nennt der Verlag den 1. November 1929. Die Zeitung ist die Ausgabe des Straubinger Tagblatts für den östlichen Landkreis Cham.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "106",
+   "kern": ["09372113", "09372115", "09372117", "09372124", "09372130", "09372135", "09372137", "09372138", "09372143", "09372144", "09372151", "09372177", "09372178"],
+   "auflage": {
+    "verkauft": 8493,
+    "verbreitet": 8777,
+    "gedruckt": 6891,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Region SR/LA 2027",
+     "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf",
+     "seite": 26,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelseite koetztinger-zeitung Verbreitungsgebiet",
+     "url": "https://www.mediengruppe-attenkofer.de/koetztinger-zeitung/",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte der Mediadaten 2027 wurde als Vektorgrafik mit den Gemeindegrenzen abgeglichen; maßgeblich ist, in welchem nummerierten Gebiet der Ortspunkt des Hauptorts liegt. Das Gebiet 106 gilt laut Mediadaten für „Kötztinger Zeitung mit Viechtacher Anzeiger“. Die Gemeinden im Landkreis Regen stehen beim Viechtacher Anzeiger. Der Verlag nennt für die Kötztinger Zeitung zusätzlich „Teile des Landkreises Regen“, ohne Gemeinden aufzuzählen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 8493,
+  "verbreitet": 8777,
+  "gedruckt": 6891,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Montag bis Samstag, gemeinsame Meldung"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Region SR/LA 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf"
+  },
+  {
+   "titel": "Mediadaten Region SR/LA 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://markt.idowa.de/mediadaten/download/2026/01/22/mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 66",
+   "gueltig_ab": "2016-01-01",
+   "url": "https://web.archive.org/web/20160412104741id_/http://markt.idowa.de/mediadaten/download/2015/10/02/mediadaten-2016-zeitung.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 59",
+   "gueltig_ab": "2009-01-01",
+   "url": "https://web.archive.org/web/20090717103708id_/http://www.idowa.de:80/abo/mediadaten/download/index/dow/112.html"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf",
+   "was": "Verbreitungskarte, Ausgabennummern, Verlage, Erscheinungsweise, Format"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/koetztinger-zeitung/",
+   "was": "Erstausgabe und Beschreibung des Verbreitungsgebiets"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/impressum/",
+   "was": "Verlag"
+  }
+ ],
+ "ivw": ["1555"],
+ "ivw_notiz": "Gemeinsam gemeldet mit dem Viechtacher Anzeiger (ZIS 100919)."
+}

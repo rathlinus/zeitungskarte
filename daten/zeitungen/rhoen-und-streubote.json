@@ -1,0 +1,100 @@
+{
+ "id": "rhoen-und-streubote",
+ "name": "Rhön- und Streubote",
+ "art": "kopfblatt",
+ "gehoert_zu": "main-post",
+ "mantel": {
+  "von": "main-post",
+  "text": "Überregionaler und fränkischer Teil von der Main-Post"
+ },
+ "verlag": "Main-Post GmbH",
+ "gruppe": "pd media (bis November 2026 Mediengruppe Pressedruck)",
+ "sitz": {
+  "ort": "Mellrichstadt",
+  "ags": "09673142"
+ },
+ "website": "https://www.mainpost.de/rhoengrabfeld/mellrichstadt",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1873,
+ "geschichte": "1873 in Mellrichstadt gegründet. Anfang 2017 verkaufte das Druckhaus Mack die Zeitung, 2022 übernahm sie die Main-Post.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "3R",
+   "kern": ["09673113", "09673114", "09673116", "09673117", "09673123", "09673126", "09673127", "09673129", "09673130", "09673131", "09673133", "09673134", "09673135", "09673136", "09673141", "09673142", "09673146", "09673147", "09673149", "09673151", "09673153", "09673156", "09673160", "09673161", "09673162", "09673163", "09673167", "09673170", "09673171", "09673172", "09673173", "09673174", "09673175", "09673182", "09673183", "09673184", "09673186"],
+   "auflage": {
+    "verkauft": 4663,
+    "verbreitet": 4757,
+    "gedruckt": 4508,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Rhön- und Saalepost + Rhön- und Streubote RSS (beide Titel)"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027 Grundpreise",
+     "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelseite Rhön- und Streubote 20261224",
+     "url": "https://epaper.mainpost.de/mps/download/MAINGDRHGNIK/d3d87836-0176-4352-b553-9ca6db6c1f3e/MAINPOST_20261224_RSB_2/THUMBNAIL_1-x_75_300.webp",
+     "art": "titelseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt für die Belegung 3R (Main-Post Rhön-Grabfeld, Rhön- und Saalepost, Rhön- und Streubote) den ganzen Landkreis Rhön-Grabfeld. Eine Grenze zwischen den Titeln nennt der Verlag nicht. Der Kopf nennt sie „Heimatzeitung für Rhön-Grabfeld und das Streutal“. Schwerpunkt ist der Raum Mellrichstadt."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027 Grundpreise",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf"
+  },
+  {
+   "titel": "Mediadaten 2027 Lokalpreise",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Lokalpreise.pdf"
+  },
+  {
+   "titel": "Titelseite Rhön- und Streubote 20261224",
+   "url": "https://epaper.mainpost.de/mps/download/MAINGDRHGNIK/d3d87836-0176-4352-b553-9ca6db6c1f3e/MAINPOST_20261224_RSB_2/THUMBNAIL_1-x_75_300.webp"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mainpost.de/rhoengrabfeld/mellrichstadt",
+   "was": "Lokalseite"
+  },
+  {
+   "url": "https://www.mainpost.de/unternehmen/impressum-108915064",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.mainpost.de/dashboard.act",
+   "was": "Erscheint im E-Paper-Angebot, Ausgabe vom 24. Dezember 2026 (Rhön- und Streubote)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Rhön-_und_Streubote",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Main-Post",
+   "was": "Übernahme 2022"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die IVW nennt für die gemeinsame Meldung mit der Rhön- und Saalepost Bad Neustadt als Ort.",
+ "ivw": ["10921"],
+ "ivw_notiz": "Die IVW meldet Rhön- und Saalepost und Rhön- und Streubote gemeinsam."
+}

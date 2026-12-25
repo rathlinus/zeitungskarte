@@ -1,0 +1,80 @@
+{
+ "id": "heidenheimer-zeitung",
+ "name": "Heidenheimer Zeitung",
+ "kuerzel": "HZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "suedwest-presse",
+  "text": "Überregionale Seiten von der Südwest Presse in Ulm"
+ },
+ "verlag": "Heidenheimer Zeitung GmbH & Co. KG",
+ "gruppe": "Heidenheimer Zeitung",
+ "sitz": {
+  "ort": "Heidenheim an der Brenz",
+  "ags": "08135019"
+ },
+ "website": "https://www.hz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1849,
+ "geschichte": "Geht auf den 1849 in Giengen gegründeten „Gränzboten“ zurück, der später in Heidenheim erschien. Die 1948 gegründete Heidenheimer Zeitung wurde 1951 mit ihm zusammengeführt.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "610",
+   "kern": ["08135010", "08135015", "08135016", "08135019", "08135020", "08135021", "08135025", "08135026", "08135027", "08135031", "08135032", "09773112", "09773113", "09773170", "09773187"],
+   "beleg": [
+    {
+     "titel": "Mediadaten 2026, Preisliste Nr. 69",
+     "url": "https://c02.purpledshub.com/uploads/sites/33/2026/05/Mediadaten_HZ-2026-1.pdf",
+     "seite": 20,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten 2026, Preisliste Nr. 69",
+     "url": "https://c02.purpledshub.com/uploads/sites/33/2026/05/Mediadaten_HZ-2026-1.pdf",
+     "seite": 12,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte „Kernverbreitungsgebiet“ gilt für Heidenheimer Zeitung und Heidenheimer Neue Presse gemeinsam und zeigt den ganzen Landkreis Heidenheim sowie vier Gemeinden im Landkreis Dillingen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 21905,
+  "verbreitet": 22038,
+  "gedruckt": 15445,
+  "stand": "2025-Q2",
+  "beleg": "Mediadaten 2026, Seite 3 und 20, einschließlich Heidenheimer Neue Presse"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2026, Preisliste Nr. 69",
+   "gueltig_ab": "2026-05-01",
+   "url": "https://c02.purpledshub.com/uploads/sites/33/2026/05/Mediadaten_HZ-2026-1.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Heidenheimer_Zeitung",
+   "was": "Gründung, Geschichte, Mantel"
+  },
+  {
+   "url": "https://www.hz.de/mediadaten",
+   "was": "Mediadaten 2026"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Zeile"
+  }
+ ],
+ "notiz": "Mediadaten für 2027 waren Ende Dezember 2026 noch nicht online.",
+ "ivw": ["1073"],
+ "ivw_notiz": "Die IVW-Zeile enthält auch die Heidenheimer Neue Presse."
+}

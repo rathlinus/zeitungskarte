@@ -1,0 +1,92 @@
+{
+ "id": "illertisser-zeitung",
+ "name": "Illertisser Zeitung",
+ "weitere_namen": ["Babenhauser Anzeiger", "Vöhringer Anzeiger"],
+ "art": "kopfblatt",
+ "gehoert_zu": "augsburger-allgemeine",
+ "mantel": {
+  "von": "augsburger-allgemeine",
+  "text": "Überregionale Seiten von der Augsburger Allgemeinen"
+ },
+ "verlag": "Presse-Druck- und Verlags-GmbH",
+ "gruppe": "pd media (bis November 2026 Mediengruppe Pressedruck)",
+ "sitz": {
+  "ort": "Illertissen",
+  "ags": "09775129"
+ },
+ "website": "https://www.augsburger-allgemeine.de/illertissen",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "format": "Satzspiegel 290 × 440 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "413",
+   "kern": ["09775111", "09775115", "09775118", "09775129", "09775132", "09775141", "09775142", "09775161", "09775162", "09778115", "09778157", "09778184", "09778217", "09778221"],
+   "auflage": {
+    "verkauft": 6810,
+    "verbreitet": 6951,
+    "gedruckt": 6040,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Illertisser Zeitung"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten und Preise 2027",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste 2027 Illertisser Zeitung",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/670/IZ_PL_2027_DINA4_wickelfalz_web.pdf",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Verbreitungskarte 2027. Die Grenzen der Karte folgen den Gemeindegrenzen."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 7041,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten und Preise 2027, Seite 4, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste 2027 Illertisser Zeitung",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/670/IZ_PL_2027_DINA4_wickelfalz_web.pdf"
+  },
+  {
+   "titel": "Mediadaten und Preise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.augsburger-allgemeine.de/illertissen",
+   "was": "Internetseite"
+  },
+  {
+   "url": "https://www.augsburger-allgemeine.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.augsburger-allgemeine.de/dashboard.act",
+   "was": "Erscheint im E-Paper-Angebot, Ausgabe vom 24. Dezember 2026 (Illertisser Zeitung)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ließ sich nicht belegen. Die württembergische Illerseite gehört nur zum Gebiet der Wochenzeitung „Illertissen extra“.",
+ "ivw": ["1540"]
+}

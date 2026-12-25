@@ -1,0 +1,102 @@
+{
+ "id": "gelnhaeuser-neue-zeitung",
+ "name": "Gelnhäuser Neue Zeitung",
+ "kuerzel": "GNZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "allgemeine-zeitung-mainz",
+  "text": "Überregionale Seiten seit 1. September 2026 von der VRM in Mainz"
+ },
+ "verlag": "GNZ Verlags GmbH",
+ "gruppe": "EGRO Mediengruppe",
+ "sitz": {
+  "ort": "Gelnhausen",
+  "ags": "06435010"
+ },
+ "website": "https://www.gnz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1988,
+ "geschichte": "Die Zeitung erschien erstmals am 16. Januar 1988 im Druck- und Pressehaus Naumann. Nach dessen Insolvenz übernahm die EGRO Mediengruppe sie zum 1. April 2026. Seit September 2026 druckt die VRM die Zeitung und liefert den überregionalen Teil.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "222KE",
+   "kern": ["06435001", "06435002", "06435003", "06435004", "06435005", "06435008", "06435009", "06435010", "06435012", "06435015", "06435016", "06435017", "06435018", "06435023", "06435028", "06435029"],
+   "auflage": {
+    "verkauft": 7773,
+    "verbreitet": 7832,
+    "gedruckt": 6961,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Rhein-Main Medienhaus Preisliste 2027",
+     "url": "https://rheinmainmedienhaus.de/wp-content/uploads/2026/12/RMM_Preisliste_Stand231126.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "VRM Mediadaten 2027",
+     "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf",
+     "seite": 23,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Steinau an der Straße ist auf der Karte des Verlags Teil des Gebiets, die Website führt die Stadt unter Bergwinkel. Die Karte der VRM zeigt nur den Umriss der Ausgabe."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7773,
+  "verbreitet": 7832,
+  "gedruckt": 6961,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Gelnhäuser Neue Zeitung"
+ },
+ "mediadaten": [
+  {
+   "titel": "Rhein-Main Medienhaus, Preisliste 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://rheinmainmedienhaus.de/wp-content/uploads/2026/12/RMM_Preisliste_Stand231126.pdf"
+  },
+  {
+   "titel": "GNZ Preisliste Kurzübersicht",
+   "url": "https://www.bote.de/s/GNZ_Preisliste_Kurzuebersicht_Neu.pdf"
+  },
+  {
+   "titel": "VRM Mediadaten 2027, Preisliste Nr. 6",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.vrm-mediasales.de/fileadmin/media-sales/mediadaten/VRM_Mediadaten_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.gnz.de/service/impressum",
+   "was": "Verlag GNZ Verlags GmbH"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2026/vrm-uebernimmt-verlagsdienste-fuer-gnz",
+   "was": "Eigentümer, Druck und Mantel seit September 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Gelnh%C3%A4user_Neue_Zeitung",
+   "was": "Gründung, Insolvenz, Übernahme"
+  },
+  {
+   "url": "https://www.gnz.de/",
+   "was": "Lokale Rubriken der Website"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["2555"]
+}

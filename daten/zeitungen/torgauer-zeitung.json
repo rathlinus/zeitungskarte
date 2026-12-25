@@ -1,0 +1,99 @@
+{
+ "id": "torgauer-zeitung",
+ "name": "Torgauer Zeitung",
+ "kuerzel": "TZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Partner im RedaktionsNetzwerk Deutschland (Madsack), überregionale Seiten von dort"
+ },
+ "verlag": "Torgauer Verlagsgesellschaft mbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Torgau",
+  "ags": "14730310"
+ },
+ "website": "https://www.torgauerzeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag, sonntags als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 2000,
+ "geschichte": "Die Zeitung erscheint seit dem 1. April 2000. Sie entstand aus dem Neuen Torgauer Kreisblatt von 1990 und der Torgauer Allgemeinen, einer Ausgabe der Leipziger Volkszeitung. Eine ältere Torgauer Zeitung erschien von 1920 bis 1943. Seit 2020 hält Madsack die Mehrheit am Verlag.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "TZ / ZIS 100876",
+   "kern": ["14730010", "14730030", "14730045", "14730090", "14730100", "14730120", "14730190", "14730310", "14730320"],
+   "auflage": {
+    "verkauft": 4287,
+    "verbreitet": 7057,
+    "gedruckt": 4115,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 100876"
+   },
+   "beleg": [
+    {
+     "titel": "Torgauer Zeitung Karte",
+     "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2023/10/karte-lvz-torgau.svg",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet durch Abgleich der Verlagskarte (Vektorgrafik) mit den Gemeindegrenzen bestimmt, mittlere Abweichung 55 Meter. Schmale Ränder von Cavertitz, Dahlen und Laußig liegen ebenfalls in der Fläche, dort gibt es aber keine Orte."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4287,
+  "verbreitet": 7057,
+  "gedruckt": 4115,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3/2026, ZIS 100876"
+ },
+ "mediadaten": [
+  {
+   "titel": "Karte der Torgauer Zeitung, Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2023/10/karte-lvz-torgau.svg"
+  },
+  {
+   "titel": "Preisliste 2027, Torgauer Zeitung",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/ausgaben/torgauer-zeitung-tz/"
+  },
+  {
+   "titel": "Preisliste 2027, Gesamtausgabe",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/ausgaben/leipziger-volkszeitung-gesamtausgabe/"
+  },
+  {
+   "titel": "Prospektbeilagen, Preise 2027 und Auflagen 2026",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/startseite/beilagen-tageszeitung/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://epaper.torgauerzeitung.de/ausgaben/",
+   "was": "Ausgabe vom 24. Dezember 2026, Sonntagsausgabe vom 20. Dezember 2026 als E-Paper"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Torgauer_Zeitung",
+   "was": "Geschichte, Beteiligung von Madsack"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=016868188",
+   "was": "Beginn am 1. April 2000, Vorgänger"
+  }
+ ],
+ "notiz": "Wikipedia nennt im Kasten den 25. April 1990 als erste Ausgabe, im Text die Verschmelzung zur neuen Torgauer Zeitung im Jahr 2000. Die Zeitschriftendatenbank bestätigt den 1. April 2000.",
+ "ivw": ["4916"]
+}

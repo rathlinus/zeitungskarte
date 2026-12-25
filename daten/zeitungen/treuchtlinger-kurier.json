@@ -1,0 +1,97 @@
+{
+ "id": "treuchtlinger-kurier",
+ "name": "Treuchtlinger Kurier",
+ "kuerzel": "TK",
+ "art": "kopfblatt",
+ "gehoert_zu": "nuernberger-nachrichten",
+ "mantel": {
+  "von": "nuernberger-nachrichten",
+  "text": "Mantel von den Nürnberger Nachrichten"
+ },
+ "verlag": "Braun & Elbel GmbH & Co. KG",
+ "gruppe": "Braun & Elbel",
+ "sitz": {
+  "ort": "Treuchtlingen",
+  "ags": "09577173"
+ },
+ "website": "https://www.nn.de/region/gunzenhausen/treuchtlingen",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1887,
+ "geschichte": "Die Zeitung wurde 1887 als Amts- und Anzeigeblatt für Treuchtlingen gegründet. Seit April 2025 gibt sie der Verlag des Weißenburger Tagblatts heraus, die beiden Redaktionen sind zusammengelegt.",
+ "format": "Satzspiegel 280 × 438 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "43",
+   "kern": ["09577173"],
+   "teile": [
+    {
+     "gemeinde": "09577148",
+     "teil": "Büttelbronn, Rehlingen"
+    },
+    {
+     "gemeinde": "09577158",
+     "teil": "Osterdorf"
+    }
+   ],
+   "beleg": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Treuchtlinger_Kurier",
+     "art": "liste"
+    },
+    {
+     "titel": "Preisliste Gesamt 2026",
+     "url": "https://vnp.de/wp-content/uploads/25-557_Preisliste_Gesamt_2026_IA_neu_web.pdf",
+     "seite": 40,
+     "art": "liste"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Verlag zeigt nur das gemeinsame Gebiet mit dem Weißenburger Tagblatt. Die Aufteilung folgt der Ortsliste bei Wikipedia."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 68",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://vnp.de/wp-content/uploads/25-557_Preisliste_Gesamt_2026_IA_neu_web.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Treuchtlinger_Kurier",
+   "was": "Gründung, Verlagswechsel 2025, Gebiet"
+  },
+  {
+   "url": "https://vnp.de/downloads/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.vbzv.de/mitglieder/",
+   "was": "Eigener Titel, Verlag"
+  }
+ ],
+ "notiz": "Die Preisliste 2026 nennt die Belegung 43 noch „Weißenburger Tagblatt mit Treuchtlinger Kurier“, die Preisliste 2027 nur noch „Weißenburger Tagblatt“. Der Verband Bayerischer Zeitungsverleger führt den Treuchtlinger Kurier im Dezember 2026 weiter als eigenen Titel.",
+ "ivw": ["2454"],
+ "ivw_notiz": "Die IVW meldet die Zeitung zusammen mit dem Weißenburger Tagblatt und nennt sie im Titel nicht mehr."
+}

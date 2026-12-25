@@ -1,0 +1,97 @@
+{
+ "id": "frankfurter-stadtbote",
+ "name": "Frankfurter Stadtbote",
+ "art": "lokalausgabe",
+ "gehoert_zu": "maerkische-oderzeitung",
+ "mantel": {
+  "von": "maerkische-oderzeitung",
+  "text": "Überregionaler Teil von der Märkischen Oderzeitung"
+ },
+ "verlag": "Märkisches Medienhaus GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Frankfurt (Oder)",
+  "ags": "12053000"
+ },
+ "website": "https://www.moz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Lokalausgabe erscheint unter dem Titelkopf der Märkischen Oderzeitung mit eigenem Untertitel.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Frankfurter Stadtbote",
+   "belegung": "102410",
+   "kern": ["12053000"],
+   "auflage": {
+    "verkauft": 4815,
+    "verbreitet": 4930,
+    "gedruckt": 4096,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 6,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zeigt nur das Stadtgebiet von Frankfurt (Oder)."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4815,
+  "verbreitet": 4930,
+  "gedruckt": 4096,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.moz.de/",
+   "was": "Ausgabenliste des E-Papers, erscheint aktuell"
+  },
+  {
+   "url": "https://media.neue-pressegesellschaft.de/brandenburg/tageszeitung-newsportal/",
+   "was": "Titelköpfe der Lokalausgaben (Abbildungen vom April 2025)"
+  },
+  {
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+   "was": "Lokalausgaben, Verbreitungskarte, Verlag"
+  },
+  {
+   "url": "https://neue-pressegesellschaft.de/maerkisches-medienhaus/",
+   "was": "Verlag und Eigentümer"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%A4rkische_Oderzeitung",
+   "was": "Name und Orte der Lokalausgabe"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die Preisliste nennt die Ausgabe Frankfurt (Oder), der Titelkopf trägt den Untertitel Frankfurter Stadtbote. Gründungsjahr der Lokalausgabe nicht gefunden.",
+ "ivw": ["10171"]
+}

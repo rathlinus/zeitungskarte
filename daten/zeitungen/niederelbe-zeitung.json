@@ -1,0 +1,94 @@
+{
+ "id": "niederelbe-zeitung",
+ "name": "Niederelbe-Zeitung",
+ "kuerzel": "NEZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "nordsee-zeitung",
+  "text": "Überregionale Seiten von der Redaktionsgemeinschaft Nordsee bei der Nordsee-Zeitung in Bremerhaven"
+ },
+ "verlag": "Cuxhaven-Niederelbe Verlagsgesellschaft mbH & Co. KG",
+ "gruppe": "Cuxhaven-Niederelbe",
+ "sitz": {
+  "ort": "Otterndorf",
+  "ags": "03352046"
+ },
+ "website": "https://www.nez.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1954,
+ "geschichte": "Die Zeitung entstand 1954 aus der Fusion der Niederdeutschen mit der Hadler Zeitung aus Neuhaus. Seit 2005 erscheint sie im selben Verlag wie die Cuxhavener Nachrichten.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101137",
+   "kern": ["03352002", "03352004", "03352008", "03352020", "03352022", "03352024", "03352025", "03352029", "03352036", "03352038", "03352039", "03352041", "03352042", "03352043", "03352044", "03352045", "03352046", "03352051", "03352052", "03352055", "03352056", "03352063"],
+   "auflage": {
+    "verkauft": 5574,
+    "verbreitet": 5669,
+    "gedruckt": 5085,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "CNV Mediadaten Preisliste",
+     "url": "https://www.cnv-mediakompass.de/wp-content/uploads/2026/11/CNV-Mediadaten2027.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Tageblatt Preisliste Nr. 73",
+     "url": "https://www.tageblatt.de/Uploads/Anzeigen/Preisliste/mediadaten-preisliste-tageblatt-2027.pdf",
+     "seite": 14,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 5574,
+  "verbreitet": 5669,
+  "gedruckt": 5085,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten und Preisliste 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.cnv-mediakompass.de/wp-content/uploads/2026/11/CNV-Mediadaten2027.pdf"
+  },
+  {
+   "titel": "Tageblatt Preisliste Nr. 73",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.tageblatt.de/Uploads/Anzeigen/Preisliste/mediadaten-preisliste-tageblatt-2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.nez.de/geschichte/",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Niederelbe-Zeitung",
+   "was": "Mantel und Gesellschafter"
+  },
+  {
+   "url": "https://www.nez.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Ein Teil des Verlags gehört der SPD-Medienholding DDVG.",
+ "ivw": ["1247"]
+}

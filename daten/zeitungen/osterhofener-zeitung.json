@@ -1,0 +1,91 @@
+{
+ "id": "osterhofener-zeitung",
+ "name": "Osterhofener Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "passauer-neue-presse",
+ "mantel": {
+  "von": "passauer-neue-presse",
+  "text": "Überregionaler Teil von der Passauer Neuen Presse"
+ },
+ "verlag": "Passauer Neue Presse GmbH",
+ "gruppe": "Mediengruppe Bayern",
+ "sitz": {
+  "ort": "Osterhofen",
+  "ags": "09271141"
+ },
+ "website": "https://www.pnp.de/verlag/zeitungstitel/osterhofener-zeitung",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Lokalausgabe der Passauer Neuen Presse ist seit 1949 nachgewiesen. Ein Blatt dieses Namens gab es schon vor dem Zweiten Weltkrieg.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "10",
+   "kern": ["09271111", "09271118", "09271128", "09271135", "09271139", "09271141", "09271152"],
+   "beleg": [
+    {
+     "titel": "Portfolio Mediengruppe Bayern 2026",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Passauer Neue Presse Preisliste Nr. 71",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_71_2027.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Zeitungstitel Osterhofener Zeitung",
+     "url": "https://www.pnp.de/verlag/zeitungstitel/osterhofener-zeitung",
+     "seite": 1,
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zeigt die drei Titel zusammen für den Landkreis Deggendorf. Die sieben Gemeinden nennt der Verlag auf seiner Titelseite. Die drei Lokalteile erscheinen gemeinsam in einer Ausgabe."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 71",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_71_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 70",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_70_2026.pdf"
+  },
+  {
+   "titel": "Portfolio Mediengruppe Bayern 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.pnp.de/",
+   "was": "Ausgabe erscheint aktuell (Auswahl im E-Paper, 25.12.2026)"
+  },
+  {
+   "url": "https://www.mediengruppe-bayern.de/mediengruppe/geschichte/",
+   "was": "Verlag und Konzern"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=idn%3D017767504",
+   "was": "Titelgeschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=idn%3D026199467",
+   "was": "Titel vor 1945"
+  }
+ ],
+ "ivw": ["6659"],
+ "ivw_notiz": "Gemeinsame Auflagenmeldung für Deggendorfer, Plattlinger und Osterhofener Zeitung: 13.165 verbreitete Exemplare (IVW II/2026, Preisliste Nr. 71, Seite 4)."
+}

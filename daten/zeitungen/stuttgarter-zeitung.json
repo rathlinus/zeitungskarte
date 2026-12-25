@@ -1,0 +1,362 @@
+{
+ "id": "stuttgarter-zeitung",
+ "name": "Stuttgarter Zeitung",
+ "kuerzel": "StZ",
+ "art": "hauptzeitung",
+ "verlag": "Stuttgarter Zeitung Verlagsgesellschaft mbH",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Stuttgart",
+  "ags": "08111000"
+ },
+ "website": "https://www.stuttgarter-zeitung.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Die erste Ausgabe erschien am 18. September 1945 mit amerikanischer Lizenz. Seit April 2016 arbeitet die Redaktion weitgehend mit der der Stuttgarter Nachrichten zusammen, seit 2025 gehört die Zeitung zur Neuen Pressegesellschaft.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "stadt-innenstadt",
+   "name": "Stadtausgabe Innenstadt",
+   "teile": [
+    {
+     "gemeinde": "08111000",
+     "teil": "Stuttgart-Mitte, Stuttgart-Nord, Stuttgart-Ost, Stuttgart-Süd, Stuttgart-West"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Tarif Esslingen Preisliste Nr. 72",
+     "url": "https://swm-network.de/wp-content/uploads/2026/02/2026_Preisliste_Esslingen_SWM.N_Nr.72.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Lokalausgaben Stuttgart und Rems-Murr",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/9464c58e-9244-4afe-b6b7-d5b7d2d5ff30.pdf",
+     "seite": 18,
+     "art": "tabelle"
+    },
+    {
+     "url": "https://epaper.stuttgarter-zeitung.de/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte der Esslinger Preisliste Nr. 72 trennt die Teilgebiete der Stadtausgabe mit hellblauen Linien."
+  },
+  {
+   "id": "stadt-cannstatt",
+   "name": "Stadtausgabe Cannstatt",
+   "teile": [
+    {
+     "gemeinde": "08111000",
+     "teil": "Bad Cannstatt, Münster, Mühlhausen, Untertürkheim, Obertürkheim, Wangen, Hedelfingen"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Tarif Esslingen Preisliste Nr. 72",
+     "url": "https://swm-network.de/wp-content/uploads/2026/02/2026_Preisliste_Esslingen_SWM.N_Nr.72.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Lokalausgaben Stuttgart und Rems-Murr",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/9464c58e-9244-4afe-b6b7-d5b7d2d5ff30.pdf",
+     "seite": 18,
+     "art": "tabelle"
+    },
+    {
+     "url": "https://epaper.stuttgarter-zeitung.de/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte der Esslinger Preisliste Nr. 72 trennt die Teilgebiete der Stadtausgabe mit hellblauen Linien."
+  },
+  {
+   "id": "stadt-nord",
+   "name": "Stadtausgabe Nord",
+   "teile": [
+    {
+     "gemeinde": "08111000",
+     "teil": "Feuerbach, Weilimdorf, Zuffenhausen, Stammheim, Botnang"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Tarif Esslingen Preisliste Nr. 72",
+     "url": "https://swm-network.de/wp-content/uploads/2026/02/2026_Preisliste_Esslingen_SWM.N_Nr.72.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Lokalausgaben Stuttgart und Rems-Murr",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/9464c58e-9244-4afe-b6b7-d5b7d2d5ff30.pdf",
+     "seite": 18,
+     "art": "tabelle"
+    },
+    {
+     "url": "https://epaper.stuttgarter-zeitung.de/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte der Esslinger Preisliste Nr. 72 trennt die Teilgebiete der Stadtausgabe mit hellblauen Linien. Weilimdorf ist dort irrtümlich mit „S-West“ beschriftet, steht aber in der Beilagenliste bei der Nord-Rundschau."
+  },
+  {
+   "id": "stadt-filder",
+   "name": "Stadtausgabe Filder",
+   "teile": [
+    {
+     "gemeinde": "08111000",
+     "teil": "Vaihingen, Möhringen, Degerloch, Plieningen, Birkach, Sillenbuch"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Tarif Esslingen Preisliste Nr. 72",
+     "url": "https://swm-network.de/wp-content/uploads/2026/02/2026_Preisliste_Esslingen_SWM.N_Nr.72.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Lokalausgaben Stuttgart und Rems-Murr",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/9464c58e-9244-4afe-b6b7-d5b7d2d5ff30.pdf",
+     "seite": 18,
+     "art": "tabelle"
+    },
+    {
+     "url": "https://epaper.stuttgarter-zeitung.de/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte der Esslinger Preisliste Nr. 72 trennt die Teilgebiete der Stadtausgabe mit hellblauen Linien."
+  },
+  {
+   "id": "leonberg-strohgaeu",
+   "name": "Leonberg und Strohgäu mit Umgebung",
+   "belegung": "SZT-LEO",
+   "kern": ["08115028", "08115041", "08115042", "08115050", "08115052", "08118011", "08118019", "08118027", "08118080", "08236019", "08236025", "08236039", "08236067"],
+   "rand": ["08236044", "08236062"],
+   "beleg": [
+    {
+     "titel": "Leonberg und Strohgäu",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/c48c7f53-4b2d-4de8-a5d0-c6812c99c803.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "url": "https://epaper.stuttgarter-zeitung.de/",
+     "art": "text"
+    },
+    {
+     "titel": "Stuttgarter Zeitung Anzeigengemeinschaft",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/2b958c5d-6d43-4b3c-822e-a9dea55c3063.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Verlag bucht dieses Gebiet als „StZ/StN Leonberg Gesamt“ für Stuttgarter Zeitung, Stuttgarter Nachrichten und Leonberger Kreiszeitung zusammen. Im E-Paper steht die Ausgabe neben der Leonberger Kreiszeitung. Neuhausen und Tiefenbronn zeigt nur die Karte der Anzeigengemeinschaft als Hauptverbreitungsgebiet, sie stehen deshalb am Rand."
+  },
+  {
+   "id": "boeblingen",
+   "name": "Kreisausgabe Böblingen",
+   "kern": ["08115001", "08115002", "08115003", "08115004", "08115010", "08115013", "08115015", "08115016", "08115021", "08115022", "08115024", "08115029", "08115034", "08115037", "08115044", "08115045", "08115051", "08115053", "08115054"],
+   "rand": ["08235007", "08235008", "08235029", "08235046", "08235057", "08235067", "08235080", "08235085", "08416048"],
+   "beleg": [
+    {
+     "titel": "Leonberg und Strohgäu",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/c48c7f53-4b2d-4de8-a5d0-c6812c99c803.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Lokalausgaben Stuttgart und Rems-Murr",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/9464c58e-9244-4afe-b6b7-d5b7d2d5ff30.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Stuttgarter Zeitung Anzeigengemeinschaft",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/2b958c5d-6d43-4b3c-822e-a9dea55c3063.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach den Grenzlinien der Verbreitungskarte. Am Rand stehen Gemeinden im Kreis Calw und Ammerbuch im Kreis Tübingen, die nur die Karte „Hauptverbreitungsgebiet Stuttgarter Zeitung Anzeigengemeinschaft sowie Stuttgarter Zeitung/Stuttgarter Nachrichten PLUS“ zeigt. Der Verlag nennt für sie keine Lokalausgabe, sie stehen hier nach der Lage."
+  },
+  {
+   "id": "esslingen",
+   "name": "Kreisausgabe Esslingen",
+   "belegung": "SZT-ESK",
+   "kern": ["08116004", "08116007", "08116014", "08116015", "08116019", "08116027", "08116035", "08116037", "08116047", "08116056", "08116058", "08116072", "08116076", "08116080"],
+   "rand": ["08116005", "08116006", "08116008", "08116011", "08116012", "08116016", "08116018", "08116020", "08116022", "08116029", "08116033", "08116036", "08116041", "08116042", "08116043", "08116046", "08116048", "08116049", "08116050", "08116053", "08116054", "08116063", "08116068", "08116070", "08116071", "08116073", "08116079", "08116081", "08415087"],
+   "beleg": [
+    {
+     "titel": "Kreis Esslingen mit Fildergebiet",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/c765b313-b174-4f12-9d69-9c1454e50dc8.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Stuttgarter Zeitung Anzeigengemeinschaft",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/2b958c5d-6d43-4b3c-822e-a9dea55c3063.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Lokalkarte zeigt den Norden des Kreises. Der übrige Kreis um Nürtingen und Kirchheim und Walddorfhäslach im Kreis Reutlingen gehören nur auf der Karte der Anzeigengemeinschaft zum Hauptverbreitungsgebiet und stehen deshalb am Rand."
+  },
+  {
+   "id": "goeppingen",
+   "name": "Kreisausgabe Göppingen",
+   "kern": ["08117001", "08117002", "08117003", "08117009", "08117011", "08117012", "08117015", "08117017", "08117018", "08117019", "08117020", "08117023", "08117026", "08117028", "08117029", "08117030", "08117037", "08117038", "08117042", "08117043", "08117044", "08117049", "08117051", "08117053", "08117055", "08117060", "08117061"],
+   "rand": ["08136007", "08136009", "08136015", "08136020", "08136024", "08136027", "08136028", "08136029", "08136034", "08136040", "08136042", "08136043", "08136044", "08136061", "08136062", "08136065", "08136066", "08136070", "08136079"],
+   "beleg": [
+    {
+     "titel": "Stuttgarter Zeitung Anzeigengemeinschaft",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/2b958c5d-6d43-4b3c-822e-a9dea55c3063.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "url": "https://epaper.stuttgarter-zeitung.de/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Ausgabe steht im E-Paper. Eine eigene Lokalkarte gibt es nicht. Das Gebiet folgt der Karte der Anzeigengemeinschaft, die den Raum Geislingen auslässt. Am Rand stehen Gemeinden im Ostalbkreis, die nur diese Karte zeigt. Der Verlag nennt für sie keine Lokalausgabe, sie stehen hier nach der Lage. Im ganzen Ostalbkreis verkaufen Stuttgarter Zeitung und Stuttgarter Nachrichten zusammen rund 600 Exemplare (Preisliste Nr. 53a, Seite 4)."
+  },
+  {
+   "id": "ludwigsburg",
+   "name": "Kreisausgabe Ludwigsburg",
+   "belegung": "SZT-LBK",
+   "kern": ["08118001", "08118003", "08118006", "08118007", "08118010", "08118012", "08118014", "08118015", "08118016", "08118018", "08118021", "08118028", "08118040", "08118046", "08118047", "08118048", "08118049", "08118050", "08118051", "08118053", "08118054", "08118059", "08118060", "08118063", "08118067", "08118068", "08118070", "08118071", "08118073", "08118074", "08118076", "08118077", "08118078", "08118079", "08118081", "08119038"],
+   "rand": ["08125008", "08236028", "08236033", "08236038", "08236040", "08236050", "08236061", "08236065", "08236075"],
+   "beleg": [
+    {
+     "titel": "Kreis Ludwigsburg mit Kornwestheim, Marbach und Bottwartal",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/5ee4e092-f507-42e4-81a8-0b499f7c0c6d.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Stuttgarter Zeitung Anzeigengemeinschaft",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/2b958c5d-6d43-4b3c-822e-a9dea55c3063.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Preisliste nennt „StZ im Kreis Ludwigsburg“ für das ganze eingefärbte Gebiet, einschließlich Marbach und Kornwestheim. Am Rand stehen Gemeinden im Enzkreis und Beilstein im Kreis Heilbronn, die nur die Karte „Hauptverbreitungsgebiet Stuttgarter Zeitung Anzeigengemeinschaft sowie Stuttgarter Zeitung/Stuttgarter Nachrichten PLUS“ zeigt. Der Verlag nennt für sie keine Lokalausgabe, sie stehen hier nach der Lage."
+  },
+  {
+   "id": "rems-murr",
+   "name": "Fellbach und Rems-Murr-Kreis",
+   "belegung": "SZT-RMK",
+   "kern": ["08119001", "08119003", "08119004", "08119006", "08119008", "08119018", "08119020", "08119037", "08119041", "08119042", "08119044", "08119053", "08119055", "08119061", "08119067", "08119068", "08119075", "08119076", "08119079", "08119083", "08119084", "08119085", "08119086", "08119087", "08119089", "08119090", "08119091", "08119093"],
+   "rand": ["08119024", "08119069"],
+   "beleg": [
+    {
+     "titel": "Lokalausgaben Stuttgart und Rems-Murr",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/9464c58e-9244-4afe-b6b7-d5b7d2d5ff30.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Stuttgarter Zeitung Anzeigengemeinschaft",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/2b958c5d-6d43-4b3c-822e-a9dea55c3063.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach den Grenzlinien der Verbreitungskarte. Großerlach und Spiegelberg fehlen dort. Sie gehören nur auf der Karte der Anzeigengemeinschaft zum Hauptverbreitungsgebiet und stehen deshalb am Rand."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Stuttgarter Zeitung Anzeigengemeinschaft, Preisliste Nr. 53a",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/2b958c5d-6d43-4b3c-822e-a9dea55c3063.pdf"
+  },
+  {
+   "titel": "Tarif Lokal Stuttgart Preisliste Nr. 10b",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://swm-network.de/wp-content/uploads/2026/11/Mediadaten_Tarif_Lokal_Ulmlayout_A4_021126.pdf"
+  },
+  {
+   "titel": "Lokalausgaben Stuttgart und Rems-Murr",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/9464c58e-9244-4afe-b6b7-d5b7d2d5ff30.pdf"
+  },
+  {
+   "titel": "Kreis Esslingen mit Fildergebiet",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/c765b313-b174-4f12-9d69-9c1454e50dc8.pdf"
+  },
+  {
+   "titel": "Kreis Ludwigsburg mit Kornwestheim, Marbach und Bottwartal, Preisliste Nr. 5b",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/5ee4e092-f507-42e4-81a8-0b499f7c0c6d.pdf"
+  },
+  {
+   "titel": "Leonberger Kreiszeitung, Preisliste Nr. 22b",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/10/02/c48c7f53-4b2d-4de8-a5d0-c6812c99c803.pdf"
+  },
+  {
+   "titel": "Tarif Esslingen Preisliste Nr. 72",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://swm-network.de/wp-content/uploads/2026/02/2026_Preisliste_Esslingen_SWM.N_Nr.72.pdf"
+  },
+  {
+   "titel": "Tarif Lokal Stuttgart Preisliste Nr. 09a",
+   "gueltig_ab": "2025-04-01",
+   "url": "https://swm-network.de/wp-content/uploads/2025/06/Master-Tarif-Stuttgart-2025_170625.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.stuttgarter-zeitung.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.stuttgarter-zeitung.de/",
+   "was": "aktuelle Ausgabenliste"
+  },
+  {
+   "url": "https://www.stuttgarter-zeitung.de/mediadaten/",
+   "was": "Mediadaten"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Stuttgarter_Zeitung",
+   "was": "Gründung, Geschichte"
+  },
+  {
+   "url": "https://neue-pressegesellschaft.de/zeitungsgruppe-stuttgart/",
+   "was": "Eigentümer seit 2025"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_Pressegesellschaft",
+   "was": "Beteiligung an der Medienholding Süd"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Zeitungsgruppe_Stuttgart",
+   "was": "Lokalausgaben"
+  }
+ ],
+ "notiz": "Stuttgarter Zeitung und Stuttgarter Nachrichten geben ihre Auflage gemeinsam an: 141.400 verkaufte Exemplare (IVW II/2025, Preisliste Nr. 53a, Seite 6). Leonberger Kreiszeitung und Filder-Zeitung stehen als eigene Titel. Daneben nennt der Verlag eine „Deutschland Fern- und Nahausgabe“ beider Zeitungen mit 21.286 Exemplaren, für die er kein Gebiet angibt. Neue Listen für 2027 waren am 25. Dezember 2026 noch nicht veröffentlicht.",
+ "ivw": ["1290"],
+ "ivw_notiz": "Die IVW meldet Stuttgarter Zeitung und Stuttgarter Nachrichten nur gemeinsam, einschließlich der angeschlossenen Lokaltitel."
+}

@@ -1,0 +1,101 @@
+{
+ "id": "buchloer-zeitung",
+ "name": "Buchloer Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "allgaeuer-zeitung",
+ "mantel": {
+  "von": "augsburger-allgemeine",
+  "text": "Überregionale Seiten von der Augsburger Allgemeinen"
+ },
+ "verlag": "Allgäuer Zeitungsverlag GmbH",
+ "gruppe": "Allgäuer Zeitungsverlag",
+ "sitz": {
+  "ort": "Buchloe",
+  "ags": "09777121"
+ },
+ "website": "https://www.allgaeuer-zeitung.de/buchloe",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Der Heimatverlag ging 2001 im Allgäuer Zeitungsverlag auf.",
+ "format": "Satzspiegel 327 × 480 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "507",
+   "kern": ["09777121", "09777140", "09777145", "09777155", "09777177"],
+   "auflage": {
+    "verkauft": 2787,
+    "verbreitet": 2905,
+    "gedruckt": 2239,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Buchloer Zeitung"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten und Preise 2027",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten 2027 Allgäuer Zeitung V2",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/673/Mediadaten-2027_Allg%C3%A4uer-Zeitung_V2.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet nach der Verbreitungskarte 2027. Die Grenzen der Karte folgen den Gemeindegrenzen."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 2982,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten 2027 der Allgäuer Zeitung, Seite 5, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027 Allgäuer Zeitung V2",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/673/Mediadaten-2027_Allg%C3%A4uer-Zeitung_V2.pdf"
+  },
+  {
+   "titel": "Mediadaten und Preise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/665/Mediadaten_und_Preise_2027_web_neu.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.allgaeuer-zeitung.de/buchloe",
+   "was": "Internetseite"
+  },
+  {
+   "url": "https://www.allgaeuer-zeitung.de/unternehmen/impressum-103571169",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://pd-media.de/ueber-uns/",
+   "was": "Gesellschafter und Herkunft des überregionalen Teils"
+  },
+  {
+   "url": "https://webepaper.allgaeuer-zeitung.de/dashboard.act",
+   "was": "Erscheint im E-Paper-Angebot, Ausgabe vom 24. Dezember 2026 (Buchloer Zeitung)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Allgäuer_Zeitung",
+   "was": "Übernahme des Heimatverlags 2001"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ließ sich nicht belegen.",
+ "ivw": ["2297"],
+ "ivw_notiz": "Eigene Meldung. Die Zahl steckt auch in der Meldung für Kaufbeuren (IVW-Nummer 1546)."
+}

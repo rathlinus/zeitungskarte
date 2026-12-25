@@ -1,0 +1,65 @@
+{
+ "id": "bote-vom-untermain",
+ "name": "Bote vom Untermain",
+ "art": "kopfblatt",
+ "gehoert_zu": "main-echo",
+ "mantel": {
+  "von": "main-echo",
+  "text": "Überregionaler Teil vom Main-Echo"
+ },
+ "verlag": "Verlag und Druckerei Main-Echo GmbH & Co. KG",
+ "gruppe": "Main-Echo",
+ "sitz": {
+  "ort": "Miltenberg",
+  "ags": "09676139"
+ },
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Zeitung aus Miltenberg ist seit 1849 nachgewiesen und ging aus dem Amorbacher Wochenblatt hervor. Nach dem Krieg erschien sie ab April 1949 wieder. Heute ist sie die Ausgabe des Main-Echo für Miltenberg und Umgebung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Miltenberg",
+   "belegung": "5",
+   "kern": ["08128039", "08225039", "08225109", "09676111", "09676112", "09676116", "09676117", "09676118", "09676119", "09676124", "09676125", "09676131", "09676132", "09676139", "09676143", "09676153", "09676156", "09676158", "09676165"],
+   "beleg": [
+    {
+     "titel": "Main-Echo Anzeigenpreisliste Nr. 72",
+     "url": "https://www.main-echo.de/pdf/mediadaten.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt runde Farbflächen mit Ortspunkten. Die Grenze zur Ausgabe Obernburg steht als feine Linie in der Karte. Die Ortsteile im Osten von Freudenberg liegen in der Fläche der Wertheimer Zeitung."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Main-Echo, Anzeigenpreisliste Nr. 72",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.main-echo.de/pdf/mediadaten.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Main-Echo",
+   "was": "Verlag, Gründung, Ausgaben"
+  },
+  {
+   "url": "https://d-nb.info/017764734",
+   "was": "Titelgeschichte"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die Preisliste nennt für Obernburg und Miltenberg zusammen 15.604 verkaufte Exemplare (4. Quartal 2024). Ein Gründungsjahr ist nicht belegt, die Jahrgangszählung reicht vor 1849 zurück.",
+ "ivw": ["10361"],
+ "ivw_notiz": "Die IVW meldet Bote vom Untermain und Main-Echo Obernburg zusammen als ME-Süd: 13.899 verkaufte Exemplare im 3. Quartal 2026."
+}

@@ -1,0 +1,87 @@
+{
+ "id": "eberbacher-zeitung",
+ "name": "Eberbacher Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "rhein-neckar-zeitung",
+ "mantel": {
+  "von": "suedwest-presse",
+  "text": "Überregionaler Teil laut Wikipedia von der Südwest Presse, Lokalteil gemeinsam mit den Eberbacher Nachrichten der Rhein-Neckar-Zeitung"
+ },
+ "verlag": "Neckartal Printmedien GmbH & Co. KG",
+ "gruppe": "Rhein-Neckar-Zeitung",
+ "sitz": {
+  "ort": "Eberbach",
+  "ags": "08226013"
+ },
+ "website": "https://www.eberbacher-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1874,
+ "geschichte": "Der Titel erscheint seit dem 3. Januar 1874 und folgte auf das Eberbacher Wochenblatt von 1863. 1935 ging er im Stadt- und Landboten auf, der den Namen später wieder übernahm. Nach einer Insolvenz 2009 kam die Zeitung zum Verlag der Rhein-Neckar-Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["08225113", "08225118", "08226013", "08226081"],
+   "teile": [
+    {
+     "gemeinde": "06437016",
+     "teil": "Hesselbach, Kailbach, Schöllenbach, Untersensbach, Gammelsbach, Hebstahl"
+    },
+    {
+     "gemeinde": "08225068",
+     "teil": "Neckarkatzenbach"
+    }
+   ],
+   "auflage": {
+    "verkauft": 1041,
+    "verbreitet": 1046,
+    "gedruckt": 1309,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Eberbacher Zeitung Mediadaten 2021, Preisliste Nr. 45",
+     "url": "https://www.eberbacher-zeitung.de/downloads/ebz_mediadaten_2021.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte stammt aus der Preisliste von 2021, eine neuere gibt es auf der Website nicht. „Hesseneck“ auf der Karte steht für Hesselbach, Kailbach und Schöllenbach. Hirschhorn ist nicht genannt."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Eberbacher Zeitung, Preisliste Nr. 45",
+   "gueltig_ab": "2021-01-01",
+   "url": "https://www.eberbacher-zeitung.de/downloads/ebz_mediadaten_2021.pdf"
+  },
+  {
+   "titel": "Mediadaten 2026, Preisliste Nr. 78",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.rnz.de/rnzPdf/Mediadaten.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Eberbacher_Zeitung",
+   "was": "Geschichte, Mantel, Eigentümer"
+  },
+  {
+   "url": "https://www.eberbacher-zeitung.de/",
+   "was": "Website mit der Preisliste"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Dass die Zeitung noch erscheint, zeigen die IVW-Meldung für das 3. Quartal 2026 und die Preisliste 2026 der Rhein-Neckar-Zeitung. Die eigene Website ist nicht gepflegt.",
+ "ivw": ["1340"]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "witzenhaeuser-allgemeine",
+ "name": "Witzenhäuser Allgemeine",
+ "art": "lokalausgabe",
+ "gehoert_zu": "hna",
+ "mantel": {
+  "von": "hna",
+  "text": "Überregionale Seiten von der HNA in Kassel"
+ },
+ "verlag": "Verlag Dierichs GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Witzenhausen",
+  "ags": "06636016"
+ },
+ "website": "https://www.hna.de/lokales/witzenhausen/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1964,
+ "geschichte": "Die Ausgabe der Hessischen Allgemeinen trägt den Namen Witzenhäuser Allgemeine seit November 1964, mit Unterbrechung zwischen 1966 und 1979. Vorgänger waren die Werra-Nachrichten.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "3670",
+   "kern": ["06636001", "06636004", "06636006", "06636009", "06636016"],
+   "auflage": {
+    "verkauft": 4873,
+    "verbreitet": 4929,
+    "gedruckt": 3996,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "HNA Verbreitungsgebiet 2019",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "HNA Hauptpreisliste Nr. 68",
+     "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Grundlage ist die genaue Karte des Verlags von 2019, mit den Gemeindegrenzen abgeglichen. Die vereinfachte Karte in der Preisliste 2027 zeigt dieselbe Aufteilung der Ausgaben. Die Website nennt unter Witzenhausen auch Eschwege, Sontra, Waldkappel und Wanfried, die auf der Karte zur Werra-Rundschau gehören."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4873,
+  "verbreitet": 4929,
+  "gedruckt": 3996,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, HNA Witzenhausen, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "HNA Hauptpreisliste Nr. 68",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Hauptpreisliste_Nr_68_2027.pdf"
+  },
+  {
+   "titel": "HNA Preisliste Prospekte Nr. 67",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/Preisliste_Prospekte_Nr_67_2026.pdf"
+  },
+  {
+   "titel": "HNA Verbreitungsgebiet 2019",
+   "url": "https://www.hna.de/content/hna-de/downloads/pdf/HNA_Verbreitungsgebiet_2019.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.hna.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.hna.de/titles/",
+   "was": "Eigene Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hessische/Nieders%C3%A4chsische_Allgemeine",
+   "was": "Lokalausgaben, Geschichte"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1063980-9",
+   "was": "Titel seit 16. November 1964"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2635984-4",
+   "was": "Titel erneut seit 31. März 1979"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "ivw": ["1468"]
+}

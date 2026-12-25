@@ -1,0 +1,101 @@
+{
+ "id": "schwabacher-tagblatt",
+ "name": "Schwabacher Tagblatt",
+ "kuerzel": "ST",
+ "art": "kopfblatt",
+ "gehoert_zu": "nuernberger-nachrichten",
+ "mantel": {
+  "von": "nuernberger-nachrichten",
+  "text": "Mantel von den Nürnberger Nachrichten"
+ },
+ "verlag": "Millizer + Riedel GmbH",
+ "gruppe": "Verlag Nürnberger Presse",
+ "sitz": {
+  "ort": "Schwabach",
+  "ags": "09565000"
+ },
+ "website": "https://www.nn.de/schwabach",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1895,
+ "geschichte": "Die Zeitung heißt seit Dezember 1895 Schwabacher Tagblatt. Vorgänger war das seit 1800 erschienene Schwabacher Intelligenz-Blatt.",
+ "format": "Satzspiegel 280 × 438 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "37",
+   "kern": ["09565000", "09576111", "09576117", "09576128", "09576132", "09576137", "09576142", "09576151"],
+   "auflage": {
+    "verkauft": 9303,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 69, Seite 6"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Millizer und Riedel 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_MR_2027.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Büchenbach steht nicht mit Namen auf der Karte, liegt aber innerhalb der Gebietsgrenze."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9303,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 69, Seite 6"
+ },
+ "mediadaten": [
+  {
+   "titel": "Millizer + Riedel, Preisliste Nr. 2",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_MR_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 68",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://vnp.de/wp-content/uploads/25-557_Preisliste_Gesamt_2026_IA_neu_web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://d-nb.info/017753546",
+   "was": "Titelgeschichte"
+  },
+  {
+   "url": "https://vnp.de/media/schwabacher-tagblatt/",
+   "was": "Gebiet"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Schwabach",
+   "was": "Übernahme durch die Nürnberger Nachrichten"
+  },
+  {
+   "url": "https://vnp.de/downloads/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["2451"],
+ "ivw_notiz": "Zusammen mit der Nordbayerischen Zeitung gemeldet."
+}

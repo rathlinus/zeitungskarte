@@ -1,0 +1,88 @@
+{
+ "id": "grafenauer-anzeiger",
+ "name": "Grafenauer Anzeiger",
+ "art": "kopfblatt",
+ "gehoert_zu": "passauer-neue-presse",
+ "mantel": {
+  "von": "passauer-neue-presse",
+  "text": "Überregionaler Teil von der Passauer Neuen Presse"
+ },
+ "verlag": "Passauer Neue Presse GmbH",
+ "gruppe": "Mediengruppe Bayern",
+ "sitz": {
+  "ort": "Grafenau",
+  "ags": "09272120"
+ },
+ "website": "https://www.pnp.de/verlag/zeitungstitel/grafenauer-anzeiger",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1885,
+ "geschichte": "Die Zeitung erscheint seit 1885, mit einer Unterbrechung nach 1938. Seit Oktober 1949 gibt es sie wieder.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "04",
+   "kern": ["09272116", "09272118", "09272119", "09272120", "09272121", "09272122", "09272126", "09272127", "09272128", "09272129", "09272134", "09272136", "09272138", "09272139", "09272140", "09272141", "09272142", "09272143", "09272145", "09272146", "09272147", "09272149", "09272150", "09272151", "09272152"],
+   "beleg": [
+    {
+     "titel": "Portfolio Mediengruppe Bayern 2026",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Passauer Neue Presse Preisliste Nr. 71",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_71_2027.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Zeitungstitel Grafenauer Anzeiger",
+     "url": "https://www.pnp.de/verlag/zeitungstitel/grafenauer-anzeiger",
+     "seite": 1,
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Auf der Karte ist der Landkreis Freyung-Grafenau eine Belegung (04). Laut Verlag berichtet auch der Grafenauer Anzeiger aus dem ganzen Landkreis. Deshalb steht das Gebiet bei beiden Titeln. Fürsteneck ist schraffiert und gehört auch zur Ausgabe Passau."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 71",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_71_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 70",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_70_2026.pdf"
+  },
+  {
+   "titel": "Portfolio Mediengruppe Bayern 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.pnp.de/",
+   "was": "Ausgabe erscheint aktuell (Auswahl im E-Paper, 25.12.2026)"
+  },
+  {
+   "url": "https://www.mediengruppe-bayern.de/mediengruppe/geschichte/",
+   "was": "Verlag und Konzern"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=idn%3D017794366",
+   "was": "Titelgeschichte (Zeitschriftendatenbank)"
+  }
+ ],
+ "ivw": ["1487"],
+ "ivw_notiz": "Der Grafenauer Anzeiger steckt in der IVW-Meldung „Passauer Neue Presse 4“ zusammen mit der Ausgabe Freyung, Waldkirchen: 8.932 verbreitete Exemplare (IVW II/2026, Preisliste Nr. 71, Seite 4)."
+}

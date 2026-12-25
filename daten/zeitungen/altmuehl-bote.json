@@ -1,0 +1,103 @@
+{
+ "id": "altmuehl-bote",
+ "name": "Altmühl-Bote",
+ "kuerzel": "AB",
+ "art": "kopfblatt",
+ "gehoert_zu": "nuernberger-nachrichten",
+ "mantel": {
+  "von": "nuernberger-nachrichten",
+  "text": "Mantel von den Nürnberger Nachrichten"
+ },
+ "verlag": "Millizer + Riedel GmbH",
+ "gruppe": "Verlag Nürnberger Presse",
+ "sitz": {
+  "ort": "Gunzenhausen",
+  "ags": "09577136"
+ },
+ "website": "https://www.nn.de/gunzenhausen",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1848,
+ "geschichte": "Die Zeitung führt ihre Geschichte auf eine 1848 von C. H. Beck in Gunzenhausen gegründete Zeitung zurück. Unter dem heutigen Namen ist sie seit 1899 nachgewiesen. Seit 2024 erscheint sie bei Millizer + Riedel, einem Unternehmen der Gruppe des Druckhauses Nürnberg.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gunzenhausen",
+   "belegung": "39",
+   "kern": ["09571177", "09571178", "09571189", "09577111", "09577114", "09577122", "09577133", "09577136", "09577138", "09577140", "09577149", "09577150", "09577159", "09577162", "09577172", "09577179"],
+   "auflage": {
+    "verkauft": 4516,
+    "verbreitet": 4634,
+    "gedruckt": 4914,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Millizer und Riedel 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_MR_2027.pdf",
+     "seite": 9,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Auf beiden Karten des Verlags gehören auch Merkendorf, Mitteleschenbach und Ornbau im Landkreis Ansbach zum Gebiet. Dort ist auch die Fränkische Landeszeitung verbreitet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 5473,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 69, Seite 6"
+ },
+ "mediadaten": [
+  {
+   "titel": "Millizer und Riedel, Preisliste Nr. 2",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_MR_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 68",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://vnp.de/wp-content/uploads/25-557_Preisliste_Gesamt_2026_IA_neu_web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/N%C3%BCrnberger_Nachrichten",
+   "was": "Mantel, Kopfblätter"
+  },
+  {
+   "url": "https://vnp.de/downloads/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://d-nb.info/017762642",
+   "was": "Titelgeschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Altm%C3%BChl-Bote",
+   "was": "Gründung, Verlag seit 2024"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Der Titel ist in der Zeitschriftendatenbank mit abweichender Zählung ab 1849/50 geführt.",
+ "ivw": ["2453"],
+ "ivw_notiz": "Die IVW-Zahl enthält die Nordbayerische Zeitung, die im selben Gebiet erscheint."
+}

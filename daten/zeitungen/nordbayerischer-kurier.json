@@ -1,0 +1,91 @@
+{
+ "id": "nordbayerischer-kurier",
+ "name": "Nordbayerischer Kurier",
+ "kuerzel": "NK",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Seit 2009 Zugriff auf überregionale Inhalte der Main-Post, der heutige Stand ist nicht belegt"
+ },
+ "verlag": "Nordbayerischer Kurier Zeitungsverlag GmbH",
+ "gruppe": "Nordbayerischer Kurier Zeitungsverlag",
+ "sitz": {
+  "ort": "Bayreuth",
+  "ags": "09462000"
+ },
+ "website": "https://www.kurier.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1968,
+ "geschichte": "Die Zeitung entstand am 2. Januar 1968 aus dem Zusammenschluss von Bayreuther Tagblatt und Fränkischer Presse. 2016 kündigte die Frankenpost an, 65 Prozent des Verlags zu übernehmen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Hauptausgabe",
+   "belegung": "NK10",
+   "kern": ["09371113", "09374129", "09374140", "09374155", "09374163", "09377127", "09377128", "09377129", "09462000", "09472111", "09472115", "09472116", "09472118", "09472119", "09472121", "09472127", "09472131", "09472133", "09472138", "09472140", "09472141", "09472143", "09472146", "09472150", "09472154", "09472155", "09472156", "09472164", "09472166", "09472167", "09472175", "09472176", "09472177", "09472179", "09472180", "09472184", "09472188", "09472190", "09472197", "09472198", "09472199", "09474129", "09474156", "09477119", "09477121", "09477124", "09477139", "09477142", "09477143", "09477157", "09477158", "09477163", "09477164", "09574140"],
+   "auflage": {
+    "verkauft": 19103,
+    "verbreitet": 19716,
+    "gedruckt": 17440,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 58,
+     "art": "karte"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 73,
+     "art": "karte"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 59,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zeigt Gemeindegrenzen und Namen. Gefrees gehört dort zur Frankenpost, Kulmain ist auf der Karte der Oberfranken-Kombi grau und gehört zu keiner der Zeitungen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 19358,
+  "verbreitet": 19986,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten 2027, Seite 59"
+ },
+ "mediadaten": [
+  {
+   "titel": "HCS Medienwerk, Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.hcs-medienwerk.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Nordbayerischer_Kurier",
+   "was": "Gründung, Vorgänger, Gesellschafter, Mantel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Der Vermarkter zählt die Zeitung zur Verlagsgruppe Hof, Coburg, Suhl, Bayreuth. Der Vollzug der 2016 angekündigten Übernahme und die heutigen Anteile sind nicht belegt.",
+ "ivw": ["1007"]
+}

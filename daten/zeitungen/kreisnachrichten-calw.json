@@ -1,0 +1,113 @@
+{
+ "id": "kreisnachrichten-calw",
+ "name": "Kreisnachrichten",
+ "weitere_namen": ["Calwer Tagblatt"],
+ "art": "lokalausgabe",
+ "gehoert_zu": "schwarzwaelder-bote",
+ "mantel": {
+  "von": "schwarzwaelder-bote",
+  "text": "Ausgabe C2 des Schwarzwälder Boten"
+ },
+ "verlag": "Schwarzwälder Bote Mediengesellschaft mbH",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Calw",
+  "ags": "08235085"
+ },
+ "website": "https://www.schwarzwaelder-bote.de/lokales/calw/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1968,
+ "geschichte": "1968 aus Calwer Tagblatt, Nagolder Anzeiger und Schwarzwald-Echo entstanden, seit 2010 Ausgabe C2 des Schwarzwälder Boten. Nach dem 31. Dezember 2024 ging „Der Enztäler“ aus Bad Wildbad darin auf.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Kreis Calw (Nord): Calw, Bad Liebenzell, Bad Wildbad, Bad Herrenalb",
+   "belegung": "C2",
+   "kern": ["08235007", "08235008", "08235018", "08235025", "08235029", "08235033", "08235035", "08235047", "08235050", "08235055", "08235057", "08235065", "08235067", "08235073", "08235079", "08235084", "08235085"],
+   "rand": ["08236072"],
+   "auflage": {
+    "verkauft": 8176,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 82/1, Seite 4 (IVW II/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 4,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte der Preisliste ist vereinfacht gezeichnet. Sie wurde an 45 Ortspunkten eingepasst (mittlere Abweichung etwa 1,7 km); welcher Ausgabe ein Ort am Rand gehört, entscheidet der Landkreis im Ausgabennamen. Straubenhardt im Enzkreis liegt auf der Karte etwa zur Hälfte im Gebiet und steht als Rand, weil dort laut Wikipedia auch der hier aufgegangene Enztäler erschien. Neuenbürg, Engelsbrand und Neuhausen berührt die Karte nur im Rahmen ihrer Ungenauigkeit."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 8176,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 82/1, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf"
+  },
+  {
+   "titel": "Schwarzwälder Bote Preisliste Nr. 81/1",
+   "gueltig_ab": "2026-06-01",
+   "url": "https://swm-network.de/wp-content/uploads/2026/06/SB_Preisliste_Nr81_1_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+   "was": "Karte, Ausgabe C2, Auflage"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1001090101",
+   "was": "Ausgabe C2, Kreisnachrichten, laufend seit 2010"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=010717730",
+   "was": "Kreisnachrichten 1968 bis 2009, Vorgänger"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=994743807",
+   "was": "Der Enztäler, Ende am 31. Dezember 2024"
+  },
+  {
+   "url": "https://www.bdzv.de/zeitungen-in-deutschland",
+   "was": "Titel in der BDZV-Liste"
+  },
+  {
+   "url": "https://epaper.schwarzwaelder-bote.de/",
+   "was": "E-Paper-Ausgabe Bad Wildbad/Calw"
+  },
+  {
+   "url": "https://wuestenradar.netlify.app/",
+   "was": "Erscheinen im Enzkreis (Stand 2023)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Kennung"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Straubenhardt",
+   "was": "Der Enztäler als Tageszeitung in Straubenhardt"
+  }
+ ],
+ "notiz": "Preisliste und E-Paper nennen die Ausgabe nur C2 oder Bad Wildbad/Calw. Den Namen führen die Zeitschriftendatenbank und der BDZV weiter.",
+ "ivw": ["5184"]
+}

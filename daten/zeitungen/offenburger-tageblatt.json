@@ -1,0 +1,84 @@
+{
+ "id": "offenburger-tageblatt",
+ "name": "Offenburger Tageblatt",
+ "kuerzel": "OT",
+ "art": "hauptzeitung",
+ "verlag": "Reiff Verlag GmbH & Co. KG",
+ "gruppe": "Reiff Medien",
+ "sitz": {
+  "ort": "Offenburg",
+  "ags": "08317096"
+ },
+ "website": "https://offenburger-tageblatt.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1812,
+ "geschichte": "Geht auf das 1812 gegründete „Offenburger Intelligenz- und Wochen-Blatt“ zurück, das 1867 an die Familie Reiff kam. Den heutigen Namen trägt die Zeitung seit 1913, von Dezember 1944 bis Oktober 1949 erschien sie nicht.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "offenburg",
+   "name": "Offenburger Tageblatt",
+   "belegung": "1",
+   "kern": ["08317009", "08317011", "08317021", "08317034", "08317047", "08317085", "08317088", "08317096", "08317097", "08317100", "08317122", "08317146", "08317151"],
+   "auflage": {
+    "verkauft": 11729,
+    "verbreitet": 11741,
+    "gedruckt": 12529,
+    "stand": "2025-Q3",
+    "quelle": "Preisliste Nr. 64, Seite 2, gedruckte Auflage einschließlich Lahrer Anzeiger"
+   },
+   "beleg": [
+    {
+     "titel": "Mittelbadische Presse Anzeigenpreisliste Nr. 64",
+     "url": "https://reiff-multichannel.de/documents/Reiff_%20Preisliste%202026_WEB.pdf",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Hohberg und Neuried liegen auf der schematischen Karte an der Grenze zum Lahrer Anzeiger. Auf bo.de gehören beide zur Lokalredaktion Offenburg."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 34914,
+  "verbreitet": 35461,
+  "stand": "2025-Q3",
+  "beleg": "Preisliste Nr. 64, Seite 2: Mittelbadische Presse gesamt mit E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mittelbadische Presse Anzeigenpreisliste Nr. 64",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://reiff-multichannel.de/documents/Reiff_%20Preisliste%202026_WEB.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Offenburger_Tageblatt",
+   "was": "Gründungsjahr, Geschichte"
+  },
+  {
+   "url": "https://offenburger-tageblatt.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.mittelbadische.de/publication-selection",
+   "was": "Titel erscheint weiter"
+  },
+  {
+   "url": "https://bo.de/tag/offenburg/",
+   "was": "Hohberg und Neuried im Lokalteil Offenburg"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Zeile"
+  }
+ ],
+ "notiz": "Acher-Rench-Zeitung, Kehler Zeitung, Lahrer Anzeiger und Schwarzwald-Zeitung erscheinen mit eigenem Zeitungskopf und stehen in eigenen Dateien. Eine Preisliste für 2027 war Ende Dezember 2026 noch nicht online.",
+ "ivw": ["1357"],
+ "ivw_notiz": "Die Gesamtauflage umfasst alle fünf Titel der Mittelbadischen Presse. Die Ausgabe Offenburg mit dem Lahrer Anzeiger hat in der IVW eine eigene Zeile (1999, ZIS 101818)."
+}

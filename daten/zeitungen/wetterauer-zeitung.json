@@ -1,0 +1,109 @@
+{
+ "id": "wetterauer-zeitung",
+ "name": "Wetterauer Zeitung",
+ "kuerzel": "WZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "giessener-allgemeine",
+ "mantel": {
+  "von": "giessener-allgemeine",
+  "text": "Überregionale Seiten wie in der Gießener Allgemeinen (Titelseiten vom 24. Dezember 2026)"
+ },
+ "verlag": "Mittelhessische Druck- und Verlagshaus GmbH & Co. KG",
+ "gruppe": "Mittelhessische Druck- und Verlagshaus (MDV), mit der Ippen-Gruppe verbunden",
+ "sitz": {
+  "ort": "Friedberg",
+  "ags": "06440008"
+ },
+ "website": "https://www.wetterauer-zeitung.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1834,
+ "geschichte": "Die Zeitung geht auf das 1834 gegründete Intelligenzblatt für die Provinz Oberhessen zurück. Ihren heutigen Titel trägt sie seit 1950, als Oberhessischer Anzeiger und Wetterauer Nachrichten verschmolzen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "hauptausgabe",
+   "name": "Hauptausgabe",
+   "kern": ["06440002", "06440005", "06440006", "06440007", "06440008", "06440017", "06440018", "06440021", "06440022", "06440023", "06440024", "06440025"],
+   "rand": ["06440015"],
+   "beleg": [
+    {
+     "titel": "Preisliste Tageszeitungen 2026 (Stand Oktober)",
+     "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Tageszeitungen 2026 (Stand Oktober)",
+     "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf",
+     "seite": 18,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Tageszeitungen 2026 (Stand Oktober)",
+     "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karten der Preisliste widersprechen sich bei Münzenberg: Die Übersichtskarte und die Karte der Kombination mit Gießener und Alsfelder Allgemeiner zählen die Stadt zur Wetterauer Zeitung, die Einzelkarte der Zeitung lässt sie weg. Auch das Ortsmenü der Website führt sie. Sie ist deshalb als Randgebiet eingetragen."
+  },
+  {
+   "id": "bad-vilbel-karben",
+   "name": "Bad Vilbel/Karben",
+   "kern": ["06440003", "06440012"],
+   "beleg": [
+    {
+     "titel": "Preisliste Tageszeitungen 2026 (Stand Oktober)",
+     "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf",
+     "seite": 22,
+     "art": "karte"
+    },
+    {
+     "url": "https://epaper.giessener-allgemeine.de/epaper/ausgaben/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das E-Paper führt eine eigene Ausgabe mit dem Zusatz „für Bad Vilbel/Karben“ im Titelkopf. Die Preisliste zeigt beide Städte im Gebiet der Wetterauer Zeitung, die Teilausgabe wird dort nicht einzeln verkauft."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 12036,
+  "verbreitet": 12209,
+  "gedruckt": 12334,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Wetterauer Zeitung, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Tageszeitungen 2026, Stand Oktober",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.wetterauer-zeitung.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.giessener-allgemeine.de/epaper/ausgaben/",
+   "was": "Zwei Ausgaben im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Wetterauer_Zeitung",
+   "was": "Geschichte, Regionalausgabe Bad Vilbel/Karben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Als Sitz ist Friedberg angegeben, der auf den Karten der Preisliste hervorgehobene Ort. Der Verlag sitzt in Gießen.",
+ "ivw": ["1489"]
+}

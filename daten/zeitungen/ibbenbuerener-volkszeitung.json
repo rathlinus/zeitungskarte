@@ -1,0 +1,97 @@
+{
+ "id": "ibbenbuerener-volkszeitung",
+ "name": "Ibbenbürener Volkszeitung",
+ "kuerzel": "IVZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "westfaelische-nachrichten",
+  "text": "Überregionale Seiten von den Westfälischen Nachrichten (Aschendorff, Münster), Zeitungsgruppe Münsterland"
+ },
+ "verlag": "ivz.medien GmbH & Co. KG",
+ "gruppe": "ivz.medien",
+ "sitz": {
+  "ort": "Ibbenbüren",
+  "ags": "05566028"
+ },
+ "website": "https://www.ivz-aktuell.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1898,
+ "geschichte": "Die Zeitung erschien erstmals am 14. Dezember 1898 mit einer Probeausgabe. 2003 gaben die Westfälischen Nachrichten ihre Ibbenbürener Lokalausgabe auf, seitdem arbeiten beide Verlage zusammen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "240",
+   "kern": ["05566016", "05566020", "05566028", "05566048", "05566056", "05566072", "05566092"],
+   "teile": [
+    {
+     "gemeinde": "05566088",
+     "teil": "Brochterbeck"
+    }
+   ],
+   "auflage": {
+    "verkauft": 13947,
+    "verbreitet": 14002,
+    "gedruckt": 11229,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027",
+     "url": "https://ivz-digital-news-api.azurewebsites.net/digital-news/web/files/161/download",
+     "seite": 10,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten 2027",
+     "url": "https://ivz-digital-news-api.azurewebsites.net/digital-news/web/files/161/download",
+     "seite": 10,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Verlag listet alle Orte auf. Aus der Stadt Tecklenburg gehört nur Brochterbeck dazu."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 13947,
+  "verbreitet": 14002,
+  "gedruckt": 11229,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ivz-digital-news-api.azurewebsites.net/digital-news/web/files/161/download"
+  },
+  {
+   "titel": "Tarif 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.borkenerzeitung.de/Uploads/pdf/bz-tarif-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.ivz-aktuell.de/static/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ibbenb%C3%BCrener_Volkszeitung",
+   "was": "Geschichte"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "notiz": "Dass die überregionalen Seiten aus Münster kommen, ist nur über die Mitgliedschaft in der Zeitungsgruppe Münsterland belegt.",
+ "ivw": ["1186"]
+}

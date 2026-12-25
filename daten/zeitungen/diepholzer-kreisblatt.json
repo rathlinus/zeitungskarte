@@ -1,0 +1,116 @@
+{
+ "id": "diepholzer-kreisblatt",
+ "name": "Diepholzer Kreisblatt",
+ "art": "kopfblatt",
+ "gehoert_zu": "kreiszeitung-syke",
+ "mantel": {
+  "von": "kreiszeitung-syke",
+  "text": "Überregionale Seiten von der Kreiszeitung in Syke"
+ },
+ "verlag": "Kreiszeitung Verlagsgesellschaft mbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Diepholz",
+  "ags": "03251012"
+ },
+ "website": "https://www.kreiszeitung.de/lokales/diepholz/diepholz-ort28581/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Eine Diepholzer Zeitung erschien nach Angaben des Verlags schon im 19. Jahrhundert. Das Diepholzer Kreisblatt wird seit 1949 wieder herausgegeben, in den 1970er Jahren schloss es sich mit der Kreiszeitung in Syke zusammen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "diepholz",
+   "name": "Diepholzer Kreisblatt",
+   "kern": ["03251005", "03251006", "03251009", "03251011", "03251012", "03251013", "03251014", "03251017", "03251019", "03251020", "03251022", "03251023", "03251025", "03251029", "03251030", "03251036", "03251044", "03251046"],
+   "beleg": [
+    {
+     "titel": "Mediadaten Tageszeitungen 2027",
+     "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Tageszeitungen 2027",
+     "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf",
+     "seite": 14,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte stimmt mit den Gemeindegrenzen überein. Wird mit der Ausgabe Stemwede/Rahden zusammen als B1 (4S1021) verkauft."
+  },
+  {
+   "id": "stemwede-rahden",
+   "name": "Stemwede/Rahden",
+   "kern": ["05770040", "05770044"],
+   "beleg": [
+    {
+     "titel": "Mediadaten Tageszeitungen 2027",
+     "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "url": "https://ld.zdb-services.de/resource/2970660-9",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Auf der Karte ist das Gebiet innerhalb von B1 mit einer Linie abgesetzt. Im E-Paper ist es eine eigene Ausgabe, laut ZDB mit dem Zusatz Zeitung für Stemwede und Rahden."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 21824,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten 2027, Seite 14, Ausgabe B1. Darin sind die 16.839 E-Paper aller Ausgaben der Kreiszeitung enthalten."
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Tageszeitungen 2027, Preisliste Nr. 53",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf"
+  },
+  {
+   "titel": "Mediadaten Tageszeitungen 2026, Preisliste Nr. 52",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-kreiszeitung.de/files/mediadaten/Mediadaten_MK%20Tageszeitungen%202026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.kreiszeitung.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.mediengruppe-kreiszeitung.de/uberuns",
+   "was": "Verlagsgeschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreiszeitung",
+   "was": "Geschichte, Kopfblätter, Eigentümer"
+  },
+  {
+   "url": "https://epaper.kreiszeitung.de/titles/",
+   "was": "Eigene Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1500479-X",
+   "was": "Erscheinungsverlauf seit 1949"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2970660-9",
+   "was": "Ausgabe für Stemwede und Rahden"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Das Gründungsjahr ist nicht genau belegt: Der Verlag nennt für die Vorgängerzeitung nur den Zeitraum 1860 bis 1897.",
+ "ivw": ["1436"],
+ "ivw_notiz": "Die IVW meldet das Diepholzer Kreisblatt zusammen mit der Sulinger Kreiszeitung, ohne E-Paper."
+}

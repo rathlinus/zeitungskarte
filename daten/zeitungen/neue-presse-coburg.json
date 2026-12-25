@@ -1,0 +1,118 @@
+{
+ "id": "neue-presse-coburg",
+ "name": "Neue Presse",
+ "kuerzel": "NP",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Überregionaler Teil gemeinsam mit Frankenpost, Freies Wort und Südthüringer Zeitung"
+ },
+ "verlag": "Druck- und Verlagsanstalt Neue Presse GmbH",
+ "gruppe": "Südwestdeutsche Medienholding (SWMH), Regionalgruppe Hof/Coburg/Suhl",
+ "sitz": {
+  "ort": "Coburg",
+  "ags": "09463000"
+ },
+ "website": "https://www.np-coburg.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung wurde von der amerikanischen Militärregierung gegründet und erschien erstmals am 25. Januar 1946. Seit 1986 gehört sie mehrheitlich zum Süddeutschen Verlag.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "coburg",
+   "name": "Coburg mit Haßberge",
+   "belegung": "MCOB",
+   "kern": ["09463000", "09473112", "09473120", "09473121", "09473132", "09473134", "09473138", "09473141", "09473144", "09473151", "09473153", "09473158", "09473159", "09473165", "09473166", "09473170", "09473174", "09473175", "09478111", "09478116", "09478127", "09478139", "09478143", "09478144", "09478145", "09478155", "09478165", "09478176", "09674121", "09674130", "09674149", "09674171", "09674184", "09674190", "09674210", "09674223"],
+   "auflage": {
+    "verkauft": 8136,
+    "verbreitet": 8696,
+    "gedruckt": 7651,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 61,
+     "art": "karte"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 62,
+     "art": "liste"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 83,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Landkreis Lichtenfels ohne Ebensfeld gehört auf der Karte voll zum Verbreitungsgebiet der Zeitung. Der Verlag sagt aber nicht, ob dort die Ausgabe Coburg oder Kronach erscheint. Er steht hier bei Coburg, diese Zuordnung ist unsicher."
+  },
+  {
+   "id": "kronach",
+   "name": "Kronach",
+   "belegung": "9KN",
+   "kern": ["09476145", "09476146", "09476152", "09476154", "09476159", "09476164", "09476166", "09476171", "09476175", "09476177", "09476178", "09476179", "09476180", "09476182", "09476183", "09476184", "09476185", "09476189"],
+   "auflage": {
+    "verkauft": 3750,
+    "verbreitet": 3884,
+    "gedruckt": 3500,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 61,
+     "art": "karte"
+    },
+    {
+     "titel": "HCS Medienwerk Mediadaten 2027",
+     "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf",
+     "seite": 62,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 12202,
+  "verbreitet": 12898,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten 2027, Seite 62"
+ },
+ "mediadaten": [
+  {
+   "titel": "HCS Medienwerk, Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.hcs-medienwerk.de/wp-content/uploads/sites/37/2022/05/2026-12-21_HCS_MW_Mediadaten_2027_ENTWURF5.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.hcs-medienwerk.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Neue_Presse_(Coburg)",
+   "was": "Gründung, Eigentümer, überregionaler Teil, Verbreitung"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1030"]
+}

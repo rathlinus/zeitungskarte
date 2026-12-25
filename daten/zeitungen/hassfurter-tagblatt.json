@@ -1,0 +1,100 @@
+{
+ "id": "hassfurter-tagblatt",
+ "name": "Haßfurter Tagblatt",
+ "weitere_namen": ["Eltmanner Zeitung", "Zeiler Nachrichten"],
+ "art": "kopfblatt",
+ "gehoert_zu": "main-post",
+ "mantel": {
+  "von": "main-post",
+  "text": "Überregionaler und fränkischer Teil von der Main-Post"
+ },
+ "verlag": "Main-Post GmbH",
+ "gruppe": "pd media (bis November 2026 Mediengruppe Pressedruck)",
+ "sitz": {
+  "ort": "Haßfurt",
+  "ags": "09674147"
+ },
+ "website": "https://www.mainpost.de/hassberge",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1844,
+ "geschichte": "1844 gegründet und lange im Besitz einer Verlegerfamilie. Seit dem 1. Januar 2018 gehört die Zeitung zur Main-Post.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "23",
+   "kern": ["09674111", "09674118", "09674120", "09674121", "09674129", "09674130", "09674133", "09674147", "09674149", "09674153", "09674159", "09674160", "09674163", "09674164", "09674171", "09674180", "09674184", "09674187", "09674190", "09674195", "09674201", "09674210", "09674219", "09674221", "09674223"],
+   "auflage": {
+    "verkauft": 4502,
+    "verbreitet": 4582,
+    "gedruckt": 4944,
+    "stand": "2026-Q3",
+    "quelle": "IVW, Montag bis Samstag, Main-Post Kombination 23: Hofheim + Haßfurter Tagblatt (beide Titel)"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027 Grundpreise",
+     "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelseite Haßfurter Tagblatt 20261224",
+     "url": "https://epaper.mainpost.de/mps/download/MAINGDRHGNIK/d3d87836-0176-4352-b553-9ca6db6c1f3e/MAINPOST_20261224_HT_2/THUMBNAIL_1-x_75_300.webp",
+     "art": "titelseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Haßfurter Tagblatt und Bote vom Haßgau haben eine gemeinsame Belegung und eine gemeinsame Redaktion. Die Karte zeigt für beide zusammen den Landkreis Haßberge ohne Gädheim, das beim Schweinfurter Tagblatt liegt. Eine Grenze zwischen ihnen nennt der Verlag nicht. Der Kopf nennt außerdem „Eltmanner Zeitung“ und „Zeiler Nachrichten“."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027 Grundpreise",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf"
+  },
+  {
+   "titel": "Mediadaten 2027 Lokalpreise",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Lokalpreise.pdf"
+  },
+  {
+   "titel": "Titelseite Haßfurter Tagblatt 20261224",
+   "url": "https://epaper.mainpost.de/mps/download/MAINGDRHGNIK/d3d87836-0176-4352-b553-9ca6db6c1f3e/MAINPOST_20261224_HT_2/THUMBNAIL_1-x_75_300.webp"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mainpost.de/hassberge",
+   "was": "Lokalseite"
+  },
+  {
+   "url": "https://www.mainpost.de/unternehmen/impressum-108915064",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.mainpost.de/dashboard.act",
+   "was": "Erscheint im E-Paper-Angebot, Ausgabe vom 24. Dezember 2026 (Haßfurter Tagblatt)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Haßfurter_Tagblatt",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://www.mainpost.de/unternehmen/kontakt-108917482",
+   "was": "Gemeinsame Redaktion für Haßfurter Tagblatt und Bote vom Haßgau"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["11586"],
+ "ivw_notiz": "Die IVW meldet Haßfurter Tagblatt und Bote vom Haßgau gemeinsam (Kombination 23)."
+}

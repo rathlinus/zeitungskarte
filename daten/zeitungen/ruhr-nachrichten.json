@@ -1,0 +1,217 @@
+{
+ "id": "ruhr-nachrichten",
+ "name": "Ruhr Nachrichten",
+ "kuerzel": "RN",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Überregionale Seiten seit Oktober 2017 vom Redaktionsnetz Westfalen in Unna"
+ },
+ "verlag": "Verlag Lensing-Wolff GmbH & Co. KG",
+ "gruppe": "Lensing Media",
+ "sitz": {
+  "ort": "Dortmund",
+  "ags": "05913000"
+ },
+ "website": "https://www.ruhrnachrichten.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1949,
+ "geschichte": "Am 1. März 1949 als Nachfolgerin der Dortmunder Zeitung Tremonia gegründet, die von 1876 bis April 1945 im selben Verlag erschien. Die Ausgaben Bochum und Witten endeten am 31. Oktober 2014.",
+ "format": "Bis zur Umstellung Satzspiegel 315 x 450 mm, voraussichtlich ab Frühjahr 2027 Berliner Format",
+ "ausgaben": [
+  {
+   "id": "dortmund",
+   "name": "Dortmund",
+   "belegung": "5010",
+   "kern": ["05913000"],
+   "auflage": {
+    "verkauft": 34517,
+    "verbreitet": 48360,
+    "gedruckt": 28792,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, mgw Ruhr Nachrichten 5010 Stadt Dortmund"
+   },
+   "beleg": [
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "mgw Preisliste Tageszeitungen national 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-National-2027-final-02122026.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "castrop-rauxel",
+   "name": "Castrop-Rauxel",
+   "belegung": "4080",
+   "kern": ["05562004"],
+   "auflage": {
+    "verkauft": 3529,
+    "verbreitet": 4841,
+    "gedruckt": 2846,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, mgw Ruhr Nachrichten 4080 Castrop-Rauxel"
+   },
+   "beleg": [
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 9,
+     "art": "tabelle"
+    },
+    {
+     "titel": "mgw Preisliste Tageszeitungen national 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-National-2027-final-02122026.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "schwerte",
+   "name": "Schwerte",
+   "belegung": "4380",
+   "kern": ["05978028"],
+   "auflage": {
+    "verkauft": 4862,
+    "verbreitet": 6763,
+    "gedruckt": 3715,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, mgw Ruhr Nachrichten 4380 Schwerte"
+   },
+   "beleg": [
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 9,
+     "art": "tabelle"
+    },
+    {
+     "titel": "mgw Preisliste Tageszeitungen national 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-National-2027-final-02122026.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "luenen",
+   "name": "Lünen",
+   "belegung": "3200",
+   "kern": ["05978024"],
+   "beleg": [
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 8,
+     "art": "karte"
+    },
+    {
+     "titel": "mgw Preisliste Tageszeitungen national 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-National-2027-final-02122026.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Belegung 3200 (Großraum Lünen) umfasst die Ausgaben Lünen und Werne/Selm."
+  },
+  {
+   "id": "werne-selm",
+   "name": "Werne/Selm",
+   "belegung": "5544",
+   "kern": ["05558028", "05558036", "05978032", "05978040"],
+   "rand": ["05558024"],
+   "teile": [
+    {
+     "gemeinde": "05558004",
+     "teil": "Herbern"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 8,
+     "art": "karte"
+    },
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 11,
+     "art": "tabelle"
+    },
+    {
+     "titel": "mgw Preisliste Tageszeitungen national 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-National-2027-final-02122026.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Ruhr-Nachrichten%22",
+     "art": "katalog"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Untertitel laut Zeitschriftendatenbank: „Werne, Herbern, Selm, Olfen, Nordkirchen“. Die eigene Ausgabe Selm endete am 1. November 2025. Die Karte der Preisliste färbt auch Lüdinghausen und ganz Ascheberg ein. Für Lüdinghausen gibt es weder einen Lokalteil noch eine Nennung, deshalb steht es als Randgebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 57231,
+  "stand": "2026-Q2",
+  "beleg": "mgw Preisliste regional 2027, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "mgw Preisliste Tageszeitungen regional Nr. 6a",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf"
+  },
+  {
+   "titel": "mgw Preisliste Tageszeitungen national 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-National-2027-final-02122026.pdf"
+  },
+  {
+   "titel": "mgw Tageszeitungen: Erscheinungsgebiete",
+   "url": "https://mgw.de/tageszeitungen/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Ruhr_Nachrichten",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Lensing_Media",
+   "was": "Verlagsgeschichte"
+  },
+  {
+   "url": "https://www.ruhrnachrichten.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Ruhr-Nachrichten%22",
+   "was": "Ausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["6827"],
+ "ivw_notiz": "Belegung 3100 (Großraum Dortmund), das ist die Summe der Ausgaben Dortmund, Castrop-Rauxel, Schwerte und Großraum Lünen."
+}

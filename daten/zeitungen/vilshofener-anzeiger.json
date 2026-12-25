@@ -1,0 +1,98 @@
+{
+ "id": "vilshofener-anzeiger",
+ "name": "Vilshofener Anzeiger",
+ "art": "kopfblatt",
+ "gehoert_zu": "passauer-neue-presse",
+ "mantel": {
+  "von": "passauer-neue-presse",
+  "text": "Überregionaler Teil von der Passauer Neuen Presse"
+ },
+ "verlag": "Passauer Neue Presse GmbH",
+ "gruppe": "Mediengruppe Bayern",
+ "sitz": {
+  "ort": "Vilshofen an der Donau",
+  "ags": "09275154"
+ },
+ "website": "https://www.pnp.de/verlag/zeitungstitel/vilshofener-anzeiger",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1931,
+ "geschichte": "Ein Blatt dieses Namens erschien von 1931 bis 1945. Als Lokalausgabe der Passauer Neuen Presse gibt es den Titel seit Juli 1949.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "08",
+   "kern": ["09275112", "09275114", "09275117", "09275120", "09275127", "09275138", "09275154", "09275159"],
+   "auflage": {
+    "verbreitet": 4975,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 71, Seite 4 (IVW II/2026, Montag bis Samstag)"
+   },
+   "beleg": [
+    {
+     "titel": "Portfolio Mediengruppe Bayern 2026",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Passauer Neue Presse Preisliste Nr. 71",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_71_2027.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.pnp.de/verlag/zeitungstitel/vilshofener-anzeiger",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 4975,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 71, Seite 4 (IVW II/2026, Montag bis Samstag)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 71",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_71_2027.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 70",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PNP_Preisliste_Nr_70_2026.pdf"
+  },
+  {
+   "titel": "Portfolio Mediengruppe Bayern 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/Portfolio_MGB_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.pnp.de/",
+   "was": "Ausgabe erscheint aktuell (Auswahl im E-Paper, 25.12.2026)"
+  },
+  {
+   "url": "https://www.mediengruppe-bayern.de/mediengruppe/geschichte/",
+   "was": "Verlag und Konzern"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=idn%3D017872448",
+   "was": "Titel ab 1931"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&query=idn%3D017725445",
+   "was": "Titelgeschichte (Zeitschriftendatenbank)"
+  }
+ ],
+ "ivw": ["1730"]
+}

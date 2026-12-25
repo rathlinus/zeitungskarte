@@ -1,0 +1,65 @@
+{
+ "id": "boersen-zeitung",
+ "name": "Börsen-Zeitung",
+ "kuerzel": "BöZ",
+ "art": "wirtschaft",
+ "verlag": "Herausgebergemeinschaft WERTPAPIER-MITTEILUNGEN Keppler, Lehmann GmbH & Co. KG",
+ "gruppe": "WM Gruppe",
+ "sitz": {
+  "ort": "Frankfurt am Main",
+  "ags": "06412000"
+ },
+ "website": "https://www.boersen-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr"],
+  "text": "Montag bis Freitag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1952,
+ "geschichte": "Die erste Ausgabe erschien am 1. Februar 1952, herausgegeben von den Wertpapier-Mitteilungen. Seit Januar 2026 erscheint die Zeitung montags bis freitags, vorher dienstags bis samstags.",
+ "format": "315 × 470 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "bundesweit": true,
+   "beleg": [
+    {
+     "titel": "Börsen-Zeitung Preisliste Nr. 59",
+     "url": "https://anzeigen.boersen-zeitung.de/hubfs/Mediadaten/PDF%20Dokumente/Preisliste%20Nr%2059.pdf",
+     "seite": 4,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Preisliste nennt kein Verbreitungsgebiet und keine Teilbelegungen. Die Zeitung richtet sich an die Finanzbranche in ganz Deutschland."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Börsen-Zeitung Preisliste Nr. 59",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://anzeigen.boersen-zeitung.de/hubfs/Mediadaten/PDF%20Dokumente/Preisliste%20Nr%2059.pdf"
+  },
+  {
+   "titel": "Börsen-Zeitung Verlagsangaben",
+   "gueltig_ab": "2026-12-25",
+   "url": "https://www.wmgruppe.de/de/boersen-zeitung/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/B%C3%B6rsen-Zeitung",
+   "was": "Gründung, Verlag"
+  },
+  {
+   "url": "https://www.newsroom.de/news/aktuelle-meldungen/vermischtes-3/boersen-zeitung-stellt-erscheinungsweise-um-und-will-online-angebot-staerken-976678/",
+   "was": "Erscheinungstage seit 2026"
+  },
+  {
+   "url": "https://www.wmgruppe.de/de/boersen-zeitung/",
+   "was": "Erscheinungsweise, Gruppe"
+  }
+ ],
+ "ivw_notiz": "Nicht in der IVW."
+}

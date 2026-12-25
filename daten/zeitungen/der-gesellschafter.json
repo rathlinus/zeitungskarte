@@ -1,0 +1,101 @@
+{
+ "id": "der-gesellschafter",
+ "name": "Der Gesellschafter",
+ "weitere_namen": ["Nagolder Tagblatt"],
+ "art": "lokalausgabe",
+ "gehoert_zu": "schwarzwaelder-bote",
+ "mantel": {
+  "von": "schwarzwaelder-bote",
+  "text": "Ausgabe C1 des Schwarzwälder Boten"
+ },
+ "verlag": "Schwarzwälder Bote Mediengesellschaft mbH",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Nagold",
+  "ags": "08235046"
+ },
+ "website": "https://www.schwarzwaelder-bote.de/lokales/nagold/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1862,
+ "geschichte": "„Der Gesellschafter“ ist seit 1862 in Nagold nachgewiesen, sein Vorläufer war das Nagolder Amts- und Intelligenzblatt. Seit dem 1. Juli 1997 ist er die Ausgabe C1 des Schwarzwälder Boten.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Kreis Calw (Süd): Nagold, Altensteig, Wildberg",
+   "belegung": "C1",
+   "kern": ["08235006", "08235020", "08235022", "08235032", "08235046", "08235060", "08235066", "08235080"],
+   "rand": ["08115010", "08115016", "08115034", "08115053"],
+   "auflage": {
+    "verkauft": 7018,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 82/1, Seite 4 (IVW II/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+     "seite": 4,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte der Preisliste ist vereinfacht gezeichnet. Sie wurde an 45 Ortspunkten eingepasst (mittlere Abweichung etwa 1,7 km); welcher Ausgabe ein Ort am Rand gehört, entscheidet der Landkreis im Ausgabennamen. Jettingen, Mötzingen, Gäufelden und Deckenpfronn im Kreis Böblingen liegen nur auf der Karte im Gebiet, deshalb stehen sie als Rand."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7018,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 82/1, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf"
+  },
+  {
+   "titel": "Schwarzwälder Bote Preisliste Nr. 81/1",
+   "gueltig_ab": "2026-06-01",
+   "url": "https://swm-network.de/wp-content/uploads/2026/06/SB_Preisliste_Nr81_1_2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf",
+   "was": "Karte, Ausgabe C1, Auflage"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1008188948",
+   "was": "Ausgabe C1, Der Gesellschafter, laufend seit 1997"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=01071068X",
+   "was": "Nachweis seit 1862"
+  },
+  {
+   "url": "https://www.bdzv.de/zeitungen-in-deutschland",
+   "was": "Titel in der BDZV-Liste"
+  },
+  {
+   "url": "https://epaper.schwarzwaelder-bote.de/",
+   "was": "E-Paper-Ausgabe Nagold"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Kennung"
+  }
+ ],
+ "notiz": "Preisliste und E-Paper nennen die Ausgabe nur C1 oder Nagold. Den Namen führen die Zeitschriftendatenbank und der BDZV weiter.",
+ "ivw": ["1425"]
+}

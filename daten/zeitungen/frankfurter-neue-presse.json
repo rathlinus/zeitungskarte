@@ -1,0 +1,100 @@
+{
+ "id": "frankfurter-neue-presse",
+ "name": "Frankfurter Neue Presse",
+ "kuerzel": "FNP",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "ippen",
+  "text": "Viele überregionale Seiten erscheinen gleichlautend in den Zeitungen der Ippen-Gruppe (Vergleich der E-Paper vom 24. Dezember 2026)"
+ },
+ "verlag": "Frankfurter Societäts-Medien GmbH",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Frankfurt am Main",
+  "ags": "06412000"
+ },
+ "website": "https://www.fnp.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erschien am 15. April 1946 erstmals mit einer Lizenz der amerikanischen Militärregierung. Seit April 2018 gehört sie zur Zeitungsholding Hessen und damit zur Ippen-Gruppe.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "stadtausgabe",
+   "name": "Stadtausgabe Frankfurt",
+   "kern": ["06412000"],
+   "beleg": [
+    {
+     "titel": "RMM Mediadaten 2027",
+     "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA",
+     "seite": 14,
+     "art": "liste"
+    },
+    {
+     "titel": "RheinMainMedia Preisliste Nr. 16 (2012)",
+     "url": "https://web.archive.org/web/20120511000805id_/http://www.rheinmainmedia.de/fileadmin/rhein-main-media/festplatte/dokumente/preislisten/Preisliste_2012/RMM_Preisliste_2012_web.pdf",
+     "seite": 3,
+     "art": "liste"
+    },
+    {
+     "titel": "RheinMainMedia Preisliste Nr. 16 (2012)",
+     "url": "https://web.archive.org/web/20120511000805id_/http://www.rheinmainmedia.de/fileadmin/rhein-main-media/festplatte/dokumente/preislisten/Preisliste_2012/RMM_Preisliste_2012_web.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "url": "https://epaper.fnp.de/titles/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die westlichen Stadtteile sind das Gebiet des Höchster Kreisblatts, die Stadtausgabe hat im E-Paper aber auch eine Rubrik Westen. Für das Umland gibt es die Kopfblätter."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "RMM Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000007YBHz/TUrD_xaxNeymuIfT9aGRxPeUjGbpOeZn.3tDzrigonA"
+  },
+  {
+   "titel": "RMM Mediadaten Nr. 65",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://ippen.my.salesforce.com/sfc/p/#b0000000YdPu/a/S7000002kJRV/O8SXtNYNCZUhvGq5cFg5IlXdc.RQonBk4OU9jWEQPrI"
+  },
+  {
+   "titel": "RheinMainMedia Preisliste Nr. 16",
+   "gueltig_ab": "2012-01-01",
+   "url": "https://web.archive.org/web/20120511000805id_/http://www.rheinmainmedia.de/fileadmin/rhein-main-media/festplatte/dokumente/preislisten/Preisliste_2012/RMM_Preisliste_2012_web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.fnp.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.fnp.de/titles/",
+   "was": "Ausgaben, Titelköpfe und Ortsrubriken im E-Paper vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Frankfurter_Neue_Presse",
+   "was": "Kopfblätter, Geschichte"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/126029-7",
+   "was": "Erscheinungsverlauf seit 15. April 1946"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Eine eigene Auflage nennt der Verlag nicht. Fünf Kopfblätter stehen als eigene Titel in der Liste.",
+ "ivw": ["9945"],
+ "ivw_notiz": "Die IVW meldet nur Belegungseinheiten von RheinMain.Media: Der Großraum enthält alle Ausgaben der Frankfurter Neuen Presse, die Frankfurter Rundschau und die F.A.Z. Rhein-Main zusammen. Frankfurt City hat die Nummer 4242."
+}

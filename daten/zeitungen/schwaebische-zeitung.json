@@ -1,0 +1,425 @@
+{
+ "id": "schwaebische-zeitung",
+ "name": "Schwäbische Zeitung",
+ "kuerzel": "SZ",
+ "art": "hauptzeitung",
+ "verlag": "Schwäbischer Verlag GmbH & Co. KG Drexler, Gessler",
+ "gruppe": "SV Gruppe (Schwäbischer Verlag)",
+ "sitz": {
+  "ort": "Ravensburg",
+  "ags": "08436064"
+ },
+ "website": "https://www.schwaebische.de/",
+ "erscheint": {
+  "tage": ["Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Gedruckt Dienstag bis Sonntag, das E-Paper erscheint jeweils einen Tag früher",
+  "nur_epaper": []
+ },
+ "gegruendet": 1945,
+ "geschichte": "Erschien erstmals am 4. Dezember 1945 in Leutkirch im Allgäu, seit 1952 werktäglich. Seit Januar 2013 sitzen Verlag und Zentralredaktion in Ravensburg.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "friedrichshafen",
+   "name": "Friedrichshafen",
+   "belegung": "01",
+   "kern": ["08435005", "08435013", "08435016", "08435018", "08435024", "08435030", "08435034", "08435045", "08435052", "08435067"],
+   "auflage": {
+    "verkauft": 8350,
+    "verbreitet": 8506,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 81, Seite 4 (IVW 2/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nr. 80",
+     "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Meersburg, Daisendorf, Stetten, Uhldingen-Mühlhofen und Überlingen liegen auf der Karte außerhalb."
+  },
+  {
+   "id": "leutkirch",
+   "name": "Leutkirch",
+   "belegung": "04",
+   "kern": ["08436003", "08436004", "08436010", "08436049", "08436055"],
+   "auflage": {
+    "verkauft": 6315,
+    "verbreitet": 6405,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 81, Seite 4 (IVW 2/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nr. 80",
+     "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "ravensburg",
+   "name": "Ravensburg",
+   "belegung": "10",
+   "kern": ["08436011", "08436012", "08436013", "08436014", "08436018", "08436032", "08436039", "08436040", "08436064", "08436069", "08436078", "08436079", "08436082", "08436083", "08436085", "08436087", "08436095", "08436096"],
+   "auflage": {
+    "verkauft": 15986,
+    "verbreitet": 16253,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 81, Seite 4 (IVW 2/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nr. 80",
+     "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Wilhelmsdorf und Guggenhausen liegen direkt auf der Grenze zur Ausgabe Bad Saulgau und sind nach dem Hauptort Ravensburg zugeordnet."
+  },
+  {
+   "id": "bad-saulgau",
+   "name": "Bad Saulgau",
+   "belegung": "15",
+   "kern": ["08426006", "08436005", "08436019", "08436024", "08436027", "08436047", "08436053", "08436067", "08436077", "08436093", "08437044", "08437053", "08437056", "08437076", "08437086", "08437088", "08437100", "08437124"],
+   "auflage": {
+    "verkauft": 5924,
+    "verbreitet": 5985,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 81, Seite 4 (IVW 2/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nr. 80",
+     "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "tettnang",
+   "name": "Tettnang",
+   "belegung": "17",
+   "kern": ["08435029", "08435035", "08435042", "08435057"],
+   "auflage": {
+    "verkauft": 4804,
+    "verbreitet": 4888,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 81, Seite 4 (IVW 2/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nr. 80",
+     "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Hauptort von Meckenbeuren liegt nahe an der Grenze zur Ausgabe Friedrichshafen."
+  },
+  {
+   "id": "bad-waldsee",
+   "name": "Bad Waldsee",
+   "belegung": "21",
+   "kern": ["08436008", "08436009"],
+   "auflage": {
+    "verkauft": 3515,
+    "verbreitet": 3581,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 81, Seite 4 (IVW 2/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nr. 80",
+     "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "wangen",
+   "name": "Wangen",
+   "belegung": "25",
+   "kern": ["08436006", "08436052", "08436081", "08436094", "09776131"],
+   "auflage": {
+    "verkauft": 6174,
+    "verbreitet": 6284,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 81, Seite 4 (IVW 2/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nr. 80",
+     "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "biberach",
+   "name": "Biberach",
+   "belegung": "30",
+   "kern": ["08426011", "08426014", "08426019", "08426021", "08426031", "08426038", "08426043", "08426044", "08426058", "08426062", "08426065", "08426066", "08426071", "08426074", "08426087", "08426100", "08426113", "08426117", "08426120", "08426128", "08426134", "08426135"],
+   "auflage": {
+    "verkauft": 13351,
+    "verbreitet": 13464,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 81, Seite 4 (IVW 2/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nr. 80",
+     "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "ehingen",
+   "name": "Ehingen",
+   "belegung": "35",
+   "kern": ["08425002", "08425004", "08425033", "08425035", "08425036", "08425039", "08425050", "08425052", "08425055", "08425073", "08425081", "08425088", "08425090", "08425091", "08425093", "08425098", "08425104", "08425108", "08425123", "08425124", "08425125"],
+   "auflage": {
+    "verkauft": 4002,
+    "verbreitet": 4078,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 81, Seite 4 (IVW 2/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nr. 80",
+     "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Emeringen und Grundsheim liegen auf der Karte direkt auf der Grenze zur Ausgabe Riedlingen und sind nach dem Landkreis zugeordnet."
+  },
+  {
+   "id": "laichingen",
+   "name": "Laichingen",
+   "belegung": "37",
+   "kern": ["08421000", "08425005", "08425008", "08425011", "08425013", "08425014", "08425017", "08425019", "08425020", "08425022", "08425024", "08425031", "08425062", "08425066", "08425071", "08425072", "08425075", "08425079", "08425083", "08425084", "08425085", "08425092", "08425097", "08425112", "08425130", "08425134", "08425135", "08425137", "08425139", "08425141"],
+   "auflage": {
+    "verkauft": 1923,
+    "verbreitet": 1958,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 81, Seite 4 (IVW 2/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nr. 80",
+     "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags zeigt Laichingen, Ulm und den nördlichen und östlichen Alb-Donau-Kreis als ein gemeinsames Feld. Die Belegung 45 „Ulm“ hat keine eigene Auflage, sie ist die Summe aus Laichingen, Ehingen und Laupheim (1.923 + 4.002 + 5.011 = 10.936). Das ganze Feld steht deshalb bei der Ausgabe Laichingen. Die kleine Auflage spricht dafür, dass die Zeitung außerhalb der Laichinger Alb nur wenige Leser hat."
+  },
+  {
+   "id": "laupheim",
+   "name": "Laupheim",
+   "belegung": "39",
+   "kern": ["08425028", "08425064", "08425110", "08425138", "08425140", "08426001", "08426028", "08426070", "08426073", "08426108", "08426125"],
+   "auflage": {
+    "verkauft": 5011,
+    "verbreitet": 5067,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 81, Seite 4 (IVW 2/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nr. 80",
+     "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Ortskern von Dietenheim liegt auf der Karte an der Grenze des Feldes."
+  },
+  {
+   "id": "riedlingen",
+   "name": "Riedlingen",
+   "belegung": "41",
+   "kern": ["08415085", "08426005", "08426008", "08426013", "08426020", "08426035", "08426036", "08426045", "08426064", "08426067", "08426078", "08426090", "08426097", "08426109", "08426118", "08426121", "08426124"],
+   "auflage": {
+    "verkauft": 4571,
+    "verbreitet": 4605,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 81, Seite 4 (IVW 2/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nr. 80",
+     "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "sigmaringen",
+   "name": "Sigmaringen",
+   "belegung": "55",
+   "kern": ["08417063", "08417075", "08437005", "08437008", "08437031", "08437047", "08437059", "08437065", "08437072", "08437078", "08437082", "08437101", "08437102", "08437104", "08437105", "08437107", "08437114", "08437118", "08437123"],
+   "auflage": {
+    "verkauft": 4589,
+    "verbreitet": 4639,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 81, Seite 4 (IVW 2/2026)"
+   },
+   "beleg": [
+    {
+     "titel": "Agenturpreisliste Nr. 81",
+     "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Agenturpreisliste Nr. 80",
+     "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Straßberg und Winterlingen gehören zum Zollernalbkreis, liegen auf der Karte des Verlags aber im Feld Sigmaringen und nicht beim Zollern-Alb-Kurier."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 115316,
+  "verbreitet": 117447,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 81, Seite 4 (IVW 2/2026)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Agenturpreisliste Nr. 81",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/68b59943ca/agenturpreisliste_schwabischmedia_2027.pdf"
+  },
+  {
+   "titel": "Ortspreisliste 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://a.storyblok.com/f/293255839257592/x/3f425b8060/lokale_ortspreisliste_schwabischmedia_2027.pdf"
+  },
+  {
+   "titel": "Agenturpreisliste Nr. 80",
+   "gueltig_ab": "2026-11-03",
+   "url": "https://a.storyblok.com/f/293255839257592/x/047cb09559/agentur-pl-schwabisch-media-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Schwäbische_Zeitung",
+   "was": "Gründung, Geschichte, Lokalredaktionen"
+  },
+  {
+   "url": "https://www.mediasales.sv-gruppe.de/preislisten",
+   "was": "Preislisten 2026 und 2027"
+  },
+  {
+   "url": "https://schwaebisch-media.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Zeile"
+  }
+ ],
+ "notiz": "Laut den Preislisten Nr. 80 (gültig ab 3. November 2026) und Nr. 81 erscheint die gedruckte Zeitung Dienstag bis Sonntag, nur die Ostalb-Ausgaben kommen werktäglich. Die IVW führt für das 3. Quartal 2026 noch Montag bis Samstag. Die Grenzen der Ausgaben sind aus der Karte des Verlags auf die Gemeinden übertragen. Einzelne Orte auf einer Grenze sind bei der Ausgabe vermerkt.",
+ "ivw": ["1212"],
+ "ivw_notiz": "Die Gesamtauflage enthält auch die Titel mit eigenem Namen: Lindauer Zeitung, Aalener Nachrichten, Ipf- und Jagst-Zeitung, Gränzbote, Heuberger Bote, Trossinger Zeitung und Zollern-Alb-Kurier."
+}

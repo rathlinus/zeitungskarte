@@ -1,0 +1,153 @@
+{
+ "id": "westfaelischer-anzeiger",
+ "name": "Westfälischer Anzeiger",
+ "kuerzel": "WA",
+ "art": "hauptzeitung",
+ "verlag": "Westfälischer Anzeiger Verlagsgesellschaft mbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Hamm",
+  "ags": "05915000"
+ },
+ "website": "https://www.wa.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1822,
+ "geschichte": "Am 3. April 1822 als Kreis Hammsches Wochenblatt gegründet, seit 1850 mit dem Haupttitel Westfälischer Anzeiger. Seit dem 1. November 1949 erschien er gemeinsam mit dem Westfälischen Kurier als Westfälischer Anzeiger und Kurier.",
+ "ausgaben": [
+  {
+   "id": "hamm",
+   "name": "Hamm",
+   "kern": ["05915000"],
+   "beleg": [
+    {
+     "titel": "Verbreitungsgebiet Tageszeitungen Mediengruppe Westfälischer Anzeiger",
+     "url": "https://wa-mediengruppe.de/wp-content/uploads/2022/03/Verbreitungsgebiet_TZ_Logos_22_800px.png",
+     "art": "karte"
+    },
+    {
+     "titel": "ePaper Mediengruppe Westfälischer Anzeiger: Ausgaben",
+     "url": "https://epaper.wa.de/titles/",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet folgt der Karte der Mediengruppe von 2022, abgeglichen mit den Gemeindegrenzen."
+  },
+  {
+   "id": "boenen",
+   "name": "Bönen",
+   "kern": ["05978008"],
+   "beleg": [
+    {
+     "titel": "Verbreitungsgebiet Tageszeitungen Mediengruppe Westfälischer Anzeiger",
+     "url": "https://wa-mediengruppe.de/wp-content/uploads/2022/03/Verbreitungsgebiet_TZ_Logos_22_800px.png",
+     "art": "karte"
+    },
+    {
+     "titel": "ePaper Mediengruppe Westfälischer Anzeiger: Ausgaben",
+     "url": "https://epaper.wa.de/titles/",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "drensteinfurt",
+   "name": "Drensteinfurt",
+   "kern": ["05570016"],
+   "beleg": [
+    {
+     "titel": "Verbreitungsgebiet Tageszeitungen Mediengruppe Westfälischer Anzeiger",
+     "url": "https://wa-mediengruppe.de/wp-content/uploads/2022/03/Verbreitungsgebiet_TZ_Logos_22_800px.png",
+     "art": "karte"
+    },
+    {
+     "titel": "ePaper Mediengruppe Westfälischer Anzeiger: Ausgaben",
+     "url": "https://epaper.wa.de/titles/",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "werne",
+   "name": "Werne",
+   "kern": ["05978004", "05978040"],
+   "teile": [
+    {
+     "gemeinde": "05558004",
+     "teil": "Herbern"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Verbreitungsgebiet Tageszeitungen Mediengruppe Westfälischer Anzeiger",
+     "url": "https://wa-mediengruppe.de/wp-content/uploads/2022/03/Verbreitungsgebiet_TZ_Logos_22_800px.png",
+     "art": "karte"
+    },
+    {
+     "titel": "ePaper Mediengruppe Westfälischer Anzeiger: Ausgaben",
+     "url": "https://epaper.wa.de/titles/",
+     "art": "liste"
+    },
+    {
+     "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Westf%C3%A4lischer%20Anzeiger%22",
+     "art": "katalog"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Das Gebiet folgt der Karte der Mediengruppe von 2022, abgeglichen mit den Gemeindegrenzen. Die Karte zeigt ganz Bergkamen und von Ascheberg nur den Süden um Herbern. Die Zeitschriftendatenbank nennt die Ausgabe „Werner Volkszeitung, Zeitung für Bergkamen-Rünthe und Herbern“."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Verbreitungsgebiet Tageszeitungen Mediengruppe Westfälischer Anzeiger",
+   "gueltig_ab": "2022-03",
+   "url": "https://wa-mediengruppe.de/wp-content/uploads/2022/03/Verbreitungsgebiet_TZ_Logos_22_800px.png"
+  },
+  {
+   "titel": "Tageszeitungen der Mediengruppe Westfälischer Anzeiger",
+   "url": "https://wa-mediengruppe.de/medien/tageszeitungen/"
+  },
+  {
+   "titel": "ePaper der Mediengruppe Westfälischer Anzeiger: Ausgaben",
+   "url": "https://epaper.wa.de/titles/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Westf%C3%A4lischer_Anzeiger",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://www.wa.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.come-on.de/ueber-uns/",
+   "was": "Zugehörigkeit zur Ippen-Gruppe"
+  },
+  {
+   "url": "https://wa-mediengruppe.de/medien/tageszeitungen/",
+   "was": "Verbreitungskarte und Titel"
+  },
+  {
+   "url": "https://epaper.wa.de/titles/",
+   "was": "Ausgaben"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Westf%C3%A4lischer%20Anzeiger%22",
+   "was": "Ausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Eine aktuelle Preisliste ist nicht öffentlich. wa.de hat auch einen Lokalteil für Welver. Die Karte ordnet Welver dem Soester Anzeiger zu.",
+ "ivw": ["1873"]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "borkener-zeitung",
+ "name": "Borkener Zeitung",
+ "kuerzel": "BZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "westfaelische-nachrichten",
+  "text": "Überregionale Seiten von den Westfälischen Nachrichten (Aschendorff, Münster), Zeitungsgruppe Münsterland"
+ },
+ "verlag": "J. Mergelsberg GmbH & Co. KG",
+ "gruppe": "Mergelsberg",
+ "sitz": {
+  "ort": "Borken",
+  "ags": "05554012"
+ },
+ "website": "https://www.borkenerzeitung.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1867,
+ "geschichte": "Das Blatt entstand 1867 als wöchentliches Borkener Kreisblatt im Verlag Mergelsberg. Nach der Unterbrechung durch die NS-Zeit erscheint die Zeitung seit 1949 wieder selbstständig.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "340",
+   "kern": ["05554012", "05554028", "05554040", "05554044", "05554064"],
+   "auflage": {
+    "verkauft": 12834,
+    "verbreitet": 13084,
+    "gedruckt": 8645,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Tarif 2026",
+     "url": "https://www.borkenerzeitung.de/Uploads/pdf/bz-tarif-2026.pdf",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "titel": "Tarif 2026",
+     "url": "https://www.borkenerzeitung.de/Uploads/pdf/bz-tarif-2026.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 12834,
+  "verbreitet": 13084,
+  "gedruckt": 8645,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Tarif 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.borkenerzeitung.de/Uploads/pdf/bz-tarif-2026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.borkenerzeitung.de/verlag/impressum",
+   "was": "Verlag, Herkunft der überregionalen Seiten"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Borkener_Zeitung",
+   "was": "Geschichte"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  }
+ ],
+ "notiz": "Mediadaten für 2027 waren am 25. Dezember 2026 noch nicht online.",
+ "ivw": ["1019"]
+}

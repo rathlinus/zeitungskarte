@@ -1,0 +1,121 @@
+{
+ "id": "maerkische-oderzeitung",
+ "name": "Märkische Oderzeitung",
+ "kuerzel": "MOZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Überregionaler Teil aus der gemeinsamen Zentralredaktion der Neuen Pressegesellschaft, deren Berliner Redaktion Politik und Wirtschaft liefert."
+ },
+ "verlag": "Märkisches Medienhaus GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Frankfurt (Oder)",
+  "ags": "12053000"
+ },
+ "website": "https://www.moz.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1990,
+ "geschichte": "Die Zeitung erscheint seit dem 17. März 1990 unter diesem Namen. Sie ging aus dem \"Neuen Tag\" hervor, der seit 1952 die Zeitung der SED im Bezirk Frankfurt (Oder) war. Seit Ende 2012 gehört sie ganz der Neuen Pressegesellschaft.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "103084",
+   "kern": ["12053000", "12060005", "12060012", "12060020", "12060024", "12060034", "12060036", "12060045", "12060052", "12060068", "12060092", "12060100", "12060128", "12060149", "12060154", "12060161", "12060172", "12060176", "12060181", "12060185", "12060192", "12060198", "12060250", "12060269", "12060280", "12060296", "12061224", "12061308", "12064009", "12064029", "12064044", "12064053", "12064057", "12064061", "12064084", "12064125", "12064128", "12064130", "12064136", "12064153", "12064172", "12064190", "12064205", "12064222", "12064227", "12064266", "12064268", "12064274", "12064288", "12064290", "12064303", "12064317", "12064336", "12064340", "12064349", "12064365", "12064370", "12064371", "12064380", "12064388", "12064393", "12064408", "12064417", "12064420", "12064428", "12064448", "12064472", "12064480", "12064482", "12064484", "12064512", "12064538", "12064539", "12067024", "12067036", "12067040", "12067072", "12067076", "12067112", "12067120", "12067124", "12067137", "12067144", "12067173", "12067180", "12067201", "12067205", "12067237", "12067288", "12067292", "12067324", "12067336", "12067338", "12067357", "12067397", "12067408", "12067413", "12067426", "12067438", "12067440", "12067458", "12067469", "12067473", "12067481", "12067493", "12067508", "12067520", "12067528", "12067544", "12067552", "12073008", "12073097", "12073189", "12073309", "12073393", "12073440", "12073532", "12073565"],
+   "teile": [
+    {
+     "gemeinde": "12073645",
+     "teil": "Golm, Fredersdorf"
+    }
+   ],
+   "auflage": {
+    "verkauft": 38460,
+    "verbreitet": 39360,
+    "gedruckt": 36788,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+     "seite": 6,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet ist die Summe der acht Lokalausgaben. Sie tragen alle einen eigenen Untertitel und haben eigene Einträge: Barnim-Echo (Eberswalde und Bernau), Frankfurter Stadtbote, Märkisches Echo, Oder-Spree-Journal, Oderland-Echo, Spree-Journal und Uckermark-Anzeiger."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 38460,
+  "verbreitet": 39360,
+  "gedruckt": 36788,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Mediengruppe Brandenburg Nr. 03/2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf"
+  },
+  {
+   "titel": "Preisliste Mediengruppe Brandenburg Nr. 05/2025",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2025/09/25/9d7d7b84-f0a1-4022-b9ed-6e4f7204de39.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.moz.de/",
+   "was": "Ausgabenliste des E-Papers, erscheint aktuell"
+  },
+  {
+   "url": "https://www.moz.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://neue-pressegesellschaft.de/maerkisches-medienhaus/",
+   "was": "Verlag und Eigentümer"
+  },
+  {
+   "url": "https://media.neue-pressegesellschaft.de/brandenburg/tageszeitung-newsportal/",
+   "was": "Titelköpfe der Lokalausgaben (Abbildungen vom April 2025)"
+  },
+  {
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/06/16/67d62a4b-5a47-4589-b875-9445d4d4a022.pdf",
+   "was": "Lokalausgaben, Verbreitungskarte, Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%A4rkische_Oderzeitung",
+   "was": "Gründung, Geschichte, Eigentümer"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2025/neue-pressegesellschaft-richtet-redaktion-neu-aus",
+   "was": "Gemeinsame Verantwortung für den Mantel aller Zeitungen der Gruppe"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCdwest_Presse",
+   "was": "Berliner Redaktion liefert Politik und Wirtschaft"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die Preisliste bietet auch die Kombination Rand Berlin an (105902: Bernau, Strausberg und Spree-Journal).",
+ "ivw": ["2662"]
+}

@@ -1,0 +1,484 @@
+{
+ "id": "westdeutsche-allgemeine-zeitung",
+ "name": "Westdeutsche Allgemeine Zeitung",
+ "kuerzel": "WAZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "funke",
+  "text": "Überregionale Seiten in Zusammenarbeit mit der Funke Zentralredaktion"
+ },
+ "verlag": "Funke Medien NRW GmbH",
+ "gruppe": "Funke Mediengruppe",
+ "sitz": {
+  "ort": "Essen",
+  "ags": "05113000"
+ },
+ "website": "https://www.waz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1948,
+ "geschichte": "Am 3. April 1948 mit britischer Lizenz in Bochum gegründet. In den 1970er Jahren übernahm der Verlag die Mehrheit an NRZ, Westfalenpost und Westfälischer Rundschau, aus ihm entstand die heutige Funke Mediengruppe.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "essen",
+   "name": "Essen",
+   "belegung": "11TA0103",
+   "kern": ["05113000"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen WAZ und NRZ hier nur gemeinsam."
+  },
+  {
+   "id": "duisburg",
+   "name": "Duisburg",
+   "belegung": "11TA0101",
+   "kern": ["05112000"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen WAZ und NRZ hier nur gemeinsam."
+  },
+  {
+   "id": "muelheim",
+   "name": "Mülheim",
+   "belegung": "11TA0105",
+   "kern": ["05117000"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen WAZ und NRZ hier nur gemeinsam."
+  },
+  {
+   "id": "oberhausen",
+   "name": "Oberhausen",
+   "belegung": "11TA0106",
+   "kern": ["05119000"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen WAZ und NRZ hier nur gemeinsam."
+  },
+  {
+   "id": "moers",
+   "name": "Moers",
+   "belegung": "11TA0104",
+   "kern": ["05154020", "05154048", "05170020", "05170024", "05170028"],
+   "rand": ["05170004", "05170032", "05170040", "05170052"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    },
+    {
+     "url": "https://www.waz.de/lokales/moers-und-umland/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "IVW und Verlag zählen WAZ und NRZ hier nur gemeinsam. Die Karte zeigt für beide zusammen auch Rheinberg, Alpen, Sonsbeck und Xanten. Der Lokalteil der WAZ nennt nur Moers, Neukirchen-Vluyn, Kamp-Lintfort, Rheurdt und Issum, deshalb stehen die übrigen Orte als Randgebiet."
+  },
+  {
+   "id": "bottrop",
+   "name": "Bottrop",
+   "belegung": "11TA0122",
+   "kern": ["05512000"],
+   "auflage": {
+    "verkauft": 8329,
+    "verbreitet": 8445,
+    "gedruckt": 6166,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, FUNKE Medien NRW Bottrop 122 (WAZ)"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "gelsenkirchen",
+   "name": "Gelsenkirchen",
+   "belegung": "11TA0126",
+   "kern": ["05513000"],
+   "auflage": {
+    "verkauft": 12380,
+    "verbreitet": 12563,
+    "gedruckt": 10554,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, FUNKE Medien NRW Gelsenk. Ges 126 (WAZ)"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "gladbeck",
+   "name": "Gladbeck",
+   "belegung": "11TA0127",
+   "kern": ["05562014"],
+   "auflage": {
+    "verkauft": 4645,
+    "verbreitet": 4709,
+    "gedruckt": 3635,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, FUNKE Medien NRW Gladbeck 127 (WAZ)"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "recklinghausen",
+   "name": "Recklinghausen",
+   "belegung": "11TA0133",
+   "kern": ["05558036", "05562008", "05562016", "05562020", "05562024", "05562028", "05562032", "05562036"],
+   "auflage": {
+    "verkauft": 2510,
+    "verbreitet": 2550,
+    "gedruckt": 2692,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, FUNKE Medien NRW Recklinghsn 133 (WAZ)"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Das Gebiet folgt der Karte der Preisliste, abgeglichen mit den Gemeindegrenzen. Danach gehört auch Olfen dazu, obwohl kein Ortsname dort steht. Dorsten und Castrop-Rauxel liegen außerhalb."
+  },
+  {
+   "id": "velbert",
+   "name": "Velbert/Heiligenhaus",
+   "belegung": "11TA0107",
+   "kern": ["05158012", "05158032"],
+   "auflage": {
+    "verkauft": 4503,
+    "verbreitet": 4589,
+    "gedruckt": 3916,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, FUNKE Medien NRW Velbert/Hlgh 107 (WAZ)"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "bochum",
+   "name": "Bochum",
+   "belegung": "11TA0021",
+   "kern": ["05911000"],
+   "auflage": {
+    "verkauft": 24191,
+    "verbreitet": 24515,
+    "gedruckt": 19892,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, FUNKE Medien NRW Bochum Ges. 021 (WAZ)"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Einschließlich Wattenscheid."
+  },
+  {
+   "id": "herne",
+   "name": "Herne",
+   "belegung": "11TA0028",
+   "kern": ["05916000"],
+   "auflage": {
+    "verkauft": 8815,
+    "verbreitet": 8934,
+    "gedruckt": 7218,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, FUNKE Medien NRW Herne Ges. 028 (WAZ)"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 5,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Einschließlich Wanne-Eickel."
+  },
+  {
+   "id": "witten",
+   "name": "Witten",
+   "belegung": "11TA0136",
+   "kern": ["05954036"],
+   "auflage": {
+    "verkauft": 7355,
+    "verbreitet": 7433,
+    "gedruckt": 5855,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, FUNKE Medien NRW Witten 136 (WAZ)"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 5,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "hattingen",
+   "name": "Hattingen",
+   "belegung": "11TA0147",
+   "kern": ["05954016", "05954028"],
+   "auflage": {
+    "verkauft": 5302,
+    "verbreitet": 5365,
+    "gedruckt": 4035,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, FUNKE Medien NRW Hattingen 147 (WAZ)"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 5,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "dortmund",
+   "name": "Dortmund",
+   "belegung": "11TA0140",
+   "kern": ["05913000"],
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "IVW und Verlag zählen WAZ und WR hier nur gemeinsam. Den Lokalteil liefern die Ruhr Nachrichten."
+  },
+  {
+   "id": "castrop-rauxel",
+   "name": "Castrop-Rauxel",
+   "belegung": "11TA0124",
+   "kern": ["05562004"],
+   "auflage": {
+    "verkauft": 1564,
+    "verbreitet": 1605,
+    "gedruckt": 1450,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, FUNKE Medien NRW Castrop-R. 124 (WAZ)"
+   },
+   "beleg": [
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+     "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf",
+     "seite": 4,
+     "art": "tabelle"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Den Lokalteil liefern die Ruhr Nachrichten. Im Kopf steht auch „Westfälische Rundschau“."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "FUNKE Medien NRW Preisliste Nr. 51b",
+   "gueltig_ab": "2026-07-01",
+   "url": "https://bcn.group/fileadmin/Assets/08_Allgemein/pdf/Mediadaten_2026/Ratecards_Regional_2026/NRW_Zeitungen_Preisliste_2026_BCN.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Westdeutsche_Allgemeine_Zeitung",
+   "was": "Gründung, Geschichte, Lokalausgaben"
+  },
+  {
+   "url": "https://www.waz.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.waz.de/",
+   "was": "Lokalteile"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Westdeutsche%20Allgemeine%22",
+   "was": "Ausgaben"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22WAZ%20am%20Sonntag%22",
+   "was": "Sonntagsausgabe als E-Paper seit 2024"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Für 2027 lag am 25.12.2026 noch keine Preisliste vor.",
+ "ivw": ["1343"],
+ "ivw_notiz": "Die IVW weist WAZ, NRZ, WP, WR und IKZ nur in der gemeinsamen Gesamtausgabe 850 und nach örtlichen Belegungen aus, nicht nach Titeln."
+}

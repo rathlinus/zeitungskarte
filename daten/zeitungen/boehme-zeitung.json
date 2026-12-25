@@ -1,0 +1,81 @@
+{
+ "id": "boehme-zeitung",
+ "name": "Böhme-Zeitung",
+ "kuerzel": "BZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Mundschenk Nachrichtengesellschaft GmbH & Co. KG",
+ "gruppe": "Mundschenk",
+ "sitz": {
+  "ort": "Soltau",
+  "ags": "03358021"
+ },
+ "website": "https://www.boehme-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1864,
+ "geschichte": "Die erste Ausgabe erschien am 19. Oktober 1864. Herausgeber ist die Familie Mundschenk in fünfter Generation.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03358002", "03358016", "03358017", "03358019", "03358021", "03358023"],
+   "auflage": {
+    "verkauft": 6451,
+    "verbreitet": 7075,
+    "gedruckt": 5474,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Boehme-Zeitung Orte",
+     "url": "https://www.boehme-zeitung.de/orte/",
+     "seite": 1,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Verlag nennt diese sechs Orte auf seiner Website als Gebiet der gedruckten Zeitung. In Walsrode, Bad Fallingbostel, Bomlitz und Dorfmark bietet er nur das Digital-Abo an."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6451,
+  "verbreitet": 7075,
+  "gedruckt": 5474,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Webseite Zeitung im Heidekreis",
+   "url": "https://www.boehme-zeitung.de/orte/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/B%C3%B6hme-Zeitung",
+   "was": "Gründungsjahr, Geschichte und Mantel"
+  },
+  {
+   "url": "https://www.boehme-zeitung.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.boehme-zeitung.de/print/",
+   "was": "Erscheinungsweise"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Eine aktuelle Preisliste ist nicht online. Die neueste gefundene Nummer ist 60 vom März 2025, abrufbar war sie nicht.",
+ "ivw": ["1268"]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "hohenzollerische-zeitung",
+ "name": "Hohenzollerische Zeitung",
+ "kuerzel": "HZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "suedwest-presse",
+ "mantel": {
+  "von": "suedwest-presse",
+  "text": "Überregionale Seiten von der Südwest Presse in Ulm"
+ },
+ "verlag": "SÜDWEST PRESSE Neckar-Alb GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Hechingen",
+  "ags": "08417031"
+ },
+ "website": "https://www.swp.de/lokales/hechingen/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1949,
+ "geschichte": "Die Zeitschriftendatenbank verzeichnet die Hohenzollerische Zeitung ab 1949. Sie erscheint als Ausgabe der Südwest Presse.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Hohenzollerische Zeitung",
+   "belegung": "7",
+   "kern": ["08417008", "08417013", "08417023", "08417025", "08417031", "08417036", "08417051"],
+   "beleg": [
+    {
+     "titel": "Neckar-Alb 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Südwest Presse Gesamt und Teilausgaben 2027",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Hechingen",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Verlag zeigt nur das gemeinsame Gebiet mit der Ausgabe Südwest Presse Zollernalbkreis, den ganzen Landkreis. Die Zeitung nennt sich im Untertitel „Tageszeitung für den Mittelbereich Hechingen“. Dessen sieben Gemeinden sind hier eingetragen."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Südwest Presse Neckar-Alb, Preisliste Nr. 77",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/5210845c-b39a-42e8-a7b4-4458207cc9f3.pdf"
+  },
+  {
+   "titel": "Partnerverbund Gesamt- und Teilbelegung, Preisliste Nr. 65",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/22/f0f994d6-6d68-4925-ba74-a4df72368087.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.swp.de/",
+   "was": "aktuelle Ausgabenliste"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCdwest_Presse",
+   "was": "Eigentümer, Geschichte, Verbund"
+  },
+  {
+   "url": "https://www.swp.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3Dhohenzollerische+and+tit%3Dzeitung",
+   "was": "Titelgeschichte und Untertitel (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hechingen",
+   "was": "Gemeinden im Mittelbereich Hechingen"
+  }
+ ],
+ "notiz": "Gemeinsame Auflage mit der Ausgabe Zollernalbkreis: 7.232 verkaufte Exemplare (IVW II/2026, Preisliste Nr. 65, Seite 5).",
+ "ivw": ["12920"],
+ "ivw_notiz": "Die IVW meldet die Zeitung nur zusammen mit der Ausgabe Südwest Presse Zollernalbkreis."
+}

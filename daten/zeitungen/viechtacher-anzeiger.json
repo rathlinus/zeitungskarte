@@ -1,0 +1,92 @@
+{
+ "id": "viechtacher-anzeiger",
+ "name": "Viechtacher Anzeiger",
+ "art": "kopfblatt",
+ "gehoert_zu": "straubinger-tagblatt",
+ "mantel": {
+  "von": "straubinger-tagblatt",
+  "text": "Lokalausgabe mit dem Mantel des Straubinger Tagblatts"
+ },
+ "verlag": "Cl. Attenkofer'sche Buch- und Kunstdruckerei Verlagsbuchhandlung Straubing KG",
+ "gruppe": "Mediengruppe Attenkofer",
+ "sitz": {
+  "ort": "Viechtach",
+  "ags": "09276144"
+ },
+ "website": "https://www.idowa.de/regionen/viechtach/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 2015,
+ "geschichte": "Der Viechtacher Anzeiger erschien nach Angabe des Verlags zum ersten Mal am 1. Dezember 2015 als Ausgabe der Mediengruppe Attenkofer für den Altlandkreis Viechtach.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "106",
+   "kern": ["09276111", "09276113", "09276118", "09276120", "09276122", "09276123", "09276128", "09276134", "09276135", "09276142", "09276143", "09276144", "09276146"],
+   "beleg": [
+    {
+     "titel": "Mediadaten Region SR/LA 2027",
+     "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf",
+     "seite": 26,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelseite viechtacher-anzeiger Verbreitungsgebiet",
+     "url": "https://www.mediengruppe-attenkofer.de/viechtacher-anzeiger/",
+     "seite": 1,
+     "art": "text"
+    },
+    {
+     "titel": "Preisliste Nr. 22 Anzeigenblaetter aktuell",
+     "url": "https://web.archive.org/web/20111021035538id_/http://www.idowa.de:80/abo/mediadaten/download/index/dow/445.html",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte der Mediadaten 2027 wurde als Vektorgrafik mit den Gemeindegrenzen abgeglichen; maßgeblich ist, in welchem nummerierten Gebiet der Ortspunkt des Hauptorts liegt. Das Gebiet 106 gilt laut Mediadaten für „Kötztinger Zeitung mit Viechtacher Anzeiger“. Der Verlag nennt für den Viechtacher Anzeiger „Stadt Viechtach und westlicher Landkreis Regen (Altlandkreis Viechtach)“. Das passt zu den Gemeinden des Landkreises Regen in diesem Gebiet; das frühere Anzeigenblatt „Viechtach aktuell“ hatte 2012 dieselben Grenzen. Bodenmais und Bischofsmais liegen mit dem Hauptort außerhalb."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Region SR/LA 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf"
+  },
+  {
+   "titel": "Mediadaten Region SR/LA 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://markt.idowa.de/mediadaten/download/2026/01/22/mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 66",
+   "gueltig_ab": "2016-01-01",
+   "url": "https://web.archive.org/web/20160412104741id_/http://markt.idowa.de/mediadaten/download/2015/10/02/mediadaten-2016-zeitung.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf",
+   "was": "Verbreitungskarte, Ausgabennummern, Verlage, Erscheinungsweise, Format"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/viechtacher-anzeiger/",
+   "was": "Erstausgabe und Beschreibung des Verbreitungsgebiets"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/impressum/",
+   "was": "Verlag"
+  }
+ ],
+ "ivw": ["1555"],
+ "ivw_notiz": "Die IVW und die Mediadaten weisen den Titel nur zusammen mit der Kötztinger Zeitung aus. Die gemeldete Auflage steht dort."
+}

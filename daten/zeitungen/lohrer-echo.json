@@ -1,0 +1,66 @@
+{
+ "id": "lohrer-echo",
+ "name": "Lohrer Echo",
+ "art": "kopfblatt",
+ "gehoert_zu": "main-echo",
+ "mantel": {
+  "von": "main-echo",
+  "text": "Überregionaler Teil vom Main-Echo"
+ },
+ "verlag": "Verlag und Druckerei Main-Echo GmbH & Co. KG",
+ "gruppe": "Main-Echo",
+ "sitz": {
+  "ort": "Lohr am Main",
+  "ags": "09677155"
+ },
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Zeitung ist seit 1948 als Ausgabe des Main-Echo für Lohr und Umgebung nachgewiesen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Lohr",
+   "belegung": "8",
+   "kern": ["06435008", "09677116", "09677122", "09677128", "09677129", "09677131", "09677155", "09677159", "09677164", "09677165", "09677166", "09677169", "09677170", "09677172", "09677177", "09677186", "09677200"],
+   "rand": ["09677133"],
+   "beleg": [
+    {
+     "titel": "Main-Echo Anzeigenpreisliste Nr. 72",
+     "url": "https://www.main-echo.de/pdf/mediadaten.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt runde Farbflächen mit Ortspunkten. Der Punkt von Gräfendorf liegt knapp außerhalb der Fläche, der Westen der Gemeinde darin. Sie steht deshalb als Randgebiet. Die Grenze zur Ausgabe Marktheidenfeld steht als feine Linie in der Karte."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Main-Echo, Anzeigenpreisliste Nr. 72",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.main-echo.de/pdf/mediadaten.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Main-Echo",
+   "was": "Verlag, Gründung, Ausgaben"
+  },
+  {
+   "url": "https://d-nb.info/017727642",
+   "was": "Nachweis seit 1948"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Die Preisliste nennt für Lohr und Marktheidenfeld zusammen 5.343 verkaufte Exemplare (4. Quartal 2024).",
+ "ivw": ["13300"],
+ "ivw_notiz": "Die IVW meldet Lohrer Echo und Main-Echo Marktheidenfeld zusammen: 4.823 verkaufte Exemplare im 3. Quartal 2026."
+}

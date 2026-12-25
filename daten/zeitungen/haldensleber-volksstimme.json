@@ -1,0 +1,124 @@
+{
+ "id": "haldensleber-volksstimme",
+ "name": "Haldensleber Volksstimme",
+ "art": "lokalausgabe",
+ "gehoert_zu": "volksstimme",
+ "mantel": {
+  "von": "volksstimme",
+  "text": "Mantel der Volksstimme aus Barleben, Politik und Wirtschaft mit Inhalten der Neuen Berliner Redaktionsgesellschaft (NBR)"
+ },
+ "verlag": "Mitteldeutsche Verlags- und Druckhaus GmbH",
+ "gruppe": "Bauer Media Group / Mediengruppe Mitteldeutschland",
+ "sitz": {
+  "ort": "Haldensleben",
+  "ags": "15083270"
+ },
+ "website": "https://www.volksstimme.de/lokal/haldensleben",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der 1890 in Magdeburg gegründeten Volksstimme, die seit 1991 zur Bauer Media Group gehört. Der Lokalteil hieß 2010 „Haldensleber Rundschau“.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100244",
+   "kern": ["15083020", "15083060", "15083115", "15083125", "15083205", "15083230", "15083270", "15083323", "15083411", "15083557"],
+   "teile": [
+    {
+     "gemeinde": "15083298",
+     "teil": "Ackendorf, Bebertal, Bornstedt, Groß Santersleben, Nordgermersleben, Rottmersleben, Schackensleben"
+    },
+    {
+     "gemeinde": "15083390",
+     "teil": "Vahldorf"
+    }
+   ],
+   "auflage": {
+    "gedruckt": 6050,
+    "stand": "2025",
+    "quelle": "Mediadaten 2025, Seite 35: Beilagenauflage Print, Montag bis Freitag"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2025 Sachsen-Anhalt (wiederhergestellte Archivkopie)",
+     "url": "https://web.archive.org/web/20250709115620id_/https://www.media-mitteldeutschland.de/uploads/J0aPOUxP/Media-Daten-MM-Sachsen-Anhalt-2025.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Nr. 1c 2024",
+     "url": "https://web.archive.org/web/20240622033805id_/https://www.media-mitteldeutschland.de/uploads/fpOH8GJS/Preisliste-Nr-1c__ab08_06_2024__KLEIN.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.volksstimme.de/sachsen-anhalt/das-verbreitungsgebiet-der-volksstimme-387714",
+     "art": "text"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Kreis_Haldensleben",
+     "art": "text"
+    },
+    {
+     "url": "https://www.volksstimme.de/lokal/haldensleben/sieg-fur-bebertal-im-dorfwettbewerb-3266650",
+     "art": "text"
+    },
+    {
+     "url": "https://www.volksstimme.de/lokal/haldensleben/calvorde-mochte-naherholungsgebiet-grieps-wieder-beleben-3168162",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags zeigt nur die Belegung Haldensleben/Wolmirstedt mit genauer Außengrenze. Die Aufteilung im Inneren folgt der Aussage des Verlags, dass die Ausgaben den früheren und heutigen Landkreisen folgen: Haldensleben umfasst den früheren Kreis Haldensleben. Oebisfelde gehörte bis 1994 zum Kreis Klötze, liegt auf der Karte aber in dieser Belegung. Die Website hat für Oebisfelde einen eigenen Lokalteil. Westheide gehörte zum Kreis Haldensleben und steht deshalb hier. Heute bildet die Gemeinde mit Orten des Wolmirstedter Raums eine Verbandsgemeinde, über sie wird auch im Lokalteil Wolmirstedt berichtet. Welche Ausgabe dort zugestellt wird, gibt der Verlag nicht an."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2025 Sachsen-Anhalt (wiederhergestellte Archivkopie)",
+   "gueltig_ab": "2025-01-01",
+   "url": "https://web.archive.org/web/20250709115620id_/https://www.media-mitteldeutschland.de/uploads/J0aPOUxP/Media-Daten-MM-Sachsen-Anhalt-2025.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 1c",
+   "gueltig_ab": "2024-06-08",
+   "url": "https://web.archive.org/web/20240622033805id_/https://www.media-mitteldeutschland.de/uploads/fpOH8GJS/Preisliste-Nr-1c__ab08_06_2024__KLEIN.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.volksstimme.de/dashboard.act",
+   "was": "Erscheint aktuell (Ausgabe vom 24.12.2026)"
+  },
+  {
+   "url": "https://www.volksstimme.de/general/kontakt-1111909",
+   "was": "Lokalausgaben und zuständige Lokalredaktionen, Verlag"
+  },
+  {
+   "url": "https://www.volksstimme.de/sachsen-anhalt/das-verbreitungsgebiet-der-volksstimme-387714",
+   "was": "18 Lokalausgaben und ihre Lokalteil-Titel (2010)"
+  },
+  {
+   "url": "https://taz.de/Die-Volksstimme-in-Sachsen-Anhalt/!6202696/",
+   "was": "18 Lokalausgaben, Eigentümer (August 2026)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2024/volksstimme-und-mitteldeutsche-zeitung-sind-mantelpartner-der-neuen-berliner-redaktionsgesellschaft",
+   "was": "Überregionale Inhalte von der NBR seit Juli 2024"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Volksstimme",
+   "was": "Gründungsjahr, Geschichte"
+  }
+ ],
+ "notiz": "Neuere Preislisten verschickt der Verlag nur auf Anfrage.",
+ "ivw": ["12658"],
+ "ivw_notiz": "Die IVW weist die Belegung „Volksstimme Haldensleben/Wolmirstedt“ nur zusammen mit der Ausgabe Wolmirstedt aus: 10.465 verkaufte und 11.259 verbreitete Exemplare im 3. Quartal 2026, Montag bis Samstag."
+}

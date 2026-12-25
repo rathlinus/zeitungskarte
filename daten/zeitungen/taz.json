@@ -1,0 +1,54 @@
+{
+ "id": "taz",
+ "name": "taz, die tageszeitung",
+ "weitere_namen": ["die tageszeitung"],
+ "kuerzel": "taz",
+ "art": "ueberregional",
+ "verlag": "taz Verlags- und Vertriebs GmbH",
+ "gruppe": "taz Verlagsgenossenschaft",
+ "sitz": {
+  "ort": "Berlin",
+  "ags": "11000000"
+ },
+ "website": "https://taz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag, gedruckt nur samstags",
+  "nur_epaper": ["Mo", "Di", "Mi", "Do", "Fr"]
+ },
+ "gegruendet": 1978,
+ "geschichte": "Die taz wurde 1978 in West-Berlin gegründet und erscheint seit dem 17. April 1979 täglich. Seit Ende 1992 gibt sie eine Genossenschaft heraus. Die letzte gedruckte Werktagsausgabe erschien am 17. Oktober 2025.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "bundesweit": true,
+   "beleg": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Die_Tageszeitung",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Laut Wikipedia ist die Zeitung bundesweit erhältlich. Die Regionalteile für Berlin und den Norden stehen seit Oktober 2025 im E-Paper gemeinsam in jeder Ausgabe, getrennte Regionalausgaben gibt es dort nicht mehr."
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Die_Tageszeitung",
+   "was": "Gründung, Genossenschaft, Regionalteile"
+  },
+  {
+   "url": "https://www.newsroom.de/news/aktuelle-meldungen/vermischtes-3/taz-verabschiedet-sich-von-der-gedruckten-werktagsausgabe-975728/",
+   "was": "Ende der gedruckten Werktagsausgabe"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Verlag und Auflage"
+  }
+ ],
+ "notiz": "Montags bis freitags gibt es nur das E-Paper.",
+ "ivw": ["12572"],
+ "ivw_notiz": "Die IVW führt nur noch die wochentaz (samstags), als Wochenzeitung."
+}

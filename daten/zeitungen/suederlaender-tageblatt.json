@@ -1,0 +1,113 @@
+{
+ "id": "suederlaender-tageblatt",
+ "name": "Süderländer Tageblatt",
+ "kuerzel": "ST",
+ "art": "kopfblatt",
+ "gehoert_zu": "luedenscheider-nachrichten",
+ "mantel": {
+  "von": "westfaelischer-anzeiger",
+  "text": "Überregionale Seiten des Westfälischen Anzeigers aus Hamm"
+ },
+ "verlag": "Märkischer Zeitungsverlag GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Plettenberg",
+  "ags": "05962052"
+ },
+ "website": "https://www.come-on.de/lennetal/plettenberg/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1880,
+ "geschichte": "1880 als Plettenberger Bote gegründet, seit 1913 täglich als Süderländer Tageblatt. Die Zeitung erschien bis Ende 2016 im Verlag der Familie Hundt und gehört seit 2017 zum Märkischen Zeitungsverlag.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["05962020", "05962052"],
+   "teile": [
+    {
+     "gemeinde": "05962048",
+     "teil": "Affeln, Altenaffeln"
+    },
+    {
+     "gemeinde": "05966012",
+     "teil": "Rönkhausen"
+    },
+    {
+     "gemeinde": "05966004",
+     "teil": "Hülschotten, Lichtringhausen"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Verbreitungsgebiet Tageszeitungen Mediengruppe Westfälischer Anzeiger",
+     "url": "https://wa-mediengruppe.de/wp-content/uploads/2022/03/Verbreitungsgebiet_TZ_Logos_22_800px.png",
+     "art": "karte"
+    },
+    {
+     "titel": "ePaper Mediengruppe Westfälischer Anzeiger: Ausgaben",
+     "url": "https://epaper.wa.de/titles/",
+     "art": "liste"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/S%C3%BCderl%C3%A4nder_Tageblatt",
+     "art": "artikel"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte der Mediengruppe zeigt für alle sechs Zeitungen zusammen den südlichen Märkischen Kreis mit Balve. Die einzelnen Orte in Neuenrade und im Kreis Olpe nennt nur Wikipedia, die Karte des Verlags endet an der Kreisgrenze."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Verbreitungsgebiet Tageszeitungen Mediengruppe Westfälischer Anzeiger",
+   "gueltig_ab": "2022-03",
+   "url": "https://wa-mediengruppe.de/wp-content/uploads/2022/03/Verbreitungsgebiet_TZ_Logos_22_800px.png"
+  },
+  {
+   "titel": "Tageszeitungen der Mediengruppe Westfälischer Anzeiger",
+   "url": "https://wa-mediengruppe.de/medien/tageszeitungen/"
+  },
+  {
+   "titel": "ePaper der Mediengruppe Westfälischer Anzeiger: Ausgaben",
+   "url": "https://epaper.wa.de/titles/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCderl%C3%A4nder_Tageblatt",
+   "was": "Gründung, Geschichte, Verbreitungsgebiet"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/L%C3%BCdenscheider_Nachrichten",
+   "was": "Seit 2017 beim Märkischen Zeitungsverlag"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22S%C3%BCderl%C3%A4nder%20Tageblatt%22",
+   "was": "Titel"
+  },
+  {
+   "url": "https://www.come-on.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://wa-mediengruppe.de/medien/tageszeitungen/",
+   "was": "Verbreitungskarte und Titel"
+  },
+  {
+   "url": "https://epaper.wa.de/titles/",
+   "was": "Ausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Eine aktuelle Preisliste ist nicht öffentlich.",
+ "ivw": ["1207"],
+ "ivw_notiz": "Die IVW weist die sechs Zeitungen im Märkischen Kreis nur gemeinsam aus (WIRA Märkischer Kreis)."
+}

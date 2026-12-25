@@ -1,0 +1,88 @@
+{
+ "id": "remscheider-general-anzeiger",
+ "name": "Remscheider General-Anzeiger",
+ "kuerzel": "RGA",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack), seit November 2023"
+ },
+ "verlag": "Remscheider Medienhaus GmbH & Co. KG",
+ "gruppe": "B. Boll Mediengruppe",
+ "sitz": {
+  "ort": "Remscheid",
+  "ags": "05120000"
+ },
+ "website": "https://www.rga.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1889,
+ "geschichte": "Die Zeitung erschien erstmals am 26. Oktober 1889 und wurde bis 2011 im Verlag J. F. Ziegler herausgegeben. Seit 2011 gehören Titel und Verlagsrechte zum Medienhaus B. Boll in Solingen, am Verlag sind auch die Westdeutsche Zeitung und die Rheinische Post mit je 20 Prozent beteiligt.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Remscheider General-Anzeiger",
+   "belegung": "RGA",
+   "kern": ["05120000", "05374016", "05374036"],
+   "beleg": [
+    {
+     "titel": "Remscheider General-Anzeiger Preisliste 2027",
+     "url": "https://b.boll-mediengruppe.de/wp-content/uploads/2026/12/Preisliste_RGA_neues-Layout-2027_A5-quer-11.pdf",
+     "seite": 8,
+     "art": "karte"
+    },
+    {
+     "titel": "Remscheider General-Anzeiger Preisliste 2027",
+     "url": "https://b.boll-mediengruppe.de/wp-content/uploads/2026/12/Preisliste_RGA_neues-Layout-2027_A5-quer-11.pdf",
+     "seite": 7,
+     "art": "auflage"
+    },
+    {
+     "url": "https://b.boll-mediengruppe.de/unsere-medien/tageszeitungen/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zeigt als Gebiet des Remscheider General-Anzeigers auch Wermelskirchen und Burscheid. Dort erscheint er als Wermelskirchener General-Anzeiger, der eine eigene Datei hat. Die Belegung Radevormwald/Hückeswagen (RH, ZIS 102111) steht noch in der Preisliste 2026, in der Preisliste 2027 nicht mehr."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9470,
+  "verbreitet": 10211,
+  "gedruckt": 7985,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Remscheider General-Anzeiger Preisliste 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://b.boll-mediengruppe.de/wp-content/uploads/2026/12/Preisliste_RGA_neues-Layout-2027_A5-quer-11.pdf"
+  },
+  {
+   "titel": "Remscheider General-Anzeiger Preisliste Nr. 74",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://b.boll-mediengruppe.de/wp-content/uploads/2026/10/preisliste_rga_nr74_2026_neu_okt.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Remscheider_General-Anzeiger",
+   "was": "Gründung, Geschichte, Beteiligungen, Format, Mantel"
+  },
+  {
+   "url": "https://b.boll-mediengruppe.de/ueber-die-b-boll-mediengruppe/unsere-geschichte/",
+   "was": "Gründungsjahr 1889, Übernahme 2011, Kooperation mit dem RND seit November 2023"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026, erscheint montags bis samstags"
+  }
+ ],
+ "ivw": ["1260"],
+ "ivw_notiz": "Die IVW-Zahl enthält den Wermelskirchener General-Anzeiger (2.157 verkaufte Exemplare)."
+}

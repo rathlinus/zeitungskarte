@@ -1,0 +1,88 @@
+{
+ "id": "aichacher-zeitung",
+ "name": "Aichacher Zeitung",
+ "kuerzel": "AZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "donaukurier",
+ "mantel": {
+  "von": "donaukurier",
+  "text": "Mantel vom Donaukurier"
+ },
+ "verlag": "Donaukurier GmbH",
+ "gruppe": "Mediengruppe Bayern",
+ "sitz": {
+  "ort": "Aichach",
+  "ags": "09771113"
+ },
+ "website": "https://www.donaukurier.de/lokales/landkreis-aichach-friedberg",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1865,
+ "geschichte": "Die Zeitung ging aus dem Amtsblatt für das Bezirksamt Aichach hervor, das seit dem 1. Januar 1865 erschien. Seit Anfang 2024 gehört sie zum Donaukurier und damit zur Mediengruppe Bayern, vorher zu Mayer & Söhne in Aichach.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "07",
+   "kern": ["09174111", "09174147", "09771111", "09771112", "09771113", "09771114", "09771122", "09771140", "09771141", "09771144", "09771149", "09771155", "09771156", "09771158", "09771162", "09771165", "09771176"],
+   "auflage": {
+    "verbreitet": 5413,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 67, Seite 6"
+   },
+   "beleg": [
+    {
+     "titel": "Donaukurier Preisliste Nr. 67",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PL_DK_Nr67_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Donaukurier Preisliste Nr. 67",
+     "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PL_DK_Nr67_2027.pdf",
+     "seite": 6,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Todtenweis, Eurasburg und Friedberg liegen auf der Karte außerhalb des Gebiets."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 5413,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 67, Seite 6"
+ },
+ "mediadaten": [
+  {
+   "titel": "Donaukurier, Preisliste Nr. 67",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PL_DK_Nr67_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.donaukurier.de/service/zeitungstitel/aichacher-zeitung",
+   "was": "Seit Anfang 2024 Teil des Donaukuriers"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Aichacher_Zeitung",
+   "was": "Geschichte, Format, Mantel"
+  },
+  {
+   "url": "https://d-nb.info/017801494",
+   "was": "Titelgeschichte"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Als Verlag nennen Preisliste und IVW die Donaukurier GmbH. Wikipedia und die Zeitschriftendatenbank führen eine Aichacher Zeitung GmbH.",
+ "ivw": ["1385"],
+ "ivw_notiz": "Gemeldet als Aichacher Zeitung 07 innerhalb der Donaukurier-Gesamtausgabe."
+}

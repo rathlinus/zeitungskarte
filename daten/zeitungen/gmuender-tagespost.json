@@ -1,0 +1,87 @@
+{
+ "id": "gmuender-tagespost",
+ "name": "Gmünder Tagespost",
+ "kuerzel": "GT",
+ "art": "kopfblatt",
+ "gehoert_zu": "schwaebische-post",
+ "mantel": {
+  "von": "suedwest-presse",
+  "text": "Überregionale Seiten der Südwest Presse in Ulm"
+ },
+ "verlag": "SDZ Druck und Medien GmbH",
+ "gruppe": "SDZ Mediengruppe",
+ "sitz": {
+  "ort": "Schwäbisch Gmünd",
+  "ags": "08136065"
+ },
+ "website": "https://www.gmuender-tagespost.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1959,
+ "geschichte": "Die Gmünder Tagespost wurde 1959 vom Verlag der Schwäbischen Post in Aalen gegründet.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100668",
+   "kern": ["08117053", "08119001", "08136007", "08136009", "08136015", "08136020", "08136024", "08136027", "08136028", "08136029", "08136034", "08136040", "08136042", "08136043", "08136044", "08136061", "08136062", "08136065", "08136066", "08136070", "08136079"],
+   "teile": [
+    {
+     "gemeinde": "08117026",
+     "teil": "Maitis"
+    }
+   ],
+   "auflage": {
+    "verkauft": 9366,
+    "verbreitet": 9442,
+    "gedruckt": 6240,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, ZIS 100668"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Nr. 72 Schwäbische Post/Gmünder Tagespost 2027",
+     "url": "https://www.sdz-medien.de/wp-content/uploads/2026/12/SPGT_Mediadaten_2027.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 9607,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten Nr. 72, Seite 4"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nr. 72 Schwäbische Post/Gmünder Tagespost 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.sdz-medien.de/wp-content/uploads/2026/12/SPGT_Mediadaten_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.sdz-medien.de/mediadaten/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://www.sdz-medien.de/historie/",
+   "was": "Gründung 1948 und 1959"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Schw%C3%A4bische_Post",
+   "was": "Geschichte, Mantel der Südwest Presse"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Gm%C3%BCnder_Tagespost",
+   "was": "Verbreitungsgebiet mit Wäschenbeuren, Maitis und Alfdorf"
+  }
+ ],
+ "ivw": ["1282"]
+}

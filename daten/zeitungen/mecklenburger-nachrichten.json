@@ -1,0 +1,99 @@
+{
+ "id": "mecklenburger-nachrichten",
+ "name": "Mecklenburger Nachrichten",
+ "art": "lokalausgabe",
+ "gehoert_zu": "luebecker-nachrichten",
+ "mantel": {
+  "von": "luebecker-nachrichten",
+  "text": "Mantel der Lübecker Nachrichten mit überregionalen Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Lübecker Nachrichten GmbH",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Grevesmühlen",
+  "ags": "13074026"
+ },
+ "website": "https://www.ln-online.de/themen/mecklenburg-vorpommern/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Sonntag, nur als E-Paper",
+  "nur_epaper": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
+ },
+ "geschichte": "Lokalausgabe der Lübecker Nachrichten für Nordwestmecklenburg. Seit dem 1. Januar 2009 macht eine gemeinsame Lokalredaktion mit der Ostsee-Zeitung die Lokalseiten.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Ausgabe Mecklenburg",
+   "kern": ["13074001", "13074003", "13074005", "13074008", "13074010", "13074012", "13074013", "13074014", "13074015", "13074016", "13074017", "13074018", "13074019", "13074020", "13074021", "13074022", "13074024", "13074025", "13074026", "13074027", "13074028", "13074030", "13074032", "13074033", "13074034", "13074035", "13074037", "13074038", "13074039", "13074040", "13074042", "13074043", "13074049", "13074050", "13074052", "13074053", "13074054", "13074061", "13074062", "13074064", "13074065", "13074066", "13074067", "13074068", "13074069", "13074070", "13074071", "13074072", "13074073", "13074074", "13074076", "13074077", "13074078", "13074079", "13074080", "13074081", "13074085", "13074087", "13074088", "13074089", "13074092", "13074093", "13074094"],
+   "teile": [
+    {
+     "gemeinde": "13074002",
+     "teil": "Niendorf, Wendisch Rambow, Hoppenrade, Fichtenhusen"
+    },
+    {
+     "gemeinde": "13074044",
+     "teil": "Gagzow, Hof Redentin"
+    },
+    {
+     "gemeinde": "13074047",
+     "teil": "Triwalk"
+    },
+    {
+     "gemeinde": "13074048",
+     "teil": "Rugensee"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Lübecker Nachrichten Karte Gesamt",
+     "url": "https://ln.2027.mediadaten.online/wp-content/uploads/sites/7/2023/11/karte-ln-gesamt.svg",
+     "art": "karte"
+    },
+    {
+     "titel": "Lübecker Nachrichten Beilagen Preise und Auflagen 2027",
+     "url": "https://ln.2027.mediadaten.online/beilagen-tageszeitung/",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags für 2027 zeigt das Gebiet als „Nordwestmecklenburg“. Der Ostrand bei Wismar ist dort vereinfacht. Das Gebiet gilt für die Berichterstattung und das E-Paper, gedruckte Exemplare weist der Verlag hier nicht mehr aus."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 200,
+  "stand": "2027",
+  "beleg": "Prospektbeilagen 2027: 200 E-Paper, keine gedruckten Exemplare"
+ },
+ "mediadaten": [
+  {
+   "titel": "Prospektbeilagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ln.2027.mediadaten.online/beilagen-tageszeitung/"
+  },
+  {
+   "titel": "Verbreitungskarte 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://ln.2027.mediadaten.online/wp-content/uploads/sites/7/2023/11/karte-ln-gesamt.svg"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.ln-online.de/ausgaben/",
+   "was": "Ausgabe Mecklenburg vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://ln.2027.mediadaten.online/beilagen-tageszeitung/",
+   "was": "Auflage 2027, nur E-Paper"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Lübecker_Nachrichten",
+   "was": "Gemeinsame Lokalredaktion, Erscheinungstage"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1047332906",
+   "was": "Titel der Lokalausgabe"
+  }
+ ],
+ "notiz": "Unter den buchbaren Anzeigenausgaben 2027 steht die Ausgabe nicht mehr, wohl aber bei den Beilagen und als E-Paper. Das Gründungsjahr der Lokalausgabe und das Ende der gedruckten Ausgabe wurden nicht gefunden.",
+ "ivw_notiz": "In der IVW nicht mehr einzeln ausgewiesen."
+}

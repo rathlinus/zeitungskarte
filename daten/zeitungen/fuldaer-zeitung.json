@@ -1,0 +1,84 @@
+{
+ "id": "fuldaer-zeitung",
+ "name": "Fuldaer Zeitung",
+ "kuerzel": "FZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": null,
+  "text": "Herkunft der überregionalen Seiten nicht belegt"
+ },
+ "verlag": "Verlag Parzeller GmbH & Co. KG",
+ "gruppe": "Parzeller",
+ "sitz": {
+  "ort": "Fulda",
+  "ags": "06631009"
+ },
+ "website": "https://www.fuldaerzeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1874,
+ "geschichte": "Die Zeitung erschien erstmals am 1. Januar 1874 bei der Fuldaer Actiendruckerei. Nach dem Krieg kam sie am 1. April 1951 wieder heraus.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Lokal Mitte",
+   "belegung": "10",
+   "kern": ["06631001", "06631003", "06631004", "06631005", "06631006", "06631008", "06631009", "06631010", "06631011", "06631012", "06631013", "06631014", "06631016", "06631017", "06631018", "06631020", "06631021", "06631023", "09672134"],
+   "auflage": {
+    "verkauft": 17255,
+    "verbreitet": 18544,
+    "gedruckt": 17978,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Tageszeitungen 2027",
+     "url": "https://www.parzeller-verlag.de/mediadaten?file=files/downloads/Mediadaten%20Tageszeitungen%202027%28Print%20-%20g%C3%BCltig%20ab%2001.01.2027%29.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags zeigt jede Gemeinde mit Namen und Grenze."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 17255,
+  "verbreitet": 18544,
+  "gedruckt": 17978,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Fuldaer Zeitung"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Tageszeitungen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.parzeller-verlag.de/mediadaten?file=files/downloads/Mediadaten%20Tageszeitungen%202027%28Print%20-%20g%C3%BCltig%20ab%2001.01.2027%29.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.parzeller-verlag.de/mediadaten",
+   "was": "Mediadaten 2027 mit Ausgaben, Karte und Auflage"
+  },
+  {
+   "url": "https://www.fuldaerzeitung.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Fuldaer_Zeitung",
+   "was": "Gründung, Geschichte"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Mit den Ausgaben für Hünfeld, Schlüchtern und Schlitz verkauft der Verlag zusammen 25.219 Exemplare (IVW, 3. Quartal 2026). Die Website läuft auf der Plattform von Ippen.Media. Eine Beteiligung am Verlag ist damit nicht belegt.",
+ "ivw": ["1791"]
+}

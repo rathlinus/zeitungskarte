@@ -1,0 +1,94 @@
+{
+ "id": "schaumburger-zeitung",
+ "name": "Schaumburger Zeitung",
+ "kuerzel": "SZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "C. Bösendahl GmbH & Co. KG",
+ "gruppe": "Niemeyer",
+ "sitz": {
+  "ort": "Rinteln",
+  "ags": "03257031"
+ },
+ "website": "https://www.szlz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1762,
+ "geschichte": "Die Zeitung führt sich auf die Rintelschen Anzeigen von 1762 zurück, unter dem heutigen Namen erscheint sie seit 1883 und täglich seit 1906.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "400",
+   "kern": ["03257003", "03257008", "03257012", "03257017", "03257018", "03257022", "03257024", "03257028", "03257029", "03257031"],
+   "auflage": {
+    "verkauft": 3294,
+    "verbreitet": 3525,
+    "gedruckt": 3711,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag",
+    "mo_fr": 3164,
+    "sa": 3945
+   },
+   "beleg": [
+    {
+     "titel": "Schaumburger Zeitung Landes-Zeitung Mediadaten Nr. 58 Fassung 4",
+     "url": "https://static.rndtech.de/share/szlz/SZ-LZ_Mediadaten_2026_k4.pdf",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "titel": "Dewezet Preisliste Nr. 60",
+     "url": "https://static.rndtech.de/share/dewezet/Dewezet_Preisliste_60_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags zieht die Grenze zur Landes-Zeitung grob durch die Samtgemeinde Eilsen. Buchholz, Heeßen und Luhden liegen nach der Messung auf der Seite der Schaumburger Zeitung, Ahnsen und Bad Eilsen auf der anderen. Sicher ist diese Aufteilung nicht."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3294,
+  "verbreitet": 3525,
+  "gedruckt": 3711,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag",
+  "mo_fr": 3164,
+  "sa": 3945
+ },
+ "mediadaten": [
+  {
+   "titel": "Schaumburger Zeitung Landes-Zeitung Mediadaten Nr. 58 Fassung 4",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://static.rndtech.de/share/szlz/SZ-LZ_Mediadaten_2026_k4.pdf"
+  },
+  {
+   "titel": "Dewezet Preisliste Nr. 60",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://static.rndtech.de/share/dewezet/Dewezet_Preisliste_60_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Schaumburger_Zeitung",
+   "was": "Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/RND_Redaktionsnetzwerk_Deutschland",
+   "was": "Mantel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "ivw": ["1258"]
+}

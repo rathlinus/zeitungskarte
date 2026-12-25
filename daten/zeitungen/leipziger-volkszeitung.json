@@ -1,0 +1,168 @@
+{
+ "id": "leipziger-volkszeitung",
+ "name": "Leipziger Volkszeitung",
+ "kuerzel": "LVZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Partner im RedaktionsNetzwerk Deutschland (Madsack), überregionale Seiten von dort"
+ },
+ "verlag": "Leipziger Verlags- und Druckereigesellschaft mbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Leipzig",
+  "ags": "14713000"
+ },
+ "website": "https://www.lvz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag, sonntags als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1894,
+ "geschichte": "Die Zeitung erschien am 1. Oktober 1894 erstmals als sozialdemokratisches Blatt und wurde 1933 verboten. Von 1946 bis 1989 war sie Organ der SED im Raum Leipzig. 1991 kauften Madsack und Axel Springer den Verlag, seit 2009 gehört er allein zu Madsack.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "leipzig",
+   "name": "Leipzig",
+   "belegung": "LRLE / ZIS 100844",
+   "kern": ["14713000"],
+   "beleg": [
+    {
+     "titel": "Leipziger Volkszeitung Karte Regionalausgabe Leipzig",
+     "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2023/10/karte-lvz-stadtausgabe.svg",
+     "seite": 1,
+     "art": "karte"
+    },
+    {
+     "titel": "Leipziger Volkszeitung E-Paper Ausgabenliste",
+     "url": "https://epaper.lvz.de/ausgaben/",
+     "seite": 1,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Auf der Karte ist Leipzig ein eigenes Gebiet. Die Auflage der IVW-Einheit Regionalausgabe Leipzig umfasst auch das Umland, eine Zahl nur für die Stadt gibt es nicht."
+  },
+  {
+   "id": "markkleeberg-markranstaedt",
+   "name": "Markkleeberg – Markranstädt",
+   "kern": ["14729260", "14729270"],
+   "beleg": [
+    {
+     "titel": "Leipziger Volkszeitung E-Paper Ausgabenliste",
+     "url": "https://epaper.lvz.de/ausgaben/",
+     "seite": 1,
+     "art": "liste"
+    },
+    {
+     "url": "https://zdb-katalog.de/title.xhtml?idn=1335515933",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Nur die beiden Orte im Namen der Ausgabe sind belegt. Die Zeitschriftendatenbank führt sie seit Juli 2024 als Ausgabe Süd. Die Karte in den Mediadaten zeigt dafür kein eigenes Gebiet, sie rechnet beide Städte zur Ausgabe Borna-Geithain."
+  },
+  {
+   "id": "schkeuditz-taucha",
+   "name": "Schkeuditz – Taucha",
+   "kern": ["14730270", "14730300"],
+   "beleg": [
+    {
+     "titel": "Leipziger Volkszeitung E-Paper Ausgabenliste",
+     "url": "https://epaper.lvz.de/ausgaben/",
+     "seite": 1,
+     "art": "liste"
+    },
+    {
+     "url": "https://zdb-katalog.de/title.xhtml?idn=1335512071",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Nur die beiden Orte im Namen der Ausgabe sind belegt. Die Zeitschriftendatenbank führt sie seit Juli 2024 als Ausgabe Nord. Die Karte in den Mediadaten zeigt dafür kein eigenes Gebiet, sie rechnet beide Städte zur Ausgabe Delitzsch-Eilenburg."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 55993,
+  "verbreitet": 75375,
+  "gedruckt": 50512,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3/2026, ZIS 100844, Regionalausgabe Leipzig einschließlich Borna-Geithainer Zeitung, Delitzsch-Eilenburger Kreiszeitung und Muldentalzeitung"
+ },
+ "mediadaten": [
+  {
+   "titel": "Leipziger Volkszeitung, Ausgabenübersicht 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/angebote/leipziger-volkszeitung/"
+  },
+  {
+   "titel": "Preisliste 2027, Gesamtausgabe",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/ausgaben/leipziger-volkszeitung-gesamtausgabe/"
+  },
+  {
+   "titel": "Prospektbeilagen, Preise 2027 und Auflagen 2026",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/startseite/beilagen-tageszeitung/"
+  },
+  {
+   "titel": "Preisliste 2027, Regionalausgabe Leipzig",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/ausgaben/leipziger-volkszeitung-regionalausgabe-leipzig/"
+  },
+  {
+   "titel": "Karte Gesamtausgabe, Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2023/11/karte-lvz-gesamtausgabe.svg"
+  },
+  {
+   "titel": "Karte Regionalausgabe Leipzig, Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/wp-content/uploads/sites/22/2023/10/karte-lvz-stadtausgabe.svg"
+  },
+  {
+   "titel": "Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://leipzig.2027.mediadaten.online/startseite/leistungsdaten-tz/verlagsangaben/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  },
+  {
+   "url": "https://leipzig.2027.mediadaten.online/startseite/leistungsdaten-tz/verlagsangaben/",
+   "was": "Verlag, Erscheinungsweise"
+  },
+  {
+   "url": "https://epaper.lvz.de/ausgaben/",
+   "was": "Ausgabe vom 24. Dezember 2026, Sonntagsausgabe vom 20. Dezember 2026 als E-Paper"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Leipziger_Volkszeitung",
+   "was": "Gründung, Geschichte, Eigentümer, Format"
+  },
+  {
+   "url": "https://leipzig.2027.mediadaten.online/angebote/leipziger-volkszeitung/",
+   "was": "Gründungsjahr 1894 nach Angabe des Verlags"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=024339903",
+   "was": "Neuordnung der Ausgaben zum 1. Juli 2024"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1335515933",
+   "was": "Ausgabe Süd, seit Juli 2024"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=1335512071",
+   "was": "Ausgabe Nord, seit Juli 2024"
+  }
+ ],
+ "notiz": "Eigene Einträge haben die Ausgaben mit eigenem Titel: Borna-Geithainer Zeitung, Delitzsch-Eilenburger Kreiszeitung, Muldentalzeitung, Oschatzer Allgemeine Zeitung und Osterländer Volkszeitung.",
+ "ivw": ["3095"],
+ "ivw_notiz": "Einheit Regionalausgabe Leipzig (3095): Leipzig mit Umland sowie Borna-Geithainer Zeitung, Delitzsch-Eilenburger Kreiszeitung und Muldentalzeitung. Die Einheit Gesamt (2700) mit 88.176 verkauften Exemplaren ist eine Anzeigenkombination. Sie enthält auch Oschatzer Allgemeine, Osterländer Volkszeitung, Torgauer Zeitung, Naumburger Tageblatt, Döbelner Allgemeine und Dresdner Neueste Nachrichten."
+}

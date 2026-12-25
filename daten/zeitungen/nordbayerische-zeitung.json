@@ -1,0 +1,307 @@
+{
+ "id": "nordbayerische-zeitung",
+ "name": "Nordbayerische Zeitung",
+ "kuerzel": "NZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "nuernberger-zeitung",
+ "mantel": {
+  "von": "nuernberger-zeitung",
+  "text": "Mantel von der Nürnberger Zeitung"
+ },
+ "verlag": "Verlag Nürnberger Presse Druckhaus Nürnberg GmbH & Co. KG",
+ "gruppe": "Verlag Nürnberger Presse",
+ "sitz": {
+  "ort": "Nürnberg",
+  "ags": "09564000"
+ },
+ "website": "https://www.nn.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1968,
+ "geschichte": "Unter diesem Namen verkauft die Nürnberger Zeitung seit 1968 ihre Ausgaben außerhalb Nürnbergs. Die Ausgabe Herzogenaurach ging 2021 in der Ausgabe Erlangen auf.",
+ "format": "Satzspiegel 280 × 438 mm",
+ "ausgaben": [
+  {
+   "id": "erlangen",
+   "name": "NZ Erlangen",
+   "belegung": "32",
+   "kern": ["09471220", "09562000", "09572111", "09572114", "09572115", "09572119", "09572120", "09572121", "09572126", "09572127", "09572130", "09572131", "09572132", "09572133", "09572135", "09572137", "09572139", "09572141", "09572142", "09572143", "09572147", "09572149", "09572154", "09572158", "09572159", "09572160", "09572164"],
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 18,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet der Belegung 32. Dort verkauft der Verlag die Nordbayerische Zeitung zusammen mit dem Kopfblatt der Nürnberger Nachrichten."
+  },
+  {
+   "id": "fuerth",
+   "name": "NZ Fürth",
+   "belegung": "14",
+   "kern": ["09563000", "09573111", "09573114", "09573115", "09573120", "09573122", "09573123", "09573124", "09573125", "09573126", "09573127", "09573129", "09573130", "09573133", "09573134"],
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 22,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet der Belegung 14. Dort verkauft der Verlag die Nordbayerische Zeitung zusammen mit dem Kopfblatt der Nürnberger Nachrichten."
+  },
+  {
+   "id": "forchheim",
+   "name": "NZ Forchheim",
+   "belegung": "16",
+   "kern": ["09471142", "09474119", "09474121", "09474122", "09474123", "09474124", "09474126", "09474129", "09474132", "09474133", "09474134", "09474135", "09474137", "09474138", "09474140", "09474143", "09474144", "09474145", "09474146", "09474147", "09474154", "09474156", "09474158", "09474160", "09474161", "09474168", "09474171", "09474173", "09474175", "09474176"],
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 20,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet der Belegung 16. Dort verkauft der Verlag die Nordbayerische Zeitung zusammen mit dem Kopfblatt der Nürnberger Nachrichten."
+  },
+  {
+   "id": "neumarkt",
+   "name": "NZ Neumarkt",
+   "belegung": "26",
+   "kern": ["09373112", "09373113", "09373114", "09373119", "09373126", "09373140", "09373146", "09373147", "09373153", "09373155", "09373156", "09373159", "09373167"],
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 24,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet der Belegung 26. Dort verkauft der Verlag die Nordbayerische Zeitung zusammen mit dem Kopfblatt der Nürnberger Nachrichten."
+  },
+  {
+   "id": "feucht",
+   "name": "NZ Feucht",
+   "belegung": "31",
+   "kern": ["09574112", "09574117", "09574123", "09574139", "09574157", "09574164"],
+   "teile": [
+    {
+     "gemeinde": "09564000",
+     "teil": "Altenfurt, Brunn, Fischbach, Moorenbrunn"
+    },
+    {
+     "gemeinde": "09574145",
+     "teil": "Püscheldorf"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Der Bote Mediadaten 2026",
+     "url": "https://vnp.de/wp-content/uploads/DB_Mediadaten2026.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet der Belegung 31. Dort verkauft der Verlag die Nordbayerische Zeitung zusammen mit dem Kopfblatt der Nürnberger Nachrichten. Die Karte des Boten nennt auch Püscheldorf in der Gemeinde Offenhausen."
+  },
+  {
+   "id": "hersbruck",
+   "name": "NZ Hersbruck",
+   "belegung": "34",
+   "kern": ["09371128", "09371140", "09371157", "09574111", "09574120", "09574128", "09574129", "09574131", "09574132", "09574135", "09574145", "09574147", "09574150", "09574160", "09574161"],
+   "rand": ["09574140"],
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Hersbrucker Zeitung 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_HZ_2027.pdf",
+     "seite": 2,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet der Belegung 34. Dort verkauft der Verlag die Nordbayerische Zeitung zusammen mit dem Kopfblatt der Nürnberger Nachrichten. Neuhaus an der Pegnitz liegt auf der Gesamtkarte im Gebiet der Ausgabe Pegnitz. Die Karte der Hersbrucker Zeitung zeigt den Ort schraffiert, weil dort auch andere Zeitungen verbreitet sind. Deshalb ist Neuhaus hier Randgebiet."
+  },
+  {
+   "id": "lauf",
+   "name": "NZ Lauf",
+   "belegung": "35",
+   "kern": ["09574138", "09574141", "09574146", "09574152", "09574154", "09574155", "09574156", "09574158"],
+   "teile": [
+    {
+     "gemeinde": "09574139",
+     "teil": "Diepersdorf"
+    },
+    {
+     "gemeinde": "09572121",
+     "teil": "Eckenhaid"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Fahnermedien Mediadaten 2026",
+     "url": "https://vnp.de/wp-content/uploads/Mediadaten-Fahnermedien-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet der Belegung 35. Dort verkauft der Verlag die Nordbayerische Zeitung zusammen mit dem Kopfblatt der Nürnberger Nachrichten."
+  },
+  {
+   "id": "roth-hilpoltstein",
+   "name": "NZ Roth-Hilpoltstein",
+   "belegung": "36",
+   "kern": ["09576113", "09576121", "09576122", "09576126", "09576127", "09576141", "09576143", "09576147", "09576148"],
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet der Belegung 36. Dort verkauft der Verlag die Nordbayerische Zeitung zusammen mit dem Kopfblatt der Nürnberger Nachrichten."
+  },
+  {
+   "id": "schwabach",
+   "name": "NZ Schwabach",
+   "belegung": "37",
+   "kern": ["09565000", "09576111", "09576117", "09576128", "09576132", "09576137", "09576142", "09576151"],
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet der Belegung 37. Dort verkauft der Verlag die Nordbayerische Zeitung zusammen mit dem Kopfblatt der Nürnberger Nachrichten."
+  },
+  {
+   "id": "gunzenhausen",
+   "name": "NZ Gunzenhausen",
+   "belegung": "39",
+   "kern": ["09571177", "09571178", "09571189", "09577111", "09577114", "09577122", "09577133", "09577136", "09577138", "09577140", "09577149", "09577150", "09577159", "09577162", "09577172", "09577179"],
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet der Belegung 39. Dort verkauft der Verlag die Nordbayerische Zeitung zusammen mit dem Kopfblatt der Nürnberger Nachrichten."
+  },
+  {
+   "id": "weissenburg",
+   "name": "NZ Weißenburg",
+   "belegung": "43",
+   "kern": ["09577113", "09577115", "09577120", "09577125", "09577127", "09577141", "09577148", "09577151", "09577158", "09577161", "09577163", "09577168", "09577173", "09577177"],
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Gebiet der Belegung 43. Dort verkauft der Verlag die Nordbayerische Zeitung zusammen mit dem Kopfblatt der Nürnberger Nachrichten."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 68",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://vnp.de/wp-content/uploads/25-557_Preisliste_Gesamt_2026_IA_neu_web.pdf"
+  },
+  {
+   "titel": "VNP, Vorstellung Nordbayerische Zeitung",
+   "url": "https://vnp.de/media/nordbayerische-zeitung/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://vnp.de/media/nordbayerische-zeitung/",
+   "was": "Titel, Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/N%C3%BCrnberger_Zeitung",
+   "was": "Regionalausgabe der Nürnberger Zeitung seit 1968"
+  },
+  {
+   "url": "https://d-nb.info/019663765",
+   "was": "Titel in der Zeitschriftendatenbank"
+  },
+  {
+   "url": "https://d-nb.info/104773978X",
+   "was": "Ausgabe NZ Erlangen, nimmt 2021 die NZ Herzogenaurach auf"
+  },
+  {
+   "url": "https://vnp.de/downloads/",
+   "was": "Mediadaten 2027"
+  }
+ ],
+ "notiz": "Das Gebiet deckt sich absichtlich mit dem der Kopfblätter der Nürnberger Nachrichten, weil beide Titel dort zusammen angeboten werden. Für Pegnitz nennt die Preisliste keine Nordbayerische Zeitung. Die Namen der Ausgaben Hersbruck und Weißenburg sind nach den übrigen Ausgaben gebildet.",
+ "ivw_notiz": "Die IVW weist den Titel nicht einzeln aus. Er steckt in den Zahlen der Kopfblätter („mit NOZ“)."
+}

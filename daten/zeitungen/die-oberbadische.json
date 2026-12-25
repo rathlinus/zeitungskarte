@@ -1,0 +1,104 @@
+{
+ "id": "die-oberbadische",
+ "name": "Die Oberbadische",
+ "kuerzel": "OV",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "schwarzwaelder-bote",
+  "text": "Überregionaler Teil vom Schwarzwälder Boten"
+ },
+ "verlag": "Oberbadisches Verlagshaus Georg Jaumann GmbH & Co. KG",
+ "gruppe": "Neue Pressegesellschaft (NPG)",
+ "sitz": {
+  "ort": "Lörrach",
+  "ags": "08336050"
+ },
+ "website": "https://www.schwarzwaelder-bote.de/lokales/kreis-loerrach/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1885,
+ "geschichte": "1885 als „Freisinniges Volksblatt“ gegründet, ab 1908 „Oberbadisches Volksblatt“, seit dem 1. September 2006 „Die Oberbadische“. Seit dem 1. Januar 2024 gehört der Verlag ganz zum Schwarzwälder Boten, mit diesem seit 2025 zur Neuen Pressegesellschaft.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "loerrach",
+   "name": "Lörrach",
+   "belegung": "DO",
+   "kern": ["08336043", "08336050", "08336069", "08336082", "08336084", "08336105"],
+   "beleg": [
+    {
+     "titel": "Die Oberbadische Preisliste Nr. 72/1",
+     "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/8f250b37-650c-4b13-9433-51084b8a5155.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Verlagshaus Jaumann Ortsmenü",
+     "url": "https://web.archive.org/web/20230102191358/https://www.verlagshaus-jaumann.de/",
+     "seite": 1,
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Verbreitungskarte zeigt Die Oberbadische und die Weiler Zeitung als eine Fläche. Die Außengrenze ist damit klar, die Grenze zwischen beiden Titeln nicht: Aufgeteilt ist sie nach den Ortsrubriken Lörrach, Rheinfelden und Weil am Rhein auf der früheren Website des Verlags (Archivstand Januar 2023)."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6721,
+  "verbreitet": 7155,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 72/1, Seite 3 (mit der Weiler Zeitung)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Die Oberbadische Preisliste Nr. 72/1",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/8f250b37-650c-4b13-9433-51084b8a5155.pdf"
+  },
+  {
+   "titel": "Die Oberbadische Preisliste Nr. 71/1",
+   "gueltig_ab": "2026-06-01",
+   "url": "https://swm-network.de/wp-content/uploads/2026/06/Preisliste_OV_71_1_2026.pdf"
+  },
+  {
+   "titel": "Schwarzwälder Bote Preisliste Nr. 82/1",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/280386f2-42cd-4a67-892d-5af3284f5752.pdf"
+  },
+  {
+   "titel": "Verlagshaus Jaumann, Ortsmenü der Website (Archivstand)",
+   "url": "https://web.archive.org/web/20230102191358/https://www.verlagshaus-jaumann.de/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://npgprod-endpoint-cueuh8cxftgdceh8.z01.azurefd.net/files/2026/12/18/8f250b37-650c-4b13-9433-51084b8a5155.pdf",
+   "was": "Verlag, Ausgaben, Auflage, Karte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Die_Oberbadische",
+   "was": "Gründung und Geschichte"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2023/schwarzwaelder-bote-uebernimmt-oberbadisches-verlagshaus-jaumann",
+   "was": "Übernahme zum 1. Januar 2024"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=98178755X",
+   "was": "Titeländerung 2006"
+  },
+  {
+   "url": "https://epaper.schwarzwaelder-bote.de/",
+   "was": "Ausgabenliste E-Paper"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Kennung"
+  }
+ ],
+ "ivw": ["1957"],
+ "ivw_notiz": "Die IVW-Zahl gilt für Die Oberbadische zusammen mit der Weiler Zeitung. Die Gesamtausgabe mit dem Markgräfler Tagblatt hat die IVW-Kennung 1216."
+}

@@ -1,0 +1,85 @@
+{
+ "id": "fehmarnsches-tageblatt",
+ "name": "Fehmarnsches Tageblatt",
+ "kuerzel": "FT",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "ippen",
+  "text": "Beiträge der Ippen-Zentralredaktion; belegt für das Internetangebot, für die gedruckte Zeitung nicht eigens genannt"
+ },
+ "verlag": "Fehmarnsches Tageblatt Burg-Verlag GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Fehmarn",
+  "ags": "01055046"
+ },
+ "website": "https://www.fehmarn24.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1856,
+ "geschichte": "Die Zeitung wurde 1856 gegründet und erscheint seit 1924 täglich als Fehmarnsches Tageblatt. Seit 1989 gehört der Burg-Verlag mehrheitlich zur Ippen-Gruppe.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101506",
+   "kern": ["01055017", "01055046"],
+   "auflage": {
+    "verkauft": 1739,
+    "verbreitet": 1764,
+    "gedruckt": 1663,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Burg-Verlag Preisliste 2027",
+     "url": "https://burg-verlag.info/preislisten/Burg-Verlag-Preisliste-01-2027.pdf",
+     "seite": 5,
+     "art": "liste"
+    },
+    {
+     "titel": "Burg-Verlag Preisliste 2027",
+     "url": "https://burg-verlag.info/preislisten/Burg-Verlag-Preisliste-01-2027.pdf",
+     "seite": 15,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Preisliste nennt Fehmarn und Großenbrode als Erscheinungsgebiet. Großenbrode führt der Verlag auch bei der Heiligenhafener Post."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 1739,
+  "verbreitet": 1764,
+  "gedruckt": 1663,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Burg-Verlag Preisliste 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://burg-verlag.info/preislisten/Burg-Verlag-Preisliste-01-2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.fehmarn24.de/ueber-uns/impressum/",
+   "was": "Verlag, Zentralredaktion"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Fehmarnsches_Tageblatt",
+   "was": "Gründung, Eigentümer"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungstage"
+  }
+ ],
+ "ivw": ["1016"]
+}

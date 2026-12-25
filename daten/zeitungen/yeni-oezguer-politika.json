@@ -1,0 +1,63 @@
+{
+ "id": "yeni-oezguer-politika",
+ "name": "Yeni Özgür Politika",
+ "art": "ueberregional",
+ "verlag": "Medya Presse- und Werbeagentur GmbH",
+ "gruppe": "Medya Presse- und Werbeagentur",
+ "sitz": {
+  "ort": "Neu-Isenburg",
+  "ags": "06438009"
+ },
+ "website": "https://www.ozgurpolitika.com/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 2006,
+ "geschichte": "Die Zeitung erscheint seit dem 16. Januar 2006 auf Türkisch und Kurdisch. Sie folgte auf die Özgür Politika, die das Bundesinnenministerium im September 2005 verboten hatte. Das Bundesverwaltungsgericht hob das Verbot später auf.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "bundesweit": true,
+   "beleg": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Yeni_%C3%96zg%C3%BCr_Politika",
+     "art": "text"
+    },
+    {
+     "titel": "Yeni Özgür Politika Impressum",
+     "url": "https://www.ozgurpolitika.com/sayfa-kunye-283",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "niedrig",
+   "notiz": "Ein Verbreitungsgebiet ist nicht veröffentlicht. Die Website nennt sie eine mehrsprachige Zeitung in Europa, der Verlag nimmt Abonnements an ihrem Sitz in Neu-Isenburg an. Die Werbeseite erwähnt Anzeigen in der gedruckten Zeitung."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Yeni Özgür Politika Impressum",
+   "gueltig_ab": "2026-12-25",
+   "url": "https://www.ozgurpolitika.com/sayfa-kunye-283"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Yeni_%C3%96zg%C3%BCr_Politika",
+   "was": "Start, Vorgängerin, Erscheinungstage"
+  },
+  {
+   "url": "https://www.ozgurpolitika.com/sayfa-kunye-283",
+   "was": "Verlag und Sitz"
+  },
+  {
+   "url": "https://www.ozgurpolitika.com/sayfa-reklam-1859",
+   "was": "Anzeigen in der gedruckten Zeitung"
+  }
+ ],
+ "notiz": "Die Erscheinungstage stehen nur bei Wikipedia. Dass die Zeitung Ende 2026 noch gedruckt wird, ist nicht direkt belegt.",
+ "ivw_notiz": "Nicht in der IVW."
+}

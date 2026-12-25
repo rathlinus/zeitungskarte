@@ -1,0 +1,88 @@
+{
+ "id": "marner-zeitung",
+ "name": "Marner Zeitung",
+ "weitere_namen": ["St. Michaelisdonner Zeitung"],
+ "art": "kopfblatt",
+ "gehoert_zu": "dithmarscher-landeszeitung",
+ "mantel": {
+  "von": "dithmarscher-landeszeitung",
+  "text": "Gemeinsame Seiten mit der Dithmarscher Landeszeitung"
+ },
+ "verlag": "Boyens Medien GmbH & Co. KG",
+ "gruppe": "Boyens",
+ "sitz": {
+  "ort": "Marne",
+  "ags": "01051072"
+ },
+ "website": "https://www.boyens-medien.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Zeitung aus Marne kam 2004 zum Verlag Boyens in Heide.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["01051006", "01051021", "01051034", "01051046", "01051057", "01051062", "01051072", "01051073", "01051076", "01051077", "01051090", "01051103", "01051118", "01051119"],
+   "beleg": [
+    {
+     "titel": "Boyens Medien Gesamtpreisliste 2027",
+     "url": "https://www.boyens-medien.de/fileadmin/inhalte/anzeigen/mediadaten/Boyens_Medien_Gesamtpreisliste_2027_01.pdf",
+     "seite": 16,
+     "art": "karte"
+    },
+    {
+     "titel": "Boyens Medien AGB Print-Abo, Ausgabe je Gemeinde",
+     "url": "https://www.boyens-medien.de/agb.html",
+     "seite": 2,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet ist das Amt Marne-Nordsee und die Gemeinde Barlt."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Boyens Medien Gesamtpreisliste 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.boyens-medien.de/fileadmin/inhalte/anzeigen/mediadaten/Boyens_Medien_Gesamtpreisliste_2027_01.pdf"
+  },
+  {
+   "titel": "Boyens Medien AGB Print-Abo, Ausgabe je Gemeinde",
+   "url": "https://www.boyens-medien.de/agb.html"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.boyens-medien.de/index.php",
+   "was": "Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://www.boyens-medien.de/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.boyens-medien.de/fileadmin/inhalte/anzeigen/mediadaten/Boyens_Medien_Gesamtpreisliste_2027_01.pdf",
+   "was": "Erscheinungstage, Format, Gebiet"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Dithmarscher_Landeszeitung",
+   "was": "Geschichte, Kopfblätter"
+  },
+  {
+   "url": "https://www.wer-zu-wem.de/firma/boyens.html",
+   "was": "Übernahme 2004"
+  }
+ ],
+ "notiz": "Ein Gründungsjahr ließ sich nicht belegen.",
+ "ivw": ["6661"],
+ "ivw_notiz": "Die IVW weist die vier Titel des Verlags nur zusammen aus."
+}

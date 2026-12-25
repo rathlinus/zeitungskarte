@@ -1,0 +1,116 @@
+{
+ "id": "muenstersche-zeitung",
+ "name": "Münstersche Zeitung",
+ "kuerzel": "MZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "westfaelische-nachrichten",
+  "text": "Keine eigene Redaktion seit November 2014, der Lokalteil kommt von den Westfälischen Nachrichten. Zur Herkunft der überregionalen Seiten macht Wikipedia unterschiedliche Angaben"
+ },
+ "verlag": "Münstersche Zeitung GmbH",
+ "gruppe": "Rheinische Post Mediengruppe",
+ "sitz": {
+  "ort": "Münster",
+  "ags": "05515000"
+ },
+ "website": "https://www.muensterschezeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1871,
+ "geschichte": "Die Zeitung geht auf das 1871 gegründete „Münstersche Tageblatt“ zurück und trägt ihren Namen seit 1897. 2014 kam sie vom Medienhaus Lensing zu Aschendorff und hat seither keine eigene Redaktion mehr.",
+ "ausgaben": [
+  {
+   "id": "muenster",
+   "name": "WN/MZ Münster Stadt",
+   "belegung": "10125",
+   "kern": ["05515000"],
+   "beleg": [
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 29,
+     "art": "liste"
+    },
+    {
+     "url": "https://www.muensterschezeitung.de/",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "steinfurt",
+   "name": "WN/MZ Steinfurt",
+   "belegung": "10175",
+   "kern": ["05566004", "05566024", "05566036", "05566052", "05566064", "05566084"],
+   "rand": ["05566068"],
+   "beleg": [
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 29,
+     "art": "liste"
+    },
+    {
+     "url": "https://www.muensterschezeitung.de/",
+     "art": "webseite"
+    },
+    {
+     "titel": "Grevener Zeitung und Münstersche Zeitung, Titelseiten der E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.muensterschezeitung.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Karte und Ortsverzeichnis gelten für die Westfälischen Nachrichten und die Münstersche Zeitung zusammen. Der Titelkopf der Münsterschen Zeitung nennt dieselben Orte und dazu Ochtrup. In der Preisliste hat Ochtrup eine eigene Ausgabe der Westfälischen Nachrichten und steht deshalb hier als Randgebiet."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Westfälische Medien Solutions Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf"
+  },
+  {
+   "titel": "Zeitungsgruppe Münsterland Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.zgm-muensterland.de/wp-content/uploads/2026/12/ZGM_Mediadaten_2027_20261119.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Münstersche_Zeitung",
+   "was": "Geschichte, Redaktion"
+  },
+  {
+   "url": "https://www.muensterschezeitung.de/impressum",
+   "was": "Verlag laut Impressum"
+  },
+  {
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/04_16_2026_Rheinische_Post_WMH.html",
+   "was": "Freigabe der Übernahme der Westfälischen Medien Holding durch die Rheinische Post"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026, erscheint montags bis samstags"
+  }
+ ],
+ "notiz": "Greven und Saerbeck haben auf muensterschezeitung.de Rubriken. In der Preisliste heißt die Ausgabe dort „WN/Grevener Zeitung“, die Orte gehören deshalb zur Grevener Zeitung.",
+ "ivw": ["10317", "10308"],
+ "ivw_notiz": "Die IVW weist Westfälische Nachrichten und Münstersche Zeitung nur gemeinsam aus: Münster Stadt 34.914 und Steinfurt 9.838 verkaufte Exemplare im 3. Quartal 2026."
+}

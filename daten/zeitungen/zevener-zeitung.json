@@ -1,0 +1,91 @@
+{
+ "id": "zevener-zeitung",
+ "name": "Zevener Zeitung",
+ "kuerzel": "ZZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "nordsee-zeitung",
+  "text": "Überregionale Seiten von der Redaktionsgemeinschaft Nordsee bei der Nordsee-Zeitung in Bremerhaven"
+ },
+ "verlag": "J.F. Zeller GmbH & Co. KG",
+ "gruppe": "Nordsee-Zeitung",
+ "sitz": {
+  "ort": "Zeven",
+  "ags": "03357057"
+ },
+ "website": "https://www.zevener-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1889,
+ "geschichte": "Die Zeitung besteht seit 1889. Heute gehört sie zum Verbund der Nordsee-Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["03357003", "03357007", "03357010", "03357011", "03357013", "03357014", "03357017", "03357018", "03357019", "03357021", "03357026", "03357029", "03357030", "03357032", "03357034", "03357036", "03357038", "03357040", "03357042", "03357043", "03357044", "03357047", "03357048", "03357050", "03357052", "03357053", "03357055", "03357056", "03357057"],
+   "rand": ["03357016", "03357041"],
+   "auflage": {
+    "verkauft": 4466,
+    "verbreitet": 6310,
+    "gedruckt": 4483,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Doppelausgabe Nordsee-Zeitung und Zevener Zeitung, Karte aus Preisliste Nr. 71",
+     "url": "https://de.readkong.com/page/media-daten-und-preisliste-nr-71-g-ltigab1-januar2021-5055130",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die neuen Mediadaten enthalten keine Karte. Die letzte auffindbare Verbreitungskarte des Verlags ist von 2021 und nur schematisch. Der Verlag beschreibt sein Gebiet mit den Samtgemeinden Zeven, Sittensen, Tarmstedt und Selsingen. Auf der Karte liegen auch Gnarrenburg und Scheeßel am Rand der Fläche, sie sind deshalb als Randgebiet eingetragen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4466,
+  "verbreitet": 6310,
+  "gedruckt": 4483,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nexus Media Nord",
+   "url": "https://www.nordsee-zeitung.de/media/mediadaten-nmn.pdf"
+  },
+  {
+   "titel": "Verbreitungskarte Nordsee-Zeitung und Zevener Zeitung aus der Preisliste Nr. 71",
+   "gueltig_ab": "2021-01-01",
+   "url": "https://de.readkong.com/page/media-daten-und-preisliste-nr-71-g-ltigab1-januar2021-5055130"
+  },
+  {
+   "titel": "Verbreitungskarte der Gesamtausgabe aus der Preisliste Nr. 71",
+   "gueltig_ab": "2021-01-01",
+   "url": "https://de.readkong.com/page/media-daten-und-preisliste-nr-71-g-ltigab1-januar2021-5055130"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.zevener-zeitung.de/ueber-uns/zevener-zeitung",
+   "was": "Gründungsjahr und Gebiet"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Nordsee-Zeitung",
+   "was": "Mantel von der Redaktionsgemeinschaft Nordsee"
+  },
+  {
+   "url": "https://www.zevener-zeitung.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "ivw": ["1329"]
+}

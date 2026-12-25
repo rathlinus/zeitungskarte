@@ -1,0 +1,98 @@
+{
+ "id": "schaumburger-nachrichten",
+ "name": "Schaumburger Nachrichten",
+ "kuerzel": "SN",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Schaumburger Nachrichten Verlagsgesellschaft mbH & Co. KG",
+ "gruppe": "Madsack",
+ "sitz": {
+  "ort": "Stadthagen",
+  "ags": "03257035"
+ },
+ "website": "https://www.sn-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1974,
+ "geschichte": "Die Zeitung entstand 1974 aus den zusammengelegten Regionalausgaben der Hannoverschen Allgemeinen und der Hannoverschen Presse.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101873",
+   "kern": ["03257001", "03257002", "03257003", "03257004", "03257005", "03257006", "03257007", "03257008", "03257009", "03257010", "03257011", "03257012", "03257013", "03257014", "03257015", "03257016", "03257017", "03257018", "03257019", "03257020", "03257021", "03257022", "03257023", "03257024", "03257025", "03257026", "03257027", "03257028", "03257029", "03257030", "03257031", "03257032", "03257033", "03257034", "03257035", "03257036", "03257037", "03257038"],
+   "auflage": {
+    "verkauft": 9031,
+    "verbreitet": 11790,
+    "gedruckt": 7322,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Schaumburger Nachrichten Karte Verbreitungsgebiet",
+     "url": "https://sn.2027.mediadaten.online/wp-content/uploads/sites/12/2024/01/karte-schaumburger-nachrichten.svg",
+     "art": "karte"
+    },
+    {
+     "titel": "Schaumburger Nachrichten Verbreitungsgebiet 2027",
+     "url": "https://sn.2027.mediadaten.online/leistungsdaten/verbreitungsgebiete/",
+     "seite": 1,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags für 2027 zeigt alle Städte, Gemeinden und Samtgemeinden des Landkreises. Die Dewezet-Preisliste zeigt nur den Norden, weil sie jeden Ort nur einem Titel gibt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 9031,
+  "verbreitet": 11790,
+  "gedruckt": 7322,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Schaumburger Nachrichten Verbreitungsgebiet 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://sn.2027.mediadaten.online/leistungsdaten/verbreitungsgebiete/"
+  },
+  {
+   "titel": "Schaumburger Nachrichten Karte Verbreitungsgebiet",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://sn.2027.mediadaten.online/wp-content/uploads/sites/12/2024/01/karte-schaumburger-nachrichten.svg"
+  },
+  {
+   "titel": "Dewezet Preisliste Nr. 60",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://static.rndtech.de/share/dewezet/Dewezet_Preisliste_60_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://sn.2027.mediadaten.online/leistungsdaten/verlagsangaben/",
+   "was": "Verlag, Format"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Schaumburger_Nachrichten",
+   "was": "Gründung, Beteiligung"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/RND_Redaktionsnetzwerk_Deutschland",
+   "was": "Mantel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "ivw": ["1288"]
+}

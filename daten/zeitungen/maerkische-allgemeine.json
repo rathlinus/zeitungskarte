@@ -1,0 +1,188 @@
+{
+ "id": "maerkische-allgemeine",
+ "name": "Märkische Allgemeine",
+ "weitere_namen": ["Märkische Allgemeine Zeitung"],
+ "kuerzel": "MAZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Märkische Verlags- und Druck-Gesellschaft mbH Potsdam",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Potsdam",
+  "ags": "12054000"
+ },
+ "website": "https://www.maz-online.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag gedruckt, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erschien ab April 1946 als Märkische Volksstimme und war bis 1989 das Blatt der SED im Bezirk Potsdam. Seit dem 3. Oktober 1990 heißt sie Märkische Allgemeine. Nach der Frankfurter Allgemeinen Zeitung (Verkaufsbeschluss 1991) übernahm Madsack den Verlag zum 1. Januar 2012.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "brandenburg-hoher-flaeming",
+   "name": "Brandenburg an der Havel und Hoher Fläming",
+   "belegung": "105798",
+   "kern": ["12051000", "12069018", "12069019", "12069020", "12069028", "12069052", "12069056", "12069076", "12069089", "12069216", "12069224", "12069232", "12069249", "12069270", "12069306", "12069345", "12069402", "12069448", "12069460", "12069470", "12069474", "12069485", "12069537", "12069541", "12069632", "12069648", "12069665", "12069680", "12069688", "12069696"],
+   "auflage": {
+    "verkauft": 6243,
+    "verbreitet": 8219,
+    "gedruckt": 5122,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Märkische Allgemeine Karte Brandenburg und Hoher Fläming",
+     "url": "https://maz.2027.mediadaten.online/wp-content/uploads/sites/9/2025/09/karte-maz-bmm.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Früher zwei Ausgaben: Brandenburger Kurier und Fläming-Echo (Bad Belzig). Die Karte zeigt nur das gemeinsame Gebiet. Bochow (Groß Kreutz) und Göhlsdorf (Kloster Lehnin) liegen auf der Karte im Gebiet der Potsdamer Tageszeitung. Der Ort Groß Kreutz liegt genau auf der Grenze."
+  },
+  {
+   "id": "teltow-flaeming",
+   "name": "Teltow-Fläming",
+   "belegung": "105830",
+   "kern": ["12072157", "12072169", "12072232", "12072297", "12072298", "12072312", "12072426"],
+   "teile": [
+    {
+     "gemeinde": "12072053",
+     "teil": "Buckow, Heinsdorf, Liepe, Niebendorf, Wahlsdorf"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Märkische Allgemeine Karte Dahmeland-Fläming",
+     "url": "https://maz.2027.mediadaten.online/wp-content/uploads/sites/9/2025/09/karte-maz-daf.svg",
+     "art": "karte"
+    },
+    {
+     "titel": "Märkische Allgemeine Traueranzeigen Ergänzung zu Mediadaten Nr. 31",
+     "url": "https://trauer-anzeigen.de/data/212/editor/file/Preisliste-MAZ_Traueranzeigen_Nr31.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "IVW und Preisliste weisen Teltow-Fläming und Teltow-Dahmeland nur zusammen als „Dahmeland-Fläming“ aus (Belegung 105830, 11.475 verkaufte Exemplare). Die Außengrenze stammt aus der Karte für 2027. Die Grenze zwischen beiden Ausgaben stammt aus der gröberen Karte des Verlags von 2022 (Gebiete Luckenwalde/Jüterbog, Zossen und Königs Wusterhausen). Früher Luckenwalder Rundschau und Jüterboger Echo. Bei Dahme/Mark reicht das Gebiet auf der Karte nur bis zu den westlichen Dörfern. Von Ihlow liegen nur Ihlow und Illmersdorf im Gebiet, die östlichen Dörfer nicht."
+  },
+  {
+   "id": "teltow-dahmeland",
+   "name": "Teltow-Dahmeland",
+   "belegung": "105830",
+   "kern": ["12061020", "12061112", "12061192", "12061216", "12061217", "12061260", "12061328", "12061332", "12061344", "12061433", "12061444", "12061448", "12061492", "12061540", "12061572", "12072002", "12072014", "12072017", "12072120", "12072240", "12072340", "12072477"],
+   "beleg": [
+    {
+     "titel": "Märkische Allgemeine Karte Dahmeland-Fläming",
+     "url": "https://maz.2027.mediadaten.online/wp-content/uploads/sites/9/2025/09/karte-maz-daf.svg",
+     "art": "karte"
+    },
+    {
+     "titel": "Märkische Allgemeine Traueranzeigen Ergänzung zu Mediadaten Nr. 31",
+     "url": "https://trauer-anzeigen.de/data/212/editor/file/Preisliste-MAZ_Traueranzeigen_Nr31.pdf",
+     "seite": 4,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "IVW und Preisliste weisen Teltow-Fläming und Teltow-Dahmeland nur zusammen als „Dahmeland-Fläming“ aus (Belegung 105830, 11.475 verkaufte Exemplare). Die Außengrenze stammt aus der Karte für 2027. Die Grenze zwischen beiden Ausgaben stammt aus der gröberen Karte des Verlags von 2022 (Gebiete Luckenwalde/Jüterbog, Zossen und Königs Wusterhausen). Früher Zossener Rundschau und Dahme-Kurier. Im Süden ist die Grenze vereinfacht gezeichnet und an einzelnen Dörfern unsicher."
+  },
+  {
+   "id": "oberhavel",
+   "name": "Oberhavel",
+   "belegung": "104879",
+   "kern": ["12065036", "12065084", "12065096", "12065100", "12065117", "12065136", "12065144", "12065165", "12065180", "12065193", "12065198", "12065225", "12065251", "12065256", "12065276", "12065301", "12065310", "12065332", "12065356"],
+   "auflage": {
+    "verkauft": 4593,
+    "verbreitet": 6667,
+    "gedruckt": 4917,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Märkische Allgemeine Karte Oberhavel",
+     "url": "https://maz.2027.mediadaten.online/wp-content/uploads/sites/9/2025/09/karte-maz-ohv.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Früher Neue Oranienburger Zeitung und Neues Granseer Tageblatt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 45748,
+  "verbreitet": 60220,
+  "gedruckt": 38611,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Märkische Allgemeine Verbreitungsgebiete 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/leistungsdaten/verbreitungsgebiete/"
+  },
+  {
+   "titel": "Märkische Allgemeine Karte Brandenburg Und Hoher Fläming",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/wp-content/uploads/sites/9/2025/09/karte-maz-bmm.svg"
+  },
+  {
+   "titel": "Märkische Allgemeine Karte Dahmeland Fläming",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/wp-content/uploads/sites/9/2025/09/karte-maz-daf.svg"
+  },
+  {
+   "titel": "Märkische Allgemeine Karte Oberhavel",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/wp-content/uploads/sites/9/2025/09/karte-maz-ohv.svg"
+  },
+  {
+   "titel": "Märkische Allgemeine Verlagsangaben 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/leistungsdaten/verlagsangaben/"
+  },
+  {
+   "titel": "Märkische Allgemeine Prospektbeilagen, Auflagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://maz.2027.mediadaten.online/beilagen-tageszeitung/"
+  },
+  {
+   "titel": "Märkische Allgemeine Traueranzeigen, Ergänzung zu den Mediadaten Nr. 31",
+   "gueltig_ab": "2022-01-01",
+   "url": "https://trauer-anzeigen.de/data/212/editor/file/Preisliste-MAZ_Traueranzeigen_Nr31.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.maz-online.de/ausgaben/",
+   "was": "Titelköpfe aller Lokalausgaben vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://maz.2027.mediadaten.online/leistungsdaten/verlagsangaben/",
+   "was": "Verlag, Format, Erscheinungsweise"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/M%C3%A4rkische_Allgemeine",
+   "was": "Geschichte, Eigentümer"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3D%22M%C3%A4rkische%20Allgemeine%22",
+   "was": "Zeitschriftendatenbank: Erscheinungsverlauf"
+  }
+ ],
+ "notiz": "Die Potsdamer Tageszeitung, Der Havelländer, der Westhavelländer, das Ruppiner Tageblatt, das Kyritzer Tageblatt, der Dosse-Kurier und der Prignitz-Kurier haben eigene Einträge, weil ihr Name im Titelkopf steht. Bei den übrigen Ausgaben steht dort seit 2024 nur noch der Name der Region (Titelköpfe vom 24. Dezember 2026; Erscheinungsverlauf laut Zeitschriftendatenbank).",
+ "ivw": ["2464"]
+}

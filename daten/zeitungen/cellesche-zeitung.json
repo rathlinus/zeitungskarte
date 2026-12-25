@@ -1,0 +1,85 @@
+{
+ "id": "cellesche-zeitung",
+ "name": "Cellesche Zeitung",
+ "kuerzel": "CZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Cellesche Zeitung Schweiger & Pick Verlag Pfingsten GmbH & Co. KG",
+ "gruppe": "Verlegerfamilie Pfingsten (Cellesche Zeitung)",
+ "sitz": {
+  "ort": "Celle",
+  "ags": "03351006"
+ },
+ "website": "https://www.cz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1817,
+ "geschichte": "Die Zeitung erschien erstmals am 2. April 1817 als Zellescher Anzeiger. Seit 1818 führen sie die Familie Schweiger und deren Nachfahren, die Familie Pfingsten.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101308",
+   "kern": ["03351001", "03351002", "03351003", "03351004", "03351005", "03351006", "03351007", "03351008", "03351010", "03351012", "03351015", "03351016", "03351017", "03351018", "03351021", "03351022", "03351023", "03351024", "03351025", "03351026", "03351501"],
+   "auflage": {
+    "verkauft": 17924,
+    "verbreitet": 18725,
+    "gedruckt": 13783,
+    "stand": "2026-Q3",
+    "mo_fr": 17629,
+    "sa": 19429,
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Cellesche Zeitung Preisliste Nr. 67",
+     "url": "https://static.rndtech.de/share/CZ/mediadaten/CZ_Preisliste.pdf",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "titel": "Cellesche Zeitung Preisliste Nr. 67",
+     "url": "https://static.rndtech.de/share/CZ/mediadaten/CZ_Preisliste.pdf",
+     "seite": 9,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 17924,
+  "verbreitet": 18725,
+  "gedruckt": 13783,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag",
+  "mo_fr": 17629,
+  "sa": 19429
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 67",
+   "gueltig_ab": "2026-10-01",
+   "url": "https://static.rndtech.de/share/CZ/mediadaten/CZ_Preisliste.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Cellesche_Zeitung",
+   "was": "Gründungsjahr und Geschichte"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Laut Preisliste ist die Zeitung Partner im RedaktionsNetzwerk Deutschland. Laut Wikipedia ist Madsack direkt und indirekt am Verlag beteiligt.",
+ "ivw": ["1028"]
+}

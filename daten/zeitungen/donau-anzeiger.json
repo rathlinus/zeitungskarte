@@ -1,0 +1,96 @@
+{
+ "id": "donau-anzeiger",
+ "name": "Donau-Anzeiger",
+ "weitere_namen": ["Donau Anzeiger"],
+ "art": "kopfblatt",
+ "gehoert_zu": "straubinger-tagblatt",
+ "mantel": {
+  "von": "straubinger-tagblatt",
+  "text": "Lokalausgabe mit dem Mantel des Straubinger Tagblatts"
+ },
+ "verlag": "Cl. Attenkofer'sche Buch- und Kunstdruckerei Verlagsbuchhandlung Straubing KG",
+ "gruppe": "Mediengruppe Attenkofer",
+ "sitz": {
+  "ort": "Deggendorf",
+  "ags": "09271119"
+ },
+ "website": "https://www.idowa.de/regionen/deggendorf/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 2004,
+ "geschichte": "Als Erstausgabe nennt der Verlag den 8. Mai 2004. Die Zeitung ist eine Ausgabe des Straubinger Tagblatts für Deggendorf und Umgebung.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "109",
+   "kern": ["09271113", "09271114", "09271116", "09271119", "09271122", "09271123", "09271125", "09271126", "09271127", "09271130", "09271132", "09271138", "09271140", "09271148", "09271149", "09271153"],
+   "beleg": [
+    {
+     "titel": "Mediadaten Region SR/LA 2027",
+     "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf",
+     "seite": 26,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelseite donau-anzeiger Verbreitungsgebiet",
+     "url": "https://www.mediengruppe-attenkofer.de/donau-anzeiger/",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "niedrig",
+   "notiz": "Die Karte der Mediadaten 2027 zeigt nur das gemeinsame Gebiet 109 „Plattlinger Anzeiger mit Donau-Anzeiger“, den ganzen Landkreis Deggendorf. Der Verlag nennt für den Donau-Anzeiger die Stadt Deggendorf und Umland, ohne Gemeinden aufzuzählen. Laut Wikipedia erscheint der Donau-Anzeiger im nördlichen und der Plattlinger Anzeiger im südlichen Landkreis. Eingetragen sind die Gemeinden nördlich der Donau; die genaue Grenze ist nicht belegt."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Region SR/LA 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf"
+  },
+  {
+   "titel": "Mediadaten Region SR/LA 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://markt.idowa.de/mediadaten/download/2026/01/22/mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 66",
+   "gueltig_ab": "2016-01-01",
+   "url": "https://web.archive.org/web/20160412104741id_/http://markt.idowa.de/mediadaten/download/2015/10/02/mediadaten-2016-zeitung.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 59",
+   "gueltig_ab": "2009-01-01",
+   "url": "https://web.archive.org/web/20090717103708id_/http://www.idowa.de:80/abo/mediadaten/download/index/dow/112.html"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf",
+   "was": "Verbreitungskarte, Ausgabennummern, Verlage, Erscheinungsweise, Format"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/donau-anzeiger/",
+   "was": "Erstausgabe und Beschreibung des Verbreitungsgebiets"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Mediengruppe_Attenkofer",
+   "was": "Beschreibung der Verbreitungsgebiete der Lokalausgaben"
+  }
+ ],
+ "ivw": ["1660"],
+ "ivw_notiz": "Die IVW und die Mediadaten weisen den Titel nur zusammen mit dem Plattlinger Anzeiger aus. Die gemeldete Auflage steht dort."
+}

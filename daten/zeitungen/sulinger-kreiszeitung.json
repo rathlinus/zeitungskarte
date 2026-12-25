@@ -1,0 +1,100 @@
+{
+ "id": "sulinger-kreiszeitung",
+ "name": "Sulinger Kreiszeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "kreiszeitung-syke",
+ "mantel": {
+  "von": "kreiszeitung-syke",
+  "text": "Überregionale Seiten von der Kreiszeitung in Syke"
+ },
+ "verlag": "Kreiszeitung Verlagsgesellschaft mbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Sulingen",
+  "ags": "03251040"
+ },
+ "website": "https://www.kreiszeitung.de/lokales/diepholz/sulingen-ort50128/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1863,
+ "geschichte": "Die Zeitung zählte 1951 ihren 89. Jahrgang. In den 1940er Jahren wurde sie mit dem Diepholzer Kreisblatt zusammengelegt, in den 1970er Jahren schloss sie sich mit der Kreiszeitung in Syke zusammen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "4S1022",
+   "kern": ["03251001", "03251003", "03251004", "03251008", "03251015", "03251018", "03251021", "03251024", "03251027", "03251028", "03251031", "03251032", "03251034", "03251035", "03251038", "03251040", "03251043", "03251045"],
+   "auflage": {
+    "verbreitet": 19886,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten 2027, Seite 14. Darin sind die 16.839 E-Paper aller Ausgaben enthalten."
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Tageszeitungen 2027",
+     "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Tageszeitungen 2027",
+     "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf",
+     "seite": 14,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte stimmt mit den Gemeindegrenzen überein."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 19886,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten 2027, Seite 14, Ausgabe B2. Darin sind die 16.839 E-Paper aller Ausgaben der Kreiszeitung enthalten."
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Tageszeitungen 2027, Preisliste Nr. 53",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf"
+  },
+  {
+   "titel": "Mediadaten Tageszeitungen 2026, Preisliste Nr. 52",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-kreiszeitung.de/files/mediadaten/Mediadaten_MK%20Tageszeitungen%202026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.kreiszeitung.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.mediengruppe-kreiszeitung.de/uberuns",
+   "was": "Verlagsgeschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreiszeitung",
+   "was": "Geschichte, Kopfblätter, Eigentümer"
+  },
+  {
+   "url": "https://epaper.kreiszeitung.de/titles/",
+   "was": "Eigene Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2951133-1",
+   "was": "Jahrgangszählung, Erscheinungsverlauf"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Das Gründungsjahr 1863 ist aus der Jahrgangszählung in der ZDB berechnet (89. Jahrgang 1951, 100. Jahrgang 1962). Der Verlag nennt nur den Zeitraum 1860 bis 1897.",
+ "ivw": ["1436"],
+ "ivw_notiz": "Die IVW meldet die Sulinger Kreiszeitung zusammen mit dem Diepholzer Kreisblatt, ohne E-Paper."
+}

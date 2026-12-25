@@ -1,0 +1,98 @@
+{
+ "id": "der-muensterlaender",
+ "name": "Der Münsterländer",
+ "weitere_namen": ["Friesoyther Nachrichten"],
+ "art": "lokalausgabe",
+ "gehoert_zu": "nordwest-zeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack), seit dem Verkauf an Madsack 2026"
+ },
+ "verlag": "Nordwest-Zeitung Verlagsgesellschaft mbH & Co. KG",
+ "gruppe": "Madsack Mediengruppe",
+ "sitz": {
+  "ort": "Cloppenburg",
+  "ags": "03453004"
+ },
+ "website": "https://www.nwzonline.de/lokales/cloppenburg-lk/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Nordwest-Zeitung für das Oldenburger Münsterland, in der Zeitschriftendatenbank ab 1988 nachgewiesen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Der Münsterländer",
+   "belegung": "760",
+   "kern": ["03453001", "03453002", "03453003", "03453004", "03453005", "03453006", "03453007", "03453008", "03453009", "03453010", "03453011", "03453012", "03453013", "03460001", "03460002", "03460003", "03460004", "03460005", "03460006", "03460007", "03460008", "03460009", "03460010"],
+   "auflage": {
+    "verkauft": 5359,
+    "verbreitet": 5529,
+    "gedruckt": 3503,
+    "stand": "2026-Q3",
+    "mo_fr": 5304,
+    "sa": 5638,
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "NWZ Karte Der Münsterländer",
+     "url": "https://nwz.2027.mediadaten.online/wp-content/uploads/sites/24/2026/10/karte-07-nwz-der-muensterlaender.svg",
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte schließt den ganzen Kreis Vechta ein. Schwerpunkt der Redaktion ist der Kreis Cloppenburg."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 5359,
+  "verbreitet": 5529,
+  "gedruckt": 3503,
+  "stand": "2026-Q3",
+  "mo_fr": 5304,
+  "sa": 5638,
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, einschließlich E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "NWZ Karte Der Münsterländer",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://nwz.2027.mediadaten.online/wp-content/uploads/sites/24/2026/10/karte-07-nwz-der-muensterlaender.svg"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://nwz.2027.mediadaten.online/angebote/nordwest-zeitung/",
+   "was": "Ausgaben, Karten und Auflagen 2027"
+  },
+  {
+   "url": "https://www.nwzonline.de/services/ihr-kontakt-zur-nordwest-zeitung-nwz-4T32PYR2VJC2FMXG3IDPVOCMWI.html",
+   "was": "Gemeinden der Lokalredaktionen"
+  },
+  {
+   "url": "https://epaper.nwzonline.de/ausgaben/",
+   "was": "Ausgaben vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2025/madsack-uebernimmt-nordwest-mediengruppe",
+   "was": "Eigentümer seit 1. Januar 2026"
+  },
+  {
+   "url": "https://www.nwzonline.de/lokales/nordwest-mediengruppe-und-madsack-redaktion-baut-zusammenarbeit-mit-rnd-aus-M3RLNDMEV46AJUI7S62WHUDKVU.html",
+   "was": "Zusammenarbeit mit dem RedaktionsNetzwerk Deutschland"
+  },
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=tit%3D%22Der+M%C3%BCnsterl%C3%A4nder%22&recordSchema=MARC21-xml",
+   "was": "Titelnachweis"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage und Erscheinungsweise im 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["1428"]
+}

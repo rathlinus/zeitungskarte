@@ -1,0 +1,67 @@
+{
+ "id": "geseker-zeitung",
+ "name": "Geseker Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "der-patriot",
+ "mantel": {
+  "von": "der-patriot",
+  "text": "Gemeinsame Seiten mit dem Patriot in Lippstadt, überregionale Seiten vom Westfälischen Anzeiger"
+ },
+ "verlag": "Zeitungsverlag Der Patriot GmbH",
+ "gruppe": "Laumanns",
+ "sitz": {
+  "ort": "Geseke",
+  "ags": "05974020"
+ },
+ "website": "https://www.derpatriot.de/lokales/geseke.html",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1892,
+ "geschichte": "Die Probenummer erschien am 9. Februar 1892. Seit 1974 gibt der Verlag des Patriot die Zeitung heraus.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["05974020"],
+   "beleg": [
+    {
+     "titel": "Preisliste Nr. 56",
+     "url": "https://www.derpatriot.de/fileadmin/anzeigen/preisliste-56-web.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Der_Patriot_(Tageszeitung)",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt Geseke als Teil des gemeinsamen Gebiets. Dass die Zeitung in der Stadt Geseke unter diesem Namen erscheint, steht bei Wikipedia; die Zeitschriftendatenbank nennt die Unterzeile „Die Tageszeitung für Geseke“."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 56",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.derpatriot.de/fileadmin/anzeigen/preisliste-56-web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://epaper.derpatriot.de/",
+   "was": "Eigener Titel im E-Paper, 24. Dezember 2026"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/3150060-2",
+   "was": "Probenummer 1892"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/3040563-4",
+   "was": "Heutiger Titel"
+  }
+ ],
+ "ivw_notiz": "Die Auflage ist in der Zahl des Patriot enthalten."
+}

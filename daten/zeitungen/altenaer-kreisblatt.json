@@ -1,0 +1,97 @@
+{
+ "id": "altenaer-kreisblatt",
+ "name": "Altenaer Kreisblatt",
+ "art": "kopfblatt",
+ "gehoert_zu": "luedenscheider-nachrichten",
+ "mantel": {
+  "von": "westfaelischer-anzeiger",
+  "text": "Überregionale Seiten des Westfälischen Anzeigers aus Hamm"
+ },
+ "verlag": "Märkischer Zeitungsverlag GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Altena",
+  "ags": "05962004"
+ },
+ "website": "https://www.come-on.de/lennetal/altena/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1834,
+ "geschichte": "Geht auf das Wochenblatt für den Kreis und die Stadt Altena von 1834 zurück und heißt seit 1870 Altenaer Kreisblatt.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["05962004", "05962044"],
+   "beleg": [
+    {
+     "titel": "Verbreitungsgebiet Tageszeitungen Mediengruppe Westfälischer Anzeiger",
+     "url": "https://wa-mediengruppe.de/wp-content/uploads/2022/03/Verbreitungsgebiet_TZ_Logos_22_800px.png",
+     "art": "karte"
+    },
+    {
+     "titel": "ePaper Mediengruppe Westfälischer Anzeiger: Ausgaben",
+     "url": "https://epaper.wa.de/titles/",
+     "art": "liste"
+    },
+    {
+     "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Altenaer%20Kreisblatt%22",
+     "art": "katalog"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte der Mediengruppe zeigt für alle sechs Zeitungen zusammen den südlichen Märkischen Kreis mit Balve. Die Orte dieser Zeitung stehen im Untertitel („für Altena und Nachrodt“)."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Verbreitungsgebiet Tageszeitungen Mediengruppe Westfälischer Anzeiger",
+   "gueltig_ab": "2022-03",
+   "url": "https://wa-mediengruppe.de/wp-content/uploads/2022/03/Verbreitungsgebiet_TZ_Logos_22_800px.png"
+  },
+  {
+   "titel": "Tageszeitungen der Mediengruppe Westfälischer Anzeiger",
+   "url": "https://wa-mediengruppe.de/medien/tageszeitungen/"
+  },
+  {
+   "titel": "ePaper der Mediengruppe Westfälischer Anzeiger: Ausgaben",
+   "url": "https://epaper.wa.de/titles/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Altenaer%20Kreisblatt%22",
+   "was": "Vorgänger und Gebiet („Tageszeitung für Altena und Nachrodt“)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/L%C3%BCdenscheider_Nachrichten",
+   "was": "Titelgruppe"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Nachrodt-Wiblingwerde",
+   "was": "Zeitung am Ort"
+  },
+  {
+   "url": "https://www.come-on.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://wa-mediengruppe.de/medien/tageszeitungen/",
+   "was": "Verbreitungskarte und Titel"
+  },
+  {
+   "url": "https://epaper.wa.de/titles/",
+   "was": "Ausgaben"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Eine aktuelle Preisliste ist nicht öffentlich.",
+ "ivw": ["1207"],
+ "ivw_notiz": "Die IVW weist die sechs Zeitungen im Märkischen Kreis nur gemeinsam aus (WIRA Märkischer Kreis)."
+}

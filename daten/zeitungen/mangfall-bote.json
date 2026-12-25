@@ -1,0 +1,99 @@
+{
+ "id": "mangfall-bote",
+ "name": "Mangfall-Bote",
+ "art": "kopfblatt",
+ "gehoert_zu": "oberbayerisches-volksblatt",
+ "mantel": {
+  "von": "muenchner-merkur",
+  "text": "Der Mantelteil entsteht in Zusammenarbeit mit dem Münchner Merkur"
+ },
+ "verlag": "OVB GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Bad Aibling",
+  "ags": "09187117"
+ },
+ "website": "https://www.ovb-online.de/rosenheim/bad-aibling/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1948,
+ "geschichte": "Der Mangfall-Bote ging aus dem Oberbayerischen Volksblatt hervor und ist ab 1948 nachgewiesen. Später gingen die Aiblinger Zeitung und die Kolbermoorer Zeitung in ihm auf.",
+ "format": "Satzspiegel 324 × 474 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100602",
+   "kern": ["09187117", "09187122", "09187129", "09187130", "09187150", "09187179"],
+   "rand": ["09182123"],
+   "beleg": [
+    {
+     "titel": "Mediadaten Nr. 78",
+     "url": "https://www.ovb-mediasales.de/wp-content/uploads/2022/11/2027_OVB_MediaSales_Mediadaten_Nr78-1.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Orte Region Bad Aibling",
+     "url": "https://www.ovb-online.de/rosenheim/bad-aibling/",
+     "seite": 1,
+     "art": "liste"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Oberbayerisches_Volksblatt",
+     "art": "text"
+    },
+    {
+     "url": "https://www.ovb-heimatzeitungen.de/?mut=AI",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Die Zuordnung folgt dem Ortsmenü auf ovb-online.de und den Lokalseiten der E-Paper-Ausgaben vom 11. bis 24. Dezember 2026. Kolbermoor hat ein eigenes Menü. Nachrichten und Termine aus Kolbermoor druckt der Mangfall-Bote, nicht das Oberbayerische Volksblatt. Irschenberg steht im Ortsmenü, liegt aber außerhalb der farbigen Fläche. Deshalb ist es Randgebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 10906,
+  "verbreitet": 11063,
+  "gedruckt": 7872,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Mangfall Bote, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nr. 78",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.ovb-mediasales.de/wp-content/uploads/2022/11/2027_OVB_MediaSales_Mediadaten_Nr78-1.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.ovb-heimatzeitungen.de/impressum",
+   "was": "Verlag, Erscheinen im Dezember 2026"
+  },
+  {
+   "url": "https://verlag.ovb-heimatzeitungen.de/%C3%BCber-uns/",
+   "was": "Sieben Regionalausgaben, Erscheinungstage"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Oberbayerisches_Volksblatt",
+   "was": "Gesellschafter, Gebiete der Ausgaben, Mantel"
+  },
+  {
+   "url": "https://zdb-katalog.de/title.xhtml?idn=01777327X",
+   "was": "Geschichte (Zeitschriftendatenbank)"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage"
+  },
+  {
+   "url": "https://www.ovb-online.de/rosenheim/bad-aibling/",
+   "was": "Orte der Lokalredaktion"
+  }
+ ],
+ "ivw": ["1383"]
+}

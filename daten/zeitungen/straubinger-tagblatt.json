@@ -1,0 +1,124 @@
+{
+ "id": "straubinger-tagblatt",
+ "name": "Straubinger Tagblatt",
+ "art": "hauptzeitung",
+ "verlag": "Cl. Attenkofer'sche Buch- und Kunstdruckerei Verlagsbuchhandlung Straubing KG",
+ "gruppe": "Mediengruppe Attenkofer",
+ "sitz": {
+  "ort": "Straubing",
+  "ags": "09263000"
+ },
+ "website": "https://www.idowa.de/regionen/straubing-bogen/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1860,
+ "geschichte": "Die erste Ausgabe erschien am 1. Oktober 1860. 1945 wurde die Zeitung nach einem Luftangriff eingestellt, ab 1947 gab es in Straubing die Niederbayerischen Nachrichten, die nach dem Wiedererscheinen des Tagblatts 1949 endeten. Der Verlag erwarb 1951 die Landshuter Zeitung.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "103",
+   "kern": ["09263000", "09278112", "09278113", "09278117", "09278121", "09278140", "09278141", "09278146", "09278167", "09278170", "09278172", "09278177", "09278182", "09278190", "09278192"],
+   "auflage": {
+    "verkauft": 23588,
+    "verbreitet": 24158,
+    "gedruckt": 18630,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Region SR/LA 2027",
+     "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf",
+     "seite": 26,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelseite straubinger-tagblatt Verbreitungsgebiet",
+     "url": "https://www.mediengruppe-attenkofer.de/straubinger-tagblatt/",
+     "seite": 1,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte der Mediadaten 2027 zeigt das gemeinsame Gebiet 103 „Straubinger Tagblatt mit Bogener Zeitung“. Der Teil des früheren Landkreises Bogen steht bei der Bogener Zeitung, die eine eigene Datei hat. Kirchroth, Parkstetten und Steinach liegen nördlich der Donau, gehörten aber zum früheren Landkreis Straubing und stehen deshalb hier. Geiselhöring, Laberweinting und Mallersdorf-Pfaffenberg liegen im Gebiet der Allgemeinen Laber-Zeitung."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 23588,
+  "verbreitet": 24158,
+  "gedruckt": 18630,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Montag bis Samstag, gemeinsame Meldung"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Region SR/LA 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf"
+  },
+  {
+   "titel": "Mediadaten Region SR/LA 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://markt.idowa.de/mediadaten/download/2026/01/22/mediadaten-2026.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 66",
+   "gueltig_ab": "2016-01-01",
+   "url": "https://web.archive.org/web/20160412104741id_/http://markt.idowa.de/mediadaten/download/2015/10/02/mediadaten-2016-zeitung.pdf"
+  },
+  {
+   "titel": "Preisliste Nr. 59",
+   "gueltig_ab": "2009-01-01",
+   "url": "https://web.archive.org/web/20090717103708id_/http://www.idowa.de:80/abo/mediadaten/download/index/dow/112.html"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://markt.idowa.de/mediadaten/download/2026/10/07/mediadaten-2027.pdf",
+   "was": "Verbreitungskarte, Ausgabennummern, Verlage, Erscheinungsweise, Format"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/straubinger-tagblatt/",
+   "was": "Erstausgabe und Beschreibung des Verbreitungsgebiets"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.mediengruppe-attenkofer.de/unternehmen/",
+   "was": "Geschichte der Zeitungsgruppe"
+  },
+  {
+   "url": "https://www.landkreis-straubing-bogen.de/politik-verwaltung/der-landkreis-stellt-sich-vor/geschichte-des-landkreises/",
+   "was": "Zusammensetzung des Landkreises aus den Altlandkreisen Bogen, Straubing und Mallersdorf"
+  },
+  {
+   "url": "https://parkstetten.de/gemeinde-parkstetten/kita-weiherwichtel-feiert-richtfest/",
+   "was": "Lokalbericht aus Parkstetten im Straubinger Tagblatt vom 26. Oktober 2026"
+  },
+  {
+   "url": "https://heimatgeschichte-steinach.de/gemeinde/steinach/29-wastlbauerngut.html",
+   "was": "Steinach gehörte zum Bezirksamt Straubing"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Landkreis_Straubing",
+   "was": "Gemeinden des früheren Landkreises Straubing"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Landkreis_Bogen",
+   "was": "Gemeinden des früheren Landkreises Bogen"
+  }
+ ],
+ "ivw": ["2019"],
+ "ivw_notiz": "Gemeinsam gemeldet mit der Bogener Zeitung (ZIS 100968). Das Straubinger Tagblatt Gesamt (IVW 1289) umfasst alle Ausgaben des Straubinger Blocks."
+}

@@ -1,0 +1,203 @@
+{
+ "id": "westfalen-blatt",
+ "name": "Westfalen-Blatt",
+ "kuerzel": "WB",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "westfaelische-nachrichten",
+  "text": "Überregionale Seiten gemeinsam mit den Westfälischen Nachrichten. In drei Ausgaben vom Dezember 2026 war rund die Hälfte der Artikel gleich"
+ },
+ "verlag": "Westfalen-Blatt Vereinigte Zeitungsverlage GmbH & Co. KG",
+ "gruppe": "Rheinische Post Mediengruppe",
+ "sitz": {
+  "ort": "Bielefeld",
+  "ags": "05711000"
+ },
+ "website": "https://www.westfalen-blatt.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erschien erstmals am 15. März 1946 als „Westfalen-Zeitung“ in Bielefeld. Seit 2019 gehört sie zur Westfälischen Medien Holding, die 2026 von der Rheinischen Post Mediengruppe übernommen wurde.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "guetersloh",
+   "name": "Gütersloh",
+   "belegung": "120",
+   "kern": ["05754008", "05754016", "05754028", "05754032", "05754044"],
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "liste"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfalen-Blatt, Titelköpfe aller 25 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.westfalen-blatt.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Titelkopf lautet „Zeitung für Gütersloh, Verl, Rheda-Wiedenbrück, Rietberg und Harsewinkel“. Die Preisliste gilt gemeinsam für Westfalen-Blatt und Neue Westfälische. Sie zählt auch Herzebrock-Clarholz und Langenberg zum Kreis Gütersloh, dort haben beide Zeitungen zusammen nur 6,8 und 2,8 Prozent Marktanteil. Für das Westfalen-Blatt sind die beiden Orte weder im Titelkopf noch als Rubrik auf der Website belegt, deshalb fehlen sie hier."
+  },
+  {
+   "id": "halle",
+   "name": "Halle, Steinhagen, Werther",
+   "belegung": "301",
+   "kern": ["05754012", "05754040", "05754052"],
+   "rand": ["05754004", "05754048"],
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "liste"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfalen-Blatt, Titelköpfe aller 25 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.westfalen-blatt.de/titles/",
+     "art": "titelkopf"
+    },
+    {
+     "url": "https://www.westfalen-blatt.de/owl/kreis-guetersloh/versmold",
+     "art": "webseite"
+    },
+    {
+     "url": "https://www.westfalen-blatt.de/owl/kreis-guetersloh/borgholzhausen",
+     "art": "webseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Titelkopf lautet „Zeitung für Halle, Steinhagen und Werther“. Die Preisliste gilt gemeinsam für Westfalen-Blatt und Neue Westfälische. Sie zählt auch Borgholzhausen und Versmold zum Altkreis Halle. Beide haben Rubriken auf der Website und einzelne Berichte in der Ausgabe, fehlen aber im Titelkopf und stehen deshalb als Randgebiet."
+  },
+  {
+   "id": "schloss-holte-stukenbrock",
+   "name": "Schloß Holte-Stukenbrock",
+   "belegung": "111",
+   "kern": ["05754036"],
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "liste"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfalen-Blatt, Titelköpfe aller 25 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.westfalen-blatt.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Eigener Titelkopf „Zeitung für Schloß Holte-Stukenbrock“. In der Preisliste Teil der Belegung Großraum Bielefeld."
+  },
+  {
+   "id": "bad-oeynhausen-loehne",
+   "name": "Bad Oeynhausen und Löhne",
+   "belegung": "162",
+   "kern": ["05758024", "05770004"],
+   "auflage": {
+    "verkauft": 3989,
+    "verbreitet": 4583,
+    "gedruckt": 3684,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, mit Vlotho"
+   },
+   "beleg": [
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 4,
+     "art": "liste"
+    },
+    {
+     "titel": "OWL Media Solutions Preisliste Nr. 5",
+     "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfalen-Blatt, Titelköpfe aller 25 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.westfalen-blatt.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Titelkopf lautet „Zeitung für Bad Oeynhausen und Löhne“, daneben steht die Vlothoer Zeitung, die eine eigene Datei hat."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 73032,
+  "verbreitet": 79917,
+  "gedruckt": 57781,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, Gesamtauflage mit allen Lokaltiteln"
+ },
+ "mediadaten": [
+  {
+   "titel": "OWL Media Solutions Preisliste Nr. 5",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.owl-mediasolutions.de/wp-content/uploads/2026/12/OWL-Media-Solutions_Preisliste_Nr-05_2027.pdf"
+  },
+  {
+   "titel": "Titelköpfe aller 25 E-Paper-Ausgaben vom 24.12.2026",
+   "gueltig_ab": "2026-12-24",
+   "url": "https://e-paper.westfalen-blatt.de/titles/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://e-paper.westfalen-blatt.de/titles/",
+   "was": "Erscheint aktuell, Titelkopf vom 24.12.2026"
+  },
+  {
+   "url": "https://www.westfalen-blatt.de/impressum",
+   "was": "Verlag laut Impressum"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/04_16_2026_Rheinische_Post_WMH.html",
+   "was": "Freigabe der Übernahme durch die Rheinische Post Mediengruppe"
+  },
+  {
+   "url": "https://www.rheinischepostmediengruppe.de/ueber-uns/historie",
+   "was": "Übernahme 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Westfalen-Blatt",
+   "was": "Geschichte, Format"
+  },
+  {
+   "url": "https://www.westfalen-blatt.de/verlag/redaktionen",
+   "was": "Lokalredaktionen"
+  }
+ ],
+ "notiz": "Seit 2025 verkauft OWL Media Solutions die Anzeigen von Westfalen-Blatt und Neuer Westfälischer gemeinsam, eine eigene Verbreitungskarte des Westfalen-Blatts gibt es nicht mehr. Die Ausgaben folgen deshalb den Titelköpfen. Leopoldshöhe und Oerlinghausen gehören zur gemeinsamen Belegung Bielefeld, das Westfalen-Blatt hat dort aber weder Titelkopf noch Rubrik, sie fehlen darum hier. Dasselbe gilt für Herzebrock-Clarholz und Langenberg in der Belegung Kreis Gütersloh. Für Minden, Hille, Petershagen und Porta Westfalica hat die Website Rubriken, aber es gibt keine Ausgabe mehr. Wikipedia nennt im Infokasten 1839 als Erstausgabe, ohne das zu erklären.",
+ "ivw": ["1017", "13157", "13136"],
+ "ivw_notiz": "Erste Kennung: Gesamtauflage mit Westfälischem Volksblatt, Herforder Kreisblatt und allen anderen Lokaltiteln. Zweite Kennung: Bielefeld, Halle und Gütersloh zusammen (11.169 verkaufte Exemplare, enthält die Bielefelder Zeitung). Dritte Kennung: Bad Oeynhausen, Löhne und Vlotho."
+}

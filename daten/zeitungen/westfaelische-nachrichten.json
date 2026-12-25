@@ -1,0 +1,481 @@
+{
+ "id": "westfaelische-nachrichten",
+ "name": "Westfälische Nachrichten",
+ "kuerzel": "WN",
+ "art": "hauptzeitung",
+ "verlag": "Aschendorff Medien GmbH & Co. KG",
+ "gruppe": "Rheinische Post Mediengruppe",
+ "sitz": {
+  "ort": "Münster",
+  "ags": "05515000"
+ },
+ "website": "https://www.wn.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erschien erstmals am 3. August 1946 mit britischer Lizenz im Verlag Aschendorff, Vorläufer war der „Münsterische Anzeiger“ von 1852. 2014 kam die Münstersche Zeitung zum Verlag, 2026 übernahm die Rheinische Post Mediengruppe die Westfälische Medien Holding.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "muenster",
+   "name": "Münster Stadt",
+   "belegung": "10125",
+   "kern": ["05515000"],
+   "auflage": {
+    "verkauft": 34914,
+    "verbreitet": 39360,
+    "gedruckt": 30602,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, gemeinsam mit der Münsterschen Zeitung"
+   },
+   "beleg": [
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 29,
+     "art": "liste"
+    },
+    {
+     "titel": "Westfälische Nachrichten, Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.wn.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Verlag verkauft Münster als eine Belegung, zusammen mit der Münsterschen Zeitung. Dienstags, sonntags und an einzelnen weiteren Tagen gibt es im E-Paper auch eine Fassung Münster-Ost, ihr Titelkopf nennt keine Stadtteile."
+  },
+  {
+   "id": "muenster-hiltrup",
+   "name": "Münster-Hiltrup",
+   "belegung": "10125",
+   "teile": [
+    {
+     "gemeinde": "05515000",
+     "teil": "Hiltrup, Amelsbüren, Wolbeck, Angelmodde"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Westfälische Nachrichten, Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.wn.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Teilausgabe von Münster Stadt. Die Stadtteile stehen im Titelkopf."
+  },
+  {
+   "id": "muenster-west",
+   "name": "Münster-West",
+   "belegung": "10125",
+   "teile": [
+    {
+     "gemeinde": "05515000",
+     "teil": "Roxel, Albachten, Mecklenbeck, Gievenbeck, Nienberge, Kinderhaus, Coerde, Sprakel"
+    }
+   ],
+   "beleg": [
+    {
+     "titel": "Westfälische Nachrichten, Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.wn.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Teilausgabe von Münster Stadt. Die Stadtteile stehen im Titelkopf."
+  },
+  {
+   "id": "havixbeck-nottuln",
+   "name": "Nottuln/Havixbeck (Baumberge)",
+   "belegung": "10130",
+   "kern": ["05558020", "05558032"],
+   "teile": [
+    {
+     "gemeinde": "05558044",
+     "teil": "Bösensell"
+    }
+   ],
+   "auflage": {
+    "verkauft": 4833,
+    "verbreitet": 5306,
+    "gedruckt": 3891,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 29,
+     "art": "liste"
+    },
+    {
+     "titel": "Westfälische Nachrichten, Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.wn.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Bösensell gehört zur Gemeinde Senden, laut Titelkopf und Ortsverzeichnis aber zu dieser Ausgabe. Den Nottulner Ortsteil Darup führt das Ortsverzeichnis bei der Allgemeinen Zeitung Coesfeld."
+  },
+  {
+   "id": "greven",
+   "name": "Greven",
+   "belegung": "10145",
+   "kern": ["05566012", "05566080"],
+   "auflage": {
+    "verkauft": 5495,
+    "verbreitet": 5969,
+    "gedruckt": 4565,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, gemeinsam mit der Grevener Zeitung"
+   },
+   "beleg": [
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 29,
+     "art": "liste"
+    },
+    {
+     "titel": "Westfälische Nachrichten, Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.wn.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Preisliste nennt die Belegung „WN/Grevener Zeitung“. Die Grevener Zeitung hat einen eigenen Titelkopf und eine eigene Datei."
+  },
+  {
+   "id": "telgte",
+   "name": "Telgte",
+   "belegung": "10150",
+   "kern": ["05570032", "05570044"],
+   "auflage": {
+    "verkauft": 4819,
+    "verbreitet": 5223,
+    "gedruckt": 3870,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 29,
+     "art": "liste"
+    },
+    {
+     "titel": "Westfälische Nachrichten, Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.wn.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Raestrup in Telgte führt das Ortsverzeichnis bei der Ausgabe Warendorf."
+  },
+  {
+   "id": "sendenhorst-drensteinfurt",
+   "name": "Sendenhorst/Drensteinfurt",
+   "belegung": "10160",
+   "kern": ["05570016", "05570040"],
+   "auflage": {
+    "verkauft": 3455,
+    "verbreitet": 3805,
+    "gedruckt": 2895,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 29,
+     "art": "liste"
+    },
+    {
+     "titel": "Westfälische Nachrichten, Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.wn.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "steinfurt",
+   "name": "Steinfurt",
+   "belegung": "10175",
+   "kern": ["05566004", "05566024", "05566036", "05566064", "05566084"],
+   "auflage": {
+    "verkauft": 9838,
+    "verbreitet": 10605,
+    "gedruckt": 8262,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag, gemeinsam mit der Münsterschen Zeitung"
+   },
+   "beleg": [
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 29,
+     "art": "liste"
+    },
+    {
+     "titel": "Westfälische Nachrichten, Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.wn.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Preisliste zählt auch Metelen zu dieser Belegung, die sie sich mit der Münsterschen Zeitung teilt. Der Titelkopf der Westfälischen Nachrichten nennt Metelen beim Tageblatt für den Kreis Steinfurt, deshalb steht es nur dort."
+  },
+  {
+   "id": "luedinghausen",
+   "name": "Lüdinghausen",
+   "belegung": "10180",
+   "kern": ["05558004", "05558024", "05558044"],
+   "auflage": {
+    "verkauft": 7148,
+    "verbreitet": 7841,
+    "gedruckt": 5969,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 29,
+     "art": "liste"
+    },
+    {
+     "titel": "Westfälische Nachrichten, Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.wn.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Sendener Ortsteil Bösensell gehört zur Ausgabe Nottuln/Havixbeck."
+  },
+  {
+   "id": "warendorf",
+   "name": "Warendorf",
+   "belegung": "10190",
+   "kern": ["05570024", "05570036", "05570052"],
+   "teile": [
+    {
+     "gemeinde": "05570020",
+     "teil": "Ostenfelde"
+    },
+    {
+     "gemeinde": "05570044",
+     "teil": "Raestrup"
+    }
+   ],
+   "auflage": {
+    "verkauft": 3805,
+    "verbreitet": 4228,
+    "gedruckt": 3265,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 29,
+     "art": "liste"
+    },
+    {
+     "titel": "Westfälische Nachrichten, Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.wn.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Ostenfelde (Ennigerloh) und Raestrup (Telgte) stehen im Ortsverzeichnis des Verlags bei dieser Ausgabe."
+  },
+  {
+   "id": "gronau",
+   "name": "Gronau",
+   "belegung": "10210",
+   "kern": ["05554020", "05554052"],
+   "teile": [
+    {
+     "gemeinde": "05554004",
+     "teil": "Alstätte"
+    },
+    {
+     "gemeinde": "05554024",
+     "teil": "Nienborg"
+    }
+   ],
+   "auflage": {
+    "verkauft": 6124,
+    "verbreitet": 6574,
+    "gedruckt": 5202,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 29,
+     "art": "liste"
+    },
+    {
+     "titel": "Westfälische Nachrichten, Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.wn.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Aus Ahaus und Heek nennen Titelkopf und Ortsverzeichnis nur Alstätte und Nienborg."
+  },
+  {
+   "id": "lengerich",
+   "name": "Lengerich",
+   "belegung": "10230",
+   "kern": ["05566032", "05566040", "05566044", "05566088"],
+   "auflage": {
+    "verkauft": 4961,
+    "verbreitet": 5430,
+    "gedruckt": 4332,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Westfälische Medien Solutions Mediadaten 2027",
+     "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf",
+     "seite": 29,
+     "art": "liste"
+    },
+    {
+     "titel": "Westfälische Nachrichten, Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+     "url": "https://e-paper.wn.de/titles/",
+     "art": "titelkopf"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Den Tecklenburger Ortsteil Brochterbeck führt das Ortsverzeichnis bei der Ibbenbürener Volkszeitung."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 95588,
+  "verbreitet": 104208,
+  "gedruckt": 81876,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag, Hauptausgabe zusammen mit der Münsterschen Zeitung und weiteren Ausgaben"
+ },
+ "mediadaten": [
+  {
+   "titel": "Westfälische Medien Solutions Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://westfaelischemedien-solutions.de/wp-content/uploads/Westfaelische_Medien_Solutions_Mediadaten_2027_20261217.pdf"
+  },
+  {
+   "titel": "Zeitungsgruppe Münsterland Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.zgm-muensterland.de/wp-content/uploads/2026/12/ZGM_Mediadaten_2027_20261119.pdf"
+  },
+  {
+   "titel": "Titelköpfe aller 15 E-Paper-Ausgaben vom 24.12.2026",
+   "gueltig_ab": "2026-12-24",
+   "url": "https://e-paper.wn.de/titles/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://e-paper.wn.de/titles/",
+   "was": "Erscheint aktuell, Lokalausgaben und Titelköpfe vom 24.12.2026"
+  },
+  {
+   "url": "https://www.wn.de/service/impressum",
+   "was": "Verlag laut Impressum"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Auflage im 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/04_16_2026_Rheinische_Post_WMH.html",
+   "was": "Freigabe der Übernahme durch die Rheinische Post Mediengruppe"
+  },
+  {
+   "url": "https://www.rheinischepostmediengruppe.de/ueber-uns/historie",
+   "was": "Übernahme 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Westfälische_Nachrichten",
+   "was": "Gründung, Geschichte, Format"
+  }
+ ],
+ "notiz": "Westerkappeln hatte bis 2019 eine eigene Ausgabe und gehört laut Preisliste heute zur Ibbenbürener Volkszeitung. Die überregionalen Seiten teilen sich Westfälische Nachrichten und Westfalen-Blatt.",
+ "ivw": ["10311", "10317", "4281", "10305", "4284", "4285", "10308", "4280", "4283", "4286", "4288"],
+ "ivw_notiz": "Die erste Kennung ist die „WN-/MZ-Hauptausgabe inkl. AZ, EVZ“. Sie enthält auch die Münstersche Zeitung und andere Titel, eine Zahl nur für die Westfälischen Nachrichten gibt es nicht. Die weiteren Kennungen sind die Lokalausgaben. Die Belegungen Ahlen und Ochtrup stehen bei der Ahlener Zeitung und beim Tageblatt für den Kreis Steinfurt."
+}

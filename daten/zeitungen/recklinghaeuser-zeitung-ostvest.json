@@ -1,0 +1,106 @@
+{
+ "id": "recklinghaeuser-zeitung-ostvest",
+ "name": "Recklinghäuser Zeitung Ostvest",
+ "weitere_namen": ["Recklinghäuser Zeitung (fürs Ostvest)"],
+ "art": "kopfblatt",
+ "gehoert_zu": "recklinghaeuser-zeitung",
+ "mantel": {
+  "von": "recklinghaeuser-zeitung",
+  "text": "Überregionale Seiten der Recklinghäuser Zeitung"
+ },
+ "verlag": "Medienhaus Bauer GmbH & Co. KG",
+ "gruppe": "Lensing Media",
+ "sitz": {
+  "ort": "Datteln",
+  "ags": "05562008"
+ },
+ "website": "https://www.recklinghaeuser-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 2025,
+ "geschichte": "Seit dem 3. November 2025 gemeinsame Ausgabe für Datteln, Oer-Erkenschwick und Waltrop. Sie ersetzt die Dattelner Morgenpost, die Stimberg Zeitung und die Waltroper Zeitung, deren Namen noch im Kopf stehen.",
+ "format": "Bis zur Umstellung Satzspiegel 315 x 450 mm, voraussichtlich ab Frühjahr 2027 Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Waltrop, Stimberg, Datteln",
+   "belegung": "9245",
+   "kern": ["05562008", "05562028", "05562036"],
+   "auflage": {
+    "verkauft": 7651,
+    "verbreitet": 10637,
+    "gedruckt": 6632,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, Mo-Sa, mgw Recklinghäuser Zeitung Ostvest 9245"
+   },
+   "beleg": [
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 9,
+     "art": "tabelle"
+    },
+    {
+     "titel": "mgw Preisliste Tageszeitungen regional 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "mgw Tageszeitungen: Erscheinungsgebiete",
+     "url": "https://mgw.de/tageszeitungen/",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "„Stimberg“ steht für Oer-Erkenschwick."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7811,
+  "stand": "2026-Q2",
+  "beleg": "mgw Preisliste regional 2027, Seite 9"
+ },
+ "mediadaten": [
+  {
+   "titel": "mgw Preisliste Tageszeitungen regional Nr. 6a",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-Regional-2027-final-02122026.pdf"
+  },
+  {
+   "titel": "mgw Preisliste Tageszeitungen national 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-National-2027-final-02122026.pdf"
+  },
+  {
+   "titel": "mgw Tageszeitungen: Erscheinungsgebiete",
+   "url": "https://mgw.de/tageszeitungen/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&recordSchema=MARC21-xml&maximumRecords=50&query=tit%3D%22Recklingh%C3%A4user%20Zeitung%22",
+   "was": "Zusammenlegung im November 2025"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Recklingh%C3%A4user_Zeitung",
+   "was": "Geschichte und Lokalausgaben"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Lensing_Media",
+   "was": "Verlagsgeschichte"
+  },
+  {
+   "url": "https://www.recklinghaeuser-zeitung.de/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage 3. Quartal 2026"
+  }
+ ],
+ "ivw": ["13290"]
+}

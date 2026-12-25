@@ -1,0 +1,90 @@
+{
+ "id": "volksblatt-wuerzburg",
+ "name": "Volksblatt",
+ "weitere_namen": ["Fränkisches Volksblatt"],
+ "art": "kopfblatt",
+ "gehoert_zu": "main-post",
+ "mantel": {
+  "von": "main-post",
+  "text": "Überregionaler und fränkischer Teil von der Main-Post"
+ },
+ "verlag": "Main-Post GmbH",
+ "gruppe": "pd media (bis November 2026 Mediengruppe Pressedruck)",
+ "sitz": {
+  "ort": "Würzburg",
+  "ags": "09663000"
+ },
+ "website": "https://www.mainpost.de/wuerzburg",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1868,
+ "geschichte": "Erscheint seit 1868 in Würzburg, lange unter dem Namen „Fränkisches Volksblatt“. 1991 ging es mit der Main-Post an die Verlagsgruppe Holtzbrinck, seit 2011 gehört es zur Augsburger Mediengruppe.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "90 / 9P",
+   "kern": ["09663000", "09679117", "09679126", "09679128", "09679130", "09679136", "09679137", "09679141", "09679142", "09679143", "09679146", "09679147", "09679153", "09679154", "09679155", "09679156", "09679161", "09679165", "09679167", "09679169", "09679174", "09679175", "09679176", "09679180", "09679185", "09679193", "09679194", "09679200", "09679201", "09679202", "09679204", "09679205", "09679206", "09679209"],
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027 Grundpreise",
+     "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Titelseite Volksblatt 20261224",
+     "url": "https://epaper.mainpost.de/mps/download/MAINGDRHGNIK/d3d87836-0176-4352-b553-9ca6db6c1f3e/MAINPOST_20261224_VBWUE_2/THUMBNAIL_1-x_75_300.webp",
+     "art": "titelseite"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Gebiet nach der Ausgabenkarte 2027. Die Linien der Karte folgen den Gemeindegrenzen. Volksblatt und Main-Post erscheinen in Würzburg nebeneinander, die Karte zeigt ein gemeinsames Gebiet. Im E-Paper steht das Volksblatt unter der Region Würzburg."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Mediadaten 2027 Grundpreise",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Grundpreise.pdf"
+  },
+  {
+   "titel": "Mediadaten 2027 Lokalpreise",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://werben.mainpost.de/wp-content/uploads/2026/12/Main-Post-2027-Mediadaten-Lokalpreise.pdf"
+  },
+  {
+   "titel": "Titelseite Volksblatt 20261224",
+   "url": "https://epaper.mainpost.de/mps/download/MAINGDRHGNIK/d3d87836-0176-4352-b553-9ca6db6c1f3e/MAINPOST_20261224_VBWUE_2/THUMBNAIL_1-x_75_300.webp"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.mainpost.de/wuerzburg",
+   "was": "Lokalseite"
+  },
+  {
+   "url": "https://www.mainpost.de/unternehmen/impressum-108915064",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.mainpost.de/dashboard.act",
+   "was": "Erscheint im E-Paper-Angebot, Ausgabe vom 24. Dezember 2026 (Volksblatt)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Main-Post",
+   "was": "Geschichte und Eigentümer"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Das Gründungsjahr steht im Zeitungskopf („Seit 1868 Tageszeitung für Würzburg“).",
+ "ivw": ["2053"],
+ "ivw_notiz": "Die IVW meldet nur die Ausgabe 90 Würzburg. Darin stecken Main-Post und Volksblatt mit allen Lokalausgaben von Main-Spessart bis Kitzingen."
+}

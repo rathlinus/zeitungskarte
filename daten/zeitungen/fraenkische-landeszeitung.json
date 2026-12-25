@@ -1,0 +1,229 @@
+{
+ "id": "fraenkische-landeszeitung",
+ "name": "Fränkische Landeszeitung",
+ "kuerzel": "FLZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "nuernberger-nachrichten",
+  "text": "Mantel von den Nürnberger Nachrichten, ab 1. Januar 2028 von der Augsburger Allgemeinen"
+ },
+ "verlag": "Fränkische Landeszeitung GmbH",
+ "gruppe": "Fränkische Landeszeitung",
+ "sitz": {
+  "ort": "Ansbach",
+  "ags": "09561000"
+ },
+ "website": "https://www.flz.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Die Zeitung erschien erstmals am 24. April 1946 mit Lizenz der amerikanischen Militärregierung. Im Mai 2022 übernahm sie die Windsheimer Zeitung. Deren Titel und der des Fränkischen Anzeigers aus Rothenburg endeten als eigene Zeitungen am 31. Juli 2026, die Namen stehen seitdem in den Unterzeilen der Lokalausgaben.",
+ "ausgaben": [
+  {
+   "id": "ansbach",
+   "name": "Ansbach",
+   "belegung": "52",
+   "kern": ["09561000", "09571114", "09571122", "09571127", "09571130", "09571135", "09571146", "09571165", "09571166", "09571171", "09571174", "09571175", "09571177", "09571178", "09571180", "09571183", "09571189", "09571190", "09571194", "09571196", "09571216", "09571217", "09571226", "09571229"],
+   "auflage": {
+    "verkauft": 11466,
+    "verbreitet": 11913,
+    "gedruckt": 12295,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "FLZ Preisliste 2026 (März)",
+     "url": "https://vnp.de/wp-content/uploads/FLZ_PREISLISTE_2026_Maerz2_verringert.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "FLZ Preisliste 2026 (März)",
+     "url": "https://vnp.de/wp-content/uploads/FLZ_PREISLISTE_2026_Maerz2_verringert.pdf",
+     "seite": 9,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Untertitel im Zeitungskopf: Ansbacher Tageblatt. Die Karte wurde auf die Gemeindegrenzen gelegt und mit der genaueren Karte des Verlags Nürnberger Presse verglichen."
+  },
+  {
+   "id": "dinkelsbuehl-feuchtwangen",
+   "name": "Dinkelsbühl/Feuchtwangen",
+   "belegung": "53",
+   "kern": ["09571113", "09571115", "09571128", "09571132", "09571136", "09571139", "09571141", "09571145", "09571154", "09571170", "09571179", "09571192", "09571199", "09571200", "09571208", "09571214", "09571218", "09571223", "09571224", "09571227"],
+   "auflage": {
+    "verkauft": 6498,
+    "verbreitet": 6720,
+    "gedruckt": 6841,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "FLZ Preisliste 2026 (März)",
+     "url": "https://vnp.de/wp-content/uploads/FLZ_PREISLISTE_2026_Maerz2_verringert.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "FLZ Preisliste 2026 (März)",
+     "url": "https://vnp.de/wp-content/uploads/FLZ_PREISLISTE_2026_Maerz2_verringert.pdf",
+     "seite": 10,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "rothenburg",
+   "name": "Rothenburg",
+   "belegung": "55",
+   "kern": ["09571111", "09571125", "09571134", "09571137", "09571152", "09571155", "09571169", "09571181", "09571188", "09571193", "09571198", "09571205", "09571222", "09571225", "09571228"],
+   "auflage": {
+    "verkauft": 3100,
+    "verbreitet": 3244,
+    "gedruckt": 3366,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "FLZ Preisliste 2026 (März)",
+     "url": "https://vnp.de/wp-content/uploads/FLZ_PREISLISTE_2026_Maerz2_verringert.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "FLZ Preisliste 2026 (März)",
+     "url": "https://vnp.de/wp-content/uploads/FLZ_PREISLISTE_2026_Maerz2_verringert.pdf",
+     "seite": 12,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Preisliste 2027 des Verlags Nürnberger Presse nennt die Ausgabe „Rothenburg mit Fränkischer Anzeiger“. Creglingen und Umgebung gehören nur zum Anzeigenblatt Woche im Blick."
+  },
+  {
+   "id": "neustadt-bad-windsheim",
+   "name": "Neustadt/Scheinfeld/Uffenheim und Bad Windsheim",
+   "belegung": "56",
+   "kern": ["09575112", "09575113", "09575115", "09575116", "09575117", "09575118", "09575119", "09575121", "09575122", "09575124", "09575125", "09575127", "09575128", "09575129", "09575130", "09575133", "09575134", "09575135", "09575138", "09575143", "09575144", "09575145", "09575146", "09575147", "09575150", "09575152", "09575153", "09575155", "09575156", "09575157", "09575161", "09575163", "09575165", "09575166", "09575167", "09575168", "09575179", "09575181", "09675127"],
+   "auflage": {
+    "verkauft": 9184,
+    "verbreitet": 9584,
+    "gedruckt": 9830,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag"
+   },
+   "beleg": [
+    {
+     "titel": "FLZ Preisliste 2026 (März)",
+     "url": "https://vnp.de/wp-content/uploads/FLZ_PREISLISTE_2026_Maerz2_verringert.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "FLZ Preisliste 2026 (März)",
+     "url": "https://vnp.de/wp-content/uploads/FLZ_PREISLISTE_2026_Maerz2_verringert.pdf",
+     "seite": 11,
+     "art": "liste"
+    },
+    {
+     "titel": "FLZ Preisliste 2026 (März)",
+     "url": "https://vnp.de/wp-content/uploads/FLZ_PREISLISTE_2026_Maerz2_verringert.pdf",
+     "seite": 19,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Eine gemeinsame Ausgabe seit der Übernahme der Windsheimer Zeitung. Deren früheres Gebiet ist auf der Karte mit einer Linie abgesetzt: Bad Windsheim, Burgbernheim, Gallmersgarten, Illesheim, Ipsheim, Marktbergel und Obernzenn. Geiselwind liegt auf beiden Karten der Fränkischen Landeszeitung im Gebiet und auf der Tourenkarte in einem Zustellbezirk. Die Übersicht des Verlags Nürnberger Presse zeigt den Ort nicht."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 35073,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 69 des Verlags Nürnberger Presse, Seite 6"
+ },
+ "mediadaten": [
+  {
+   "titel": "Fränkische Landeszeitung, Preisliste Nr. 67",
+   "gueltig_ab": "2026-03-01",
+   "url": "https://vnp.de/wp-content/uploads/FLZ_PREISLISTE_2026_Maerz2_verringert.pdf"
+  },
+  {
+   "titel": "Fränkische Landeszeitung, Beilagentarif 2026",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.flz.de/static/pdf/Beilagen_Anzeigentarif_2026.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Fr%C3%A4nkische_Landeszeitung",
+   "was": "Gründung, Untertitel, Mantel"
+  },
+  {
+   "url": "https://pd-media.de/augsburger-allgemeine-liefert-mantel-an-die-fraenkische-landeszeitung/",
+   "was": "Neuer Mantel ab 2028, Verbreitungsgebiet"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2022/fraenkische-landeszeitung-uebernahme-der-windsheimer-zeitung",
+   "was": "Übernahme der Windsheimer Zeitung, vier Lokalausgaben"
+  },
+  {
+   "url": "https://d-nb.info/017725437",
+   "was": "Ende des Fränkischen Anzeigers am 31. Juli 2026"
+  },
+  {
+   "url": "https://d-nb.info/017772265",
+   "was": "Ende der Windsheimer Zeitung am 31. Juli 2026"
+  },
+  {
+   "url": "https://www.flz.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://www.flz.de/epaper",
+   "was": "Aktuelle Ausgabe vom 24. Dezember 2026"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Eine eigene Preisliste für 2027 stand am 25. Dezember 2026 noch nicht online. Karte und Ausgaben sind durch die Preisliste 2027 des Verlags Nürnberger Presse bestätigt.",
+ "ivw": ["989"]
+}
