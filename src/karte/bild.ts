@@ -110,7 +110,7 @@ export const lokaleZeitungen = (b: Belegung, d: Zeitungsdaten): number[] => [...
 const namen = (d: Zeitungsdaten, nur?: Set<number>): FeatureCollection<Point> => ({
   type: 'FeatureCollection',
   features: d.zeitungen.flatMap((z, i): Feature<Point>[] => z.punkt && (!nur || nur.has(i))
-    ? [{ type: 'Feature', properties: { t: z.name, g: z.groesse ?? 12, r: -(z.groesse ?? 12), lokal: einheit(d)[i] !== i }, geometry: { type: 'Point', coordinates: z.punkt } }] : []),
+    ? [{ type: 'Feature', properties: { t: z.name.includes('/') && z.kuerzel ? z.kuerzel : z.name, g: z.groesse ?? 12, r: -(z.groesse ?? 12), lokal: einheit(d)[i] !== i }, geometry: { type: 'Point', coordinates: z.punkt } }] : []),
 });
 
 export function zeitungsbild(d: Zeitungsdaten, bel: Belegung[], f: Faerbung, dunkel: boolean, wahl: { zeitung?: number; gruppe?: string; ort?: number }): Kartenbild {
