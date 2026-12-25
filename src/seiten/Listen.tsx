@@ -108,7 +108,7 @@ export function ZeitungsListe({ d, o }: { d: Zeitungsdaten; o: Ortsdaten }) {
   return <Liste titel="Tageszeitungen" seitentitel={TITEL.liste} alle={d.zeitungen} suchtext={zeitungText} platzhalter="Name, Verlag oder Ort" filter={filter} spalten={spalten} start="name" csv="/daten/zeitungen.csv" />;
 }
 
-const schulText = (z: SzKurz) => `${z.name ?? ''} ${z.schule} ${z.ort}`;
+const schulText = (z: SzKurz) => [z.name, z.schule, z.ort, ...(z.auch ?? [])].filter(Boolean).join(' ');
 const SCHULSPALTEN: Spalte<SzKurz>[] = [
   { id: 'name', titel: 'Name', zelle: (z) => <Verweis href={`/schuelerzeitungen/${z.id}`}>{z.name ?? OHNE_NAMEN}</Verweis>, wert: (z) => z.name },
   { id: 'schule', titel: 'Schule', zelle: (z) => z.schule, wert: (z) => z.schule },

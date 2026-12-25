@@ -40,7 +40,7 @@ export function liesGruppen(zeitungen: RohZeitung[]): RohGruppe[] {
   return [...g.filter((x) => zeitungen.some((z) => [x.name, ...(x.auch ?? [])].includes(z.gruppe))), ...neu];
 }
 
-type RohSchulzeitung = SzDetail & Omit<SzKurz, 'punkt'> & { schuleId: string };
+type RohSchulzeitung = SzDetail & Omit<SzKurz, 'punkt' | 'auch'> & { schuleId: string };
 export function liesSchulzeitungen() {
   const kurz: SzKurz[] = [], punkte: SzPunkt[] = [], details: Record<string, SzLand> = {};
   if (existsSync('daten/schuelerzeitungen')) for (const f of readdirSync('daten/schuelerzeitungen').filter((x) => x.endsWith('.json')).sort()) {
@@ -50,7 +50,8 @@ export function liesSchulzeitungen() {
     const adressen: SzLand['schulen'] = {};
     details[land] = { schulen: adressen, zeitungen: zeitungen.map(({ schuleId, name, schule, ort, land: l, art, stand, bis, von, medium, ...d }) => {
       if (!nr.has(schuleId)) { const { strasse, plz, website, ...punkt } = schulen[schuleId]!; nr.set(schuleId, punkte.length); adressen[punkte.length] = { strasse, plz, website }; punkte.push(punkt); }
-      kurz.push({ id: d.id, name, schule, ort, land: l, art, stand, bis, von, medium, punkt: nr.get(schuleId)! });
+      const auch = [...(d.frueher ?? []), ...(d.damals ?? [])];
+      kurz.push({ id: d.id, name, schule, ort, land: l, art, stand, bis, von, medium, ...(auch.length ? { auch } : {}), punkt: nr.get(schuleId)! });
       return d;
     }) };
   }
