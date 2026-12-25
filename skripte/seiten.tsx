@@ -75,15 +75,23 @@ o.name.forEach((name, i) => {
     `<h1>${e(name)}</h1><p>${e(kreisText(x))}, ${e(LAENDER[x.land])}, ${zahl(x.ew)} Einwohner</p>${hier.length ? liste(hier.map((b) => { const z = d.zeitungen[b.z]!; return link(`/zeitung/${z.id}`, z.name) + (b.wie === 'teil' ? ` (nur ${e(b.ausgaben.map((a) => a.teil).join(', '))})` : b.wie === 'rand' ? ' (am Rand des Verbreitungsgebiets)' : z.auflage && !z.auflage.gemeinsamMit ? `, ${zahl(z.auflage.verkauft)} verkaufte Exemplare` : ''); })) : '<p>Für diese Gemeinde ist keine Lokalzeitung belegt.</p>'}`);
 });
 const details = new Map(Object.keys(LAENDER).flatMap((l) => { try { return json<SzLand>(`schuelerzeitungen/${l.toLowerCase()}.json`).zeitungen.map((x): [string, SzDetail] => [x.id, x]); } catch { return []; } }));
+const szName = new Map(s.zeitungen.map((z) => [z.id, z.name ?? OHNE_NAMEN]));
+const andere = (ids?: string[]) => ids?.map((i) => link(`/schuelerzeitungen/${i}`, szName.get(i)!)).join(', ');
 for (const z of s.zeitungen) {
   const x = details.get(z.id)!;
   const n = z.name ?? OHNE_NAMEN;
   const stand = standText(z);
   seite(`/schuelerzeitungen/${z.id}`, TITEL.schulzeitung(z.name, z.schule, z.ort), `Schülerzeitung${z.name ? ` „${z.name}“` : ''}: ${z.schule}, ${z.ort} (${LAENDER[z.land]}), ${stand}. ${x.beschreibung ?? ''}`,
     `<h1>${e(n)}</h1><p>${e(z.schule)}, ${e(z.ort)}, ${e(LAENDER[z.land])}</p>${x.beschreibung ? `<p>${e(x.beschreibung)}</p>` : ''}${fakten([
-      ['Stand', stand], ['Gegründet', e(x.gegruendet)], ['Erster Nachweis', !x.gegruendet && e(z.von)], ['Erscheint', e(x.erscheint)], ['Website', x.links?.website && link(x.links.website, x.links.website)],
+      ['Stand', stand], ['Gegründet', e(x.gegruendet)], ['Erster Nachweis', !x.gegruendet && e(z.von)], ['Früher', e(x.frueher?.join(', '))], ['Schule damals', e(x.damals?.join(', '))], ['Vorgänger', andere(x.vorgaenger)], ['Nachfolger', andere(x.nachfolger)], ['Erscheint', e(x.erscheint)], ['Website', x.links?.website && link(x.links.website, x.links.website)],
     ])}${x.auszeichnungen?.length ? `<h2>Auszeichnungen</h2>${liste(x.auszeichnungen.map((a) => e([a.wettbewerb, a.jahr, a.platz].filter(Boolean).join(', '))))}` : ''}<h2>Quellen</h2>${liste([...(x.katalog ?? []).map((k) => link(k.url, k.titel)), ...x.quellen.map((q) => link(q.url, q.was ?? q.url))])}`,
     { bild: 'schuelerzeitungen' });
+}
+// Entries that were merged into another one keep their old address.
+for (const [alt, neu] of Object.entries(JSON.parse(readFileSync('daten/umgezogen.json', 'utf8')) as Record<string, string>)) {
+  const ziel = `/schuelerzeitungen/${neu}`;
+  mkdirSync(`dist/schuelerzeitungen/${alt}`, { recursive: true });
+  writeFileSync(`dist/schuelerzeitungen/${alt}/index.html`, `<!doctype html><html lang="de"><head><meta charset="utf-8" /><title>Zeitungskarte</title><link rel="canonical" href="${WURZEL}${ziel}" /><meta http-equiv="refresh" content="0; url=${ziel}" /></head><body><p><a href="${ziel}">Weiter</a></p></body></html>\n`);
 }
 const jeLand = (l: string) => d.zeitungen.filter((z) => o.kreise[o.kreis[z.sitz.i]!]!.land === l);
 seite('/', TITEL.start, `Karte von ${zahl(d.zeitungen.length)} Tageszeitungen und Lokalausgaben in Deutschland mit Verbreitungsgebiet, Verlag und Auflage, und von ${zahl(s.zeitungen.length)} Schülerzeitungen.`, `<h1>Zeitungskarte</h1><p>Welche Tageszeitung erscheint in welcher Gemeinde? ${link('/liste', 'Alle Tageszeitungen')}, ${link('/schuelerzeitungen/liste', 'alle Schülerzeitungen')}, ${link('/info', 'Info')}.</p>`);

@@ -97,6 +97,9 @@ export type SzDetail = {
   frueher?: string[];
   // The school's name in the time of the paper, where it differs from today's.
   damals?: string[];
+  // Ids of the papers it continued and that continued it.
+  vorgaenger?: string[];
+  nachfolger?: string[];
   gegruendet?: number;
   letzterNachweis?: string;
   ersterNachweis?: string;
