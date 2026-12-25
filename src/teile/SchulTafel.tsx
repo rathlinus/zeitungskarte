@@ -39,7 +39,7 @@ function Eintrag({ z, x }: { z: SzKurz; x: SzDetail | undefined }) {
       {x?.auszeichnungen && x.auszeichnungen.length > 0 && (
         <>
           <h2>Auszeichnungen</h2>
-          <ul className="ausgaben">
+          <ul className="ausgaben preise">
             {x.auszeichnungen.map((a, i) => <li key={i}><b>{a.wettbewerb}{a.jahr ? ` ${a.jahr}` : ''}</b><span>{[a.platz, a.kategorie].filter(Boolean).join(', ')}</span></li>)}
           </ul>
         </>

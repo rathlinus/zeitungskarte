@@ -92,6 +92,8 @@ dd { margin: 0; overflow-wrap: anywhere; }
 dd small { display: block; font-size: 14px; color: var(--leise); }
 .ausgaben li { display: flex; justify-content: space-between; gap: 14px; padding: 7px 0; border-top: 1px solid var(--linie); }
 .ausgaben b { font-weight: 650; }
+.ausgaben.preise li { display: block; }
+.ausgaben.preise span { display: block; text-align: left; }
 .ausgaben span { color: var(--leise); text-align: right; }
 .hinweis { color: var(--leise); }
 .stand { font-weight: 750; margin: 0 0 12px; }

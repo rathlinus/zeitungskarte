@@ -36,7 +36,7 @@ export function punkte(zeitungen: Zeitung[], orte: Ortsdaten, nachbarn: number[]
   const titel = bel.map((b) => lokaleTitel(b, d)[0] ?? -1);
   zeitungen.forEach((z, zi) => {
     if (!istLokal(z)) return;
-    const alle = (einheit(d)[zi] === zi ? erste : titel).flatMap((e, i) => (e === zi ? [i] : []));
+    const alle = (einheit(d)[zi] === zi ? erste : titel).flatMap((e, i) => (e === zi && orte.ew[i] ? [i] : []));
     if (!alle.length) return;
     const drin = new Set(alle);
     const grenze = new Set(alle.flatMap((i) => nachbarn[i]!.filter((n) => !drin.has(n))));

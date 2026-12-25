@@ -15,9 +15,7 @@ export function belege(d: Zeitungsdaten, o: Ortsdaten): Belegung[] {
   const b: Belegung[] = o.name.map(() => []);
   const dichte = d.zeitungen.map((z) => {
     const ew = [...new Set(z.ausgaben.flatMap((a) => a.kern))].reduce((s, i) => s + o.ew[i]!, 0);
-    // The total of a national paper says nothing about its local section, only its regional editions count.
-    const verkauft = z.lokalteil ? z.ausgaben.reduce((s, a) => s + (a.kern.length ? a.auflage?.verkauft ?? 0 : 0), 0) : z.auflage?.verkauft ?? 0;
-    return ew ? verkauft / ew : 0;
+    return ew && z.auflage ? z.auflage.verkauft / ew : 0;
   });
   d.zeitungen.forEach((z, zi) => z.ausgaben.forEach((a, ai) => {
     for (const i of a.kern) b[i]!.push({ z: zi, a: ai, wie: 'kern' });
@@ -31,7 +29,8 @@ export function belege(d: Zeitungsdaten, o: Ortsdaten): Belegung[] {
       const s = d.zeitungen[zi]!.sitz.i;
       return s === i ? 2 : o.kreis[s] === o.kreis[i] ? 1 : 0;
     };
-    const neben = (zi: number) => (d.zeitungen[zi]!.gehoertZu ? 1 : 0);
+    // A national paper's local section comes after the papers that are only local.
+    const neben = (zi: number) => (d.zeitungen[zi]!.lokalteil ? 2 : d.zeitungen[zi]!.gehoertZu ? 1 : 0);
     const ganz = new Set(l.filter((x) => x.wie === 'kern' || l.some((y) => y !== x && y.z === x.z && x.wie === 'teil' && y.wie === 'teil')).map((x) => x.z));
     l.sort((x, y) => (ganz.has(x.z) ? 0 : rang[x.wie]) - (ganz.has(y.z) ? 0 : rang[y.wie]) || naehe(y.z) - naehe(x.z) || neben(x.z) - neben(y.z) || dichte[y.z]! - dichte[x.z]! || x.z - y.z);
   });
