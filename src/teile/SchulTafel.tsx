@@ -7,7 +7,7 @@ export const OHNE_NAMEN = 'Schülerzeitung';
 const MEDIUM = { print: 'gedruckt', online: 'online', beides: 'gedruckt und online' } as const;
 
 export const standText = (z: SzKurz): string =>
-  z.stand === 'aktiv' ? 'aktiv' : z.stand === 'ruhend' ? `zuletzt ${z.bis ?? 'ohne Datum'} nachgewiesen` : z.bis ? `eingestellt, zuletzt ${z.bis}` : 'eingestellt';
+  z.stand === 'aktiv' ? 'aktiv' : z.stand === 'ruhend' ? `zuletzt ${z.bis ?? 'ohne Datum'} nachgewiesen` : z.bis ? `historisch, zuletzt ${z.bis}` : 'historisch';
 
 const Fakt = ({ was, children }: { was: string; children: React.ReactNode }) => (children ? <div><dt>{was}</dt><dd>{children}</dd></div> : null);
 const Aussen = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} target="_blank" rel="noreferrer">{children}</a>;
@@ -79,7 +79,7 @@ export function SchulTafel({ punkt, id, d }: { punkt: number; id: string | null;
       <h1>{gewaehlt.name ?? OHNE_NAMEN}</h1>
       <p className="unter">
         {p.website ? <Aussen href={p.website}>{p.schule}</Aussen> : p.schule}<br />
-        {[p.strasse, [p.plz, p.ort].filter(Boolean).join(' ')].filter(Boolean).join(', ')}, {LAENDER[p.land]}
+        {[p.strasse, [p.plz, p.ort].filter(Boolean).join(' '), LAENDER[p.land] === p.ort ? '' : LAENDER[p.land]].filter(Boolean).join(', ')}
       </p>
       {p.ungenau && <p className="hinweis">Der Punkt zeigt den Ort, nicht das Schulgebäude.</p>}
       <Eintrag z={gewaehlt} x={details?.find((x) => x.id === gewaehlt.id)} />

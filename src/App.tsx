@@ -146,7 +146,7 @@ export function App() {
         {schulen && anzahl && (
           <fieldset className="legende">
             <legend className="sr">Angezeigte Zeitungen</legend>
-            {([['aktiv', 'aktiv'], ['ruhend', 'länger nicht nachgewiesen'], ['historisch', 'eingestellt']] as const).map(([k, t]) => (
+            {([['aktiv', 'aktiv'], ['ruhend', 'länger nicht nachgewiesen'], ['historisch', 'historisch']] as const).map(([k, t]) => (
               <label key={k}><input type="checkbox" checked={staende[k]} onChange={(e) => setStaende({ ...staende, [k]: e.target.checked })} /><i className={`punkt ${k}`} />{t} <span>{zahl(anzahl[k])}</span></label>
             ))}
           </fieldset>

@@ -94,7 +94,7 @@ export function SchulListe({ d }: { d: Schuldaten }) {
         <input type="search" placeholder="Name, Schule oder Ort" aria-label="Name, Schule oder Ort" value={text} onChange={(e) => setText(e.target.value)} />
         <Auswahl name="Alle Länder" wert={land} setze={setLand} optionen={landOptionen} />
         <Auswahl name="Alle Schularten" wert={art} setze={setArt} optionen={arten} />
-        <Auswahl name="Jeder Stand" wert={stand} setze={setStand} optionen={[['aktiv', 'aktiv'], ['ruhend', 'länger nicht nachgewiesen'], ['historisch', 'eingestellt']]} />
+        <Auswahl name="Jeder Stand" wert={stand} setze={setStand} optionen={[['aktiv', 'aktiv'], ['ruhend', 'länger nicht nachgewiesen'], ['historisch', 'historisch']]} />
         <output>{zahl(zeilen.length)}</output>
         <a href="/daten/schuelerzeitungen.csv" download>CSV</a>
       </div>
