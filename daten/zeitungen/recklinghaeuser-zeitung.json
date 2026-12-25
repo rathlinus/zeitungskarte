@@ -28,6 +28,7 @@
    "name": "Recklinghausen",
    "belegung": "9201",
    "kern": ["05562032"],
+   "rand": ["05562004"],
    "auflage": {
     "verkauft": 10597,
     "stand": "2026-Q2",
@@ -54,7 +55,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Marl, Herten und das Ostvest haben eigene Titel. Castrop-Rauxel nennt der Verlag auf seiner Website auch bei der Recklinghäuser Zeitung, die Preisliste ordnet es den Ruhr Nachrichten zu."
+   "notiz": "Marl, Herten und das Ostvest haben eigene Titel. Castrop-Rauxel zählt der Verlag auf seiner Website auch zum Erscheinungsgebiet der Recklinghäuser Zeitung. Karte und Preisliste ordnen die Stadt den Ruhr Nachrichten zu, deshalb steht sie hier als Randgebiet."
   }
  ],
  "auflage_verlag": {

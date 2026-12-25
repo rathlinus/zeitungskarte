@@ -1,5 +1,41 @@
 [
  {
+  "datei": "a-miller/2026-10-das-traunsteiner-tagblatt.pdf",
+  "titel": "Das Traunsteiner Tagblatt",
+  "art": "webseite",
+  "zeitungen": ["traunsteiner-tagblatt"],
+  "stand": "2026-10-19",
+  "url": "https://web.archive.org/web/20261019223013/https://www.traunsteiner-tagblatt.de/das-traunsteiner-tagblatt.html",
+  "abgerufen": "2026-12-25",
+  "sha256": "0c81a0e88a83f7e177d737cfe033ebd01ba2f4f8181b198969065ab78f5785c3",
+  "bytes": 231067,
+  "seiten": 4
+ },
+ {
+  "datei": "a-miller/2026-11-berchtesgadener-anzeiger-ueber-uns.pdf",
+  "titel": "Berchtesgadener Anzeiger Über uns",
+  "art": "webseite",
+  "zeitungen": ["berchtesgadener-anzeiger"],
+  "stand": "2026-11-06",
+  "url": "https://web.archive.org/web/20261106032128/https://www.berchtesgadener-anzeiger.de/zeitung-ueber-uns.html",
+  "abgerufen": "2026-12-25",
+  "sha256": "4da5c28467ffd03d4b79dc66a6aa1cf01d7fa4a09fe9de34f0aaa39209118f19",
+  "bytes": 172108,
+  "seiten": 4
+ },
+ {
+  "datei": "a-miller/2026-11-traunsteiner-tagblatt-verkaufsstellen.pdf",
+  "titel": "Traunsteiner Tagblatt Verkaufsstellen",
+  "art": "webseite",
+  "zeitungen": ["traunsteiner-tagblatt"],
+  "stand": "2026-11-18",
+  "url": "https://web.archive.org/web/20261118054318/https://www.traunsteiner-tagblatt.de/das-traunsteiner-tagblatt/verkaufsstellen.html",
+  "abgerufen": "2026-12-25",
+  "sha256": "6425de9c1eb748a668df4c6b475f9b923a635351868b8e8812dd507997e565ee",
+  "bytes": 89208,
+  "seiten": 6
+ },
+ {
   "datei": "allgaeuer-zeitungsverlag/2026-01-der-westallgaeuer-tarif-2026.pdf",
   "titel": "Der Westallgäuer Tarif 2026",
   "art": "preisliste",
@@ -673,6 +709,17 @@
   "sha256": "cfb2ae95a3ab4963b91946aed3630b6117e8ea41eb650f6e4742e7c76b37a115",
   "bytes": 2054508,
   "seiten": 38
+ },
+ {
+  "datei": "bintz/2022-01-verbreitungskarte-offenbach-post-hanauer-anzeiger-und-freitags-anzeiger-.png",
+  "titel": "Verbreitungskarte Offenbach-Post, Hanauer Anzeiger und Freitags-Anzeiger aus der Preisliste Nr. 61 (Kartenbild ohne Beschriftung)",
+  "art": "verbreitungskarte",
+  "zeitungen": ["hanauer-anzeiger", "offenbach-post"],
+  "gueltig_ab": "2022-01-01",
+  "url": "https://de.readkong.com/page/2022-mediadaten-tageszeitungen-op-die-zeitungen-1640491",
+  "abgerufen": "2026-12-25",
+  "sha256": "42528d03338cb18d3118f975cfb7f07492427d68e8a35b6622d79140da876497",
+  "bytes": 168665
  },
  {
   "datei": "bnn/2026-01-preisliste-nr-78-print-und-digital-2026.pdf",
@@ -2258,6 +2305,18 @@
   "seiten": 30
  },
  {
+  "datei": "gunzenheimer/2026-12-ostheimer-zeitung-impressum-und-gebiet.pdf",
+  "titel": "Ostheimer Zeitung Impressum und Gebiet",
+  "art": "webseite",
+  "zeitungen": ["ostheimer-zeitung"],
+  "stand": "2026-12-25",
+  "url": "https://www.ostheimerzeitung.de/?article=impressum",
+  "abgerufen": "2026-12-25",
+  "sha256": "fc6cbd41b29b66d41d8851178ca7f517b84714513f7104c8371f4e4cdf78ac76",
+  "bytes": 199429,
+  "seiten": 1
+ },
+ {
   "datei": "haas/2027-01-bergstraesser-anzeiger-mediadaten-2027.pdf",
   "titel": "Bergsträßer Anzeiger Mediadaten 2027",
   "art": "preisliste",
@@ -2412,6 +2471,18 @@
   "sha256": "14001f406936d8f2ca58022b181639ef28ae51745026c43901d56a31b28fbf63",
   "bytes": 5144291,
   "seiten": 1
+ },
+ {
+  "datei": "heimatbote-ostheimer/2026-12-der-heimatbote-verlagsseite.pdf",
+  "titel": "Der Heimatbote Verlagsseite",
+  "art": "webseite",
+  "zeitungen": ["der-heimatbote"],
+  "stand": "2026-12-25",
+  "url": "https://www.heimatbote-verlag.de/heimatbote/",
+  "abgerufen": "2026-12-25",
+  "sha256": "09d602d886a60146203ee841f2e7e0e26780b48b46d59dd8135c36ffcafb3311",
+  "bytes": 749085,
+  "seiten": 5
  },
  {
   "datei": "hitzeroth/2027-01-op-mediadaten-2027.pdf",
@@ -4417,7 +4488,7 @@
   "datei": "mediengruppe-bayern/2027-01-donaukurier-preisliste-nr-67.pdf",
   "titel": "Donaukurier Preisliste Nr. 67",
   "art": "preisliste",
-  "zeitungen": ["donaukurier", "eichstaetter-kurier", "hilpoltsteiner-kurier", "pfaffenhofener-kurier", "schrobenhausener-zeitung"],
+  "zeitungen": ["aichacher-zeitung", "donaukurier", "eichstaetter-kurier", "hilpoltsteiner-kurier", "pfaffenhofener-kurier", "schrobenhausener-zeitung"],
   "gueltig_ab": "2027-01-01",
   "url": "https://www.mediengruppe-bayern.de/fileadmin/mediengruppebayern/media/pdf/PL_DK_Nr67_2027.pdf",
   "abgerufen": "2026-12-25",
@@ -6465,6 +6536,42 @@
   "sha256": "780fa7777a99d6379114c759b725dd7484afd656cc080d129581ce8290e2d562",
   "bytes": 31162874,
   "seiten": 44
+ },
+ {
+  "datei": "nuernberger-presse/2026-12-vnp-nordbayerische-nachrichten.pdf",
+  "titel": "VNP nordbayerische-nachrichten",
+  "art": "webseite",
+  "zeitungen": ["nordbayerische-nachrichten"],
+  "stand": "2026-12-25",
+  "url": "https://vnp.de/media/nordbayerische-nachrichten/",
+  "abgerufen": "2026-12-25",
+  "sha256": "72c5f3dde213d93c23eaf48e1174be682fda444c11e7f05ddb3988591b73d906",
+  "bytes": 568032,
+  "seiten": 5
+ },
+ {
+  "datei": "nuernberger-presse/2026-12-vnp-nordbayerische-zeitung.pdf",
+  "titel": "VNP nordbayerische-zeitung",
+  "art": "webseite",
+  "zeitungen": ["nordbayerische-zeitung"],
+  "stand": "2026-12-25",
+  "url": "https://vnp.de/media/nordbayerische-zeitung/",
+  "abgerufen": "2026-12-25",
+  "sha256": "1d0239bfff76ece6e26777501bf3b12e5081c23ba445840a506c50b289bbbbcd",
+  "bytes": 539676,
+  "seiten": 4
+ },
+ {
+  "datei": "nuernberger-presse/2026-12-vnp-nuernberger-zeitung.pdf",
+  "titel": "VNP nuernberger-zeitung",
+  "art": "webseite",
+  "zeitungen": ["nuernberger-zeitung"],
+  "stand": "2026-12-25",
+  "url": "https://vnp.de/media/nuernberger-zeitung/",
+  "abgerufen": "2026-12-25",
+  "sha256": "5a18e24bc539a02197d6d978a990c9876e128d8fdb585d007ba3bcba9d3c4c0b",
+  "bytes": 573296,
+  "seiten": 5
  },
  {
   "datei": "nuernberger-presse/2027-01-preisliste-gesamt-2027.pdf",

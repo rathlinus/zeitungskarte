@@ -1,0 +1,101 @@
+{
+ "id": "roth-hilpoltsteiner-volkszeitung",
+ "name": "Roth-Hilpoltsteiner Volkszeitung",
+ "weitere_namen": ["Roth-Hilpoltsteiner Volkszeitung mit Hilpoltsteiner Zeitung"],
+ "kuerzel": "RHV",
+ "art": "kopfblatt",
+ "gehoert_zu": "nuernberger-nachrichten",
+ "mantel": {
+  "von": "nuernberger-nachrichten",
+  "text": "Mantel von den Nürnberger Nachrichten"
+ },
+ "verlag": "Millizer + Riedel GmbH",
+ "gruppe": "Verlag Nürnberger Presse",
+ "sitz": {
+  "ort": "Roth",
+  "ags": "09576143"
+ },
+ "website": "https://www.nordbayern.de/region/roth",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Zeitung trägt ihren Namen seit Oktober 1949, Vorgängerin war die Rother Volkszeitung. Zum 2. Januar 2026 ging die Hilpoltsteiner Zeitung in ihr auf.",
+ "format": "Satzspiegel 280 × 438 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "36",
+   "kern": ["09576113", "09576121", "09576122", "09576126", "09576127", "09576141", "09576143", "09576147", "09576148"],
+   "auflage": {
+    "verkauft": 6784,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 69, Seite 6"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Millizer und Riedel 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_MR_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 6784,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 69, Seite 6"
+ },
+ "mediadaten": [
+  {
+   "titel": "Millizer + Riedel, Preisliste Nr. 2",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_MR_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 68",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://vnp.de/wp-content/uploads/25-557_Preisliste_Gesamt_2026_IA_neu_web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://d-nb.info/017791820",
+   "was": "Titelgeschichte"
+  },
+  {
+   "url": "https://d-nb.info/1388760304",
+   "was": "Zusammenlegung mit der Hilpoltsteiner Zeitung 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/N%C3%BCrnberger_Nachrichten",
+   "was": "Mantel, Zusammenlegung 2026"
+  },
+  {
+   "url": "https://vnp.de/downloads/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Das Gründungsjahr bleibt offen: Die Jahrgangszählung (88. Jahrgang 1949) deutet auf 1862, ein Beleg für die erste Ausgabe fehlt. Die Websites nn.de und nordbayern.de schließen KI-Programme aus und wurden nicht ausgewertet.",
+ "ivw": ["2450"],
+ "ivw_notiz": "Zusammen mit der Nordbayerischen Zeitung gemeldet."
+}

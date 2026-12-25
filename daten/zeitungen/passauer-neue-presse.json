@@ -95,8 +95,8 @@
      "art": "karte"
     }
    ],
-   "sicherheit": "hoch",
-   "notiz": "Auf der Karte ist der Landkreis Freyung-Grafenau eine Belegung (04). Laut Verlag berichtet auch der Grafenauer Anzeiger aus dem ganzen Landkreis. Deshalb steht das Gebiet bei beiden Titeln. Fürsteneck ist schraffiert und gehört auch zur Ausgabe Passau."
+   "sicherheit": "mittel",
+   "notiz": "Auf der Karte ist der Landkreis Freyung-Grafenau eine Belegung (04) für diese Ausgabe und den Grafenauer Anzeiger. Der Verlag veröffentlicht keine Grenze zwischen den beiden, deshalb steht der ganze Landkreis bei beiden. Fürsteneck ist schraffiert und gehört auch zur Ausgabe Passau."
   },
   {
    "id": "pocking-griesbach",

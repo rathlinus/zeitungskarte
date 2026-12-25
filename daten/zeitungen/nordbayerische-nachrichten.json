@@ -1,0 +1,157 @@
+{
+ "id": "nordbayerische-nachrichten",
+ "name": "Nordbayerische Nachrichten",
+ "art": "kopfblatt",
+ "gehoert_zu": "nuernberger-nachrichten",
+ "mantel": {
+  "von": "nuernberger-nachrichten",
+  "text": "Mantel von den Nürnberger Nachrichten"
+ },
+ "verlag": "Verlag Nürnberger Presse Druckhaus Nürnberg GmbH & Co. KG",
+ "gruppe": "Verlag Nürnberger Presse",
+ "sitz": {
+  "ort": "Forchheim",
+  "ags": "09474126"
+ },
+ "website": "https://www.nordbayern.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1961,
+ "geschichte": "Unter diesem Namen erscheinen Regionalausgaben der Nürnberger Nachrichten, in Forchheim seit 1961, in Höchstadt und Herzogenaurach seit 1962. Die Ausgabe Pegnitz ist seit 1971 nachgewiesen.",
+ "format": "Satzspiegel 280 × 438 mm",
+ "ausgaben": [
+  {
+   "id": "forchheim",
+   "name": "Forchheim und Ebermannstadt",
+   "belegung": "16",
+   "kern": ["09471142", "09474119", "09474121", "09474122", "09474123", "09474124", "09474126", "09474129", "09474132", "09474133", "09474134", "09474135", "09474137", "09474138", "09474140", "09474143", "09474144", "09474145", "09474146", "09474147", "09474154", "09474156", "09474158", "09474160", "09474161", "09474168", "09474171", "09474173", "09474175", "09474176"],
+   "auflage": {
+    "verkauft": 5549,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 69, Seite 6"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 20,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  },
+  {
+   "id": "herzogenaurach-hoechstadt",
+   "name": "Herzogenaurach und Höchstadt",
+   "belegung": "17",
+   "kern": ["09471220", "09572111", "09572114", "09572126", "09572127", "09572130", "09572132", "09572133", "09572135", "09572139", "09572143", "09572147", "09572149", "09572159", "09572160", "09572164"],
+   "auflage": {
+    "gedruckt": 4600,
+    "stand": "2027-01",
+    "quelle": "Preisliste Nr. 69, Seite 19, gedruckte Beilagenauflage Montag bis Freitag"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 18,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 19,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Verlag zeigt das Gebiet zusammen mit den Erlanger Nachrichten (Belegung 32). Eine weiße Linie auf beiden Karten trennt die Gebiete. Die Auflage steckt in der Zahl der Erlanger Nachrichten."
+  },
+  {
+   "id": "pegnitz",
+   "name": "Pegnitz",
+   "belegung": "18",
+   "kern": ["09371113", "09371135", "09472118", "09472175", "09472177", "09472179", "09472184", "09574140"],
+   "auflage": {
+    "verkauft": 2164,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 69, Seite 6"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 26,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 68",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://vnp.de/wp-content/uploads/25-557_Preisliste_Gesamt_2026_IA_neu_web.pdf"
+  },
+  {
+   "titel": "VNP, Vorstellung Nordbayerische Nachrichten",
+   "url": "https://vnp.de/media/nordbayerische-nachrichten/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://vnp.de/media/nordbayerische-nachrichten/",
+   "was": "Drei Ausgaben, Verlag"
+  },
+  {
+   "url": "https://d-nb.info/018248101",
+   "was": "Ausgabe Forchheim seit 1961"
+  },
+  {
+   "url": "https://d-nb.info/017776503",
+   "was": "Ausgabe Höchstadt und Herzogenaurach seit 1962"
+  },
+  {
+   "url": "https://d-nb.info/017776511",
+   "was": "Ausgabe Pegnitz, nachgewiesen seit 1971"
+  },
+  {
+   "url": "https://vnp.de/downloads/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Auerbach, Königstein und Neuhaus an der Pegnitz gehören nach der Verbreitungskarte zur Ausgabe Pegnitz. Die Websites nn.de und nordbayern.de schließen KI-Programme aus und wurden nicht ausgewertet.",
+ "ivw": ["2433", "2435"],
+ "ivw_notiz": "2433 ist die Ausgabe Forchheim mit Nordbayerischer Zeitung, 2435 die Ausgabe Pegnitz. Die Ausgabe Herzogenaurach und Höchstadt meldet die IVW zusammen mit den Erlanger Nachrichten (2440)."
+}

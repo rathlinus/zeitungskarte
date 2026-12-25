@@ -44,7 +44,7 @@
     }
    ],
    "sicherheit": "niedrig",
-   "notiz": "Die Karte der Mediadaten 2027 wurde als Vektorgrafik mit den Gemeindegrenzen abgeglichen; maßgeblich ist, in welchem nummerierten Gebiet der Ortspunkt des Hauptorts liegt. Sicher belegt ist nur das gemeinsame Gebiet 109 „Plattlinger Anzeiger mit Donau-Anzeiger“: der ganze Landkreis Deggendorf. Der Verlag beschreibt den Donau-Anzeiger mit „Stadt Deggendorf und Umland“, ohne Gemeinden aufzuzählen. Die Trennung an der Donau (linkes Ufer Donau-Anzeiger, rechtes Ufer Plattlinger Anzeiger) ist eine Annahme."
+   "notiz": "Die Karte der Mediadaten 2027 zeigt nur das gemeinsame Gebiet 109 „Plattlinger Anzeiger mit Donau-Anzeiger“, den ganzen Landkreis Deggendorf. Der Verlag nennt für den Donau-Anzeiger die Stadt Deggendorf und Umland, ohne Gemeinden aufzuzählen. Laut Wikipedia erscheint der Donau-Anzeiger im nördlichen und der Plattlinger Anzeiger im südlichen Landkreis. Eingetragen sind die Gemeinden nördlich der Donau; die genaue Grenze ist nicht belegt."
   }
  ],
  "mediadaten": [
@@ -85,6 +85,10 @@
   {
    "url": "https://www.mediengruppe-attenkofer.de/impressum/",
    "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Mediengruppe_Attenkofer",
+   "was": "Beschreibung der Verbreitungsgebiete der Lokalausgaben"
   }
  ],
  "notiz": "Die Nachrichtenseite idowa.de untersagt automatisierte Zugriffe und wurde deshalb nicht ausgewertet; der Link zur Website stammt aus ihrem Menü.",

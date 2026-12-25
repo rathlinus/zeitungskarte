@@ -27,7 +27,7 @@
    "name": "Ahaus",
    "belegung": "4010",
    "kern": ["05554004", "05554024", "05554036", "05554056", "05554060", "05554068"],
-   "rand": ["05554020"],
+   "rand": ["05554020", "05554052"],
    "auflage": {
     "verkauft": 13309,
     "verbreitet": 17154,
@@ -52,10 +52,16 @@
      "url": "https://mgw.de/wp-content/uploads/2026/11/Preisliste-TZ-National-2027-final-02122026.pdf",
      "seite": 4,
      "art": "karte"
+    },
+    {
+     "titel": "BBV Mediadaten 2027",
+     "url": "https://mgw.de/wp-content/uploads/2026/12/BBV-Mediadaten-2027-Final-22122206.pdf",
+     "seite": 7,
+     "art": "karte"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die sechs Orte nennt der Verlag auf seiner Website, sie stehen auch in den Nebentiteln. Die Karte der Preisliste färbt zusätzlich Gronau ein, das sonst nirgends vorkommt, deshalb steht es als Randgebiet. Für Schöppingen gibt es einen Lokalteil auf der Website, die Karte zeigt es nicht."
+   "notiz": "Die sechs Orte nennt der Verlag auf seiner Website, sie stehen auch in den Nebentiteln. Bei zwei Nachbarorten widersprechen sich die Karten des Verlags, deshalb stehen sie als Randgebiet: Die Preisliste 2027 färbt Gronau ein und lässt Schöppingen weg, die Karte in den Mediadaten des Bocholter-Borkener Volksblatts zeigt es umgekehrt. Für Schöppingen gibt es einen Lokalteil auf der Website."
   }
  ],
  "auflage_verlag": {

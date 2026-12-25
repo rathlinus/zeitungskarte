@@ -168,16 +168,21 @@
     {
      "url": "https://www.nrz.de/",
      "art": "webseite"
+    },
+    {
+     "titel": "ZDB Neue Ruhr Zeitung / Neue Rhein Zeitung",
+     "url": "https://d-nb.info/1048749746",
+     "art": "katalog"
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Die Karte zeigt Dinslaken und Wesel als ein Gebiet. Die Aufteilung folgt den Lokalteilen auf nrz.de."
+   "notiz": "Die Karte zeigt Dinslaken und Wesel als ein Gebiet. Die Aufteilung folgt den Lokalteilen auf nrz.de und den Untertiteln der Ausgaben. Hünxe steht auch im Untertitel der Ausgabe Wesel."
   },
   {
    "id": "wesel",
    "name": "Wesel",
    "belegung": "11TA0052",
-   "kern": ["05170012", "05170036", "05170048"],
+   "kern": ["05170012", "05170016", "05170036", "05170048"],
    "auflage": {
     "verkauft": 4760,
     "verbreitet": 4836,
@@ -201,10 +206,15 @@
     {
      "url": "https://www.nrz.de/",
      "art": "webseite"
+    },
+    {
+     "titel": "ZDB Neue Ruhr Zeitung / Neue Rhein Zeitung",
+     "url": "https://d-nb.info/1035747103",
+     "art": "katalog"
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Die Karte zeigt Dinslaken und Wesel als ein Gebiet. Die Aufteilung folgt den Lokalteilen auf nrz.de."
+   "notiz": "Die Karte zeigt Dinslaken und Wesel als ein Gebiet. Die Aufteilung folgt den Lokalteilen auf nrz.de und den Untertiteln der Ausgaben. Hünxe steht in den Untertiteln beider Ausgaben („Dinslaken, Voerde, Hünxe“ und „Wesel, Hamminkeln, Hünxe, Schermbeck“)."
   },
   {
    "id": "moers",

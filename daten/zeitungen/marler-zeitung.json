@@ -27,6 +27,7 @@
    "name": "Marl",
    "belegung": "9220",
    "kern": ["05562024"],
+   "rand": ["05562012", "05562016", "05562020", "05562032"],
    "auflage": {
     "verkauft": 6659,
     "verbreitet": 9714,
@@ -53,8 +54,8 @@
      "art": "liste"
     }
    ],
-   "sicherheit": "hoch",
-   "notiz": "Die Karte zeigt nur das Gesamtgebiet der Recklinghäuser Zeitung mit ihren Lokaltiteln. Auf seiner Website nennt der Verlag auch Nachbarstädte, für die er eigene Titel hat."
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt nur das Gesamtgebiet der Recklinghäuser Zeitung mit ihren Lokaltiteln, dazu gehören Dorsten und Haltern nicht. Auf seiner Website zählt der Verlag Dorsten, Herten, Haltern und Recklinghausen trotzdem zum Erscheinungsgebiet. Weil er für jede dieser Städte einen eigenen Titel hat, stehen sie hier als Randgebiet."
   }
  ],
  "auflage_verlag": {

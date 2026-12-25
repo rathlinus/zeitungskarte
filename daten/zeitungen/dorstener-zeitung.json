@@ -28,6 +28,7 @@
    "name": "Dorsten",
    "belegung": "4200",
    "kern": ["05170036", "05554040", "05562012"],
+   "rand": ["05562016"],
    "teile": [
     {
      "gemeinde": "05512000",
@@ -61,7 +62,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Das Gebiet folgt der Karte der Preisliste 2027, abgeglichen mit den Gemeindegrenzen. Kirchhellen nennt der Verlag in der Beschreibung des Erscheinungsgebiets, die Karte zeigt es nicht. Erle gehört zu Raesfeld."
+   "notiz": "Das Gebiet folgt der Karte der Preisliste 2027, abgeglichen mit den Gemeindegrenzen. Kirchhellen nennt der Verlag in der Beschreibung des Erscheinungsgebiets, die Karte zeigt es nicht. Haltern steht ebenfalls in der Beschreibung, hat aber eine eigene Zeitung und ist auf der Karte getrennt, deshalb steht es als Randgebiet. Erle gehört zu Raesfeld."
   }
  ],
  "auflage_verlag": {

@@ -42,8 +42,8 @@
      "art": "text"
     }
    ],
-   "sicherheit": "mittel",
-   "notiz": "Die Karte der Mediadaten 2027 wurde als Vektorgrafik mit den Gemeindegrenzen abgeglichen; maßgeblich ist, in welchem nummerierten Gebiet der Ortspunkt des Hauptorts liegt. Das Gebiet 103 gilt laut Mediadaten für „Straubinger Tagblatt mit Bogener Zeitung“. Der Verlag beschreibt die Bogener Zeitung mit „nördlicher Landkreis Straubing-Bogen (Altlandkreis Bogen)“. Eingetragen sind deshalb die Gemeinden nördlich der Donau ohne Kirchroth, Parkstetten und Steinach, die nach Straubing orientiert sind. Eine amtliche Gemeindeliste des Altlandkreises lag nicht vor."
+   "sicherheit": "hoch",
+   "notiz": "Die Karte der Mediadaten 2027 zeigt nur das gemeinsame Gebiet 103 „Straubinger Tagblatt mit Bogener Zeitung“. Der Verlag nennt für die Bogener Zeitung den Altlandkreis Bogen. Eingetragen sind alle heutigen Gemeinden, die bis 1972 zu diesem Landkreis gehörten. Bernried kam zum Landkreis Deggendorf und liegt auf der Karte im Gebiet 109."
   }
  ],
  "mediadaten": [
@@ -92,6 +92,10 @@
   {
    "url": "https://www.landkreis-straubing-bogen.de/politik-verwaltung/der-landkreis-stellt-sich-vor/geschichte-des-landkreises/",
    "was": "Zusammensetzung des Landkreises aus den Altlandkreisen Bogen, Straubing und Mallersdorf"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Landkreis_Bogen",
+   "was": "Gemeinden des früheren Landkreises Bogen"
   }
  ],
  "notiz": "Die Nachrichtenseite idowa.de untersagt automatisierte Zugriffe und wurde deshalb nicht ausgewertet; der Link zur Website stammt aus ihrem Menü.",

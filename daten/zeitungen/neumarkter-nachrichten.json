@@ -1,0 +1,90 @@
+{
+ "id": "neumarkter-nachrichten",
+ "name": "Neumarkter Nachrichten",
+ "art": "kopfblatt",
+ "gehoert_zu": "nuernberger-nachrichten",
+ "mantel": {
+  "von": "nuernberger-nachrichten",
+  "text": "Mantel von den Nürnberger Nachrichten"
+ },
+ "verlag": "Verlag Nürnberger Presse Druckhaus Nürnberg GmbH & Co. KG",
+ "gruppe": "Verlag Nürnberger Presse",
+ "sitz": {
+  "ort": "Neumarkt in der Oberpfalz",
+  "ags": "09373147"
+ },
+ "website": "https://www.nordbayern.de/region/neumarkt",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Die Zeitung ist die Ausgabe der Nürnberger Nachrichten für Stadt und Landkreis Neumarkt. Unter diesem Namen ist sie seit 1973 nachgewiesen.",
+ "format": "Satzspiegel 280 × 438 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "26",
+   "kern": ["09373112", "09373113", "09373114", "09373119", "09373126", "09373140", "09373146", "09373147", "09373153", "09373155", "09373156", "09373159", "09373167"],
+   "auflage": {
+    "verkauft": 4776,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 69, Seite 6"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 24,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch"
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4776,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 69, Seite 6"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 68",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://vnp.de/wp-content/uploads/25-557_Preisliste_Gesamt_2026_IA_neu_web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://vnp.de/media/neumarkter-nachrichten/",
+   "was": "Verlag, Gebiet"
+  },
+  {
+   "url": "https://d-nb.info/01773388X",
+   "was": "Titel nachgewiesen seit 1973"
+  },
+  {
+   "url": "https://vnp.de/downloads/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Der Süden und Osten des Landkreises (Parsberg, Lupburg, Seubersdorf, Hohenfels, Breitenbrunn, Dietfurt) liegen auf der Karte außerhalb des Gebiets. Das Gründungsjahr ist nicht belegt. Die Websites nn.de und nordbayern.de schließen KI-Programme aus und wurden nicht ausgewertet.",
+ "ivw": ["2436"],
+ "ivw_notiz": "Zusammen mit der Nordbayerischen Zeitung gemeldet."
+}

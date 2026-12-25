@@ -27,7 +27,7 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "58",
-   "kern": ["08327004", "08327008", "08327016", "08327025", "08327027", "08327030", "08327036", "08327038", "08327041", "08327050", "08327054", "08327055", "08327056", "08327057"],
+   "kern": ["08327004", "08327008", "08327011", "08327016", "08327025", "08327027", "08327030", "08327036", "08327038", "08327041", "08327050", "08327054", "08327055", "08327056", "08327057"],
    "beleg": [
     {
      "titel": "Agenturpreisliste Nr. 81",
@@ -42,8 +42,8 @@
      "art": "karte"
     }
    ],
-   "sicherheit": "niedrig",
-   "notiz": "Die Karte des Verlags zeigt Gränzbote, Heuberger Bote und Trossinger Zeitung als ein gemeinsames Gebiet (Belegung 58). Die Aufteilung auf die drei Titel folgt den Verwaltungsgemeinschaften um Tuttlingen, Spaichingen und Trossingen und ist nicht vom Verlag belegt. Geisingen liegt auf der Karte außerhalb."
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags zeigt Gränzbote, Heuberger Bote und Trossinger Zeitung als ein Gebiet (Belegung 58) und trennt die drei Titel darin nur mit einer feinen Linie, die zum Teil unter der Beschriftung liegt. Dürbheim liegt nach dieser Linie beim Gränzboten, obwohl es zur Verwaltungsgemeinschaft Spaichingen gehört. Geisingen liegt auf der Karte außerhalb."
   }
  ],
  "mediadaten": [

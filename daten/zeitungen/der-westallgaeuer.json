@@ -1,0 +1,93 @@
+{
+ "id": "der-westallgaeuer",
+ "name": "Der Westallgäuer",
+ "kuerzel": "WA",
+ "art": "kopfblatt",
+ "gehoert_zu": "allgaeuer-zeitung",
+ "mantel": {
+  "von": "augsburger-allgemeine",
+  "text": "Mantel von der Augsburger Allgemeinen, Allgäu-Seiten von der Allgäuer Zeitung"
+ },
+ "verlag": "Holzer Druck und Medien GmbH & Co. KG",
+ "gruppe": "Holzer",
+ "sitz": {
+  "ort": "Weiler-Simmerberg",
+  "ags": "09776129"
+ },
+ "website": "https://www.westallgaeuer-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1852,
+ "geschichte": "Die Zeitung erschien im Januar 1852 erstmals als Wochenblatt für den Markt Weiler und Umgegend. Seit 1950 heißt sie Der Westallgäuer, seit Oktober 1968 erscheint sie als Ausgabe der Allgäuer Zeitung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "508",
+   "kern": ["09776112", "09776113", "09776114", "09776115", "09776117", "09776118", "09776121", "09776122", "09776124", "09776125", "09776126", "09776127", "09776129", "09776130", "09776131"],
+   "auflage": {
+    "verbreitet": 6258,
+    "stand": "2026-Q2",
+    "quelle": "Allgäuer Zeitung, Preisliste Nr. 54, Seite 5"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten 2027 Allgäuer Zeitung V2",
+     "url": "https://mediadaten.augsburger-allgemeine.de/storage/673/Mediadaten-2027_Allg%C3%A4uer-Zeitung_V2.pdf",
+     "seite": 5,
+     "art": "karte"
+    },
+    {
+     "titel": "Der Westallgäuer Tarif 2026",
+     "url": "https://www.westallgaeuer-zeitung.de/wp-content/uploads/2026/04/westallgaeuer_tarif_2026_kompr.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte zeigt die Außengrenze ohne Gemeindenamen für jeden Ort. Sie folgt den Gemeindegrenzen im Landkreis Lindau. Lindau, Bodolz, Nonnenhorn und Wasserburg liegen außerhalb."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 6258,
+  "stand": "2026-Q2",
+  "beleg": "Allgäuer Zeitung, Preisliste Nr. 54, Seite 5"
+ },
+ "mediadaten": [
+  {
+   "titel": "Allgäuer Zeitung, Preisliste Nr. 54",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://mediadaten.augsburger-allgemeine.de/storage/673/Mediadaten-2027_Allg%C3%A4uer-Zeitung_V2.pdf"
+  },
+  {
+   "titel": "Der Westallgäuer, Preisliste Nr. 62 L",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.westallgaeuer-zeitung.de/wp-content/uploads/2026/04/westallgaeuer_tarif_2026_kompr.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Der_Westallg%C3%A4uer",
+   "was": "Gründung, Mantel, Format"
+  },
+  {
+   "url": "https://d-nb.info/019526091",
+   "was": "Titelgeschichte, gegründet 1852"
+  },
+  {
+   "url": "https://www.westallgaeuer-zeitung.de/anzeigen/mediadaten/",
+   "was": "Mediadaten, Sitz"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Der Holzer-Verlag gibt die Zeitung gemeinsam mit dem Allgäuer Zeitungsverlag heraus. Das Impressum der Website ließ sich nicht laden.",
+ "ivw": ["1738"],
+ "ivw_notiz": "Die IVW nennt als Verlag die Allgäuer Zeitungsverlag GmbH."
+}

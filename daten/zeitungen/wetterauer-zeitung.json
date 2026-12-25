@@ -28,6 +28,7 @@
    "id": "hauptausgabe",
    "name": "Hauptausgabe",
    "kern": ["06440002", "06440005", "06440006", "06440007", "06440008", "06440017", "06440018", "06440021", "06440022", "06440023", "06440024", "06440025"],
+   "rand": ["06440015"],
    "beleg": [
     {
      "titel": "Preisliste Tageszeitungen 2026 (Stand Oktober)",
@@ -40,10 +41,16 @@
      "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf",
      "seite": 18,
      "art": "karte"
+    },
+    {
+     "titel": "Preisliste Tageszeitungen 2026 (Stand Oktober)",
+     "url": "https://www.giessener-allgemeine.de/content/giessener-allgemeine/downloads/pdf/TZ_Mediadaten_10_2026.pdf",
+     "seite": 6,
+     "art": "karte"
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Karte der Wetterauer Zeitung in der Preisliste. Münzenberg fehlt dort, steht aber auf der Karte der Kombination mit Gießener und Alsfelder Allgemeiner und im Ortsmenü der Website. Es ist hier nicht enthalten."
+   "notiz": "Die Karten der Preisliste widersprechen sich bei Münzenberg: Die Übersichtskarte und die Karte der Kombination mit Gießener und Alsfelder Allgemeiner zählen die Stadt zur Wetterauer Zeitung, die Einzelkarte der Zeitung lässt sie weg. Auch das Ortsmenü der Website führt sie. Sie ist deshalb als Randgebiet eingetragen."
   },
   {
    "id": "bad-vilbel-karben",

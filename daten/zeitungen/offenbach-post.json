@@ -27,7 +27,6 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "kern": ["06413000", "06432002", "06432005", "06432015", "06438001", "06438002", "06438003", "06438004", "06438005", "06438006", "06438007", "06438008", "06438009", "06438010", "06438011", "06438012", "06438013"],
-   "rand": ["06432021"],
    "teile": [
     {
      "gemeinde": "06415000",
@@ -44,6 +43,11 @@
     "sa": 27092
    },
    "beleg": [
+    {
+     "titel": "Verbreitungskarte Offenbach-Post, Hanauer Anzeiger und Freitags-Anzeiger aus der Preisliste Nr. 61 (Kartenbild ohne Beschriftung)",
+     "url": "https://de.readkong.com/page/2022-mediadaten-tageszeitungen-op-die-zeitungen-1640491",
+     "art": "karte"
+    },
     {
      "titel": "Offenbach-Post Anzeigenpreisliste Nr. 61 (2022), Textkopie",
      "url": "https://de.readkong.com/page/2022-mediadaten-tageszeitungen-op-die-zeitungen-1640491",
@@ -72,7 +76,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Der Titelkopf nennt Stadt und Kreis Offenbach. Die Orte stehen in der Beilagenliste der Preisliste 2022, Babenhausen und Münster in der Beschriftung ihrer Verbreitungskarte. Die Preisliste liegt nur als Textkopie vor, die Kartenfarben sind darin nicht zu sehen. Das E-Paper vom 24. Dezember 2026 hat Rubriken für alle Städte und Gemeinden des Kreises sowie für Babenhausen, Münster/Eppertshausen und Hanau. Steinheim und Klein-Auheim gehörten bis Ende 2023 zur Ausgabe Hanau-Post. Schaafheim nennt nur Wikipedia mit Verweis auf die Preisliste 2021."
+   "notiz": "Grundlage ist die Verbreitungskarte der Preisliste 2022, mit den Gemeindegrenzen abgeglichen. Sie zeigt Stadt und Kreis Offenbach, Babenhausen, Münster, Eppertshausen und die Hanauer Stadtteile südlich des Mains. Das E-Paper vom 24. Dezember 2026 hat Rubriken für dieselben Orte. Steinheim und Klein-Auheim gehörten bis Ende 2023 zur Ausgabe Hanau-Post. Schaafheim wird bei Wikipedia mit Verweis auf die Preisliste 2021 genannt, liegt auf der Karte aber außerhalb und ist deshalb nicht enthalten."
   }
  ],
  "auflage_verlag": {
@@ -97,6 +101,11 @@
   },
   {
    "titel": "Offenbach-Post Anzeigenpreisliste Nr. 61 (Textkopie)",
+   "gueltig_ab": "2022-01-01",
+   "url": "https://de.readkong.com/page/2022-mediadaten-tageszeitungen-op-die-zeitungen-1640491"
+  },
+  {
+   "titel": "Verbreitungskarte aus der Preisliste Nr. 61",
    "gueltig_ab": "2022-01-01",
    "url": "https://de.readkong.com/page/2022-mediadaten-tageszeitungen-op-die-zeitungen-1640491"
   }

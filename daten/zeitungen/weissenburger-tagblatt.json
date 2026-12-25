@@ -1,0 +1,95 @@
+{
+ "id": "weissenburger-tagblatt",
+ "name": "Weißenburger Tagblatt",
+ "art": "kopfblatt",
+ "gehoert_zu": "nuernberger-nachrichten",
+ "mantel": {
+  "von": "nuernberger-nachrichten",
+  "text": "Mantel von den Nürnberger Nachrichten"
+ },
+ "verlag": "Braun & Elbel GmbH & Co. KG",
+ "gruppe": "Braun & Elbel",
+ "sitz": {
+  "ort": "Weißenburg in Bayern",
+  "ags": "09577177"
+ },
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1891,
+ "geschichte": "Die Zeitung wurde am 14. Dezember 1891 gegründet und erscheint seit dem 1. Januar 1892 täglich. Seit November 1969 arbeitet sie mit den Nürnberger Nachrichten zusammen, die den Mantel liefern.",
+ "format": "Satzspiegel 280 × 438 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "43",
+   "kern": ["09577113", "09577115", "09577120", "09577125", "09577127", "09577141", "09577148", "09577151", "09577158", "09577161", "09577163", "09577168", "09577177"],
+   "auflage": {
+    "verkauft": 8061,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 69, Seite 6"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2026",
+     "url": "https://vnp.de/wp-content/uploads/25-557_Preisliste_Gesamt_2026_IA_neu_web.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fenburger_Tagblatt",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte des Verlags zeigt das gemeinsame Gebiet mit dem Treuchtlinger Kurier (Belegung 43). Treuchtlingen steht nach der Ortsliste bei Wikipedia beim Treuchtlinger Kurier. Die Auflage gilt für beide Zeitungen."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 8061,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 69, Seite 6, mit dem Treuchtlinger Kurier"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 68",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://vnp.de/wp-content/uploads/25-557_Preisliste_Gesamt_2026_IA_neu_web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fenburger_Tagblatt",
+   "was": "Gründung, Gebiet, Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Treuchtlinger_Kurier",
+   "was": "Abgrenzung zum Treuchtlinger Kurier"
+  },
+  {
+   "url": "https://vnp.de/downloads/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Der Verlag ist ein eigenständiges Unternehmen und arbeitet mit dem Verlag Nürnberger Presse zusammen (Preisliste Nr. 69, Seite 6). Die eigene Website war am 25. Dezember 2026 nicht erreichbar. Die Websites nn.de und nordbayern.de schließen KI-Programme aus und wurden nicht ausgewertet.",
+ "ivw": ["2454"],
+ "ivw_notiz": "Zusammen mit dem Treuchtlinger Kurier und der Nordbayerischen Zeitung gemeldet."
+}

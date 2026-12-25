@@ -28,6 +28,7 @@
    "name": "Haltern",
    "belegung": "4320",
    "kern": ["05562016"],
+   "rand": ["05558036", "05562012", "05562024"],
    "auflage": {
     "verkauft": 5649,
     "verbreitet": 7450,
@@ -55,7 +56,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Das Gebiet folgt der Karte der Preisliste 2027, abgeglichen mit den Gemeindegrenzen. Auf seiner Website nennt der Verlag außerdem „angrenzende Gebiete wie Dorsten, Marl und Olfen“. Dort hat er eigene Ausgaben, die Karte zeigt nur Haltern."
+   "notiz": "Das Gebiet folgt der Karte der Preisliste 2027, abgeglichen mit den Gemeindegrenzen, sie zeigt nur Haltern. Auf seiner Website nennt der Verlag außerdem „angrenzende Gebiete wie Dorsten, Marl und Olfen“. Dort hat er eigene Ausgaben, deshalb stehen diese Orte als Randgebiet."
   }
  ],
  "auflage_verlag": {

@@ -1,0 +1,97 @@
+{
+ "id": "nuernberger-zeitung",
+ "name": "Nürnberger Zeitung",
+ "weitere_namen": ["NZ-Nürnberger Zeitung"],
+ "kuerzel": "NZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "nuernberger-nachrichten",
+  "text": "Gemeinsame Redaktion mit den Nürnberger Nachrichten seit Oktober 2020"
+ },
+ "verlag": "Verlag Nürnberger Presse Druckhaus Nürnberg GmbH & Co. KG",
+ "gruppe": "Verlag Nürnberger Presse",
+ "sitz": {
+  "ort": "Nürnberg",
+  "ags": "09564000"
+ },
+ "website": "https://www.nn.de",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1804,
+ "geschichte": "Die Zeitung geht auf den 1804 gegründeten Fränkischen Kreiscorrespondenten zurück und heißt seit 1913 Nürnberger Zeitung. Der Verlag der Nürnberger Nachrichten beteiligte sich Anfang der 1960er Jahre und übernahm sie bis in die 1980er Jahre ganz.",
+ "format": "Satzspiegel 280 × 438 mm",
+ "ausgaben": [
+  {
+   "id": "stadt-nuernberg",
+   "name": "Stadtausgabe Nürnberg",
+   "belegung": "07",
+   "kern": ["09564000"],
+   "auflage": {
+    "verkauft": 30499,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 69, Seite 6"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 17,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Der Verlag verkauft die Stadtausgabe zusammen mit den Nürnberger Nachrichten. Die Auflage gilt für beide Blätter."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 30499,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 69, Seite 6, Stadtausgabe Nürnberg zusammen mit den Nürnberger Nachrichten"
+ },
+ "mediadaten": [
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 68",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://vnp.de/wp-content/uploads/25-557_Preisliste_Gesamt_2026_IA_neu_web.pdf"
+  },
+  {
+   "titel": "VNP, Vorstellung Nürnberger Zeitung",
+   "url": "https://vnp.de/media/nuernberger-zeitung/"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://vnp.de/media/nuernberger-zeitung/",
+   "was": "Gründung 1804, Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/N%C3%BCrnberger_Zeitung",
+   "was": "Geschichte, gemeinsame Redaktion seit 2020"
+  },
+  {
+   "url": "https://vnp.de/downloads/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Außerhalb Nürnbergs heißt die Zeitung Nordbayerische Zeitung und hat einen eigenen Eintrag. Die Websites nn.de und nordbayern.de schließen KI-Programme aus und wurden nicht ausgewertet.",
+ "ivw": ["13067"],
+ "ivw_notiz": "Die IVW meldet die Stadtausgabe nur zusammen mit den Nürnberger Nachrichten."
+}

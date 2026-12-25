@@ -270,8 +270,7 @@
    "id": "laichingen",
    "name": "Laichingen",
    "belegung": "37",
-   "kern": ["08425017", "08425071", "08425079", "08425084", "08425134", "08425139"],
-   "rand": ["08421000", "08425005", "08425008", "08425011", "08425013", "08425014", "08425019", "08425020", "08425022", "08425024", "08425031", "08425062", "08425066", "08425072", "08425075", "08425083", "08425085", "08425092", "08425097", "08425112", "08425130", "08425135", "08425137", "08425141"],
+   "kern": ["08421000", "08425005", "08425008", "08425011", "08425013", "08425014", "08425017", "08425019", "08425020", "08425022", "08425024", "08425031", "08425062", "08425066", "08425071", "08425072", "08425075", "08425079", "08425083", "08425084", "08425085", "08425092", "08425097", "08425112", "08425130", "08425134", "08425135", "08425137", "08425139", "08425141"],
    "auflage": {
     "verkauft": 1923,
     "verbreitet": 1958,
@@ -293,7 +292,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte zeigt Laichingen und Ulm als ein gemeinsames Feld. Die Belegung 45 „Ulm“ hat keine eigene Auflage, sie ist die Summe aus Laichingen, Ehingen und Laupheim (1.923 + 4.002 + 5.011 = 10.936). Ulm und die übrigen Orte sind deshalb nur als Randgebiet eingetragen. Den Kern stützt die Karte des Anzeigenblatts Südfinder, Ausgabe Laichingen, in derselben Preisliste."
+   "notiz": "Die Karte des Verlags zeigt Laichingen, Ulm und den nördlichen und östlichen Alb-Donau-Kreis als ein gemeinsames Feld. Die Belegung 45 „Ulm“ hat keine eigene Auflage, sie ist die Summe aus Laichingen, Ehingen und Laupheim (1.923 + 4.002 + 5.011 = 10.936). Das ganze Feld steht deshalb bei der Ausgabe Laichingen. Die kleine Auflage spricht dafür, dass die Zeitung außerhalb der Laichinger Alb nur wenige Leser hat."
   },
   {
    "id": "laupheim",

@@ -1,0 +1,65 @@
+{
+ "id": "ostheimer-zeitung",
+ "name": "Ostheimer Zeitung",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "fraenkischer-tag",
+  "text": "Überregionaler Teil laut Wikipedia von der Mantelredaktion der Mediengruppe Oberfranken in Bamberg"
+ },
+ "verlag": "Druckerei Gunzenheimer",
+ "gruppe": "Gunzenheimer",
+ "sitz": {
+  "ort": "Ostheim vor der Rhön",
+  "ags": "09673153"
+ },
+ "website": "https://www.ostheimerzeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Mi", "Fr"],
+  "text": "Montag, Mittwoch und Freitag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1907,
+ "geschichte": "Die Zeitung erscheint seit dem 23. März 1907 in Ostheim. Sie gilt als kleinste regionale Tageszeitung Deutschlands und wird in vierter Generation von derselben Familie geführt.",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "kern": ["09673153", "09673167", "09673182"],
+   "beleg": [
+    {
+     "titel": "Ostheimer Zeitung Impressum und Gebiet",
+     "url": "https://www.ostheimerzeitung.de/?article=impressum",
+     "seite": 1,
+     "art": "text"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Ostheimer_Zeitung",
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Verlag nennt Ostheim mit seinen Ortsteilen und die Gemeinden der Verwaltungsgemeinschaft. Wikipedia bestätigt Ostheim, Sondheim und Willmars."
+  }
+ ],
+ "mediadaten": [
+  {
+   "titel": "Ostheimer Zeitung, Impressum",
+   "url": "https://www.ostheimerzeitung.de/?article=impressum"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.ostheimerzeitung.de/?article=impressum",
+   "was": "Verlag, Gebiet, Erscheinungstage"
+  },
+  {
+   "url": "http://neu.ostheimerzeitung.de/",
+   "was": "120. Jahrgang, 21. Dezember 2026"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ostheimer_Zeitung",
+   "was": "Gründung, Gebiet, Mantel"
+  }
+ ],
+ "notiz": "Es gibt keine Mediadaten mit Auflage oder Karte im Netz. Die letzte bekannte Auflage sind 790 verkaufte Exemplare Ende 2011 (Wikipedia)."
+}

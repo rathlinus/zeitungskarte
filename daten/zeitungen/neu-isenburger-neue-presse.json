@@ -34,6 +34,12 @@
      "art": "liste"
     },
     {
+     "titel": "RheinMain.Media Preisliste Nr. 24a 2019",
+     "url": "https://web.archive.org/web/20191026094344id_/https://www.rmm.de/fileadmin/user_upload/RMM_Preisliste_2019__Stand_2019-07_interaktiv.pdf",
+     "seite": 3,
+     "art": "liste"
+    },
+    {
      "titel": "RheinMainMedia Preisliste Nr. 16 (2012)",
      "url": "https://web.archive.org/web/20120511000805id_/http://www.rheinmainmedia.de/fileadmin/rhein-main-media/festplatte/dokumente/preislisten/Preisliste_2012/RMM_Preisliste_2012_web.pdf",
      "seite": 7,
@@ -49,7 +55,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Der Titelkopf nennt die Landkreise Offenbach und Groß-Gerau. Eigene Ortsseiten hat das E-Paper vom 24. Dezember 2026 für Langen/Egelsbach, Dreieich, Mörfelden-Walldorf und Kelsterbach, dazu Neu-Isenburg und eine Sammelseite Kreis Groß-Gerau. Der Rest beider Kreise ist deshalb Randgebiet. Darmstadt und der Kreis Darmstadt-Dieburg gehören nur zur Belegungseinheit mit den anderen Frankfurter Zeitungen."
+   "notiz": "Der Titelkopf nennt die Landkreise Offenbach und Groß-Gerau. Eigene Ortsseiten hat das E-Paper vom 24. Dezember 2026 für Langen/Egelsbach, Dreieich, Mörfelden-Walldorf und Kelsterbach, dazu Neu-Isenburg und eine Sammelseite Kreis Groß-Gerau. Der Rest beider Kreise ist deshalb Randgebiet. Die Städte Offenbach, Darmstadt und Aschaffenburg sowie die Kreise Darmstadt-Dieburg und Aschaffenburg gehören nur zur Belegungseinheit mit den anderen Frankfurter Zeitungen."
   }
  ],
  "mediadaten": [
@@ -67,6 +73,11 @@
    "titel": "RheinMainMedia Preisliste Nr. 16",
    "gueltig_ab": "2012-01-01",
    "url": "https://web.archive.org/web/20120511000805id_/http://www.rheinmainmedia.de/fileadmin/rhein-main-media/festplatte/dokumente/preislisten/Preisliste_2012/RMM_Preisliste_2012_web.pdf"
+  },
+  {
+   "titel": "RheinMain.Media Preisliste Nr. 24a 2019",
+   "gueltig_ab": "2019-07-01",
+   "url": "https://web.archive.org/web/20191026094344id_/https://www.rmm.de/fileadmin/user_upload/RMM_Preisliste_2019__Stand_2019-07_interaktiv.pdf"
   }
  ],
  "quellen": [

@@ -44,8 +44,8 @@
      "art": "text"
     }
    ],
-   "sicherheit": "mittel",
-   "notiz": "Die Karte der Mediadaten 2027 wurde als Vektorgrafik mit den Gemeindegrenzen abgeglichen; maßgeblich ist, in welchem nummerierten Gebiet der Ortspunkt des Hauptorts liegt. Das Gebiet 103 gilt laut Mediadaten für „Straubinger Tagblatt mit Bogener Zeitung“. Die Bogener Zeitung hat eine eigene Datei; sie erscheint laut Verlag im nördlichen Landkreis Straubing-Bogen (Altlandkreis Bogen). Kirchroth, Parkstetten und Steinach liegen nördlich der Donau, wurden aber dem Straubinger Tagblatt zugeordnet, weil die Gemeindeseiten das Straubinger Tagblatt als Lokalzeitung nennen und Steinach zum Bezirksamt Straubing gehörte. Diese Trennlinie zeigt keine Karte."
+   "sicherheit": "hoch",
+   "notiz": "Die Karte der Mediadaten 2027 zeigt das gemeinsame Gebiet 103 „Straubinger Tagblatt mit Bogener Zeitung“. Der Teil des früheren Landkreises Bogen steht bei der Bogener Zeitung, die eine eigene Datei hat. Kirchroth, Parkstetten und Steinach liegen nördlich der Donau, gehörten aber zum früheren Landkreis Straubing und stehen deshalb hier. Geiselhöring, Laberweinting und Mallersdorf-Pfaffenberg liegen im Gebiet der Allgemeinen Laber-Zeitung."
   }
  ],
  "auflage_verlag": {
@@ -109,6 +109,14 @@
   {
    "url": "https://heimatgeschichte-steinach.de/gemeinde/steinach/29-wastlbauerngut.html",
    "was": "Steinach gehörte zum Bezirksamt Straubing"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Landkreis_Straubing",
+   "was": "Gemeinden des früheren Landkreises Straubing"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Landkreis_Bogen",
+   "was": "Gemeinden des früheren Landkreises Bogen"
   }
  ],
  "notiz": "Die Nachrichtenseite idowa.de untersagt automatisierte Zugriffe und wurde deshalb nicht ausgewertet; der Link zur Website stammt aus ihrem Menü.",

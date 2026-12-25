@@ -38,7 +38,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Nittenau, Wald und Bad Abbach sind auf der Karte schraffiert und gehören auch zur Nachbarausgabe. Wörth steht beim Wörther Anzeiger."
+   "notiz": "Bad Abbach, Wald und Nittenau sind auf der Karte schraffiert: Bad Abbach gehört auch zur Ausgabe Kelheim, Wald auch zum Bayerwald-Echo, Nittenau auch zur Ausgabe Nittenau und Bruck. Wörth steht beim Wörther Anzeiger."
   },
   {
    "id": "kelheim-abensberg",
@@ -64,11 +64,11 @@
    "id": "schwandorf-vilstal",
    "name": "Schwandorf, Vilstal",
    "belegung": "16000",
-   "kern": ["09371118", "09371120", "09371129", "09371132", "09371146", "09371148", "09371154", "09376116", "09376117", "09376119", "09376122", "09376125", "09376141", "09376146", "09376147", "09376149", "09376161", "09376162", "09376163", "09376164", "09376168", "09376170", "09376172", "09376175"],
+   "kern": ["09371118", "09371120", "09371129", "09371132", "09371146", "09371148", "09371154", "09376116", "09376119", "09376122", "09376125", "09376141", "09376146", "09376147", "09376161", "09376162", "09376163", "09376164", "09376168", "09376170", "09376172", "09376175"],
    "auflage": {
     "verbreitet": 8989,
     "stand": "2026-Q2",
-    "quelle": "Preisliste Nr. 80, Seite 7 (IVW II/2026, Montag bis Freitag; Samstag: 9.453 Exemplare)"
+    "quelle": "Preisliste Nr. 80, Seite 7 (IVW II/2026, Montag bis Freitag; Samstag: 9.453 Exemplare); einschließlich der Ausgabe Nittenau und Bruck"
    },
    "beleg": [
     {
@@ -82,10 +82,16 @@
      "url": "https://www.mittelbayerische.de/verlag/zeitungstitel/mittelbayerische-zeitung-schwandorf",
      "seite": 1,
      "art": "webseite"
+    },
+    {
+     "titel": "Mittelbayerische ePaper Regionsauswahl",
+     "url": "https://epaper.mittelbayerische.de/",
+     "seite": 1,
+     "art": "ausgabenliste"
     }
    ],
-   "sicherheit": "hoch",
-   "notiz": "Die Belegung umfasst laut Lokalredaktion die Ausgaben Schwandorf, Vilstal und Nittenau."
+   "sicherheit": "mittel",
+   "notiz": "Die Verlagskarte zeigt die Belegung 16000 mit Nittenau und Bruck. Für diese beiden Orte gibt es laut Lokalredaktion und E-Paper eine eigene Ausgabe, deshalb stehen sie nur dort. Kastl ist schraffiert und gehört auch zum Neumarkter Tagblatt."
   },
   {
    "id": "nittenau-bruck",
@@ -99,12 +105,20 @@
      "art": "karte"
     },
     {
+     "titel": "Mittelbayerische ePaper Regionsauswahl",
      "url": "https://epaper.mittelbayerische.de/",
+     "seite": 1,
      "art": "ausgabenliste"
+    },
+    {
+     "titel": "Zeitungstitel Mittelbayerische Zeitung Schwandorf",
+     "url": "https://www.mittelbayerische.de/verlag/zeitungstitel/mittelbayerische-zeitung-schwandorf",
+     "seite": 1,
+     "art": "webseite"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Eigene Ausgabe im E-Paper, in der Preisliste Teil der Belegung 16000. Die beiden Orte stehen im Namen der Ausgabe, eine eigene Karte gibt es nicht."
+   "notiz": "Eigene Ausgabe im E-Paper, in der Preisliste Teil der Belegung 16000. Die beiden Orte stehen im Namen der Ausgabe, eine eigene Karte gibt es nicht. Ob auch Nachbargemeinden wie Bodenwöhr dazugehören, bleibt offen. Nittenau ist auf der Karte schraffiert und gehört auch zur Ausgabe Regensburg."
   }
  ],
  "auflage_verlag": {

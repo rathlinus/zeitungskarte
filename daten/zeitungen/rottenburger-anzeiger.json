@@ -42,8 +42,8 @@
      "art": "text"
     }
    ],
-   "sicherheit": "niedrig",
-   "notiz": "Die Karte der Mediadaten 2027 wurde als Vektorgrafik mit den Gemeindegrenzen abgeglichen; maßgeblich ist, in welchem nummerierten Gebiet der Ortspunkt des Hauptorts liegt. Das Gebiet 111 gilt laut Mediadaten für „Landshuter Zeitung mit Moosburger Zeitung und Rottenburger Anzeiger“. Der Verlag nennt für den Rottenburger Anzeiger nur „Stadt Rottenburg und nördlicher Landkreis Landshut“. Eingetragen sind die Gemeinden des früheren Landkreises Rottenburg nach der Liste des Landkreises Landshut (Rottenburg, Hohenthann, Pfeffenhausen). Rohr in Niederbayern liegt ebenfalls im Gebiet 111 und wurde als Nachbar von Rottenburg hier zugeordnet; dafür gibt es keinen eigenen Beleg. Wie weit der Titel nach Neufahrn und Ergoldsbach reicht, ist offen."
+   "sicherheit": "mittel",
+   "notiz": "Die Karte der Mediadaten 2027 zeigt nur das gemeinsame Gebiet 111 „Landshuter Zeitung mit Moosburger Zeitung und Rottenburger Anzeiger“. Der Verlag nennt für den Rottenburger Anzeiger die Stadt Rottenburg und den nördlichen Landkreis Landshut. Eingetragen sind die Gemeinden des früheren Landkreises Rottenburg, die in diesem Gebiet liegen, darunter Rohr in Niederbayern. Neufahrn und Ergoldsbach stehen bei der Landshuter Zeitung, die in Ergoldsbach eine Geschäftsstelle hat. Einzelne Ortsteile dort gehörten früher zum Landkreis Rottenburg, die genaue Grenze zeigt der Verlag nicht."
   }
  ],
  "mediadaten": [
@@ -88,6 +88,14 @@
   {
    "url": "https://www.landkreis-landshut.de/media/1055/gemeinden-vor-der-gebietsreform-der-landkreise.pdf",
    "was": "Gemeinden der früheren Landkreise Landshut, Rottenburg, Vilsbiburg, Mainburg und Mallersdorf"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Mediengruppe_Attenkofer",
+   "was": "Beschreibung der Verbreitungsgebiete der Lokalausgaben"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Landkreis_Rottenburg_an_der_Laaber",
+   "was": "Gemeinden des früheren Landkreises Rottenburg"
   }
  ],
  "notiz": "Die Nachrichtenseite idowa.de untersagt automatisierte Zugriffe und wurde deshalb nicht ausgewertet; der Link zur Website stammt aus ihrem Menü.",

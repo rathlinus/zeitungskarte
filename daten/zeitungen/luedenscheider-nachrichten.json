@@ -25,7 +25,8 @@
   {
    "id": "gesamt",
    "name": "Gesamtausgabe",
-   "kern": ["05962020", "05962032"],
+   "kern": ["05962032"],
+   "rand": ["05962020"],
    "beleg": [
     {
      "titel": "Verbreitungsgebiet Tageszeitungen Mediengruppe Westfälischer Anzeiger",
@@ -43,7 +44,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte der Mediengruppe zeigt für alle sechs Zeitungen zusammen den südlichen Märkischen Kreis mit Balve. In Herscheid erscheinen laut Wikipedia die Lüdenscheider Nachrichten und das Süderländer Tageblatt nebeneinander."
+   "notiz": "Die Karte der Mediengruppe zeigt für alle sechs Zeitungen zusammen den südlichen Märkischen Kreis mit Balve. Hauptzeitung in Herscheid ist das Süderländer Tageblatt mit dem Nebentitel „Herscheider Nachrichten“. Die Lüdenscheider Nachrichten erscheinen dort laut Wikipedia daneben, der Verlag selbst nennt das nicht. Deshalb steht Herscheid hier als Randgebiet."
   }
  ],
  "mediadaten": [

@@ -35,6 +35,12 @@
      "art": "liste"
     },
     {
+     "titel": "RheinMain.Media Preisliste Nr. 24a 2019",
+     "url": "https://web.archive.org/web/20191026094344id_/https://www.rmm.de/fileadmin/user_upload/RMM_Preisliste_2019__Stand_2019-07_interaktiv.pdf",
+     "seite": 3,
+     "art": "liste"
+    },
+    {
      "titel": "RheinMainMedia Preisliste Nr. 16 (2012)",
      "url": "https://web.archive.org/web/20120511000805id_/http://www.rheinmainmedia.de/fileadmin/rhein-main-media/festplatte/dokumente/preislisten/Preisliste_2012/RMM_Preisliste_2012_web.pdf",
      "seite": 7,
@@ -50,7 +56,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Der Titelkopf nennt Wetteraukreis und Main-Kinzig-Kreis. Eigene Ortsseiten hat das E-Paper vom 24. Dezember 2026 nur für Bad Vilbel und Karben, dazu Sammelseiten Wetterau und Main-Kinzig. Der Rest beider Kreise ist deshalb Randgebiet."
+   "notiz": "Der Titelkopf nennt Wetteraukreis und Main-Kinzig-Kreis. Eigene Ortsseiten hat das E-Paper vom 24. Dezember 2026 nur für Bad Vilbel und Karben, dazu Sammelseiten Wetterau und Main-Kinzig. Der Rest beider Kreise ist deshalb Randgebiet. Der Vermarkter weist beide Kreise nur für die Belegungseinheit mit Frankfurter Rundschau und F.A.Z. Rhein-Main als Kernverbreitungsgebiet aus."
   }
  ],
  "mediadaten": [
@@ -68,6 +74,11 @@
    "titel": "RheinMainMedia Preisliste Nr. 16",
    "gueltig_ab": "2012-01-01",
    "url": "https://web.archive.org/web/20120511000805id_/http://www.rheinmainmedia.de/fileadmin/rhein-main-media/festplatte/dokumente/preislisten/Preisliste_2012/RMM_Preisliste_2012_web.pdf"
+  },
+  {
+   "titel": "RheinMain.Media Preisliste Nr. 24a 2019",
+   "gueltig_ab": "2019-07-01",
+   "url": "https://web.archive.org/web/20191026094344id_/https://www.rmm.de/fileadmin/user_upload/RMM_Preisliste_2019__Stand_2019-07_interaktiv.pdf"
   }
  ],
  "quellen": [

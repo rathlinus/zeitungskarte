@@ -1,0 +1,108 @@
+{
+ "id": "pegnitz-zeitung",
+ "name": "Pegnitz-Zeitung",
+ "kuerzel": "PZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "nuernberger-nachrichten",
+ "mantel": {
+  "von": "nuernberger-nachrichten",
+  "text": "Mantel von den Nürnberger Nachrichten"
+ },
+ "verlag": "Verlag Hans Fahner GmbH & Co. KG",
+ "gruppe": "Fahner",
+ "sitz": {
+  "ort": "Lauf an der Pegnitz",
+  "ags": "09574138"
+ },
+ "website": "https://www.nn.de/region/nuernberger-land",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1907,
+ "geschichte": "Die erste Ausgabe erschien am 19. Juni 1907. Seit 1959 kommt der Mantel von den Nürnberger Nachrichten.",
+ "format": "Satzspiegel 280 × 438 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "35",
+   "kern": ["09574138", "09574141", "09574146", "09574152", "09574154", "09574155", "09574156", "09574158"],
+   "teile": [
+    {
+     "gemeinde": "09574139",
+     "teil": "Diepersdorf"
+    },
+    {
+     "gemeinde": "09572121",
+     "teil": "Eckenhaid"
+    }
+   ],
+   "auflage": {
+    "verkauft": 7967,
+    "stand": "2026-Q2",
+    "quelle": "Preisliste Nr. 69, Seite 6"
+   },
+   "beleg": [
+    {
+     "titel": "Fahnermedien Mediadaten 2026",
+     "url": "https://vnp.de/wp-content/uploads/Mediadaten-Fahnermedien-2026.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Preisliste Gesamt 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die eigene Karte nennt auch Diepersdorf (Gemeinde Leinburg) und Eckenhaid (Gemeinde Eckental). Auf der Karte des Verlags Nürnberger Presse liegen beide Orte bei Der Bote und den Erlanger Nachrichten."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 7967,
+  "stand": "2026-Q2",
+  "beleg": "Preisliste Nr. 69, Seite 6"
+ },
+ "mediadaten": [
+  {
+   "titel": "Fahnermedien, Preisliste Nr. 57",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Mediadaten-Fahnermedien-2026.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 69",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf"
+  },
+  {
+   "titel": "Verlag Nürnberger Presse, Preisliste Nr. 68",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://vnp.de/wp-content/uploads/25-557_Preisliste_Gesamt_2026_IA_neu_web.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Pegnitz-Zeitung",
+   "was": "Gründung, Zusammenarbeit seit 1959"
+  },
+  {
+   "url": "https://d-nb.info/017754240",
+   "was": "Titelgeschichte"
+  },
+  {
+   "url": "https://vnp.de/downloads/",
+   "was": "Mediadaten 2027"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage, 3. Quartal 2026"
+  }
+ ],
+ "notiz": "Der Verlag ist ein eigenständiges Unternehmen und arbeitet mit dem Verlag Nürnberger Presse zusammen. Mediadaten 2027 waren noch nicht online. Die Website n-land.de verbietet automatischen Zugriff und wurde nicht ausgewertet.",
+ "ivw": ["2447"],
+ "ivw_notiz": "Zusammen mit der Nordbayerischen Zeitung gemeldet."
+}
