@@ -2,7 +2,7 @@
 // titles and previews and the content can be read without JavaScript.
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { renderToStaticMarkup } from 'react-dom/server';
-import { datum, ergaenze, LAENDER, ort, zahl, type Zahlen } from '../src/daten';
+import { datum, ergaenze, kreisText, LAENDER, ort, zahl, type Zahlen } from '../src/daten';
 import { amOrt, belege, gebiet } from '../src/karte/bild';
 import { OHNE_NAMEN, standText } from '../src/schulen';
 import { Info } from '../src/seiten/Info';
@@ -72,7 +72,7 @@ o.name.forEach((name, i) => {
   const hier = [...ganz.map((v) => ({ ...v, wie: 'kern' })), ...teil.map((v) => ({ ...v, wie: 'teil' })), ...rand.map((v) => ({ ...v, wie: 'rand' }))];
   const kern = ganz.map((v) => d.zeitungen[v.z]!);
   seite(`/ort/${x.slug}`, TITEL.ort(name, x.kreis), kern.length ? `Tageszeitungen für ${name}: ${kern.map((z) => z.name).join(', ')}.` : `Welche Tageszeitungen gibt es in ${name}?`,
-    `<h1>${e(name)}</h1><p>${e(x.kreis === name ? x.kreisBez : `${x.kreisBez} ${x.kreis}`)}, ${e(LAENDER[x.land])}, ${zahl(x.ew)} Einwohner</p>${hier.length ? liste(hier.map((b) => { const z = d.zeitungen[b.z]!; return link(`/zeitung/${z.id}`, z.name) + (b.wie === 'teil' ? ` (nur ${e(b.ausgaben.map((a) => a.teil).join(', '))})` : b.wie === 'rand' ? ' (am Rand des Verbreitungsgebiets)' : z.auflage && !z.auflage.gemeinsamMit ? `, ${zahl(z.auflage.verkauft)} verkaufte Exemplare` : ''); })) : '<p>Für diese Gemeinde ist keine Lokalzeitung belegt.</p>'}`);
+    `<h1>${e(name)}</h1><p>${e(kreisText(x))}, ${e(LAENDER[x.land])}, ${zahl(x.ew)} Einwohner</p>${hier.length ? liste(hier.map((b) => { const z = d.zeitungen[b.z]!; return link(`/zeitung/${z.id}`, z.name) + (b.wie === 'teil' ? ` (nur ${e(b.ausgaben.map((a) => a.teil).join(', '))})` : b.wie === 'rand' ? ' (am Rand des Verbreitungsgebiets)' : z.auflage && !z.auflage.gemeinsamMit ? `, ${zahl(z.auflage.verkauft)} verkaufte Exemplare` : ''); })) : '<p>Für diese Gemeinde ist keine Lokalzeitung belegt.</p>'}`);
 });
 const details = new Map(Object.keys(LAENDER).flatMap((l) => { try { return json<SzLand>(`schuelerzeitungen/${l.toLowerCase()}.json`).zeitungen.map((x): [string, SzDetail] => [x.id, x]); } catch { return []; } }));
 for (const z of s.zeitungen) {

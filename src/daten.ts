@@ -29,6 +29,10 @@ export const ort = (d: Ortsdaten, i: number): Ort => {
   return { i, name: d.name[i]!, bez: d.bez[i]!, kreis: k.name, kreisBez: k.bez, land: k.land, ew: d.ew[i]!, lon: d.lon[i]!, lat: d.lat[i]!, plz: d.plz[i]!.split(' ').filter(Boolean), slug: d.slug[i]! };
 };
 
+// "Kreisfreie Stadt", "Landkreis Göttingen", but "Rhein-Erft-Kreis" and "Region Hannover" on their own.
+export const kreisText = ({ kreis, kreisBez }: Pick<Ort, 'kreis' | 'kreisBez'>) =>
+  /stadt/i.test(kreisBez) ? kreisBez : /kreis|region/i.test(kreis) ? kreis : `${kreisBez} ${kreis}`;
+
 export const LAENDER: Record<string, string> = {
   BW: 'Baden-Württemberg', BY: 'Bayern', BE: 'Berlin', BB: 'Brandenburg', HB: 'Bremen', HH: 'Hamburg', HE: 'Hessen', MV: 'Mecklenburg-Vorpommern',
   NI: 'Niedersachsen', NW: 'Nordrhein-Westfalen', RP: 'Rheinland-Pfalz', SL: 'Saarland', SN: 'Sachsen', ST: 'Sachsen-Anhalt', SH: 'Schleswig-Holstein', TH: 'Thüringen',

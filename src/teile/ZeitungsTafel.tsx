@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { datum, ort, zahl } from '../daten';
+import { datum, kreisText, ort, zahl } from '../daten';
 import { amOrt, gebiet, type Belegung, type Vorort } from '../karte/bild';
 import type { Ausgabe, Gruppe, Ortsdaten, Zeitung, Zeitungsdaten } from '../typen';
 import { Icon } from './Icon';
@@ -42,7 +42,7 @@ export function OrtTafel({ i, d, o, bel }: { i: number; d: Zeitungsdaten; o: Ort
   return (
     <article>
       <h1>{x.name}</h1>
-      <p className="unter">{x.kreis === x.name ? x.kreisBez : `${x.kreisBez} ${x.kreis}`}, {zahl(x.ew)} Einwohner</p>
+      <p className="unter">{kreisText(x)}, {zahl(x.ew)} Einwohner</p>
       {ganz.length > 0 ? zeilen(ganz) : <p>{teil.length ? 'Nur Teile der Gemeinde gehören zum Gebiet einer Lokalzeitung.' : 'Für diese Gemeinde ist keine Lokalzeitung belegt.'}</p>}
       {teil.length > 0 && <><h2>In einem Teil der Gemeinde</h2>{zeilen(teil, true)}</>}
       {rand.length > 0 && <><h2>Am Rand des Verbreitungsgebiets</h2>{zeilen(rand)}</>}
