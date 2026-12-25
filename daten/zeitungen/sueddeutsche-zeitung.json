@@ -3,6 +3,7 @@
  "name": "Süddeutsche Zeitung",
  "kuerzel": "SZ",
  "art": "ueberregional",
+ "lokalteil": true,
  "verlag": "Süddeutsche Zeitung GmbH",
  "gruppe": "Südwestdeutsche Medienholding (SWMH)",
  "sitz": {

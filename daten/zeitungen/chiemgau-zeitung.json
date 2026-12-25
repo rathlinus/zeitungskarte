@@ -26,8 +26,8 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "101845",
-   "kern": ["09187114", "09187118", "09187121", "09187123", "09187125", "09187128", "09187132", "09187138", "09187139", "09187145", "09187162", "09187168", "09189114", "09189119", "09189120", "09189129", "09189137", "09189139", "09189141", "09189143", "09189146", "09189159", "09189160"],
-   "rand": ["09189113", "09189130", "09189155", "09189161"],
+   "kern": ["09187114", "09187118", "09187121", "09187123", "09187125", "09187128", "09187132", "09187138", "09187139", "09187145", "09187162", "09187168", "09189113", "09189114", "09189119", "09189120", "09189129", "09189137", "09189139", "09189141", "09189143", "09189146", "09189159", "09189160"],
+   "rand": ["09189111", "09189126", "09189130", "09189140", "09189149", "09189155", "09189161"],
    "beleg": [
     {
      "titel": "Mediadaten Nr. 78",
@@ -40,10 +40,14 @@
      "url": "https://www.ovb-online.de/rosenheim/chiemgau/",
      "seite": 1,
      "art": "liste"
+    },
+    {
+     "url": "https://www.ovb-heimatzeitungen.de/?mut=CH",
+     "art": "liste"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Welche Gemeinde zu welcher Ausgabe gehört, folgt aus dem Ortsmenü der Lokalredaktion auf ovb-online.de. Bergen, Vachendorf und Nußdorf liegen in der farbigen Fläche der Karte, haben aber keine eigene Lokalseite. Sie sind hier der nächsten Ausgabe als Randgebiet zugeordnet. Traunstein steht im Ortsmenü, liegt aber außerhalb der Fläche, deshalb ebenfalls Randgebiet."
+   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Die Zuordnung folgt dem Ortsmenü auf ovb-online.de und den Lokalseiten der E-Paper-Ausgaben vom 11. bis 24. Dezember 2026. Bad Endorf, Eggstätt, Halfing, Höslwang und Pittenhart stehen auch im Menü Rosenheim Land. Nachrichten von dort drucken Chiemgau-Zeitung und Oberbayerisches Volksblatt beide, online liefen sie weit überwiegend unter Chiemgau. Traunstein kommt fast täglich vor, liegt aber außerhalb der farbigen Fläche und ist deshalb Randgebiet. Vachendorf, Nußdorf, Ruhpolding, Kienberg, Altenmarkt und Tacherting liegen ganz oder überwiegend in der Fläche, haben aber keine eigene Lokalseite. Auch sie sind Randgebiet."
   }
  ],
  "auflage_verlag": {

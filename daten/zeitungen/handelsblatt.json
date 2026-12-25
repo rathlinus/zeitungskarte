@@ -4,7 +4,7 @@
  "kuerzel": "HB",
  "art": "wirtschaft",
  "verlag": "Handelsblatt GmbH",
- "gruppe": "Verlagsgruppe Georg von Holtzbrinck",
+ "gruppe": "DvH Medien (Dieter von Holtzbrinck)",
  "sitz": {
   "ort": "Düsseldorf",
   "ags": "05111000"
@@ -64,8 +64,12 @@
   {
    "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
    "was": "Verlag und Auflage"
+  },
+  {
+   "url": "https://www.bdzv.de/service/presse/branchennachrichten/2026/holtzbrinck-buendelt-handelsblatt-tagesspiegel-und-dvh-medien",
+   "was": "Eigentümer und Bündelung zu Holtzbrinck Media ab 2027"
   }
  ],
- "notiz": "Laut Wikipedia gehört die Handelsblatt Media Group zur DvH Medien GmbH von Dieter von Holtzbrinck.",
+ "notiz": "Ab 1. Januar 2027 sollen Handelsblatt Media Group, Tagesspiegel und DvH Medien zur Gruppe Holtzbrinck Media gehören.",
  "ivw": ["1036"]
 }

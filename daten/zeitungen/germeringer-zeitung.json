@@ -37,10 +37,14 @@
      "url": "https://merkurtz.media/fuerstenfeldbrucker-tagblatt/",
      "seite": 1,
      "art": "text"
+    },
+    {
+     "url": "https://web.archive.org/web/2020/http://www.merkur-online.de/lokales/fuerstenfeldbruck/germering/grosse-umfrage-germeringer-zeitung-mitmachen-traumwochenende-gewinnen-2798157.html",
+     "art": "webseite"
     }
    ],
    "sicherheit": "niedrig",
-   "notiz": "Der Verlag nennt nur das gemeinsame Gebiet mit dem Fürstenfeldbrucker Tagblatt, den Landkreis Fürstenfeldbruck. Die Beschränkung auf die Stadt Germering folgt aus dem Titel. Nachbarorte können dazugehören."
+   "notiz": "Der Verlag nennt nur das gemeinsame Gebiet mit dem Fürstenfeldbrucker Tagblatt, den Landkreis Fürstenfeldbruck. Die Beschränkung auf die Stadt Germering folgt aus dem Titel und einer Leserumfrage von 2013, in der es nur um Germering ging. Nachbarorte können dazugehören."
   }
  ],
  "mediadaten": [

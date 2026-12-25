@@ -51,7 +51,7 @@ const zeitungen: Zeitung[] = roh.map((z) => {
   const logo = ['svg', 'png', 'webp'].find((e) => existsSync(`daten/logos/${z.id}.${e}`));
   const breite = logo === 'png' ? Math.round(readFileSync(`daten/logos/${z.id}.png`).readUInt32BE(16) / 1.6) : 0;
   return {
-    id: z.id, name: z.name, kuerzel: z.kuerzel, art: z.art, gehoertZu: z.gehoert_zu, verlag: z.verlag, gruppe: gr.get(z.gruppe)!, sitz: { ort: z.sitz.ort, i: nr.get(z.sitz.ags)! }, website: z.website,
+    id: z.id, name: z.name, kuerzel: z.kuerzel, art: z.art, ...(z.lokalteil ? { lokalteil: true as const } : {}), gehoertZu: z.gehoert_zu, verlag: z.verlag, gruppe: gr.get(z.gruppe)!, sitz: { ort: z.sitz.ort, i: nr.get(z.sitz.ags)! }, website: z.website,
     erscheint: { tage: z.erscheint.tage, text: z.erscheint.text, ...(z.erscheint.nur_epaper?.length ? { nurEpaper: z.erscheint.nur_epaper } : {}) },
     gegruendet: z.gegruendet, geschichte: z.geschichte, format: z.format, mantel: z.mantel?.text,
     // The IVW reports some papers only together. The publisher's own figure for the single title says more then.

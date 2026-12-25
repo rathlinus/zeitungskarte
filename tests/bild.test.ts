@@ -19,6 +19,11 @@ describe('Belegung einer Gemeinde', () => {
     const d = daten([zeitung('bild', 0, [ausgabe({ kern: [0] })], { art: 'boulevard' }), zeitung('rand', 1, [ausgabe({ rand: [0] })]), zeitung('lokal', 0, [ausgabe({ kern: [0] })])]);
     expect(lokaleZeitungen(belege(d, orte)[0]!, d)).toEqual([2]);
   });
+  it('zählt eine überregionale Zeitung mit eigenem Lokalteil dort als Lokalzeitung, nach der Zeitung vom Ort', () => {
+    const sz = zeitung('sz', 0, [ausgabe({ id: 'stadt', kern: [0], auflage: { verkauft: 100 } })], { art: 'ueberregional', lokalteil: true, auflage: { verkauft: 9000, stand: '', quelle: '' } });
+    const d = daten([sz, zeitung('merkur', 0, [ausgabe({ kern: [0] })], { auflage: { verkauft: 300, stand: '', quelle: '' } })]);
+    expect(lokaleZeitungen(belege(d, orte)[0]!, d)).toEqual([1, 0]);
+  });
   it('nimmt Teilgebiete nur, wenn keine Zeitung die ganze Gemeinde abdeckt', () => {
     const d = daten([zeitung('teil', 1, [ausgabe({ teile: [[0, 'Nord'], [2, 'Dorf']] })]), zeitung('ganz', 0, [ausgabe({ kern: [0] })])]);
     const b = belege(d, orte);

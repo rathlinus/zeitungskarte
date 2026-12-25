@@ -45,10 +45,14 @@
     {
      "url": "https://de.wikipedia.org/wiki/Oberbayerisches_Volksblatt",
      "art": "text"
+    },
+    {
+     "url": "https://www.ovb-heimatzeitungen.de/?mut=AI",
+     "art": "liste"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Welche Gemeinde zu welcher Ausgabe gehört, folgt aus dem Ortsmenü der Lokalredaktion auf ovb-online.de. Kolbermoor hat ein eigenes Menü. Laut Wikipedia hat der Mangfall-Bote dort eine Redaktion. Irschenberg steht im Ortsmenü, liegt aber außerhalb der farbigen Fläche, deshalb Randgebiet."
+   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Die Zuordnung folgt dem Ortsmenü auf ovb-online.de und den Lokalseiten der E-Paper-Ausgaben vom 11. bis 24. Dezember 2026. Kolbermoor hat ein eigenes Menü. Nachrichten und Termine aus Kolbermoor druckt der Mangfall-Bote, nicht das Oberbayerische Volksblatt. Irschenberg steht im Ortsmenü, liegt aber außerhalb der farbigen Fläche. Deshalb ist es Randgebiet."
   }
  ],
  "auflage_verlag": {

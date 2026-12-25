@@ -27,6 +27,7 @@
    "name": "Rosenheim Stadt und Land",
    "belegung": "100542",
    "kern": ["09163000", "09187120", "09187131", "09187137", "09187142", "09187148", "09187154", "09187156", "09187157", "09187163", "09187165", "09187167", "09187169", "09187172", "09187174", "09187177", "09187181"],
+   "rand": ["09187125", "09187128", "09187139", "09187145", "09187173", "09189137"],
    "beleg": [
     {
      "titel": "Mediadaten Nr. 78",
@@ -39,10 +40,14 @@
      "url": "https://www.ovb-online.de/rosenheim/rosenheim-land/",
      "seite": 1,
      "art": "liste"
+    },
+    {
+     "url": "https://www.ovb-heimatzeitungen.de/?mut=RO",
+     "art": "liste"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Welche Gemeinde zu welcher Ausgabe gehört, folgt aus dem Ortsmenü der Lokalredaktion auf ovb-online.de. Bad Endorf, Eggstätt, Halfing, Höslwang und Schonstett stehen in zwei Menüs. Sie sind hier der Chiemgau-Zeitung und der Wasserburger Zeitung zugeordnet."
+   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Die Zuordnung folgt dem Ortsmenü auf ovb-online.de und den Lokalseiten der E-Paper-Ausgaben vom 11. bis 24. Dezember 2026. Bad Endorf, Eggstätt, Halfing, Höslwang und Pittenhart stehen im Menü Rosenheim Land und im Menü Chiemgau, Schonstett im Menü Rosenheim Land und im Menü Wasserburg. Sie gehören hier zum Kern der Chiemgau-Zeitung und der Wasserburger Zeitung und beim Oberbayerischen Volksblatt zum Randgebiet. Nachrichten aus Kolbermoor druckt der Mangfall-Bote."
   }
  ],
  "auflage_verlag": {

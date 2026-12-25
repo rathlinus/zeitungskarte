@@ -19,8 +19,8 @@
   "text": "Montag bis Samstag",
   "nur_epaper": []
  },
- "gegruendet": 1948,
- "geschichte": "Der Isar-Loisachbote erscheint seit November 1948. Sein Vorgänger war das Wolfratshauser Tagblatt, das von 1924 bis 1945 herauskam.",
+ "gegruendet": 1866,
+ "geschichte": "Der Isar-Loisachbote geht auf das Wolfratshauser Wochenblatt zurück und feierte 2016 sein 150-jähriges Bestehen. Von 1924 bis 1945 hieß die Zeitung Wolfratshauser Tagblatt, den heutigen Namen trägt sie seit November 1948.",
  "format": "Berliner Format",
  "ausgaben": [
   {
@@ -43,10 +43,14 @@
     {
      "url": "https://web.archive.org/web/20130709063654/http://www.merkur-online.de/lokales/wolfratshausen/geretsried",
      "art": "webseite"
+    },
+    {
+     "url": "https://web.archive.org/web/2020/http://www.merkur-online.de/lokales/wolfratshausen/geretsried/grosse-umfrage-geretsrieder-merkur-mitmachen-traumwochenende-gewinnen-2798109.html",
+     "art": "webseite"
     }
    ],
    "sicherheit": "niedrig",
-   "notiz": "Der Verlag zeigt nur das gemeinsame Gebiet beider Titel ohne Grenze dazwischen. Die Aufteilung ist geschätzt: Geretsried beim Geretsrieder Merkur, die übrigen Gemeinden beim Isar-Loisachboten."
+   "notiz": "Der Verlag zeigt nur das gemeinsame Gebiet von Isar-Loisachbote und Geretsrieder Merkur ohne Grenze dazwischen. Die Aufteilung ist geschätzt: Geretsried beim Geretsrieder Merkur, die übrigen Gemeinden beim Isar-Loisachboten. In seiner Leserumfrage von 2013 fragte der Geretsrieder Merkur nur nach Themen aus Geretsried. Nachbarorte wie Königsdorf können dazugehören."
   }
  ],
  "auflage_verlag": {
@@ -95,6 +99,10 @@
   {
    "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
    "was": "Auflage"
+  },
+  {
+   "url": "https://web.archive.org/web/2020/http://www.merkur.de/lokales/wolfratshausen/isar-loisachbote-feiert-geburtstag-150-jahre-spiegelbild-region-6544053.html",
+   "was": "Geschichte und Gründung (150 Jahre im Jahr 2016)"
   }
  ],
  "ivw": ["1754"],

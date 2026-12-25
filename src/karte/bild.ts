@@ -9,13 +9,15 @@ export type Faerbung = 'zeitung' | 'gruppe' | 'anzahl';
 export type Belegung = { z: number; a: number; wie: 'kern' | 'teil' | 'rand'; teil?: string }[];
 
 const LOKAL = new Set(['hauptzeitung', 'kopfblatt', 'lokalausgabe', 'minderheit']);
-export const istLokal = (z: Zeitung) => LOKAL.has(z.art);
+export const istLokal = (z: Zeitung) => LOKAL.has(z.art) || !!z.lokalteil;
 
 export function belege(d: Zeitungsdaten, o: Ortsdaten): Belegung[] {
   const b: Belegung[] = o.name.map(() => []);
   const dichte = d.zeitungen.map((z) => {
     const ew = [...new Set(z.ausgaben.flatMap((a) => a.kern))].reduce((s, i) => s + o.ew[i]!, 0);
-    return ew && z.auflage ? z.auflage.verkauft / ew : 0;
+    // The total of a national paper says nothing about its local section, only its regional editions count.
+    const verkauft = z.lokalteil ? z.ausgaben.reduce((s, a) => s + (a.kern.length ? a.auflage?.verkauft ?? 0 : 0), 0) : z.auflage?.verkauft ?? 0;
+    return ew ? verkauft / ew : 0;
   });
   d.zeitungen.forEach((z, zi) => z.ausgaben.forEach((a, ai) => {
     for (const i of a.kern) b[i]!.push({ z: zi, a: ai, wie: 'kern' });

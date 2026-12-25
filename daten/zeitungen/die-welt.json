@@ -32,7 +32,30 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Der Verlag bietet Die Welt nur als nationale Belegungseinheit an. Für Hamburg meldet die IVW noch eine Teilbelegung (7992, 9.614 verkaufte Exemplare), die Hamburger Lokalausgabe selbst endete am 31. Dezember 2019."
+   "notiz": "Bundesweite Ausgabe. Die Zahlen der IVW enthalten auch die Belegung Hamburg."
+  },
+  {
+   "id": "hamburg",
+   "name": "DIE WELT Hamburg",
+   "belegung": "ZIS 104350",
+   "kern": ["02000000"],
+   "auflage": {
+    "verkauft": 9614,
+    "verbreitet": 10411,
+    "gedruckt": 15496,
+    "stand": "2026-Q3",
+    "quelle": "IVW 3/2026, ZIS 104350"
+   },
+   "beleg": [
+    {
+     "titel": "WELT Preisliste Nr. 105 2027",
+     "url": "https://www.mediaimpact.de/wp-content/uploads/WELT_Preisliste_105.pdf",
+     "seite": 8,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Der Verlag verkauft Anzeigen für Hamburg weiterhin getrennt, die IVW meldet dafür eine eigene Auflage. Die Hamburger Lokalausgabe mit eigenem Lokalteil endete laut Wikipedia am 31. Dezember 2019. Ob Orte im Umland dazugehören, sagt der Verlag nicht."
   }
  ],
  "auflage_verlag": {

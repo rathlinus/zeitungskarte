@@ -7,7 +7,7 @@ export type RohAusgabe = {
   beleg?: { titel?: string; url?: string; seite?: number; art?: string }[]; sicherheit: Ausgabe['sicherheit']; notiz?: string;
 };
 export type RohZeitung = {
-  id: string; name: string; weitere_namen?: string[]; kuerzel?: string; art: Zeitung['art']; gehoert_zu?: string; mantel?: { von?: string; text?: string };
+  id: string; name: string; weitere_namen?: string[]; kuerzel?: string; art: Zeitung['art']; gehoert_zu?: string; lokalteil?: true; mantel?: { von?: string; text?: string };
   verlag: string; gruppe: string; sitz: { ort: string; ags: string }; website?: string; erscheint: { tage: string[]; text?: string; nur_epaper?: string[] };
   gegruendet?: number; geschichte?: string; format?: string; ausgaben: RohAusgabe[]; auflage_verlag?: { verkauft?: number; verbreitet?: number; stand?: string };
   mediadaten?: { titel: string; gueltig_ab?: string; url?: string }[]; quellen: { url: string; was?: string }[]; notiz?: string; ivw?: string[]; ivw_notiz?: string;

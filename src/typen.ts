@@ -21,6 +21,8 @@ export type Zeitung = {
   id: string;
   name: string;
   kuerzel?: string;
+  /** A national paper with its own local section in the areas of its regional editions. */
+  lokalteil?: true;
   art: 'hauptzeitung' | 'kopfblatt' | 'lokalausgabe' | 'ueberregional' | 'boulevard' | 'wirtschaft' | 'minderheit';
   gehoertZu?: string;
   verlag: string;

@@ -3,6 +3,7 @@
  "name": "Frankfurter Allgemeine Zeitung",
  "kuerzel": "F.A.Z.",
  "art": "ueberregional",
+ "lokalteil": true,
  "verlag": "Frankfurter Allgemeine Zeitung GmbH",
  "gruppe": "Frankfurter Allgemeine Zeitung GmbH",
  "sitz": {

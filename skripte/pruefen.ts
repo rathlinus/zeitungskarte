@@ -8,7 +8,7 @@ const url = z.string().regex(/^https?:\/\/\S+$/);
 const id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
 const ags = z.string().regex(/^\d{8}$/);
 const Zeitung = z.strictObject({
-  id, name: text, weitere_namen: z.array(text).optional(), kuerzel: text.optional(), art: z.enum(['hauptzeitung', 'kopfblatt', 'lokalausgabe', 'ueberregional', 'boulevard', 'wirtschaft', 'minderheit']), gehoert_zu: id.optional(),
+  id, name: text, weitere_namen: z.array(text).optional(), kuerzel: text.optional(), art: z.enum(['hauptzeitung', 'kopfblatt', 'lokalausgabe', 'ueberregional', 'boulevard', 'wirtschaft', 'minderheit']), gehoert_zu: id.optional(), lokalteil: z.literal(true).optional(),
   mantel: z.object({ von: id.optional().nullable(), text: text.optional().nullable() }).optional(), verlag: text, gruppe: text, sitz: z.strictObject({ ort: text, ags }), website: url.optional(),
   erscheint: z.object({ tage: z.array(z.enum(['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'])).min(1), text: text.optional().nullable(), nur_epaper: z.array(z.string()).optional().nullable() }),
   gegruendet: z.int().min(1600).max(2027).optional(), geschichte: text.optional(), format: text.optional(),

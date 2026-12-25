@@ -19,8 +19,8 @@
   "text": "Montag bis Samstag",
   "nur_epaper": []
  },
- "gegruendet": 1892,
- "geschichte": "Der Tölzer Kurier trägt diesen Namen seit November 1892. Nach der Unterbrechung ab 1945 kam er im Juli 1949 wieder heraus. Seit August 1983 ist er eine Ausgabe des Münchner Merkur.",
+ "gegruendet": 1863,
+ "geschichte": "Die Zeitung erschien zuerst im Januar 1863 als Tölzer Amts- und Wochenblatt. Den Namen Tölzer Kurier trägt sie nach Angaben des Verlags seit 1875, die Zeitschriftendatenbank führt ihn ab November 1892. Nach der Unterbrechung ab 1945 kam sie im Juli 1949 wieder heraus. Seit August 1983 ist sie eine Ausgabe des Münchner Merkur.",
  "format": "Berliner Format",
  "ausgaben": [
   {
@@ -50,12 +50,13 @@
     }
    ],
    "sicherheit": "niedrig",
-   "notiz": "Der Verlag zeigt das Gebiet beider Ausgaben zusammen. Die Außengrenze ist sicher, die Aufteilung ist geschätzt. Der E-Paper-Kiosk führt die Ausgaben Tölzer Kurier (TK) und Tölzer Kurier - Loisachtal (TL). Der Lokalteil Kochel am See auf merkur-online.de enthielt 2013 und 2014 Meldungen aus Kochel, Schlehdorf und Bichl. Benediktbeuern liegt ebenfalls im Loisachtal. Bad Heilbrunn kann auch zur Ausgabe Loisachtal gehören."
+   "notiz": "Der Verlag zeigt das Gebiet beider Ausgaben zusammen. Die Außengrenze ist sicher, die Aufteilung ist geschätzt. Der E-Paper-Kiosk führt die Ausgaben Tölzer Kurier (TK) und Tölzer Kurier - Loisachtal (TL). Kochel, Schlehdorf, Benediktbeuern und Bichl liegen im Loisachtal und liefen auf merkur-online.de unter den Rubriken Kochel am See und Benediktbeuern. Unter Benediktbeuern standen auch viele Nachrichten aus Bad Heilbrunn. Deshalb ist Bad Heilbrunn zusätzlich Randgebiet der Ausgabe Loisachtal."
   },
   {
    "id": "loisachtal",
    "name": "Tölzer Kurier Loisachtal",
    "kern": ["09173113", "09173115", "09173133", "09173142"],
+   "rand": ["09173111"],
    "beleg": [
     {
      "titel": "Karte Tölzer Kurier",
@@ -78,7 +79,7 @@
     }
    ],
    "sicherheit": "niedrig",
-   "notiz": "Der Verlag zeigt das Gebiet beider Ausgaben zusammen. Die Außengrenze ist sicher, die Aufteilung ist geschätzt. Der E-Paper-Kiosk führt die Ausgaben Tölzer Kurier (TK) und Tölzer Kurier - Loisachtal (TL). Der Lokalteil Kochel am See auf merkur-online.de enthielt 2013 und 2014 Meldungen aus Kochel, Schlehdorf und Bichl. Benediktbeuern liegt ebenfalls im Loisachtal. Bad Heilbrunn kann auch zur Ausgabe Loisachtal gehören."
+   "notiz": "Der Verlag zeigt das Gebiet beider Ausgaben zusammen. Die Außengrenze ist sicher, die Aufteilung ist geschätzt. Der E-Paper-Kiosk führt die Ausgaben Tölzer Kurier (TK) und Tölzer Kurier - Loisachtal (TL). Kochel, Schlehdorf, Benediktbeuern und Bichl liegen im Loisachtal und liefen auf merkur-online.de unter den Rubriken Kochel am See und Benediktbeuern. Unter Benediktbeuern standen auch viele Nachrichten aus Bad Heilbrunn. Deshalb ist Bad Heilbrunn zusätzlich Randgebiet der Ausgabe Loisachtal."
   }
  ],
  "auflage_verlag": {
@@ -135,6 +136,10 @@
   {
    "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
    "was": "Auflage"
+  },
+  {
+   "url": "https://web.archive.org/web/2020/http://www.merkur-online.de/lokales/bad-toelz/150-jahre-toelzer-kurier-jubilaeum/toelzer-kurier-feiert-150-geburtstag-2687413.html",
+   "was": "Geschichte und Gründung"
   }
  ],
  "notiz": "Die IVW und die Preisliste kennen nur eine gemeinsame Belegung 100926.",

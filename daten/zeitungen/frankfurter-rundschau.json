@@ -3,6 +3,7 @@
  "name": "Frankfurter Rundschau",
  "kuerzel": "FR",
  "art": "ueberregional",
+ "lokalteil": true,
  "verlag": "Frankfurter Rundschau GmbH",
  "gruppe": "Ippen-Gruppe",
  "sitz": {

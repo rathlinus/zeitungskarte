@@ -28,7 +28,7 @@
    "name": "Gesamtausgabe",
    "belegung": "101337",
    "kern": ["09171131", "09171132", "09171133", "09183112", "09183114", "09183120", "09183127", "09183128", "09183134", "09183135", "09183136", "09183138", "09183144", "09189115"],
-   "rand": ["09171121", "09171127", "09171135", "09171137", "09189149"],
+   "rand": ["09171111", "09171117", "09171121", "09171127", "09171135", "09171137"],
    "beleg": [
     {
      "titel": "Mediadaten Nr. 78",
@@ -41,10 +41,14 @@
      "url": "https://www.ovb-online.de/muehldorf/muehldorf/",
      "seite": 1,
      "art": "liste"
+    },
+    {
+     "url": "https://www.ovb-heimatzeitungen.de/?mut=MU",
+     "art": "liste"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Welche Gemeinde zu welcher Ausgabe gehört, folgt aus dem Ortsmenü der Lokalredaktion auf ovb-online.de. Winhöring, Pleiskirchen, Unterneukirchen, Kastl und Tacherting liegen in der farbigen Fläche der Karte, haben aber keine eigene Lokalseite. Sie sind hier der nächsten Ausgabe als Randgebiet zugeordnet. Die Fläche reicht bis dicht an Altötting, der Ortspunkt der Stadt liegt aber außerhalb."
+   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Die Zuordnung folgt dem Ortsmenü auf ovb-online.de und den Lokalseiten der E-Paper-Ausgaben vom 11. bis 24. Dezember 2026. Der Lokalteil von Mühldorfer Anzeiger, Waldkraiburger Nachrichten und Neumarkter Anzeiger war in diesen Ausgaben gleich, nur die Titelseite ist verschieden. Winhöring, Pleiskirchen, Unterneukirchen, Kastl, Altötting und Garching liegen ganz oder überwiegend in der farbigen Fläche der Karte, haben aber keine eigene Lokalseite. Deshalb sind sie Randgebiet. Die Fläche endet kurz vor dem Ortspunkt von Altötting."
   }
  ],
  "auflage_verlag": {

@@ -1,6 +1,7 @@
 {
  "id": "ostdeutsche-allgemeine-zeitung",
  "name": "Ostdeutsche Allgemeine Zeitung",
+ "weitere_namen": ["Ostdeutsche Allgemeine"],
  "kuerzel": "OAZ",
  "art": "ueberregional",
  "mantel": {
@@ -29,6 +30,12 @@
    "bundesweit": true,
    "beleg": [
     {
+     "titel": "Ostdeutsche Allgemeine Mediadaten 2026 V2",
+     "url": "https://berlinerverlag.com/wp-content/uploads/2026/07/2026-OAZ-Mediadaten-V2.pdf",
+     "seite": 3,
+     "art": "text"
+    },
+    {
      "url": "https://de.wikipedia.org/wiki/Ostdeutsche_Allgemeine_Zeitung",
      "art": "text"
     }
@@ -38,6 +45,11 @@
   }
  ],
  "mediadaten": [
+  {
+   "titel": "Ostdeutsche Allgemeine Mediadaten 2026",
+   "gueltig_ab": "2026-02-21",
+   "url": "https://berlinerverlag.com/wp-content/uploads/2026/07/2026-OAZ-Mediadaten-V2.pdf"
+  },
   {
    "titel": "Berliner Verlag Mediadaten 2026",
    "gueltig_ab": "2026-03-16",
@@ -63,6 +75,6 @@
    "was": "Verlag"
   }
  ],
- "notiz": "Wochentags gibt es nur das E-Paper. Der Berliner Verlag vermarktet die Zeitung zusammen mit seinen Titeln, eigene Preise stehen in dessen Mediadaten nicht.",
+ "notiz": "Wochentags gibt es nur das E-Paper, freitags erscheint zusätzlich die gedruckte Wochenausgabe. Die Mediadaten des Verlags nennen die Zeitung Ostdeutsche Allgemeine und bieten nur die Freitagsausgabe für Anzeigen an.",
  "ivw_notiz": "Nicht in der IVW."
 }

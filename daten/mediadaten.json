@@ -663,6 +663,17 @@
   "seiten": 14
  },
  {
+  "datei": "berliner-verlag/2026-12-oaz-e-paper-montag-bis-freitag.html",
+  "titel": "OAZ E-Paper Montag bis Freitag",
+  "art": "webseite",
+  "zeitungen": ["ostdeutsche-allgemeine-zeitung"],
+  "stand": "2026-12",
+  "url": "https://epaper.ostdeutscheallgemeine.com/",
+  "abgerufen": "2026-12-25",
+  "sha256": "2b5d36b64a4f61fb0122d0587335040f86d2f2463a3b8e65bcf928f2babcdef0",
+  "bytes": 49999
+ },
+ {
   "datei": "berliner-verlag/2026-12-ostdeutsche-allgemeine-abo-und-wochenzeitung.html",
   "titel": "Ostdeutsche Allgemeine Abo und Wochenzeitung",
   "art": "webseite",
@@ -684,6 +695,17 @@
   "sha256": "c75b3cc4978f5569e0f436ba852db94f855bb0b099922f4763dcb7f5bd2d816c",
   "bytes": 242306,
   "seiten": 2
+ },
+ {
+  "datei": "berliner-verlag/2026-12-zdb-ostdeutsche-allgemeine-tagesausgabe-und-wochenausgabe.xml",
+  "titel": "ZDB Ostdeutsche Allgemeine Tagesausgabe und Wochenausgabe",
+  "art": "webseite",
+  "zeitungen": ["ostdeutsche-allgemeine-zeitung"],
+  "stand": "2026-12",
+  "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=tit%3D%22ostdeutsche%20allgemeine%22&recordSchema=MARC21-xml&maximumRecords=10",
+  "abgerufen": "2026-12-25",
+  "sha256": "e5b95049038ff7b77f918c131568d2d3ea2a4685f105343339e5158f0d046e4b",
+  "bytes": 19104
  },
  {
   "datei": "bing/2026-01-wlz-mediadaten-2026.pdf",
@@ -5348,6 +5370,17 @@
   "seiten": 4
  },
  {
+  "datei": "merkurtz/2026-12-zdb-tz-muenchen.xml",
+  "titel": "ZDB tz München",
+  "art": "webseite",
+  "zeitungen": ["tz-muenchen"],
+  "stand": "2026-12",
+  "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=tit%3D%22tz%22%20and%20%22M%C3%BCnchen%22&recordSchema=MARC21-xml&maximumRecords=10",
+  "abgerufen": "2026-12-25",
+  "sha256": "5e7c6aea416fffd2897ba285205dbb11aacad8f5860c147c39a9d95bb3c82b82",
+  "bytes": 63526
+ },
+ {
   "datei": "merkurtz/2027-01-allgemeine-preisliste-nr-83.pdf",
   "titel": "Allgemeine Preisliste Nr. 83",
   "art": "preisliste",
@@ -5439,6 +5472,28 @@
   "abgerufen": "2026-12-25",
   "sha256": "3b2e262ad46a659ab96312965e7373d6228f6f0f982d486a0dad5303893fe4bd",
   "bytes": 26808
+ },
+ {
+  "datei": "nd/2026-12-zdb-nd-der-tag.xml",
+  "titel": "ZDB nd Der Tag",
+  "art": "webseite",
+  "zeitungen": ["nd"],
+  "stand": "2026-12",
+  "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=num%3D%223046078-5%22&recordSchema=MARC21-xml&maximumRecords=10",
+  "abgerufen": "2026-12-25",
+  "sha256": "67d19ef77341581096f5c8c703b3ba006228cb6b7abb26e45048926ca2330dcd",
+  "bytes": 9059
+ },
+ {
+  "datei": "nd/2026-12-zdb-nd-die-woche.xml",
+  "titel": "ZDB nd Die Woche",
+  "art": "webseite",
+  "zeitungen": ["nd"],
+  "stand": "2026-12",
+  "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=tit%3D%22nd%20die%20Woche%22&recordSchema=MARC21-xml&maximumRecords=10",
+  "abgerufen": "2026-12-25",
+  "sha256": "e679e2349c45015857ca20e9545baee231155b60fa9b2a19672baac4904075e0",
+  "bytes": 22945
  },
  {
   "datei": "neue-pressegesellschaft-brandenburg/2020-01-verbreitungsgebiet-karten-2020-lausitzer-rundschau.pdf",
@@ -7764,6 +7819,39 @@
   "bytes": 27792
  },
  {
+  "datei": "taz/2026-12-zdb-taz-e-paper.xml",
+  "titel": "ZDB taz E-Paper",
+  "art": "webseite",
+  "zeitungen": ["taz"],
+  "stand": "2026-12",
+  "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=num%3D%222532380-5%22&recordSchema=MARC21-xml&maximumRecords=10",
+  "abgerufen": "2026-12-25",
+  "sha256": "8e2723f1698e20736c320ee37d55db6192ba75fe88889dfba1d9c5631f382950",
+  "bytes": 13860
+ },
+ {
+  "datei": "taz/2026-12-zdb-taz-tageszeitung.xml",
+  "titel": "ZDB taz Tageszeitung",
+  "art": "webseite",
+  "zeitungen": ["taz"],
+  "stand": "2026-12",
+  "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=tit%3D%22taz%20die%20tageszeitung%22&recordSchema=MARC21-xml&maximumRecords=10",
+  "abgerufen": "2026-12-25",
+  "sha256": "9e6ca605580090529866147b88b0c2eed7efdf83101a24b72b083405152b8ad3",
+  "bytes": 103158
+ },
+ {
+  "datei": "taz/2026-12-zdb-wochentaz.xml",
+  "titel": "ZDB Wochentaz",
+  "art": "webseite",
+  "zeitungen": ["taz"],
+  "stand": "2026-12",
+  "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=tit%3D%22wochentaz%22&recordSchema=MARC21-xml&maximumRecords=10",
+  "abgerufen": "2026-12-25",
+  "sha256": "4aeb7f8ae533ae28581fd0593a1abfba5d62ab691f656a456625eb4235c12691",
+  "bytes": 21153
+ },
+ {
   "datei": "theodor-koerner/2027-01-gaeubote-preisliste-2027.pdf",
   "titel": "Anzeigen-Preisliste Nr. 70",
   "art": "preisliste",
@@ -7997,6 +8085,17 @@
   "sha256": "58d2311365dadeb6d201bb63b851d10a28ccfd75832c3bbc1bcdf4cf6cbf4fad",
   "bytes": 270969,
   "seiten": 2
+ },
+ {
+  "datei": "yeni-oezguer-politika/2026-12-zdb-yeni-oezguer-politika.xml",
+  "titel": "ZDB Yeni Özgür Politika",
+  "art": "webseite",
+  "zeitungen": ["yeni-oezguer-politika"],
+  "stand": "2026-12",
+  "url": "https://services.dnb.de/sru/zdb?version=1.1&operation=searchRetrieve&query=tit%3D%22Yeni%20%C3%B6zg%C3%BCr%20politika%22&recordSchema=MARC21-xml&maximumRecords=10",
+  "abgerufen": "2026-12-25",
+  "sha256": "1c6c4a2495c557655e0fe22b382ecb3e5e90a5d55dafcb9c8e0802f7fcd37fb7",
+  "bytes": 5867
  },
  {
   "datei": "zdb/allgemeiner-anzeiger-halver-ausgaben.xml",

@@ -39,10 +39,14 @@
      "url": "https://www.ovb-online.de/muehldorf/waldkraiburg/",
      "seite": 1,
      "art": "liste"
+    },
+    {
+     "url": "https://www.ovb-heimatzeitungen.de/?mut=WK",
+     "art": "liste"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Welche Gemeinde zu welcher Ausgabe gehört, folgt aus dem Ortsmenü der Lokalredaktion auf ovb-online.de."
+   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Die Zuordnung folgt dem Ortsmenü auf ovb-online.de und den Lokalseiten der E-Paper-Ausgaben vom 11. bis 24. Dezember 2026. Der Lokalteil von Mühldorfer Anzeiger, Waldkraiburger Nachrichten und Neumarkter Anzeiger war in diesen Ausgaben gleich, nur die Titelseite ist verschieden. Die Grenze zwischen den drei Titeln ist deshalb nicht scharf."
   }
  ],
  "mediadaten": [

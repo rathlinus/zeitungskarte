@@ -28,7 +28,7 @@
    "name": "Gesamtausgabe",
    "belegung": "100901",
    "kern": ["09183118", "09183119", "09183123", "09183126", "09183139", "09183140", "09183147", "09187113", "09187116", "09187124", "09187126", "09187134", "09187159", "09187164", "09187170", "09187173", "09187176", "09187182", "09187186", "09189133", "09189142"],
-   "rand": ["09177123", "09177137", "09189111", "09189126"],
+   "rand": ["09177123", "09177137"],
    "beleg": [
     {
      "titel": "Mediadaten Nr. 78",
@@ -41,10 +41,14 @@
      "url": "https://www.ovb-online.de/rosenheim/wasserburg/",
      "seite": 2,
      "art": "liste"
+    },
+    {
+     "url": "https://www.ovb-heimatzeitungen.de/?mut=WA",
+     "art": "liste"
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Welche Gemeinde zu welcher Ausgabe gehört, folgt aus dem Ortsmenü der Lokalredaktion auf ovb-online.de. Kienberg und Altenmarkt an der Alz liegen in der farbigen Fläche der Karte, haben aber keine eigene Lokalseite. Sie sind hier der nächsten Ausgabe als Randgebiet zugeordnet. Sankt Wolfgang und Isen stehen im Ortsmenü, liegen aber außerhalb der Fläche, deshalb ebenfalls Randgebiet."
+   "notiz": "Die Karte des Verlags zeigt nur das Gebiet aller OVB-Ausgaben ohne Grenzen dazwischen. Die Zuordnung folgt dem Ortsmenü auf ovb-online.de und den Lokalseiten der E-Paper-Ausgaben vom 11. bis 24. Dezember 2026. Schonstett steht auch im Menü Rosenheim Land, die Termine und Nachrichten von dort druckt aber die Wasserburger Zeitung. Sankt Wolfgang und Isen kommen im Lokalteil vor, liegen aber außerhalb der farbigen Fläche. Deshalb sind sie Randgebiet."
   }
  ],
  "auflage_verlag": {
