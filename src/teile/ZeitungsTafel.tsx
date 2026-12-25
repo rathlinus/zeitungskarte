@@ -68,6 +68,8 @@ export function ZeitungTafel({ z, d, o, onAusgabe }: { z: Zeitung; d: Zeitungsda
   const gemeinden = useMemo(() => new Set(z.ausgaben.flatMap((a) => a.kern)), [z]);
   const ew = [...gemeinden].reduce((s, i) => s + o.ew[i]!, 0);
   const lokal = z.ausgaben.filter((a) => !a.bundesweit);
+  const teilausgaben = kinder.filter((k) => k.art === 'lokalausgabe');
+  const schwestern = kinder.filter((k) => k.art !== 'lokalausgabe');
   return (
     <article>
       {z.logo && <img className="zlogo gross" src={z.logo} alt="" />}
@@ -75,7 +77,7 @@ export function ZeitungTafel({ z, d, o, onAusgabe }: { z: Zeitung; d: Zeitungsda
       {haupt && <p className="unter">Ausgabe der Zeitung <Verweis href={`/zeitung/${haupt.id}`}>{haupt.name}</Verweis></p>}
       {z.geschichte && <p>{z.geschichte}</p>}
       <dl>
-        <Fakt was="Verkaufte Auflage">{z.auflage && <>{zahl(z.auflage.verkauft)}{z.auflage.epaper ? `, davon ${zahl(z.auflage.epaper)} E-Paper` : ''}<small>{z.auflage.quelle}, {datum(z.auflage.stand)}{z.auflage.gemeinsamMit?.length ? `, gemeinsam mit ${z.auflage.gemeinsamMit.join(', ')}` : ''}</small></>}</Fakt>
+        <Fakt was="Verkaufte Auflage">{z.auflage && <>{zahl(z.auflage.verkauft)}{z.auflage.epaper ? `, davon ${zahl(z.auflage.epaper)} E‑Paper` : ''}<small>{z.auflage.quelle}, {datum(z.auflage.stand)}{z.auflage.gemeinsamMit?.length ? `, gemeinsam mit ${z.auflage.gemeinsamMit.join(', ')}` : ''}</small></>}</Fakt>
         <Fakt was="Verlag">{z.verlag}</Fakt>
         <Fakt was="Gruppe">{gruppe && <Verweis href={`/gruppe/${gruppe.id}`}>{gruppe.name}</Verweis>}</Fakt>
         <Fakt was="Sitz"><Verweis href={`/ort/${o.slug[z.sitz.i]}`}>{z.sitz.ort}</Verweis></Fakt>
@@ -99,7 +101,15 @@ export function ZeitungTafel({ z, d, o, onAusgabe }: { z: Zeitung; d: Zeitungsda
           </ul>
         </>
       )}
-      {kinder.length > 0 && <><h2>Ausgaben mit eigenem Titel</h2><ul className="zeilen">{kinder.map((k) => <Zeile key={k.id} z={k} d={{ ...d, zeitungen: [] }} />)}</ul></>}
+      {teilausgaben.length > 0 && (
+        <>
+          <h2>Lokalausgaben</h2>
+          <ul className="ausgaben">
+            {teilausgaben.map((k) => <li key={k.id}><b><Verweis href={`/zeitung/${k.id}`}>{k.name}</Verweis></b><span>{k.auflage ? `${zahl(k.auflage.verkauft)} verkauft` : ''}</span></li>)}
+          </ul>
+        </>
+      )}
+      {schwestern.length > 0 && <><h2>Zeitungen mit eigenem Titel</h2><ul className="zeilen">{schwestern.map((k) => <Zeile key={k.id} z={k} d={{ ...d, zeitungen: [] }} />)}</ul></>}
       {lokal.some((a) => a.sicherheit === 'niedrig') && <p className="hinweis">Das Gebiet ist nur ungefähr bekannt. {lokal.find((a) => a.sicherheit === 'niedrig')?.notiz}</p>}
       <details>
         <summary>Quellen</summary>
