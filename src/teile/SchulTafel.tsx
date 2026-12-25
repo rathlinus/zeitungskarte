@@ -24,7 +24,7 @@ function Eintrag({ z, x }: { z: SzKurz; x: SzDetail | undefined }) {
           <Fakt was="Erscheint">{x.erscheint}</Fakt>
           <Fakt was="Gegründet">{x.gegruendet}</Fakt>
           <Fakt was="Erster Nachweis">{!x.gegruendet && x.ersterNachweis && x.ersterNachweis.slice(0, 4) !== x.letzterNachweis?.slice(0, 4) && datum(x.ersterNachweis)}</Fakt>
-          <Fakt was="Neuester Nachweis">{x.letzterNachweis && datum(x.letzterNachweis)}</Fakt>
+          <Fakt was="Neuester Nachweis">{x.letzterNachweis ? datum(x.letzterNachweis) : x.aktuellGenannt && 'steht ohne Datum auf der Website der Schule'}</Fakt>
           <Fakt was="Früher">{x.frueher?.join(', ')}</Fakt>
           <Fakt was="Preis">{x.preis}</Fakt>
           <Fakt was="Auflage">{x.auflage}</Fakt>
