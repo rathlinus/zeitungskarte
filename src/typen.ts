@@ -34,7 +34,8 @@ export type Zeitung = {
   geschichte?: string;
   format?: string;
   mantel?: string;
-  auflage?: { verkauft: number; epaper?: number; stand: string; quelle: string; gemeinsamMit?: string[] };
+  /** Sold copies per issue, for the papers in `gemeinsamMit` together. `zusatz` says what the figure leaves out. */
+  auflage?: { verkauft: number; epaper?: number; stand: string; quelle: string; gemeinsamMit?: string[]; zusatz?: string; notiz?: string };
   ausgaben: Ausgabe[];
   mediadaten: { titel: string; gueltigAb?: string; url: string }[];
   quellen: Quelle[];

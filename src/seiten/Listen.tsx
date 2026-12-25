@@ -1,111 +1,119 @@
-import { useDeferredValue, useMemo, useState } from 'react';
+import { useDeferredValue, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { LAENDER, zahl } from '../daten';
+import { gemerkt, merke } from '../router';
+import { OHNE_NAMEN, STAENDE, STAND_TEXT, standText } from '../schulen';
 import { falte } from '../suche';
-import { OHNE_NAMEN, standText } from '../teile/SchulTafel';
 import { Verweis } from '../teile/Verweis';
-import type { Ortsdaten, Schuldaten, Zeitungsdaten } from '../typen';
+import type { Ortsdaten, Schuldaten, SzKurz, Zeitung, Zeitungsdaten } from '../typen';
 
-type Spalte<T> = { titel: string; zelle: (x: T) => React.ReactNode; wert: (x: T) => string | number; zahl?: boolean };
+type Wert = string | number | null | undefined;
+type Spalte<T> = { id: string; titel: string; zelle: (x: T) => ReactNode; wert: (x: T) => Wert; zahl?: boolean };
+type Filter<T> = { id: string; alle: string; optionen: [string, string][]; wert: (x: T) => string };
 
 const JE = 200;
+const ordnung = new Intl.Collator('de', { numeric: true });
 
-function Tabelle<T extends { id: string }>({ zeilen, spalten, start }: { zeilen: T[]; spalten: Spalte<T>[]; start: number }) {
-  const [sort, setSort] = useState<[number, 1 | -1]>([start, 1]);
-  const [bis, setBis] = useState(JE);
-  const s = spalten[sort[0]]!;
-  const sortiert = useMemo(() => zeilen.toSorted((a, b) => {
-    const x = s.wert(a), y = s.wert(b);
-    const leer = (v: string | number) => v === '' || v === -Infinity;
-    if (leer(x) !== leer(y)) return leer(x) ? 1 : -1;
-    return (typeof x === 'number' && typeof y === 'number' ? x - y : String(x).localeCompare(String(y), 'de', { numeric: true })) * sort[1];
-  }), [zeilen, s, sort]);
+// Entries without a value come last in both directions.
+const ordne = <T,>(l: T[], wert: (x: T) => Wert, richtung: 1 | -1): T[] => {
+  const paare = l.map((x): [T, Wert] => [x, wert(x)]);
+  const leer = (w: Wert) => w === '' || w === null || w === undefined;
+  return [
+    ...paare.filter(([, w]) => !leer(w)).sort(([, a], [, b]) => richtung * (typeof a === 'number' && typeof b === 'number' ? a - b : ordnung.compare(String(a), String(b)))),
+    ...paare.filter(([, w]) => leer(w)),
+  ].map(([x]) => x);
+};
+
+type Props<T> = { titel: string; alle: T[]; suchtext: (x: T) => string; platzhalter: string; filter: Filter<T>[]; spalten: Spalte<T>[]; start: string; csv: string };
+
+function Liste<T extends { id: string }>({ titel, alle, suchtext, platzhalter, filter, spalten, start, csv }: Props<T>) {
+  const [f, setF] = useState<Record<string, string>>(() => Object.fromEntries(new URLSearchParams(location.search)));
+  const [zeilen, setZeilen] = useState(() => gemerkt().zeilen ?? JE);
+  useEffect(() => {
+    const q = new URLSearchParams(Object.entries(f).filter(([, v]) => v)).toString();
+    merke({ zeilen }, q && `?${q}`);
+  }, [f, zeilen]);
+  const waehle = (neu: Record<string, string>) => { setF({ ...f, ...neu }); setZeilen(JE); };
+
+  const sort = f.sort ?? start;
+  const spalte = spalten.find((s) => s.id === sort.replace(/^-/, '')) ?? spalten[0]!;
+  const ab = sort.startsWith('-');
+  const texte = useMemo(() => new Map(alle.map((x) => [x, falte(suchtext(x))])), [alle, suchtext]);
+  const grund = useMemo(() => ordne(alle, spalten[0]!.wert, 1), [alle, spalten]);
+  const geordnet = useMemo(() => ordne(grund, spalte.wert, ab ? -1 : 1), [grund, spalte, ab]);
+  const q = falte(useDeferredValue(f.q ?? ''));
+  const gefunden = geordnet.filter((x) => filter.every((y) => !f[y.id] || y.wert(x) === f[y.id]) && (!q || texte.get(x)!.includes(q)));
   return (
-    <>
+    <article>
+      <h1>{titel}</h1>
+      <div className="filter">
+        <input type="search" placeholder={platzhalter} aria-label={platzhalter} value={f.q ?? ''} onChange={(e) => waehle({ q: e.target.value })} />
+        {filter.map((x) => (
+          <select key={x.id} aria-label={x.alle} value={f[x.id] ?? ''} onChange={(e) => waehle({ [x.id]: e.target.value })}>
+            <option value="">{x.alle}</option>
+            {x.optionen.map(([k, t]) => <option key={k} value={k}>{t}</option>)}
+          </select>
+        ))}
+        <output>{zahl(gefunden.length)}</output>
+        <a href={csv} download>CSV</a>
+      </div>
       <div className="tabelle">
         <table>
           <thead>
             <tr>
-              {spalten.map((p, i) => (
-                <th key={p.titel} className={p.zahl ? 'zahl' : undefined} aria-sort={sort[0] === i ? (sort[1] === 1 ? 'ascending' : 'descending') : undefined}>
-                  <button onClick={() => setSort([i, sort[0] === i ? (sort[1] === 1 ? -1 : 1) : p.zahl ? -1 : 1])}>{p.titel}</button>
+              {spalten.map((s) => (
+                <th key={s.id} className={s.zahl ? 'zahl' : undefined} aria-sort={s === spalte ? (ab ? 'descending' : 'ascending') : undefined}>
+                  <button onClick={() => waehle({ sort: (s === spalte ? !ab : s.zahl) ? `-${s.id}` : s.id })}>{s.titel}</button>
                 </th>
               ))}
             </tr>
           </thead>
-          <tbody>{sortiert.slice(0, bis).map((z) => <tr key={z.id}>{spalten.map((p) => <td key={p.titel} className={p.zahl ? 'zahl' : undefined}>{p.zelle(z)}</td>)}</tr>)}</tbody>
+          <tbody>{gefunden.slice(0, zeilen).map((x) => <tr key={x.id}>{spalten.map((s) => <td key={s.id} className={s.zahl ? 'zahl' : undefined}>{s.zelle(x)}</td>)}</tr>)}</tbody>
         </table>
       </div>
-      {bis < sortiert.length && <button className="mehr" onClick={() => setBis(bis + JE * 5)}>Mehr anzeigen</button>}
-    </>
+      {zeilen < gefunden.length && <button className="mehr" onClick={() => setZeilen(zeilen + JE * 5)}>Mehr anzeigen</button>}
+    </article>
   );
 }
-
-const Auswahl = ({ name, wert, setze, optionen }: { name: string; wert: string; setze: (s: string) => void; optionen: [string, string][] }) => (
-  <select aria-label={name} value={wert} onChange={(e) => setze(e.target.value)}>
-    <option value="">{name}</option>
-    {optionen.map(([k, t]) => <option key={k} value={k}>{t}</option>)}
-  </select>
-);
 
 const landOptionen = Object.entries(LAENDER);
 
+const zeitungText = (z: Zeitung) => `${z.name} ${z.verlag} ${z.sitz.ort}`;
 export function ZeitungsListe({ d, o }: { d: Zeitungsdaten; o: Ortsdaten }) {
-  const [text, setText] = useState('');
-  const [land, setLand] = useState('');
-  const [gruppe, setGruppe] = useState('');
-  const q = falte(useDeferredValue(text));
-  const landVon = (i: number) => o.kreise[o.kreis[i]!]!.land;
-  const gruppen = useMemo(() => new Map(d.gruppen.map((g) => [g.id, g.name])), [d]);
-  const zeilen = d.zeitungen.filter((z) => (!land || landVon(z.sitz.i) === land) && (!gruppe || z.gruppe === gruppe) && (!q || falte(`${z.name} ${z.verlag} ${z.sitz.ort}`).includes(q)));
-  return (
-    <article>
-      <h1>Tageszeitungen</h1>
-      <div className="filter">
-        <input type="search" placeholder="Name, Verlag oder Ort" aria-label="Name, Verlag oder Ort" value={text} onChange={(e) => setText(e.target.value)} />
-        <Auswahl name="Alle Länder" wert={land} setze={setLand} optionen={landOptionen} />
-        <Auswahl name="Alle Gruppen" wert={gruppe} setze={setGruppe} optionen={d.gruppen.map((g): [string, string] => [g.id, g.name]).toSorted((a, b) => a[1].localeCompare(b[1], 'de'))} />
-        <output>{zahl(zeilen.length)}</output>
-        <a href="/daten/zeitungen.csv" download>CSV</a>
-      </div>
-      <Tabelle zeilen={zeilen} start={0} spalten={[
-        { titel: 'Name', zelle: (z) => <Verweis href={`/zeitung/${z.id}`}>{z.name}</Verweis>, wert: (z) => z.name },
-        { titel: 'Sitz', zelle: (z) => z.sitz.ort, wert: (z) => z.sitz.ort },
-        { titel: 'Land', zelle: (z) => landVon(z.sitz.i), wert: (z) => landVon(z.sitz.i) },
-        { titel: 'Gruppe', zelle: (z) => gruppen.get(z.gruppe) ?? '', wert: (z) => gruppen.get(z.gruppe) ?? '' },
-        { titel: 'Gegründet', zahl: true, zelle: (z) => z.gegruendet ?? '', wert: (z) => z.gegruendet ?? -Infinity },
-        { titel: 'Verkauft', zahl: true, zelle: (z) => (z.auflage ? zahl(z.auflage.verkauft) : ''), wert: (z) => z.auflage?.verkauft ?? -Infinity },
-      ]} />
-    </article>
-  );
+  const { filter, spalten } = useMemo((): { filter: Filter<Zeitung>[]; spalten: Spalte<Zeitung>[] } => {
+    const gruppen = new Map(d.gruppen.map((g) => [g.id, g.name]));
+    const land = (z: Zeitung) => o.kreise[o.kreis[z.sitz.i]!]!.land;
+    return {
+      filter: [
+        { id: 'land', alle: 'Alle Länder', optionen: landOptionen, wert: land },
+        { id: 'gruppe', alle: 'Alle Gruppen', optionen: [...gruppen].toSorted((a, b) => ordnung.compare(a[1], b[1])), wert: (z) => z.gruppe },
+      ],
+      spalten: [
+        { id: 'name', titel: 'Name', zelle: (z) => <Verweis href={`/zeitung/${z.id}`}>{z.name}</Verweis>, wert: (z) => z.name },
+        { id: 'sitz', titel: 'Sitz', zelle: (z) => z.sitz.ort, wert: (z) => z.sitz.ort },
+        { id: 'bundesland', titel: 'Land', zelle: land, wert: land },
+        { id: 'verlagsgruppe', titel: 'Gruppe', zelle: (z) => gruppen.get(z.gruppe), wert: (z) => gruppen.get(z.gruppe) },
+        { id: 'gegruendet', titel: 'Gegründet', zahl: true, zelle: (z) => z.gegruendet, wert: (z) => z.gegruendet },
+        { id: 'auflage', titel: 'Verkauft', zahl: true, zelle: (z) => z.auflage && zahl(z.auflage.verkauft), wert: (z) => z.auflage?.verkauft },
+      ],
+    };
+  }, [d, o]);
+  return <Liste titel="Tageszeitungen" alle={d.zeitungen} suchtext={zeitungText} platzhalter="Name, Verlag oder Ort" filter={filter} spalten={spalten} start="name" csv="/daten/zeitungen.csv" />;
 }
 
+const schulText = (z: SzKurz) => `${z.name ?? ''} ${z.schule} ${z.ort}`;
+const SCHULSPALTEN: Spalte<SzKurz>[] = [
+  { id: 'name', titel: 'Name', zelle: (z) => <Verweis href={`/schuelerzeitungen/${z.id}`}>{z.name ?? OHNE_NAMEN}</Verweis>, wert: (z) => z.name },
+  { id: 'schule', titel: 'Schule', zelle: (z) => z.schule, wert: (z) => z.schule },
+  { id: 'ort', titel: 'Ort', zelle: (z) => z.ort, wert: (z) => z.ort },
+  { id: 'bundesland', titel: 'Land', zelle: (z) => z.land, wert: (z) => z.land },
+  { id: 'nachweis', titel: 'Stand', zelle: standText, wert: (z) => STAENDE.indexOf(z.stand) * 1e4 - (z.bis ?? 0) },
+  { id: 'von', titel: 'Erster Nachweis', zahl: true, zelle: (z) => z.von, wert: (z) => z.von },
+];
 export function SchulListe({ d }: { d: Schuldaten }) {
-  const [text, setText] = useState('');
-  const [land, setLand] = useState('');
-  const [stand, setStand] = useState('');
-  const [art, setArt] = useState('');
-  const q = falte(useDeferredValue(text));
-  const arten = useMemo(() => [...new Set(d.zeitungen.map((z) => z.art).filter(Boolean))].toSorted((a, b) => a.localeCompare(b, 'de')).map((a): [string, string] => [a, a]), [d]);
-  const zeilen = useMemo(() => d.zeitungen.filter((z) => (!land || z.land === land) && (!stand || z.stand === stand) && (!art || z.art === art) && (!q || falte(`${z.name ?? ''} ${z.schule} ${z.ort}`).includes(q))), [d, land, stand, art, q]);
-  return (
-    <article>
-      <h1>Schülerzeitungen</h1>
-      <div className="filter">
-        <input type="search" placeholder="Name, Schule oder Ort" aria-label="Name, Schule oder Ort" value={text} onChange={(e) => setText(e.target.value)} />
-        <Auswahl name="Alle Länder" wert={land} setze={setLand} optionen={landOptionen} />
-        <Auswahl name="Alle Schularten" wert={art} setze={setArt} optionen={arten} />
-        <Auswahl name="Jeder Stand" wert={stand} setze={setStand} optionen={[['aktiv', 'aktiv'], ['ruhend', 'länger nicht nachgewiesen'], ['historisch', 'historisch']]} />
-        <output>{zahl(zeilen.length)}</output>
-        <a href="/daten/schuelerzeitungen.csv" download>CSV</a>
-      </div>
-      <Tabelle zeilen={zeilen} start={4} spalten={[
-        { titel: 'Name', zelle: (z) => <Verweis href={`/schuelerzeitungen/${z.id}`}>{z.name ?? OHNE_NAMEN}</Verweis>, wert: (z) => z.name ?? '' },
-        { titel: 'Schule', zelle: (z) => z.schule, wert: (z) => z.schule },
-        { titel: 'Ort', zelle: (z) => z.ort, wert: (z) => z.ort },
-        { titel: 'Land', zelle: (z) => z.land, wert: (z) => z.land },
-        { titel: 'Stand', zelle: (z) => standText(z), wert: (z) => ({ aktiv: 0, ruhend: 1, historisch: 2 })[z.stand] * 1e4 - (z.bis ?? 0) },
-        { titel: 'Seit', zahl: true, zelle: (z) => z.von ?? '', wert: (z) => z.von ?? -Infinity },
-      ]} />
-    </article>
-  );
+  const filter = useMemo((): Filter<SzKurz>[] => [
+    { id: 'land', alle: 'Alle Länder', optionen: landOptionen, wert: (z) => z.land },
+    { id: 'art', alle: 'Alle Schularten', optionen: [...new Set(d.zeitungen.map((z) => z.art).filter(Boolean))].toSorted(ordnung.compare).map((a) => [a, a]), wert: (z) => z.art },
+    { id: 'stand', alle: 'Jeder Stand', optionen: STAENDE.map((s) => [s, STAND_TEXT[s]]), wert: (z) => z.stand },
+  ], [d]);
+  return <Liste titel="Schülerzeitungen" alle={d.zeitungen} suchtext={schulText} platzhalter="Name, Schule oder Ort" filter={filter} spalten={SCHULSPALTEN} start="nachweis" csv="/daten/schuelerzeitungen.csv" />;
 }

@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import { datum, ort, zahl } from '../daten';
-import { amOrt, type Belegung, type Vorort } from '../karte/bild';
-import type { Ortsdaten, Zeitung, Zeitungsdaten } from '../typen';
+import { amOrt, gebiet, type Belegung, type Vorort } from '../karte/bild';
+import type { Ausgabe, Gruppe, Ortsdaten, Zeitung, Zeitungsdaten } from '../typen';
 import { Icon } from './Icon';
 import { Verweis } from './Verweis';
 
@@ -24,7 +24,6 @@ function Zeile({ z, ausgaben = [], teil = false, d }: { z: Zeitung; ausgaben?: {
       <Verweis href={`/zeitung/${z.id}`} className="zeile">
         <span className="zeile-text">
           <Logo z={kopf} />
-          {kopf.logo && <span className="sr">{kopf.name}</span>}
           {kopf !== z && <span>Lokalausgabe {z.name}</span>}
           {teil ? ausgaben.map((x) => x.teil && <span key={x.a}>{x.teil}</span>) : namen.length > 0 && <span>{namen.length > 1 ? 'Ausgaben' : 'Ausgabe'} {namen.join(', ')}</span>}
           {haupt && kopf === z && <span>gehört zu: {haupt.name}</span>}
@@ -52,14 +51,21 @@ export function OrtTafel({ i, d, o, bel }: { i: number; d: Zeitungsdaten; o: Ort
   );
 }
 
+// District editions have no whole municipality.
+export const umfang = ({ kern, teile }: Pick<Ausgabe, 'kern' | 'teile'>, o: Ortsdaten) => {
+  if (kern.length) return kern.length === 1 ? o.name[kern[0]!]! : `${zahl(kern.length)} Gemeinden`;
+  const orte = [...new Set(teile.map((t) => o.name[t[0]]!))];
+  return orte.length > 2 ? `Teile von ${zahl(orte.length)} Gemeinden` : `Teile von ${orte.join(' und ')}`;
+};
+
 const Fakt = ({ was, children }: { was: string; children: React.ReactNode }) => (children ? <div><dt>{was}</dt><dd>{children}</dd></div> : null);
 
 export function ZeitungTafel({ z, d, o, onAusgabe }: { z: Zeitung; d: Zeitungsdaten; o: Ortsdaten; onAusgabe: (id: string | null) => void }) {
   const gruppe = d.gruppen.find((g) => g.id === z.gruppe);
   const haupt = z.gehoertZu ? d.zeitungen.find((x) => x.id === z.gehoertZu) : undefined;
   const kinder = useMemo(() => d.zeitungen.filter((x) => x.gehoertZu === z.id), [d, z]);
-  const gemeinden = useMemo(() => new Set(z.ausgaben.flatMap((a) => a.kern)), [z]);
-  const ew = [...gemeinden].reduce((s, i) => s + o.ew[i]!, 0);
+  const gemeinden = useMemo(() => gebiet(z), [z]);
+  const ew = gemeinden.reduce((s, i) => s + o.ew[i]!, 0);
   const lokal = z.ausgaben.filter((a) => !a.bundesweit);
   const teilausgaben = kinder.filter((k) => k.art === 'lokalausgabe');
   const schwestern = kinder.filter((k) => k.art !== 'lokalausgabe');
@@ -70,7 +76,7 @@ export function ZeitungTafel({ z, d, o, onAusgabe }: { z: Zeitung; d: Zeitungsda
       {haupt && <p className="unter">Ausgabe der Zeitung <Verweis href={`/zeitung/${haupt.id}`}>{haupt.name}</Verweis></p>}
       {z.geschichte && <p>{z.geschichte}</p>}
       <dl>
-        <Fakt was="Verkaufte Auflage">{z.auflage && <>{zahl(z.auflage.verkauft)}{z.auflage.epaper ? `, davon ${zahl(z.auflage.epaper)} E‑Paper` : ''}<small>{z.auflage.quelle}, {datum(z.auflage.stand)}{z.auflage.gemeinsamMit?.length ? `, gemeinsam mit ${z.auflage.gemeinsamMit.join(', ')}` : ''}</small></>}</Fakt>
+        <Fakt was="Verkaufte Auflage">{z.auflage && <>{zahl(z.auflage.verkauft)}{z.auflage.epaper ? `, davon ${zahl(z.auflage.epaper)} E‑Paper` : ''}<small>{[z.auflage.quelle, datum(z.auflage.stand), z.auflage.zusatz, z.auflage.gemeinsamMit && `zusammen mit ${z.auflage.gemeinsamMit.join(', ')}`].filter(Boolean).join(', ')}</small></>}</Fakt>
         <Fakt was="Verlag">{z.verlag}</Fakt>
         <Fakt was="Gruppe">{gruppe && <Verweis href={`/gruppe/${gruppe.id}`}>{gruppe.name}</Verweis>}</Fakt>
         <Fakt was="Sitz"><Verweis href={`/ort/${o.slug[z.sitz.i]}`}>{z.sitz.ort}</Verweis></Fakt>
@@ -78,7 +84,7 @@ export function ZeitungTafel({ z, d, o, onAusgabe }: { z: Zeitung; d: Zeitungsda
         <Fakt was="Gegründet">{z.gegruendet}</Fakt>
         <Fakt was="Überregionales">{z.mantel}</Fakt>
         <Fakt was="Format">{z.format}</Fakt>
-        <Fakt was="Gebiet">{gemeinden.size > 0 && `${zahl(gemeinden.size)} ${gemeinden.size === 1 ? 'Gemeinde' : 'Gemeinden'}, ${zahl(ew)} Einwohner`}</Fakt>
+        <Fakt was="Gebiet">{gemeinden.length > 0 ? `${umfang({ kern: gemeinden, teile: [] }, o)}, ${zahl(ew)} Einwohner` : lokal.length > 0 && umfang({ kern: [], teile: lokal.flatMap((a) => a.teile) }, o)}</Fakt>
         <Fakt was="Website">{z.website && <a href={z.website} target="_blank" rel="noreferrer">{new URL(z.website).hostname.replace(/^www\./, '')}</a>}</Fakt>
       </dl>
       {lokal.length > 1 && (
@@ -86,9 +92,9 @@ export function ZeitungTafel({ z, d, o, onAusgabe }: { z: Zeitung; d: Zeitungsda
           <h2>Lokalausgaben</h2>
           <ul className="ausgaben" onMouseLeave={() => onAusgabe(null)}>
             {lokal.map((a) => (
-              <li key={a.id} onMouseEnter={() => onAusgabe(a.id)}>
+              <li key={a.id} className={a.kern.length ? undefined : 'lang'} onMouseEnter={() => onAusgabe(a.id)}>
                 <b>{a.name}</b>
-                <span>{a.kern.length === 1 ? o.name[a.kern[0]!] : `${a.kern.length} Gemeinden`}{a.auflage?.verkauft ? `, ${zahl(a.auflage.verkauft)} verkauft` : ''}</span>
+                <span>{a.kern.length ? umfang(a, o) : a.teile.map(([i, t]) => t || o.name[i]).join(', ')}{a.auflage?.verkauft ? `, ${zahl(a.auflage.verkauft)} verkauft` : ''}</span>
               </li>
             ))}
           </ul>
@@ -111,18 +117,18 @@ export function ZeitungTafel({ z, d, o, onAusgabe }: { z: Zeitung; d: Zeitungsda
           {z.quellen.map((q) => <li key={q.url}><a href={q.url} target="_blank" rel="noreferrer">{q.was ?? new URL(q.url).hostname}</a></li>)}
         </ul>
         {z.notiz && <p>{z.notiz}</p>}
+        {z.auflage?.notiz && <p>{z.auflage.notiz}</p>}
       </details>
     </article>
   );
 }
 
-export function GruppeTafel({ id, d }: { id: string; d: Zeitungsdaten }) {
-  const g = d.gruppen.find((x) => x.id === id)!;
-  const titel = d.zeitungen.filter((z) => z.gruppe === id);
+export function GruppeTafel({ g, d }: { g: Gruppe; d: Zeitungsdaten }) {
+  const titel = d.zeitungen.filter((z) => z.gruppe === g.id);
   return (
     <article>
       <h1>{g.name}</h1>
-      <p className="unter">{titel.length} {titel.length === 1 ? 'Zeitung' : 'Zeitungen'}{g.auflage ? `, zusammen ${zahl(g.auflage)} verkaufte Exemplare` : ''}</p>
+      <p className="unter">{titel.length} {titel.length === 1 ? 'Zeitung' : 'Zeitungen'}{g.auflage ? `, zusammen rund ${zahl(g.auflage < 10000 ? Math.round(g.auflage / 100) * 100 : Math.round(g.auflage / 1000) * 1000)} verkaufte Exemplare` : ''}</p>
       <ul className="zeilen">{titel.toSorted((a, b) => (b.auflage?.verkauft ?? 0) - (a.auflage?.verkauft ?? 0)).map((z) => <Zeile key={z.id} z={z} d={d} />)}</ul>
     </article>
   );

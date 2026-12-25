@@ -27,10 +27,6 @@ export const flaeche = (i: number, dunkel: boolean) => {
   const tief = i % 2 ? 0.02 : 0;
   return dunkel ? hex(0.45 + tief, 0.085, h) : hex(0.83 - tief, 0.09, h);
 };
-export const kraeftig = (i: number, dunkel: boolean) => {
-  const h = TOENE[i % TOENE.length]!;
-  return dunkel ? hex(0.72, 0.13, h) : hex(0.55, 0.13, h);
-};
 
 // Number of local papers per municipality, 0 to 5 and more.
 export const stufe = (n: number, dunkel: boolean) => {

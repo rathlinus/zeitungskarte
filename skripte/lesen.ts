@@ -12,7 +12,9 @@ export type RohZeitung = {
   gegruendet?: number; geschichte?: string; format?: string; ausgaben: RohAusgabe[]; auflage_verlag?: { verkauft?: number; verbreitet?: number; stand?: string };
   mediadaten?: { titel: string; gueltig_ab?: string; url?: string }[]; quellen: { url: string; was?: string }[]; notiz?: string; ivw?: string[]; ivw_notiz?: string;
 };
-export type RohGruppe = { id: string; name: string; auch?: string[]; sitz?: string; website?: string };
+export type RohGruppe = { id: string; name: string; auch?: string[]; sitz?: string; website?: string; auflage?: number };
+// `mit` are the papers the figure is reported together with, `zusatz` says what it leaves out.
+export type RohAuflage = { verkauft: number; epaper?: number; stand: string; quelle: 'IVW' | 'Verlag'; ivw?: string[]; mit?: string[]; zusatz?: string };
 
 export const slug = (s: string) =>
   s.toLowerCase().replace(/ß/g, 'ss').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

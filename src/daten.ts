@@ -17,6 +17,8 @@ const lade = <T,>(datei: string): Promise<T> => {
 
 export const ladeZeitungen = () => lade<Zeitungsdaten>('zeitungen.json');
 export const ladeOrte = () => lade<Ortsdaten>('orte.json');
+export type Zahlen = { stand: string; zeitungen: number; schuelerzeitungen: number };
+export const ladeZahlen = () => lade<Zahlen>('zahlen.json');
 export const ergaenze = (d: SchuldatenDatei): Schuldaten => ({ ...d, zeitungen: d.zeitungen.map((z) => { const { schule, ort, land, art } = d.punkte[z.punkt]!; return { ...z, schule, ort, land, art }; }) });
 let schuldaten: Promise<Schuldaten> | undefined;
 export const ladeSchulzeitungen = () => (schuldaten ??= lade<SchuldatenDatei>('schuelerzeitungen.json').then(ergaenze, (e: unknown) => { schuldaten = undefined; throw e; }));

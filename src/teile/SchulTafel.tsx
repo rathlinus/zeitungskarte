@@ -1,13 +1,10 @@
 import { useEffect, useState } from 'react';
 import { datum, LAENDER, ladeSchulzeitungDetails } from '../daten';
-import type { Schuldaten, Stand, SzDetail, SzKurz, SzLand } from '../typen';
+import { nachStand, OHNE_NAMEN, standText } from '../schulen';
+import type { Schuldaten, SzDetail, SzKurz, SzLand } from '../typen';
 import { Verweis } from './Verweis';
 
-export const OHNE_NAMEN = 'Schülerzeitung';
 const MEDIUM = { print: 'gedruckt', online: 'online', beides: 'gedruckt und online' } as const;
-
-export const standText = (z: SzKurz): string =>
-  z.stand === 'aktiv' ? (z.bis ? 'aktiv' : 'aktiv laut Schulwebsite') : z.stand === 'ruhend' ? (z.bis ? `zuletzt ${z.bis} nachgewiesen` : 'ohne Datum belegt') : z.bis ? `historisch, zuletzt ${z.bis}` : 'historisch';
 
 const Fakt = ({ was, children }: { was: string; children: React.ReactNode }) => (children ? <div><dt>{was}</dt><dd>{children}</dd></div> : null);
 const Aussen = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} target="_blank" rel="noreferrer">{children}</a>;
@@ -58,8 +55,6 @@ function Eintrag({ z, x }: { z: SzKurz; x: SzDetail | undefined }) {
   );
 }
 
-const RANG: Record<Stand, number> = { aktiv: 0, ruhend: 1, historisch: 2 };
-
 export function SchulTafel({ punkt, id, d }: { punkt: number; id: string | null; d: Schuldaten }) {
   const p = d.punkte[punkt]!;
   const [details, setDetails] = useState<SzLand | null>(null);
@@ -70,7 +65,7 @@ export function SchulTafel({ punkt, id, d }: { punkt: number; id: string | null;
     ladeSchulzeitungDetails(p.land).then((x) => da && setDetails(x), () => da && setFehler(true));
     return () => { da = false; };
   }, [p.land]);
-  const alle = d.zeitungen.filter((z) => z.punkt === punkt).toSorted((a, b) => RANG[a.stand] - RANG[b.stand] || (b.bis ?? 0) - (a.bis ?? 0));
+  const alle = d.zeitungen.filter((z) => z.punkt === punkt).toSorted(nachStand);
   const s = details?.schulen[punkt];
   const gewaehlt = alle.find((z) => z.id === id) ?? alle[0];
   if (!gewaehlt) return null;

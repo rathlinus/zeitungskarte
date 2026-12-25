@@ -6,7 +6,7 @@
   "license": "AGPL-3.0-only",
   "scripts": {
     "dev": "vite",
-    "build": "npm run daten && tsc --noEmit && vite build && tsx skripte/seiten.ts",
+    "build": "npm run daten && tsc --noEmit && vite build && tsx skripte/seiten.tsx",
     "daten": "tsx skripte/daten.ts",
     "pruefen": "tsx skripte/pruefen.ts",
     "test": "vitest run",

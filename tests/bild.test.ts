@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { amOrt, belege, lokaleTitel, lokaleZeitungen, schulbild } from '../src/karte/bild';
+import { amOrt, belege, gebiet, lokaleTitel, lokaleZeitungen, schulbild, zeitungsbild } from '../src/karte/bild';
+import { jeSchule } from '../src/schulen';
 import type { Ausgabe, Ortsdaten, Schuldaten, Zeitung, Zeitungsdaten } from '../src/typen';
 
 const orte: Ortsdaten = {
@@ -37,12 +38,21 @@ describe('Belegung einer Gemeinde', () => {
 });
 
 describe('Punkte der Schülerzeitungen', () => {
-  it('zeigt je Schule den besten Stand und den Namen dazu', () => {
+  it('zeigt je Schule den Namen und Stand der aktuellsten Zeitung, ausgeblendete zählen nicht', () => {
     const z = (id: string, stand: 'aktiv' | 'historisch', punkt: number, name: string | null) => ({ id, name, schule: 's', ort: 'o', land: 'NI', art: '', stand, bis: null, von: null, medium: null, punkt });
     const d: Schuldaten = { stand: '', punkte: [{ lon: 9, lat: 52, schule: 's', ort: 'o', land: 'NI', art: '' }], zeitungen: [z('alt', 'historisch', 0, 'Alt'), z('neu', 'aktiv', 0, 'Neu')] };
-    const f = schulbild(d, [0, 1], null).punkte!.features;
-    expect(f).toHaveLength(1);
-    expect(f[0]!.properties).toMatchObject({ s: 'aktiv', n: 0 });
+    const zeige = (l: string[]) => schulbild(d, jeSchule(d, (x) => l.includes(x.stand)), null).punkte!.features.map((x) => x.properties);
+    expect(zeige(['aktiv', 'historisch'])).toMatchObject([{ s: 'aktiv', n: 0, t: 'Neu +1' }]);
+    expect(zeige(['historisch'])).toMatchObject([{ s: 'historisch', t: 'Alt' }]);
+  });
+});
+
+describe('Gebiet einer Zeitung', () => {
+  it('nennt jede Gemeinde nur einmal, auch wenn sich Ausgaben überschneiden, und schließt Wälder ein', () => {
+    const d = daten([zeitung('haupt', 0, [ausgabe({ id: 'nord', kern: [0, 1] }), ausgabe({ id: 'sued', kern: [1, 2] })]), zeitung('kind', 1, [ausgabe({ kern: [1] })], { gehoertZu: 'haupt' })]);
+    const bel = belege(d, orte);
+    expect(zeitungsbild(d, bel, 'zeitung', false, { zeitung: 0 }).gebiete.flat().toSorted()).toEqual([0, 1, 2, 3]);
+    expect(zeitungsbild(d, bel, 'zeitung', false, { zeitung: 0, ausgabe: 'sued' }).gebiete).toEqual([[1, 2, 3]]);
   });
 });
 
@@ -75,6 +85,13 @@ describe('Zeitungen mit Stadtteilausgaben und Schwestertiteln', () => {
   it('behandelt mehrere Stadtteilausgaben wie die ganze Stadt und nennt die Hauptzeitung zuerst', () => {
     expect(ganz.map((v) => d.zeitungen[v.z]!.id)).toEqual(['stadtzeitung', 'schwester']);
     expect(ganz[0]!.ausgaben).toHaveLength(2);
+  });
+  it('zeichnet die ganze Stadt als Gebiet, wenn mehrere Ausgaben sie unter sich aufteilen', () => {
+    const b = zeitungsbild(d, belege(d, orte), 'zeitung', false, { zeitung: 2 });
+    expect(b.gebiete).toEqual([[0]]);
+    expect(b.flaechen[0]!.muster).toBeUndefined();
+    expect(gebiet(d.zeitungen[2]!)).toEqual([0]);
+    expect(gebiet(d.zeitungen[1]!)).toEqual([1]);
   });
   it('führt eine Zeitung für einen einzelnen Stadtteil getrennt auf', () => {
     expect(teil.map((v) => [d.zeitungen[v.z]!.id, v.ausgaben[0]!.teil])).toEqual([['bezirksblatt', 'Süden']]);

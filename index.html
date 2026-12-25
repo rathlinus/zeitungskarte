@@ -7,12 +7,7 @@
     <meta name="description" content="Welche Tageszeitung gehört zu welchem Ort? Karte aller deutschen Tageszeitungen mit ihren Lokalausgaben und aller Schülerzeitungen." />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta name="theme-color" content="#ffffff" />
-    <script>
-      try {
-        const t = localStorage.getItem('farbschema');
-        if (t === 'dunkel' || (t !== 'hell' && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.dataset.farbschema = 'dunkel';
-      } catch {}
-    </script>
+    <script src="/start.js"></script>
   </head>
   <body>
     <div id="app"></div>

@@ -6,41 +6,60 @@ export type Route =
   | { karte: 'zeitungen'; seite: 'zeitung'; id: string }
   | { karte: 'zeitungen'; seite: 'gruppe'; id: string }
   | { karte: 'zeitungen'; seite: 'liste' }
+  | { karte: 'zeitungen'; seite: 'info' | 'impressum' | 'datenschutz' }
   | { karte: 'schuelerzeitungen'; seite: 'karte' }
   | { karte: 'schuelerzeitungen'; seite: 'detail'; id: string }
   | { karte: 'schuelerzeitungen'; seite: 'liste' }
-  | { karte: 'zeitungen' | 'schuelerzeitungen'; seite: 'info' | 'impressum' | 'datenschutz' };
+  | { karte: 'zeitungen' | 'schuelerzeitungen'; seite: 'unbekannt' };
 
 export function lies(pfad: string): Route {
-  const [a, b] = pfad.split('/').filter(Boolean).map(decodeURIComponent);
-  if (a === 'schuelerzeitungen') {
+  let teile: string[];
+  try { teile = pfad.split('/').filter(Boolean).map(decodeURIComponent); } catch { teile = ['', '', '']; }
+  const [a, b] = teile;
+  if (a === 'schuelerzeitungen' && teile.length < 3) {
     if (b === 'liste') return { karte: a, seite: 'liste' };
     return b ? { karte: a, seite: 'detail', id: b } : { karte: a, seite: 'karte' };
   }
-  if (a === 'ort' && b) return { karte: 'zeitungen', seite: 'ort', slug: b };
-  if (a === 'zeitung' && b) return { karte: 'zeitungen', seite: 'zeitung', id: b };
-  if (a === 'gruppe' && b) return { karte: 'zeitungen', seite: 'gruppe', id: b };
-  if (a === 'liste') return { karte: 'zeitungen', seite: 'liste' };
-  if (a === 'info' || a === 'impressum' || a === 'datenschutz') return { karte: 'zeitungen', seite: a };
-  return { karte: 'zeitungen', seite: 'karte' };
+  if (teile.length === 0) return { karte: 'zeitungen', seite: 'karte' };
+  if (teile.length === 2) {
+    if (a === 'ort') return { karte: 'zeitungen', seite: 'ort', slug: b! };
+    if (a === 'zeitung' || a === 'gruppe') return { karte: 'zeitungen', seite: a, id: b! };
+  }
+  if (teile.length === 1 && (a === 'liste' || a === 'info' || a === 'impressum' || a === 'datenschutz')) return { karte: 'zeitungen', seite: a };
+  return { karte: a === 'schuelerzeitungen' ? a : 'zeitungen', seite: 'unbekannt' };
 }
 
-const hoerer = new Set<() => void>();
-const melde = () => hoerer.forEach((h) => h());
+// `nr` counts navigations, so choosing the same thing again moves the map back to it.
+export type Stelle = { pfad: string; abfrage: string; nr: number };
 
-export const gehe = (pfad: string) => {
-  if (pfad === location.pathname) return;
-  history.pushState(null, '', pfad);
+let stelle: Stelle | undefined;
+const aktuell = () => (stelle ??= { pfad: location.pathname, abfrage: location.search, nr: 0 });
+const hoerer = new Set<() => void>();
+const melde = () => {
+  stelle = { pfad: location.pathname, abfrage: location.search, nr: aktuell().nr + 1 };
+  hoerer.forEach((h) => h());
+};
+
+export const gehe = (ziel: string) => {
+  if (ziel !== location.pathname + location.search) history.pushState(null, '', ziel);
   melde();
 };
 
 const abonniere = (h: () => void) => {
+  if (!hoerer.size) addEventListener('popstate', melde);
   hoerer.add(h);
-  addEventListener('popstate', h);
   return () => {
     hoerer.delete(h);
-    removeEventListener('popstate', h);
+    if (!hoerer.size) removeEventListener('popstate', melde);
   };
 };
 
-export const usePfad = () => useSyncExternalStore(abonniere, () => location.pathname);
+export const useStelle = () => useSyncExternalStore(abonniere, aktuell);
+
+// Filters of a list stand in the address, length and scroll position in the history entry: Back brings the list back as it was.
+type Merkzettel = { zeilen?: number; oben?: number };
+export const gemerkt = (): Merkzettel => (history.state as Merkzettel | null) ?? {};
+export const merke = (neu: Merkzettel, abfrage: string = location.search) => {
+  // Safari refuses more than 100 changes in a short time.
+  try { history.replaceState({ ...gemerkt(), ...neu }, '', location.pathname + abfrage); } catch { /* the list works without it */ }
+};

@@ -1,25 +1,24 @@
 import { useEffect, useState } from 'react';
-import { ladeSchulzeitungen, ladeZeitungen, zahl } from '../daten';
+import { ladeZahlen, zahl, type Zahlen } from '../daten';
+import { STAND_TEXT } from '../schulen';
 import { Verweis } from '../teile/Verweis';
 
 const Aussen = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} target="_blank" rel="noreferrer">{children}</a>;
 const MELDEN = 'https://github.com/rathlinus/zeitungskarte/issues/new';
 
-export function Info({ seite }: { seite: 'info' | 'impressum' | 'datenschutz' }) {
+export function Info({ seite, zahlen = null }: { seite: 'info' | 'impressum' | 'datenschutz'; zahlen?: Zahlen | null }) {
   if (seite === 'impressum') return <Impressum />;
   if (seite === 'datenschutz') return <Datenschutz />;
-  return <Ueber />;
+  return <Ueber zahlen={zahlen} />;
 }
 
-function Ueber() {
-  const [n, setN] = useState<{ z: number; s: number; stand: string } | null>(null);
-  useEffect(() => {
-    Promise.all([ladeZeitungen(), ladeSchulzeitungen()]).then(([z, s]) => setN({ z: z.zeitungen.length, s: s.zeitungen.length, stand: z.stand }), () => {});
-  }, []);
+function Ueber({ zahlen }: { zahlen: Zahlen | null }) {
+  const [n, setN] = useState(zahlen);
+  useEffect(() => { ladeZahlen().then(setN, () => {}); }, []);
   return (
     <article className="text">
       <h1>Info</h1>
-      <p>Die Karte zeigt, welche Tageszeitung in welcher Gemeinde erscheint und welche Schule eine Schülerzeitung hat oder hatte.{n && ` Zurzeit sind es ${zahl(n.z)} Tageszeitungen und Lokalausgaben und ${zahl(n.s)} Schülerzeitungen.`}</p>
+      <p>Die Karte zeigt, welche Tageszeitung in welcher Gemeinde erscheint und welche Schule eine Schülerzeitung hat oder hatte.{n && ` Zurzeit sind es ${zahl(n.zeitungen)} Tageszeitungen und Lokalausgaben und ${zahl(n.schuelerzeitungen)} Schülerzeitungen.`}</p>
 
       <h2>Tageszeitungen</h2>
       <p>Aufgenommen sind Zeitungen mit allgemeinem Nachrichtenteil, die mindestens zweimal in der Woche erscheinen, gedruckt oder als E-Paper. Lokalausgaben mit eigenem Titel haben einen eigenen Eintrag. Wochenzeitungen und Anzeigenblätter fehlen.</p>
@@ -30,9 +29,9 @@ function Ueber() {
       <h2>Schülerzeitungen</h2>
       <p>Aufgenommen sind Zeitungen, Magazine und Blogs, die Schülerinnen und Schüler einer Schule machen, von der Grundschule bis zur Berufsschule. Gefunden wurden sie auf den Websites der Schulen, in den Siegerlisten der Schülerzeitungswettbewerbe, in der Zeitschriftendatenbank und in Presseberichten.</p>
       <dl>
-        <div><dt>aktiv</dt><dd>Nachweis seit dem Schuljahr 2025/26, oder die Schule nennt die Zeitung heute auf ihrer Website.</dd></div>
-        <div><dt>länger nicht nachgewiesen</dt><dd>Der neueste Nachweis stammt aus den Jahren 2018 bis 2025 oder hat kein Datum.</dd></div>
-        <div><dt>historisch</dt><dd>Der neueste Nachweis ist älter, oder die Zeitung wurde eingestellt.</dd></div>
+        <div><dt>{STAND_TEXT.aktiv}</dt><dd>Nachweis seit dem Schuljahr 2025/26, oder die Schule nennt die Zeitung heute auf ihrer Website.</dd></div>
+        <div><dt>{STAND_TEXT.ruhend}</dt><dd>Der neueste Nachweis stammt aus den Jahren 2018 bis 2025 oder hat kein Datum.</dd></div>
+        <div><dt>{STAND_TEXT.historisch}</dt><dd>Der neueste Nachweis ist älter, oder die Zeitung wurde eingestellt.</dd></div>
       </dl>
       <p>Der Name fehlt, wenn die Schule nur eine Schülerzeitungs-AG erwähnt. Namen von Schülerinnen, Schülern und Lehrkräften stehen hier nicht.</p>
 

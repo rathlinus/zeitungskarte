@@ -1,8 +1,10 @@
 // Builds the files the app loads (public/daten) from the data in daten/.
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import type { Zahlen } from '../src/daten';
 import type { Gruppe, Ortsdaten, SchuldatenDatei, Zeitung, Zeitungsdaten } from '../src/typen';
+import { gebiet } from '../src/karte/bild';
 import { faerbe, punkte } from './gebiete';
-import { liesGemeinden, liesGruppen, liesSchulzeitungen, liesZeitungen, slug } from './lesen';
+import { liesGemeinden, liesGruppen, liesSchulzeitungen, liesZeitungen, slug, type RohAuflage } from './lesen';
 
 const ZIEL = 'public/daten';
 rmSync(ZIEL, { recursive: true, force: true });
@@ -38,25 +40,18 @@ function umgebung(nachbarn: string[]): number {
 schreibe('orte.json', orte);
 
 const roh = liesZeitungen();
-const auflagen = JSON.parse(readFileSync('daten/auflagen.json', 'utf8')) as Record<string, { verkauft: number; epaper?: number; stand: string; ivw: string[] }>;
-const name = new Map(roh.map((z) => [z.id, z.name]));
-const gemeinsam = new Map<string, string[]>();
-for (const [id, a] of Object.entries(auflagen)) { const k = a.ivw.join(); gemeinsam.set(k, [...(gemeinsam.get(k) ?? []), id]); }
+const auflagen = JSON.parse(readFileSync('daten/auflagen.json', 'utf8')) as Record<string, RohAuflage>;
 const gruppen = liesGruppen(roh);
 const gr = new Map(gruppen.flatMap((g) => [g.name, ...(g.auch ?? [])].map((n) => [n, g.id])));
 const zeitungen: Zeitung[] = roh.map((z) => {
   const a = auflagen[z.id];
-  const v = z.auflage_verlag;
-  const mit = a ? gemeinsam.get(a.ivw.join())!.filter((i) => i !== z.id).map((i) => name.get(i)!) : [];
   const logo = ['svg', 'png', 'webp'].find((e) => existsSync(`daten/logos/${z.id}.${e}`));
   const breite = logo === 'png' ? Math.round(readFileSync(`daten/logos/${z.id}.png`).readUInt32BE(16) / 1.6) : 0;
   return {
     id: z.id, name: z.name, kuerzel: z.kuerzel, art: z.art, ...(z.lokalteil ? { lokalteil: true as const } : {}), gehoertZu: z.gehoert_zu, verlag: z.verlag, gruppe: gr.get(z.gruppe)!, sitz: { ort: z.sitz.ort, i: nr.get(z.sitz.ags)! }, website: z.website,
     erscheint: { tage: z.erscheint.tage, text: z.erscheint.text, ...(z.erscheint.nur_epaper?.length ? { nurEpaper: z.erscheint.nur_epaper } : {}) },
     gegruendet: z.gegruendet, geschichte: z.geschichte, format: z.format, mantel: z.mantel?.text,
-    // The IVW reports some papers only together. The publisher's own figure for the single title says more then.
-    auflage: v?.verkauft && v.stand && (!a || mit.length) ? { verkauft: v.verkauft, stand: v.stand, quelle: 'Verlagsangabe' }
-      : a ? { verkauft: a.verkauft, epaper: a.epaper, stand: a.stand, quelle: 'IVW', ...(mit.length ? { gemeinsamMit: mit } : {}) } : undefined,
+    auflage: a && { verkauft: a.verkauft, epaper: a.epaper, stand: a.stand, quelle: a.quelle === 'IVW' ? 'IVW' : 'Angabe des Verlags', gemeinsamMit: a.mit, zusatz: a.zusatz, notiz: z.ivw_notiz },
     ausgaben: z.ausgaben.map((x) => ({
       id: x.id, name: x.name, kern: (x.kern ?? []).map((g) => nr.get(g)!), rand: (x.rand ?? []).map((g) => nr.get(g)!), teile: (x.teile ?? []).map((t): [number, string] => [nr.get(t.gemeinde)!, t.teil ?? '']),
       ...(x.bundesweit ? { bundesweit: true } : {}), ...(x.auflage ? { auflage: x.auflage } : {}), sicherheit: x.sicherheit, notiz: x.notiz,
@@ -69,30 +64,20 @@ const zeitungen: Zeitung[] = roh.map((z) => {
 const nachbarn = gemeinden.map((g) => g.nachbarn.map((a) => nr.get(a)!));
 faerbe(zeitungen, orte, nachbarn);
 punkte(zeitungen, orte, nachbarn);
-const verkauft = (id: string) => {
-  // Figures reported jointly and editions inside a main paper's total count once.
-  const schon = new Set<string>();
-  return zeitungen.filter((z) => z.gruppe === id && z.auflage && !zeitungen.some((h) => h.id === z.gehoertZu && h.gruppe === id && h.auflage)).reduce((s, z) => {
-    const k = auflagen[z.id]?.ivw.join() ?? z.id;
-    if (schon.has(k)) return s;
-    schon.add(k);
-    return s + z.auflage!.verkauft;
-  }, 0);
-};
-const mitAuflage = gruppen.map((g) => ({ g, auflage: verkauft(g.id) }));
 const lokaleGruppen = new Set(zeitungen.filter((z) => !['ueberregional', 'boulevard', 'wirtschaft'].includes(z.art)).map((z) => z.gruppe));
-const groesste = mitAuflage.filter((x) => lokaleGruppen.has(x.g.id)).sort((a, b) => b.auflage - a.auflage).slice(0, 10).map((x) => x.g.id);
-const daten: Zeitungsdaten = { stand, zeitungen, gruppen: mitAuflage.map(({ g, auflage }): Gruppe => ({ id: g.id, name: g.name, sitz: g.sitz, website: g.website, farbe: groesste.indexOf(g.id), auflage })) };
+const groesste = gruppen.filter((g) => lokaleGruppen.has(g.id)).toSorted((a, b) => (b.auflage ?? 0) - (a.auflage ?? 0)).slice(0, 10).map((g) => g.id);
+const daten: Zeitungsdaten = { stand, zeitungen, gruppen: gruppen.map((g): Gruppe => ({ id: g.id, name: g.name, sitz: g.sitz, website: g.website, farbe: groesste.indexOf(g.id), auflage: g.auflage ?? 0 })) };
 schreibe('zeitungen.json', daten);
 if (existsSync('daten/logos')) cpSync('daten/logos', 'public/logos', { recursive: true });
 const land = (i: number) => orte.kreise[orte.kreis[i]!]!.land;
 const grName = new Map(gruppen.map((g) => [g.id, g.name]));
 schreibe('zeitungen.csv', csv([
-  ['id', 'name', 'sitz', 'land', 'verlag', 'gruppe', 'erscheint', 'gegruendet', 'verkaufte_auflage', 'auflage_stand', 'auflage_quelle', 'website', 'gemeinden'],
-  ...zeitungen.map((z) => [z.id, z.name, z.sitz.ort, land(z.sitz.i), z.verlag, grName.get(z.gruppe), z.erscheint.text, z.gegruendet, z.auflage?.verkauft, z.auflage?.stand, z.auflage?.quelle, z.website, [...new Set(z.ausgaben.flatMap((a) => a.kern))].map((i) => gemeinden[i]!.ags).join(' ')]),
+  ['id', 'name', 'sitz', 'land', 'verlag', 'gruppe', 'erscheint', 'gegruendet', 'verkaufte_auflage', 'auflage_stand', 'auflage_quelle', 'auflage_gemeinsam_mit', 'auflage_zusatz', 'website', 'gemeinden'],
+  ...zeitungen.map((z) => [z.id, z.name, z.sitz.ort, land(z.sitz.i), z.verlag, grName.get(z.gruppe), z.erscheint.text, z.gegruendet, z.auflage?.verkauft, z.auflage?.stand, z.auflage?.quelle, z.auflage?.gemeinsamMit?.join(', '), z.auflage?.zusatz, z.website, gebiet(z).map((i) => gemeinden[i]!.ags).join(' ')]),
 ]));
 
 const { kurz, punkte: pt, details } = liesSchulzeitungen();
+schreibe('zahlen.json', { stand, zeitungen: zeitungen.length, schuelerzeitungen: kurz.length } satisfies Zahlen);
 schreibe('schuelerzeitungen.json', { stand, zeitungen: kurz.map(({ schule: _s, ort: _o, land: _l, art: _a, ...z }) => z), punkte: pt } satisfies SchuldatenDatei);
 for (const [l, d] of Object.entries(details)) schreibe(`schuelerzeitungen/${l.toLowerCase()}.json`, d);
 const det = new Map(Object.values(details).flatMap((d) => d.zeitungen).map((d) => [d.id, d]));

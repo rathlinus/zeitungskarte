@@ -4,15 +4,16 @@ import { index, suche, type Fund } from '../suche';
 import type { Ortsdaten, Schuldaten, Zeitungsdaten } from '../typen';
 import { Icon } from './Icon';
 
-type Props = { zeitungen: Zeitungsdaten | null; orte: Ortsdaten | null; schulen: Schuldaten | null; platzhalter: string; onOrt?: (i: number) => void };
+type Props = { zeitungen: Zeitungsdaten | null; orte: Ortsdaten | null; schulen: Schuldaten | null; platzhalter: string; onBenutzt: () => void; onOrt?: (i: number) => void };
 
-export function Suchfeld({ zeitungen, orte, schulen, platzhalter, onOrt }: Props) {
+export function Suchfeld({ zeitungen, orte, schulen, platzhalter, onBenutzt, onOrt }: Props) {
   const [text, setText] = useState('');
   const [offen, setOffen] = useState(false);
+  const [benutzt, setBenutzt] = useState(false);
   const [aktiv, setAktiv] = useState(0);
   const id = useId();
   const feld = useRef<HTMLInputElement>(null);
-  const liste = useMemo(() => index(zeitungen, orte, schulen), [zeitungen, orte, schulen]);
+  const liste = useMemo(() => (benutzt ? index(zeitungen, orte, schulen) : []), [benutzt, zeitungen, orte, schulen]);
   const q = useDeferredValue(text);
   const funde = useMemo(() => suche(liste, q), [liste, q]);
   useEffect(() => setAktiv(0), [q]);
@@ -38,7 +39,7 @@ export function Suchfeld({ zeitungen, orte, schulen, platzhalter, onOrt }: Props
       <input
         ref={feld} type="search" value={text} placeholder={platzhalter} aria-label={platzhalter} autoComplete="off" spellCheck={false}
         role="combobox" aria-expanded={zeige} aria-controls={id} aria-activedescendant={zeige && funde.length ? `${id}-${aktiv}` : undefined}
-        onFocus={() => setOffen(true)}
+        onFocus={() => { setOffen(true); setBenutzt(true); onBenutzt(); }}
         onChange={(e) => { setText(e.target.value); setOffen(true); }}
         onKeyDown={(e) => {
           if (e.key === 'ArrowDown') { e.preventDefault(); setAktiv((a) => Math.min(a + 1, funde.length - 1)); }
@@ -50,11 +51,11 @@ export function Suchfeld({ zeitungen, orte, schulen, platzhalter, onOrt }: Props
       {zeige && (
         <ul id={id} role="listbox" className="funde">
           {funde.map((f, i) => (
-            <li key={f.pfad} id={`${id}-${i}`} role="option" aria-selected={i === aktiv} onMouseEnter={() => setAktiv(i)} onMouseDown={(e) => { e.preventDefault(); nimm(f); }}>
+            <li key={f.pfad} id={`${id}-${i}`} role="option" aria-selected={i === aktiv} onPointerMove={(e) => { if (e.movementX || e.movementY) setAktiv(i); }} onMouseDown={(e) => { e.preventDefault(); nimm(f); }}>
               <b>{f.text}</b> <span>{f.zusatz}</span>
             </li>
           ))}
-          {!funde.length && <li className="nichts">Nichts gefunden für „{text.trim()}“</li>}
+          {!funde.length && liste.length > 0 && <li className="nichts">Nichts gefunden für „{text.trim()}“</li>}
         </ul>
       )}
     </div>
