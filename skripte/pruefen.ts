@@ -19,7 +19,7 @@ const Zeitung = z.strictObject({
   auflage_verlag: z.record(z.string(), z.union([z.number(), z.string()])).optional(), mediadaten: z.array(z.object({ titel: text, gueltig_ab: z.string().optional(), url: url.optional() })).optional(),
   quellen: z.array(z.object({ url, was: z.string().nullable().optional() })).min(1), notiz: z.string().optional(), ivw: z.array(z.string()).optional(), ivw_notiz: z.string().optional(),
 });
-const datum = z.string().regex(/^(19|20)\d\d(-\d\d(-\d\d)?)?$/);
+const datum = z.string().regex(/^(1[89]|20)\d\d(-\d\d(-\d\d)?)?$/);
 const Schule = z.strictObject({ lon: z.number().min(5.5).max(15.5), lat: z.number().min(47).max(55.3), schule: text, strasse: z.string().optional(), plz: z.string().optional(), ort: text, land: z.string().length(2), art: z.string(), website: url.optional(), ungenau: z.boolean().optional() });
 const Schulzeitung = z.object({
   id, schuleId: text, name: text.nullable(), schule: text, ort: text, land: z.string().length(2), art: z.string(), stand: z.enum(['aktiv', 'ruhend', 'historisch']), bis: z.int().nullable(), von: z.int().nullable(), medium: z.enum(['print', 'online', 'beides']).nullable(),
