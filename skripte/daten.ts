@@ -68,8 +68,20 @@ const zeitungen: Zeitung[] = roh.map((z) => {
 const nachbarn = gemeinden.map((g) => g.nachbarn.map((a) => nr.get(a)!));
 faerbe(zeitungen, orte, nachbarn);
 punkte(zeitungen, orte, nachbarn);
-const gross = [...gruppen].sort((a, b) => zeitungen.filter((z) => z.gruppe === b.id).length - zeitungen.filter((z) => z.gruppe === a.id).length);
-const daten: Zeitungsdaten = { stand, zeitungen, gruppen: gruppen.map((g): Gruppe => ({ id: g.id, name: g.name, sitz: g.sitz, website: g.website, farbe: gross.indexOf(g) })) };
+const verkauft = (id: string) => {
+  // Figures reported jointly and editions inside a main paper's total count once.
+  const schon = new Set<string>();
+  return zeitungen.filter((z) => z.gruppe === id && z.auflage && !zeitungen.some((h) => h.id === z.gehoertZu && h.gruppe === id && h.auflage)).reduce((s, z) => {
+    const k = auflagen[z.id]?.ivw.join() ?? z.id;
+    if (schon.has(k)) return s;
+    schon.add(k);
+    return s + z.auflage!.verkauft;
+  }, 0);
+};
+const mitAuflage = gruppen.map((g) => ({ g, auflage: verkauft(g.id) }));
+const lokaleGruppen = new Set(zeitungen.filter((z) => !['ueberregional', 'boulevard', 'wirtschaft'].includes(z.art)).map((z) => z.gruppe));
+const groesste = mitAuflage.filter((x) => lokaleGruppen.has(x.g.id)).sort((a, b) => b.auflage - a.auflage).slice(0, 10).map((x) => x.g.id);
+const daten: Zeitungsdaten = { stand, zeitungen, gruppen: mitAuflage.map(({ g, auflage }): Gruppe => ({ id: g.id, name: g.name, sitz: g.sitz, website: g.website, farbe: groesste.indexOf(g.id), auflage })) };
 schreibe('zeitungen.json', daten);
 if (existsSync('daten/logos')) cpSync('daten/logos', 'public/logos', { recursive: true });
 const land = (i: number) => orte.kreise[orte.kreis[i]!]!.land;

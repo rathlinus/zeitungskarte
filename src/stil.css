@@ -56,6 +56,14 @@ main { position: relative; flex: 1; min-height: 0; }
 .legende span:not(.sr) { color: var(--leise); margin-left: auto; padding-left: 14px; font-variant-numeric: tabular-nums; }
 .punkt { width: 11px; height: 11px; border-radius: 50%; flex: none; }
 .punkt.aktiv { background: var(--gruen); } .punkt.ruhend { background: var(--ocker); } .punkt.historisch { border: 2px solid var(--grau); }
+.skala, .gruppen { list-style: none; margin: 6px 0 4px; padding: 8px 0 0; border-top: 1px solid var(--linie); }
+.skala { display: flex; gap: 0; }
+.skala li { flex: 1; text-align: center; font-size: 14px; }
+.skala i { display: block; height: 14px; margin-bottom: 3px; }
+.gruppen { display: grid; gap: 3px; max-width: 270px; }
+.legende .gruppen a, .legende .gruppen li > span { display: flex; align-items: center; gap: 9px; text-decoration: none; padding: 1px 0; margin: 0 !important; color: inherit !important; }
+.gruppen a:hover { text-decoration: underline; }
+.gruppen i { width: 16px; height: 16px; border-radius: 3px; flex: none; }
 .hinweis-karte { position: absolute; left: 0; top: 0; pointer-events: none; background: var(--papier); border: 1px solid var(--linie); border-radius: var(--rund); padding: 7px 11px; display: grid; max-width: 260px; z-index: 2; line-height: 1.35; }
 .meldung { position: absolute; left: 50%; top: 16px; transform: translateX(-50%); margin: 0; background: var(--papier); border: 1px solid var(--tinte); border-radius: var(--rund); padding: 10px 16px; max-width: min(480px, calc(100% - 32px)); }
 
@@ -128,6 +136,7 @@ th.zahl button { padding: 8px 0 8px 12px; }
   .tafel article { padding: 18px 16px 32px; }
   .legende { top: auto; right: auto; left: 10px; bottom: 34px; padding: 6px 11px; }
   .zoom { display: none; }
+  .gruppen { max-height: 24vh; overflow-y: auto; }
   .seite article { padding: 22px 16px 48px; }
   .filter select { flex: 1 1 140px; max-width: none; }
 }

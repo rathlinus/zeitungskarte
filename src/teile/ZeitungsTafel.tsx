@@ -119,11 +119,10 @@ export function ZeitungTafel({ z, d, o, onAusgabe }: { z: Zeitung; d: Zeitungsda
 export function GruppeTafel({ id, d }: { id: string; d: Zeitungsdaten }) {
   const g = d.gruppen.find((x) => x.id === id)!;
   const titel = d.zeitungen.filter((z) => z.gruppe === id);
-  const summe = titel.filter((z) => z.auflage && !z.gehoertZu).reduce((s, z) => s + z.auflage!.verkauft, 0);
   return (
     <article>
       <h1>{g.name}</h1>
-      <p className="unter">{titel.length} {titel.length === 1 ? 'Zeitung' : 'Zeitungen'}{summe ? `, zusammen ${zahl(summe)} verkaufte Exemplare` : ''}</p>
+      <p className="unter">{titel.length} {titel.length === 1 ? 'Zeitung' : 'Zeitungen'}{g.auflage ? `, zusammen ${zahl(g.auflage)} verkaufte Exemplare` : ''}</p>
       <ul className="zeilen">{titel.toSorted((a, b) => (b.auflage?.verkauft ?? 0) - (a.auflage?.verkauft ?? 0)).map((z) => <Zeile key={z.id} z={z} d={d} />)}</ul>
     </article>
   );

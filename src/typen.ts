@@ -45,7 +45,8 @@ export type Zeitung = {
   groesse?: number;
 };
 
-export type Gruppe = { id: string; name: string; sitz?: string; website?: string; farbe: number };
+// `farbe` is -1 for all but the largest groups. `auflage` counts every title once.
+export type Gruppe = { id: string; name: string; sitz?: string; website?: string; farbe: number; auflage: number };
 
 export type Zeitungsdaten = { stand: string; zeitungen: Zeitung[]; gruppen: Gruppe[] };
 

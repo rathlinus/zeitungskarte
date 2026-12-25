@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ladeOrte, ladeSchulzeitungen, ladeZeitungen, zahl } from './daten';
 import { belege, lokaleZeitungen, schulbild, zeitungsbild, type Faerbung } from './karte/bild';
+import { flaeche, stufe } from './karte/farben';
 import { DEUTSCHLAND, Karte, type Kartensteuerung, type Treffer, type Ziel } from './karte/Karte';
 import { gehe, lies, usePfad } from './router';
 import { Info } from './seiten/Info';
@@ -141,6 +142,17 @@ export function App() {
             {([['zeitung', 'Zeitung'], ['gruppe', 'Verlagsgruppe'], ['anzahl', 'Anzahl']] as const).map(([k, t]) => (
               <label key={k}><input type="radio" name="farbe" checked={faerbung === k} onChange={() => setFaerbung(k)} />{t}</label>
             ))}
+            {faerbung === 'anzahl' && (
+              <ol className="skala" aria-label="Lokalzeitungen je Gemeinde">
+                {['0', '1', '2', '3', '4', '5+'].map((t, n) => <li key={t}><i style={{ background: stufe(n, dunkel) }} />{t}</li>)}
+              </ol>
+            )}
+            {faerbung === 'gruppe' && zd && (
+              <ul className="gruppen">
+                {zd.gruppen.filter((g) => g.farbe >= 0).toSorted((a, b) => a.farbe - b.farbe).map((g) => <li key={g.id}><Verweis href={`/gruppe/${g.id}`}><i style={{ background: flaeche(g.farbe, dunkel) }} />{g.name}</Verweis></li>)}
+                <li><span><i style={{ background: flaeche(-1, dunkel) }} />andere</span></li>
+              </ul>
+            )}
           </fieldset>
         )}
         {schulen && anzahl && (

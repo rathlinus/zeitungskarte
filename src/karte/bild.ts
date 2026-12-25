@@ -144,7 +144,7 @@ export function zeitungsbild(d: Zeitungsdaten, bel: Belegung[], f: Faerbung, dun
     return { flaechen: [...m].map(([n, gemeinden]) => ({ gemeinden, farbe: stufe(n, dunkel) })), gebiete: [], namen: LEER, punkte: null, ort, punkt: null };
   }
   const gr = new Map(d.gruppen.map((g) => [g.id, g.farbe]));
-  const farbe = (z: number) => flaeche(f === 'gruppe' ? gr.get(d.zeitungen[z]!.gruppe) ?? 0 : d.zeitungen[z]!.farbe, dunkel);
+  const farbe = (z: number) => flaeche(f === 'gruppe' ? gr.get(d.zeitungen[z]!.gruppe) ?? -1 : d.zeitungen[z]!.farbe, dunkel);
   const schluessel = lokal.map((l) => (f === 'gruppe' ? [...new Map(l.map((z) => [d.zeitungen[z]!.gruppe, z])).values()] : l));
   const m = gruppiere(schluessel.flatMap((l, i): [string, number][] => (l.length ? [[l.slice(0, 4).map(farbe).join(), i]] : [])));
   const gebiete = gruppiere(schluessel.flatMap((l, i): [string, number][] => (l.length ? [[f === 'gruppe' ? d.zeitungen[l[0]!]!.gruppe : String(l[0]), i]] : [])));

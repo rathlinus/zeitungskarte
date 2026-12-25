@@ -20,7 +20,9 @@ const hex = (l: number, c: number, h: number) => {
 
 const TOENE = [250, 65, 150, 340, 105, 200, 25, 290, 180, 125];
 
+// -1: publishing groups without a colour of their own.
 export const flaeche = (i: number, dunkel: boolean) => {
+  if (i < 0) return dunkel ? '#4b4c50' : '#d3d3cd';
   const h = TOENE[i % TOENE.length]!;
   const tief = i % 2 ? 0.02 : 0;
   return dunkel ? hex(0.45 + tief, 0.085, h) : hex(0.83 - tief, 0.09, h);
