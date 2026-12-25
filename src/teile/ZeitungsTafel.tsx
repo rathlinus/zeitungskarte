@@ -5,12 +5,12 @@ import type { Ausgabe, Gruppe, Ortsdaten, Zeitung, Zeitungsdaten } from '../type
 import { Icon } from './Icon';
 import { Verweis } from './Verweis';
 
-const auflage = (z: Zeitung) => {
-  const a = z.auflage;
-  if (!a) return null;
-  const mit = a.gemeinsamMit ?? [];
-  return `${zahl(a.verkauft)} verkaufte Exemplare${mit.length ? ` zusammen mit ${mit.length > 2 ? `${mit.length} weiteren Titeln` : mit.join(' und ')}` : ''}`;
+// Some papers only have a circulation figure together with others.
+export const gemeinsam = (z: Zeitung) => {
+  const mit = z.auflage?.gemeinsamMit ?? [];
+  return mit.length > 2 ? `zusammen mit ${mit.length} weiteren Titeln` : mit.length ? `zusammen mit ${mit.join(' und ')}` : '';
 };
+const auflage = (z: Zeitung) => z.auflage && `${zahl(z.auflage.verkauft)} verkaufte Exemplare ${gemeinsam(z)}`.trim();
 
 export const Logo = ({ z }: { z: Zeitung }) => (z.logo ? <img className="zlogo" src={z.logo} alt={z.name} loading="lazy" style={z.logoBreite ? { maxWidth: Math.min(220, z.logoBreite) } : undefined} /> : <span className="zname">{z.name}</span>);
 
@@ -104,7 +104,7 @@ export function ZeitungTafel({ z, d, o, onAusgabe }: { z: Zeitung; d: Zeitungsda
         <>
           <h2>Lokalausgaben</h2>
           <ul className="ausgaben">
-            {teilausgaben.map((k) => <li key={k.id}><b><Verweis href={`/zeitung/${k.id}`}>{k.name}</Verweis></b><span>{k.auflage ? `${zahl(k.auflage.verkauft)} verkauft` : ''}</span></li>)}
+            {teilausgaben.map((k) => <li key={k.id} className={gemeinsam(k) ? 'lang' : undefined}><b><Verweis href={`/zeitung/${k.id}`}>{k.name}</Verweis></b><span>{k.auflage ? `${zahl(k.auflage.verkauft)} verkauft ${gemeinsam(k)}` : ''}</span></li>)}
           </ul>
         </>
       )}

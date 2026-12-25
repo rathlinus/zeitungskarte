@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react';
+import { LAENDER, landSlug } from './daten';
 
 export type Route =
   | { karte: 'zeitungen'; seite: 'karte' }
@@ -32,15 +33,33 @@ export function lies(pfad: string): Route {
 // `nr` counts navigations, so choosing the same thing again moves the map back to it.
 export type Stelle = { pfad: string; abfrage: string; nr: number };
 
+// The static list of a state is the list with that filter in the app.
+export const landliste = (pfad: string): string | null => {
+  const slug = /^\/schuelerzeitungen\/liste\/([a-z-]+)\/?$/.exec(pfad)?.[1];
+  const land = Object.keys(LAENDER).find((l) => landSlug(l) === slug);
+  return land ? `/schuelerzeitungen/liste?land=${land}` : null;
+};
+
+const beginne = (): Stelle => {
+  const liste = landliste(location.pathname);
+  if (liste) history.replaceState(history.state, '', liste);
+  return { pfad: location.pathname, abfrage: location.search, nr: 0 };
+};
+
 let stelle: Stelle | undefined;
-const aktuell = () => (stelle ??= { pfad: location.pathname, abfrage: location.search, nr: 0 });
+const aktuell = () => (stelle ??= beginne());
 const hoerer = new Set<() => void>();
 const melde = () => {
   stelle = { pfad: location.pathname, abfrage: location.search, nr: aktuell().nr + 1 };
   hoerer.forEach((h) => h());
 };
 
+// Runs before another page comes, while the history entry is still the old one.
+let vorher: (() => void) | null = null;
+export const vorWechsel = (f: (() => void) | null) => { vorher = f; };
+
 export const gehe = (ziel: string) => {
+  vorher?.();
   if (ziel !== location.pathname + location.search) history.pushState(null, '', ziel);
   melde();
 };

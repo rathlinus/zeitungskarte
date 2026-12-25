@@ -4,6 +4,8 @@ import { gemerkt, merke } from '../router';
 import { OHNE_NAMEN, STAENDE, STAND_TEXT, standText } from '../schulen';
 import { falte } from '../suche';
 import { Verweis } from '../teile/Verweis';
+import { gemeinsam } from '../teile/ZeitungsTafel';
+import { TITEL } from '../titel';
 import type { Ortsdaten, Schuldaten, SzKurz, Zeitung, Zeitungsdaten } from '../typen';
 
 type Wert = string | number | null | undefined;
@@ -23,15 +25,21 @@ const ordne = <T,>(l: T[], wert: (x: T) => Wert, richtung: 1 | -1): T[] => {
   ].map(([x]) => x);
 };
 
-type Props<T> = { titel: string; alle: T[]; suchtext: (x: T) => string; platzhalter: string; filter: Filter<T>[]; spalten: Spalte<T>[]; start: string; csv: string };
+type Props<T> = { titel: string; seitentitel: (land?: string) => string; alle: T[]; suchtext: (x: T) => string; platzhalter: string; filter: Filter<T>[]; spalten: Spalte<T>[]; start: string; csv: string };
 
-function Liste<T extends { id: string }>({ titel, alle, suchtext, platzhalter, filter, spalten, start, csv }: Props<T>) {
-  const [f, setF] = useState<Record<string, string>>(() => Object.fromEntries(new URLSearchParams(location.search)));
+function Liste<T extends { id: string }>({ titel, seitentitel, alle, suchtext, platzhalter, filter, spalten, start, csv }: Props<T>) {
+  const [f, setF] = useState<Record<string, string>>(() => {
+    const q = Object.fromEntries(new URLSearchParams(location.search));
+    // A value that does not exist would empty the list without showing up in the filter.
+    for (const x of filter) if (!x.optionen.some(([k]) => k === q[x.id])) delete q[x.id];
+    return q;
+  });
   const [zeilen, setZeilen] = useState(() => gemerkt().zeilen ?? JE);
   useEffect(() => {
     const q = new URLSearchParams(Object.entries(f).filter(([, v]) => v)).toString();
     merke({ zeilen }, q && `?${q}`);
   }, [f, zeilen]);
+  useEffect(() => { document.title = seitentitel(LAENDER[f.land ?? '']); }, [f.land, seitentitel]);
   const waehle = (neu: Record<string, string>) => { setF({ ...f, ...neu }); setZeilen(JE); };
 
   const sort = f.sort ?? start;
@@ -93,11 +101,11 @@ export function ZeitungsListe({ d, o }: { d: Zeitungsdaten; o: Ortsdaten }) {
         { id: 'bundesland', titel: 'Land', zelle: land, wert: land },
         { id: 'verlagsgruppe', titel: 'Gruppe', zelle: (z) => gruppen.get(z.gruppe), wert: (z) => gruppen.get(z.gruppe) },
         { id: 'gegruendet', titel: 'Gegründet', zahl: true, zelle: (z) => z.gegruendet, wert: (z) => z.gegruendet },
-        { id: 'auflage', titel: 'Verkauft', zahl: true, zelle: (z) => z.auflage && zahl(z.auflage.verkauft), wert: (z) => z.auflage?.verkauft },
+        { id: 'auflage', titel: 'Verkauft', zahl: true, zelle: (z) => z.auflage && <>{zahl(z.auflage.verkauft)}{gemeinsam(z) && <small>{gemeinsam(z)}</small>}</>, wert: (z) => z.auflage?.verkauft },
       ],
     };
   }, [d, o]);
-  return <Liste titel="Tageszeitungen" alle={d.zeitungen} suchtext={zeitungText} platzhalter="Name, Verlag oder Ort" filter={filter} spalten={spalten} start="name" csv="/daten/zeitungen.csv" />;
+  return <Liste titel="Tageszeitungen" seitentitel={TITEL.liste} alle={d.zeitungen} suchtext={zeitungText} platzhalter="Name, Verlag oder Ort" filter={filter} spalten={spalten} start="name" csv="/daten/zeitungen.csv" />;
 }
 
 const schulText = (z: SzKurz) => `${z.name ?? ''} ${z.schule} ${z.ort}`;
@@ -115,5 +123,5 @@ export function SchulListe({ d }: { d: Schuldaten }) {
     { id: 'art', alle: 'Alle Schularten', optionen: [...new Set(d.zeitungen.map((z) => z.art).filter(Boolean))].toSorted(ordnung.compare).map((a) => [a, a]), wert: (z) => z.art },
     { id: 'stand', alle: 'Jeder Stand', optionen: STAENDE.map((s) => [s, STAND_TEXT[s]]), wert: (z) => z.stand },
   ], [d]);
-  return <Liste titel="Schülerzeitungen" alle={d.zeitungen} suchtext={schulText} platzhalter="Name, Schule oder Ort" filter={filter} spalten={SCHULSPALTEN} start="nachweis" csv="/daten/schuelerzeitungen.csv" />;
+  return <Liste titel="Schülerzeitungen" seitentitel={TITEL.schulliste} alle={d.zeitungen} suchtext={schulText} platzhalter="Name, Schule oder Ort" filter={filter} spalten={SCHULSPALTEN} start="nachweis" csv="/daten/schuelerzeitungen.csv" />;
 }

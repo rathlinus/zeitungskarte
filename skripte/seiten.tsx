@@ -2,7 +2,7 @@
 // titles and previews and the content can be read without JavaScript.
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { renderToStaticMarkup } from 'react-dom/server';
-import { datum, ergaenze, kreisText, LAENDER, ort, zahl, type Zahlen } from '../src/daten';
+import { datum, ergaenze, kreisText, LAENDER, landSlug, ort, zahl, type Zahlen } from '../src/daten';
 import { amOrt, belege, gebiet } from '../src/karte/bild';
 import { OHNE_NAMEN, standText } from '../src/schulen';
 import { Info } from '../src/seiten/Info';
@@ -87,9 +87,14 @@ for (const z of s.zeitungen) {
 }
 const jeLand = (l: string) => d.zeitungen.filter((z) => o.kreise[o.kreis[z.sitz.i]!]!.land === l);
 seite('/', TITEL.start, `Karte von ${zahl(d.zeitungen.length)} Tageszeitungen und Lokalausgaben in Deutschland mit Verbreitungsgebiet, Verlag und Auflage, und von ${zahl(s.zeitungen.length)} Schülerzeitungen.`, `<h1>Zeitungskarte</h1><p>Welche Tageszeitung erscheint in welcher Gemeinde? ${link('/liste', 'Alle Tageszeitungen')}, ${link('/schuelerzeitungen/liste', 'alle Schülerzeitungen')}, ${link('/info', 'Info')}.</p>`);
-seite('/liste', TITEL.liste, `Liste aller ${zahl(d.zeitungen.length)} deutschen Tageszeitungen und Lokalausgaben mit Sitz, Verlagsgruppe, Gründungsjahr und Auflage.`, `<h1>Tageszeitungen</h1>${Object.entries(LAENDER).map(([l, n]) => (jeLand(l).length ? `<h2>${n}</h2>${liste(jeLand(l).map((z) => `${link(`/zeitung/${z.id}`, z.name)}, ${e(z.sitz.ort)}`))}` : '')).join('')}`, { karte: false });
+seite('/liste', TITEL.liste(), `Liste aller ${zahl(d.zeitungen.length)} deutschen Tageszeitungen und Lokalausgaben mit Sitz, Verlagsgruppe, Gründungsjahr und Auflage.`, `<h1>Tageszeitungen</h1>${Object.entries(LAENDER).map(([l, n]) => (jeLand(l).length ? `<h2>${n}</h2>${liste(jeLand(l).map((z) => `${link(`/zeitung/${z.id}`, z.name)}, ${e(z.sitz.ort)}`))}` : '')).join('')}`, { karte: false });
 seite('/schuelerzeitungen', TITEL.schulen, `${zahl(s.zeitungen.length)} Schülerzeitungen von der Grundschule bis zur Berufsschule, aktive und historische, auf einer Karte.`, `<h1>Schülerzeitungen</h1><p>${link('/schuelerzeitungen/liste', 'Alle Schülerzeitungen als Liste')}</p>`, { bild: 'schuelerzeitungen' });
-seite('/schuelerzeitungen/liste', TITEL.schulliste, `Liste von ${zahl(s.zeitungen.length)} Schülerzeitungen mit Schule, Ort und Stand.`, `<h1>Schülerzeitungen</h1>${Object.entries(LAENDER).map(([l, n]) => { const t = s.zeitungen.filter((z) => z.land === l && z.stand !== 'historisch'); return t.length ? `<h2>${n}</h2>${liste(t.map((z) => `${link(`/schuelerzeitungen/${z.id}`, z.name ?? OHNE_NAMEN)}, ${e(z.schule)}, ${e(z.ort)}`))}` : ''; }).join('')}`, { bild: 'schuelerzeitungen', karte: false });
+const jeName = (l: string) => s.zeitungen.filter((z) => z.land === l).sort((a, b) => a.ort.localeCompare(b.ort, 'de') || a.schule.localeCompare(b.schule, 'de'));
+seite('/schuelerzeitungen/liste', TITEL.schulliste(), `Liste von ${zahl(s.zeitungen.length)} Schülerzeitungen mit Schule, Ort und Stand.`, `<h1>Schülerzeitungen</h1>${liste(Object.keys(LAENDER).map((l) => `${link(`/schuelerzeitungen/liste/${landSlug(l)}`, LAENDER[l]!)}, ${zahl(jeName(l).length)}`))}`, { bild: 'schuelerzeitungen', karte: false });
+for (const l of Object.keys(LAENDER)) {
+  const t = jeName(l);
+  seite(`/schuelerzeitungen/liste/${landSlug(l)}`, TITEL.schulliste(LAENDER[l]), `Liste von ${zahl(t.length)} Schülerzeitungen aus ${LAENDER[l]} mit Schule, Ort und Stand.`, `<h1>${TITEL.schulliste(LAENDER[l])}</h1>${liste(t.map((z) => `${link(`/schuelerzeitungen/${z.id}`, z.name ?? OHNE_NAMEN)}, ${e(z.schule)}, ${e(z.ort)}, ${standText(z)}`))}`, { bild: 'schuelerzeitungen', karte: false });
+}
 const text = (welche: 'info' | 'impressum' | 'datenschutz') => renderToStaticMarkup(<Info seite={welche} zahlen={json<Zahlen>('zahlen.json')} />);
 seite('/info', TITEL.info, 'Woher die Daten der Zeitungskarte stammen, was aufgenommen ist und wie du Fehler melden kannst.', text('info'), { karte: false });
 seite('/impressum', TITEL.impressum, 'Wer die Zeitungskarte betreibt.', text('impressum'), { index: false, karte: false });
@@ -113,6 +118,7 @@ Jede Zeitung, jede Gemeinde und jede Schülerzeitung hat eine eigene, ohne JavaS
 - ${WURZEL}/ort/<gemeinde>: Tageszeitungen einer Gemeinde
 - ${WURZEL}/zeitung/<id>: eine Tageszeitung mit allen Gemeinden
 - ${WURZEL}/schuelerzeitungen/<id>: eine Schülerzeitung
+- ${WURZEL}/schuelerzeitungen/liste/<bundesland>: alle Schülerzeitungen eines Bundeslands
 - [Info](${WURZEL}/info): Definitionen, Methode, Quellen
 `);
 console.log(adressen.length, 'Seiten');

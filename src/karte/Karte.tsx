@@ -8,7 +8,37 @@ import { stil, type Kartenbild } from './stil';
 import { DEUTSCHLAND, type Kartensteuerung, type Rand, type Treffer, type Ziel } from './ziel';
 
 setWorkerUrl(workerUrl);
-addProtocol('pmtiles', new Protocol().tile);
+
+// Waits, but not longer than until the connection is back or the answer is no longer needed.
+const pause = (ms: number, signal: AbortSignal) => new Promise<void>((weiter) => {
+  const fertig = () => { clearTimeout(uhr); removeEventListener('online', fertig); signal.removeEventListener('abort', fertig); weiter(); };
+  const uhr = setTimeout(fertig, ms);
+  addEventListener('online', fertig);
+  signal.addEventListener('abort', fertig);
+});
+
+// A failed request is repeated for as long as the map needs it, so the map completes itself. The first
+// failure stays quiet; `gestoert` holds the ones that keep failing.
+const kacheln = new Protocol();
+const gestoert = new Set<string>();
+let melde: (fehler: boolean) => void = () => {};
+addProtocol('pmtiles', async (frage, abbruch) => {
+  try {
+    for (let ms = 1000; ; ms = Math.min(2 * ms, 30000)) {
+      try { return await kacheln.tile(frage, abbruch); } catch (e) {
+        abbruch.signal.throwIfAborted();
+        if (ms > 1000) { gestoert.add(frage.url); melde(true); }
+        console.warn(frage.url, e);
+        // Forget the file, the library would keep the failed answer.
+        for (const datei of [...kacheln.tiles.keys()]) if (frage.url.includes(datei)) kacheln.tiles.delete(datei);
+        await pause(ms, abbruch.signal);
+        abbruch.signal.throwIfAborted();
+      }
+    }
+  } finally {
+    if (gestoert.delete(frage.url) && !gestoert.size) melde(false);
+  }
+});
 
 type Props = {
   bild: Kartenbild;
@@ -63,6 +93,7 @@ export function Karte(props: Props) {
         pitchWithRotate: false,
         touchPitch: false,
         attributionControl: false,
+        locale: { 'Map.Title': 'Karte', 'AttributionControl.ToggleAttribution': 'Quellen der Karte' },
         fadeDuration: 120,
       });
     } catch {
@@ -80,17 +111,7 @@ export function Karte(props: Props) {
       const farben = id.match(/#[0-9a-f]{6}/g);
       if (id.startsWith('m#') && farben) m.addImage(id, streifen(farben), { pixelRatio: 2 });
     });
-    let gestoert = false;
-    m.on('error', (e) => {
-      console.error(e.error);
-      // Anything else is a mistake in the style.
-      if (/^(layers|sources)\b/.test(e.error.message)) return;
-      gestoert = true;
-      ruf.current.onFehler('laden');
-    });
-    m.on('sourcedata', (e) => {
-      if (gestoert && e.tile && (e.sourceId === 'gebiete' || e.sourceId === 'basis')) { gestoert = false; ruf.current.onFehler(null); }
-    });
+    melde = (fehler) => ruf.current.onFehler(fehler ? 'laden' : null);
     // undefined: the map is not ready to say what lies there.
     const treffer = (e: MapMouseEvent): Treffer | null | undefined => {
       const schulen = ruf.current.modus === 'schule';
@@ -121,7 +142,7 @@ export function Karte(props: Props) {
     m.on('mouseout', () => { cancelAnimationFrame(bild_); ruf.current.onZeigen(null, 0, 0); });
     m.on('movestart', () => ruf.current.onZeigen(null, 0, 0));
     props.steuerung.current = { zoom: (d) => m.easeTo({ zoom: m.getZoom() + d, duration: ruhig() ? 0 : 220 }) };
-    return () => { cancelAnimationFrame(bild_); m.remove(); setKarte(null); ruf.current.steuerung.current = null; };
+    return () => { melde = () => {}; cancelAnimationFrame(bild_); m.remove(); setKarte(null); ruf.current.steuerung.current = null; };
     // The map is created once; later changes go through the effects below.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);

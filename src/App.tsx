@@ -3,7 +3,7 @@ import { ladeOrte, ladeSchulzeitungen, ladeZeitungen, ort, zahl } from './daten'
 import { belege, lokaleZeitungen, schulbild, zeitungsbild, type Faerbung } from './karte/bild';
 import { flaeche, STAND_FARBE, stufe } from './karte/farben';
 import { DEUTSCHLAND, type Kartensteuerung, type Treffer, type Ziel } from './karte/ziel';
-import { gehe, gemerkt, lies, merke, useStelle } from './router';
+import { gehe, gemerkt, lies, merke, useStelle, vorWechsel } from './router';
 import { jeSchule, OHNE_NAMEN, STAENDE, STAND_TEXT } from './schulen';
 import { Info } from './seiten/Info';
 import { SchulListe, ZeitungsListe } from './seiten/Listen';
@@ -86,7 +86,6 @@ export function App() {
 
   const titel = fehlt || route.seite === 'unbekannt' ? TITEL.unbekannt
     : route.seite === 'karte' ? (schulen ? TITEL.schulen : TITEL.start)
-    : route.seite === 'liste' ? (schulen ? TITEL.schulliste : TITEL.liste)
     : route.seite === 'info' || route.seite === 'impressum' || route.seite === 'datenschutz' ? TITEL[route.seite]
     : zeitung >= 0 ? TITEL.zeitung(zd!.zeitungen[zeitung]!.name)
     : gruppe ? TITEL.gruppe(gruppe.name)
@@ -172,7 +171,7 @@ export function App() {
       </header>
       <main>
         {mitKarte.current && (
-          <div className="kartenteil" inert={seite}>
+          <div className="kartenteil" inert={seite} data-tafel={tafel || undefined}>
             <Auffang fehler={<Meldung neu>Die Karte ließ sich nicht laden. Prüfe die Verbindung.</Meldung>}>
               <Suspense fallback={null}>
                 <Karte bild={bild} dunkel={dunkel} modus={schulen ? 'schule' : 'ort'} ziel={ziel} rand={rand} onKlick={klick} onZeigen={zeigen} onFehler={setKFehler} steuerung={steuerung} />
@@ -255,8 +254,12 @@ function Seite({ children }: { children: React.ReactNode }) {
   const uhr = useRef(0);
   const da = !!children && (!Array.isArray(children) || children.some(Boolean));
   useLayoutEffect(() => { if (da) el.current!.scrollTop = gemerkt().oben ?? 0; }, [da]);
-  useEffect(() => () => clearTimeout(uhr.current), []);
-  return <div className="seite" ref={el} onScroll={() => { clearTimeout(uhr.current); uhr.current = window.setTimeout(() => merke({ oben: el.current!.scrollTop }), 120); }}>{children}</div>;
+  const halteFest = () => merke({ oben: el.current!.scrollTop });
+  useEffect(() => {
+    vorWechsel(halteFest);
+    return () => { vorWechsel(null); clearTimeout(uhr.current); };
+  }, []);
+  return <div className="seite" ref={el} onScroll={() => { clearTimeout(uhr.current); uhr.current = window.setTimeout(halteFest, 120); }}>{children}</div>;
 }
 
 function inhaltVon(t: Treffer, zd: Zeitungsdaten | null, od: Ortsdaten | null, sd: Schuldaten | null, bel: ReturnType<typeof belege> | null, punkte: ReturnType<typeof jeSchule> | null) {

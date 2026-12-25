@@ -38,6 +38,8 @@ export const LAENDER: Record<string, string> = {
   NI: 'Niedersachsen', NW: 'Nordrhein-Westfalen', RP: 'Rheinland-Pfalz', SL: 'Saarland', SN: 'Sachsen', ST: 'Sachsen-Anhalt', SH: 'Schleswig-Holstein', TH: 'Thüringen',
 };
 
+export const landSlug = (land: string) => LAENDER[land]!.toLowerCase().replace('ü', 'ue');
+
 const nf = new Intl.NumberFormat('de-DE');
 export const zahl = (n: number) => nf.format(n);
 

@@ -1,4 +1,4 @@
-import { useDeferredValue, useEffect, useId, useMemo, useRef, useState } from 'react';
+import { useDeferredValue, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { gehe } from '../router';
 import { index, suche, type Fund } from '../suche';
 import type { Ortsdaten, Schuldaten, Zeitungsdaten } from '../typen';
@@ -33,6 +33,20 @@ export function Suchfeld({ zeitungen, orte, schulen, platzhalter, onBenutzt, onO
     feld.current?.blur();
   };
   const zeige = offen && text.trim() !== '';
+  const waehle = (i: number) => {
+    setAktiv(i);
+    document.getElementById(`${id}-${i}`)?.scrollIntoView({ block: 'nearest' });
+  };
+  // The results end at the edge of what is visible, which on a phone is above the keyboard.
+  const treffer = useRef<HTMLUListElement>(null);
+  useLayoutEffect(() => {
+    const v = window.visualViewport;
+    if (!zeige || !v) return;
+    const h = () => { const l = treffer.current!; l.style.maxHeight = `${v.offsetTop + v.height - l.getBoundingClientRect().top - 8}px`; };
+    h();
+    v.addEventListener('resize', h);
+    return () => v.removeEventListener('resize', h);
+  }, [zeige]);
   return (
     <div className="suche" onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setOffen(false); }}>
       <Icon name="suche" />
@@ -42,14 +56,14 @@ export function Suchfeld({ zeitungen, orte, schulen, platzhalter, onBenutzt, onO
         onFocus={() => { setOffen(true); setBenutzt(true); onBenutzt(); }}
         onChange={(e) => { setText(e.target.value); setOffen(true); }}
         onKeyDown={(e) => {
-          if (e.key === 'ArrowDown') { e.preventDefault(); setAktiv((a) => Math.min(a + 1, funde.length - 1)); }
-          else if (e.key === 'ArrowUp') { e.preventDefault(); setAktiv((a) => Math.max(a - 1, 0)); }
+          if (e.key === 'ArrowDown') { e.preventDefault(); waehle(Math.min(aktiv + 1, funde.length - 1)); }
+          else if (e.key === 'ArrowUp') { e.preventDefault(); waehle(Math.max(aktiv - 1, 0)); }
           else if (e.key === 'Enter') nimm(funde[aktiv]);
           else if (e.key === 'Escape') { setText(''); feld.current?.blur(); }
         }}
       />
       {zeige && (
-        <ul id={id} role="listbox" className="funde">
+        <ul id={id} ref={treffer} role="listbox" className="funde">
           {funde.map((f, i) => (
             <li key={f.pfad} id={`${id}-${i}`} role="option" aria-selected={i === aktiv} onPointerMove={(e) => { if (e.movementX || e.movementY) setAktiv(i); }} onMouseDown={(e) => { e.preventDefault(); nimm(f); }}>
               <b>{f.text}</b> <span>{f.zusatz}</span>
