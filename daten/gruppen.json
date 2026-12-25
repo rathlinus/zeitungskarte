@@ -1,0 +1,164 @@
+[
+ {
+  "id": "madsack",
+  "name": "Madsack Mediengruppe",
+  "auch": ["Madsack"],
+  "sitz": "Hannover",
+  "website": "https://www.madsack.de"
+ },
+ {
+  "id": "ippen",
+  "name": "Ippen-Gruppe",
+  "auch": ["Ippen"],
+  "sitz": "München",
+  "website": "https://www.ippen.media"
+ },
+ {
+  "id": "npg",
+  "name": "Neue Pressegesellschaft (NPG)",
+  "auch": ["Neue Pressegesellschaft"],
+  "sitz": "Ulm",
+  "website": "https://neue-pressegesellschaft.de"
+ },
+ {
+  "id": "noz-mhn",
+  "name": "NOZ/mh:n Medien",
+  "sitz": "Osnabrück",
+  "website": "https://noz-mhn.de"
+ },
+ {
+  "id": "medien-union",
+  "name": "Medien Union",
+  "auch": ["Medien Union (Ludwigshafen)"],
+  "sitz": "Ludwigshafen am Rhein"
+ },
+ {
+  "id": "bauer",
+  "name": "Bauer Media Group",
+  "auch": ["Bauer Media Group / Mediengruppe Mitteldeutschland"],
+  "sitz": "Hamburg",
+  "website": "https://mediengruppe-mitteldeutschland.de"
+ },
+ {
+  "id": "mediengruppe-bayern",
+  "name": "Mediengruppe Bayern",
+  "sitz": "Passau",
+  "website": "https://www.mediengruppe-bayern.de"
+ },
+ {
+  "id": "sv-gruppe",
+  "name": "SV Gruppe",
+  "auch": ["SV Gruppe (Schwäbischer Verlag)"],
+  "sitz": "Ravensburg",
+  "website": "https://schwaebisch-media.de"
+ },
+ {
+  "id": "pd-media",
+  "name": "pd media",
+  "auch": ["pd media (bis November 2026 Mediengruppe Pressedruck)", "Mediengruppe Pressedruck"],
+  "sitz": "Augsburg",
+  "website": "https://pd-media.de"
+ },
+ {
+  "id": "funke",
+  "name": "Funke Mediengruppe",
+  "sitz": "Essen",
+  "website": "https://www.funkemedien.de"
+ },
+ {
+  "id": "rheinische-post",
+  "name": "Rheinische Post Mediengruppe",
+  "sitz": "Düsseldorf",
+  "website": "https://www.rheinischepostmediengruppe.de"
+ },
+ {
+  "id": "attenkofer",
+  "name": "Mediengruppe Attenkofer",
+  "sitz": "Straubing",
+  "website": "https://www.mediengruppe-attenkofer.de"
+ },
+ {
+  "id": "vrm",
+  "name": "VRM",
+  "sitz": "Mainz",
+  "website": "https://vrm.de"
+ },
+ {
+  "id": "dumont",
+  "name": "DuMont",
+  "sitz": "Köln",
+  "website": "https://dumont.de"
+ },
+ {
+  "id": "neue-westfaelische",
+  "name": "Zeitungsverlag Neue Westfälische",
+  "sitz": "Bielefeld",
+  "website": "https://www.nw.de"
+ },
+ {
+  "id": "bremer-tageszeitungen",
+  "name": "Bremer Tageszeitungen",
+  "sitz": "Bremen",
+  "website": "https://www.weser-kurier.de"
+ },
+ {
+  "id": "mdv",
+  "name": "Mittelhessische Druck- und Verlagshaus (MDV)",
+  "auch": ["Mittelhessische Druck- und Verlagshaus (MDV), mit der Ippen-Gruppe verbunden"],
+  "sitz": "Gießen",
+  "website": "https://www.giessener-allgemeine.de"
+ },
+ {
+  "id": "lensing",
+  "name": "Lensing Media",
+  "sitz": "Dortmund",
+  "website": "https://www.lensingmedia.de"
+ },
+ {
+  "id": "swmh",
+  "name": "Südwestdeutsche Medienholding (SWMH)",
+  "auch": ["Südwestdeutsche Medienholding (SWMH), Regionalgruppe Hof/Coburg/Suhl"],
+  "sitz": "Stuttgart",
+  "website": "https://www.swmh.de"
+ },
+ {
+  "id": "krause",
+  "name": "Verlegerfamilie Krause",
+  "auch": ["Karl Krause"],
+  "sitz": "Stade und Goslar"
+ },
+ {
+  "id": "pfingsten",
+  "name": "Verlegerfamilie Pfingsten",
+  "auch": ["Verlegerfamilie Pfingsten (Cellesche Zeitung)"],
+  "sitz": "Celle",
+  "website": "https://www.cellesche-zeitung.de"
+ },
+ {
+  "id": "berliner-verlag",
+  "name": "Berliner Verlag",
+  "auch": ["Berliner Verlag / Holger Friedrich"],
+  "sitz": "Berlin",
+  "website": "https://www.berliner-zeitung.de"
+ },
+ {
+  "id": "bg-medien",
+  "name": "B&G Medien",
+  "auch": ["B&G Medien (Bruns und Giesdorf)"],
+  "sitz": "Minden und Detmold"
+ },
+ {
+  "id": "dvh-medien",
+  "name": "DvH Medien",
+  "auch": ["DvH Medien (Dieter von Holtzbrinck)"],
+  "sitz": "Stuttgart",
+  "website": "https://www.dvhmedien.de"
+ },
+ {
+  "id": "bnn",
+  "name": "Badische Neueste Nachrichten",
+  "auch": ["Badische Neueste Nachrichten Badendruck"],
+  "sitz": "Karlsruhe",
+  "website": "https://www.bnn.de"
+ }
+]
