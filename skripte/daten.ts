@@ -53,8 +53,9 @@ const zeitungen: Zeitung[] = roh.map((z) => {
     id: z.id, name: z.name, kuerzel: z.kuerzel, art: z.art, gehoertZu: z.gehoert_zu, verlag: z.verlag, gruppe: gr.get(z.gruppe)!, sitz: { ort: z.sitz.ort, i: nr.get(z.sitz.ags)! }, website: z.website,
     erscheint: { tage: z.erscheint.tage, text: z.erscheint.text, ...(z.erscheint.nur_epaper?.length ? { nurEpaper: z.erscheint.nur_epaper } : {}) },
     gegruendet: z.gegruendet, geschichte: z.geschichte, format: z.format, mantel: z.mantel?.text,
-    auflage: a ? { verkauft: a.verkauft, epaper: a.epaper, stand: a.stand, quelle: 'IVW', ...(mit.length ? { gemeinsamMit: mit } : {}) }
-      : v?.verkauft && v.stand ? { verkauft: v.verkauft, stand: v.stand, quelle: 'Verlagsangabe' } : undefined,
+    // The IVW reports some papers only together. The publisher's own figure for the single title says more then.
+    auflage: v?.verkauft && v.stand && (!a || mit.length) ? { verkauft: v.verkauft, stand: v.stand, quelle: 'Verlagsangabe' }
+      : a ? { verkauft: a.verkauft, epaper: a.epaper, stand: a.stand, quelle: 'IVW', ...(mit.length ? { gemeinsamMit: mit } : {}) } : undefined,
     ausgaben: z.ausgaben.map((x) => ({
       id: x.id, name: x.name, kern: (x.kern ?? []).map((g) => nr.get(g)!), rand: (x.rand ?? []).map((g) => nr.get(g)!), teile: (x.teile ?? []).map((t): [number, string] => [nr.get(t.gemeinde)!, t.teil ?? '']),
       ...(x.bundesweit ? { bundesweit: true } : {}), ...(x.auflage ? { auflage: x.auflage } : {}), sicherheit: x.sicherheit, notiz: x.notiz,

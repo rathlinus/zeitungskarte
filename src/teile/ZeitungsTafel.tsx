@@ -5,7 +5,12 @@ import type { Ortsdaten, Zeitung, Zeitungsdaten } from '../typen';
 import { Icon } from './Icon';
 import { Verweis } from './Verweis';
 
-const auflage = (z: Zeitung) => (z.auflage ? `${zahl(z.auflage.verkauft)} verkaufte Exemplare` : null);
+const auflage = (z: Zeitung) => {
+  const a = z.auflage;
+  if (!a) return null;
+  const mit = a.gemeinsamMit ?? [];
+  return `${zahl(a.verkauft)} verkaufte Exemplare${mit.length ? ` zusammen mit ${mit.length > 2 ? `${mit.length} weiteren Titeln` : mit.join(' und ')}` : ''}`;
+};
 
 export const Logo = ({ z }: { z: Zeitung }) => (z.logo ? <img className="zlogo" src={z.logo} alt={z.name} loading="lazy" /> : <span className="zname">{z.name}</span>);
 
