@@ -1,0 +1,9 @@
+node_modules
+dist
+mediadaten
+public/daten
+public/karte
+public/logos
+*.log
+.DS_Store
+*.tsbuildinfo

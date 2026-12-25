@@ -1,0 +1,90 @@
+{
+ "id": "alfelder-zeitung",
+ "name": "Alfelder Zeitung",
+ "kuerzel": "AZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "AZ Alfelder Zeitung Dobler GmbH & Co. KG",
+ "gruppe": "Gerstenberg",
+ "sitz": {
+  "ort": "Alfeld (Leine)",
+  "ags": "03254002"
+ },
+ "website": "https://www.alfelder-zeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1852,
+ "geschichte": "Die Zeitung geht auf die 1890 gegründete Neue Volkszeitung zurück und heißt seit 1892 Alfelder Zeitung. 1922 übernahm sie die 1852 gegründete Niedersächsische Volkszeitung, deren Gründungsjahr sie seither führt.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "500",
+   "kern": ["03254002", "03254013", "03254041", "03254042", "03254044", "03254045", "03255008"],
+   "teile": [
+    {
+     "gemeinde": "03254043",
+     "teil": "Banteln, Brüggen, Rheden, Wallenstedt"
+    }
+   ],
+   "auflage": {
+    "verbreitet": 4952,
+    "stand": "2025-Q2",
+    "quelle": "Preisliste Nr. 59, Seite 5"
+   },
+   "beleg": [
+    {
+     "titel": "Alfelder Zeitung Preisliste Nr. 59",
+     "url": "https://www.hildesheimer-allgemeine.de/fileadmin/alfeld/content/documents/vermarktung/AZ_Preisliste_59_2026_2.pdf",
+     "seite": 2,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.alfelder-zeitung.de/",
+     "art": "rubriken"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Zuordnung nach den auf der Karte eingezeichneten Orten. Die Stadt Gronau liegt außerhalb der Fläche, vier ihrer Ortsteile liegen darin."
+  }
+ ],
+ "auflage_verlag": {
+  "verbreitet": 4952,
+  "stand": "2025-Q2",
+  "beleg": "Preisliste Nr. 59, Seite 5"
+ },
+ "mediadaten": [
+  {
+   "titel": "Alfelder Zeitung Preisliste Nr. 59",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.hildesheimer-allgemeine.de/fileadmin/alfeld/content/documents/vermarktung/AZ_Preisliste_59_2026_2.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.alfelder-zeitung.de/impressum.html",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Alfelder_Zeitung",
+   "was": "Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/RND_Redaktionsnetzwerk_Deutschland",
+   "was": "Mantel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Eine Preisliste für 2027 stand am 25. Dezember 2026 noch nicht auf der Website.",
+ "ivw": ["994"]
+}

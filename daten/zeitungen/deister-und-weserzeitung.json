@@ -1,0 +1,85 @@
+{
+ "id": "deister-und-weserzeitung",
+ "name": "Deister- und Weserzeitung",
+ "weitere_namen": ["Dewezet"],
+ "kuerzel": "Dewezet",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "rnd",
+  "text": "Überregionale Seiten vom RedaktionsNetzwerk Deutschland (Madsack)"
+ },
+ "verlag": "Deister- und Weserzeitung Verlagsgesellschaft mbH & Co. KG",
+ "gruppe": "Niemeyer",
+ "sitz": {
+  "ort": "Hameln",
+  "ags": "03252006"
+ },
+ "website": "https://www.dewezet.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1848,
+ "geschichte": "Die Zeitung erschien erstmals 1848 im Verlag C. W. Niemeyer und kommt seit 1884 täglich heraus. Bis 2004 stellte sie auch die überregionalen Seiten selbst her.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "hameln",
+   "name": "Ausgabe Hameln",
+   "belegung": "100408",
+   "kern": ["03252001", "03252004", "03252005", "03252006", "03252007", "03252008", "03255003", "03255016", "03255017", "03255020", "03255031"],
+   "auflage": {
+    "verkauft": 10783,
+    "verbreitet": 11039,
+    "gedruckt": 11654,
+    "stand": "2026-Q3",
+    "quelle": "IVW, 3. Quartal 2026, Montag bis Samstag",
+    "mo_fr": 10255,
+    "sa": 13466
+   },
+   "beleg": [
+    {
+     "titel": "Dewezet Preisliste Nr. 60",
+     "url": "https://static.rndtech.de/share/dewezet/Dewezet_Preisliste_60_2027.pdf",
+     "seite": 5,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet wurde durch Abgleich der Karte mit den Gemeindegrenzen bestimmt. Bad Pyrmont und Lügde haben dieselbe Farbe, dort erscheinen die Pyrmonter Nachrichten (eigener Eintrag). Bad Münder ist der Neuen Deister-Zeitung zugeordnet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 10783,
+  "verbreitet": 11039,
+  "gedruckt": 11654,
+  "stand": "2026-Q3",
+  "beleg": "IVW, 3. Quartal 2026, Montag bis Samstag",
+  "mo_fr": 10255,
+  "sa": 13466
+ },
+ "mediadaten": [
+  {
+   "titel": "Dewezet Preisliste Nr. 60",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://static.rndtech.de/share/dewezet/Dewezet_Preisliste_60_2027.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://de.wikipedia.org/wiki/Deister-_und_Weserzeitung",
+   "was": "Geschichte"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/RND_Redaktionsnetzwerk_Deutschland",
+   "was": "Mantel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "ivw": ["107"],
+ "ivw_notiz": "107 ist die Ausgabe Hameln. Die Hauptausgabe (1872) enthält zusätzlich die Pyrmonter Nachrichten."
+}

@@ -1,0 +1,89 @@
+{
+ "id": "goslarsche-zeitung",
+ "name": "Goslarsche Zeitung",
+ "kuerzel": "GZ",
+ "art": "hauptzeitung",
+ "mantel": {
+  "von": "braunschweiger-zeitung",
+  "text": "Überregionale Seiten von der Braunschweiger Zeitung"
+ },
+ "verlag": "Goslarsche Zeitung Karl Krause GmbH & Co. KG",
+ "gruppe": "Karl Krause",
+ "sitz": {
+  "ort": "Goslar",
+  "ags": "03153017"
+ },
+ "website": "https://www.goslarsche.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1783,
+ "geschichte": "Die Zeitung nennt 1783 als Gründungsjahr, unter dem heutigen Namen erscheint sie seit 1889. Später übernahm sie unter anderem die Harzburger Zeitung und die Braunlager Zeitung.",
+ "format": "470 × 340 mm",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100270",
+   "kern": ["03153002", "03153008", "03153016", "03153017", "03153018", "03153019"],
+   "teile": [
+    {
+     "gemeinde": "03158039",
+     "teil": "Schladen, Gielde"
+    }
+   ],
+   "auflage": {
+    "verkauft": 15226,
+    "verbreitet": 15707,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten Nr. 71, Seite 6"
+   },
+   "beleg": [
+    {
+     "titel": "Goslarsche Zeitung Mediadaten 2027",
+     "url": "https://www.goslarsche.de/Uploads/Mediadaten/GZ-Mediadaten-2027.pdf",
+     "seite": 6,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Seesen liegt außerhalb des eingezeichneten Gebiets. Die Preisliste 2027 nennt keine Lokalausgaben. Clausthal-Zellerfeld und Braunlage sind nur durch den gemeindefreien Harz vom Rest getrennt."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 15226,
+  "verbreitet": 15707,
+  "stand": "2026-Q2",
+  "beleg": "Mediadaten Nr. 71, Seite 6"
+ },
+ "mediadaten": [
+  {
+   "titel": "Goslarsche Zeitung Mediadaten 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.goslarsche.de/Uploads/Mediadaten/GZ-Mediadaten-2027.pdf"
+  },
+  {
+   "titel": "Goslarsche Zeitung Mediadaten Nr. 70b",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.goslarsche.de/Uploads/Mediadaten/GZ-Mediadaten-70b.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.goslarsche.de/Verlag/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Goslarsche_Zeitung",
+   "was": "Geschichte, Mantel"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags"
+  }
+ ],
+ "notiz": "Der Mantel ist nur bei Wikipedia belegt. Wikipedia nennt außerdem Lokalausgaben für Bad Harzburg und Clausthal-Zellerfeld, die in der Preisliste 2027 nicht vorkommen.",
+ "ivw": ["1062"]
+}

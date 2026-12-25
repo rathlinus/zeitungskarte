@@ -1,0 +1,110 @@
+// Files in public/daten, written by skripte/daten.ts and read by the app.
+
+export type Quelle = { url: string; was?: string };
+
+export type Ausgabe = {
+  id: string;
+  name: string;
+  // Municipality indexes (position in orte.json).
+  kern: number[];
+  rand: number[];
+  // Only parts of a municipality belong to the edition: [municipality, part].
+  teile: [number, string][];
+  bundesweit?: boolean;
+  auflage?: { verkauft?: number; verbreitet?: number; gedruckt?: number; stand?: string };
+  sicherheit: 'hoch' | 'mittel' | 'niedrig';
+  notiz?: string;
+  beleg?: { titel: string; url: string; seite?: number };
+};
+
+export type Zeitung = {
+  id: string;
+  name: string;
+  kuerzel?: string;
+  art: 'hauptzeitung' | 'kopfblatt' | 'lokalausgabe' | 'ueberregional' | 'boulevard' | 'wirtschaft' | 'minderheit';
+  gehoertZu?: string;
+  verlag: string;
+  gruppe: string;
+  sitz: { ort: string; i: number };
+  website?: string;
+  erscheint: { tage: string[]; text?: string; nurEpaper?: string[] };
+  gegruendet?: number;
+  geschichte?: string;
+  format?: string;
+  mantel?: string;
+  auflage?: { verkauft: number; epaper?: number; stand: string; quelle: string; gemeinsamMit?: string[] };
+  ausgaben: Ausgabe[];
+  mediadaten: { titel: string; gueltigAb?: string; url: string }[];
+  quellen: Quelle[];
+  notiz?: string;
+  logo?: string;
+  // Palette index, never shared by neighbouring papers.
+  farbe: number;
+  // Where the name stands on the map, and how big.
+  punkt?: [number, number];
+  groesse?: number;
+};
+
+export type Gruppe = { id: string; name: string; sitz?: string; website?: string; farbe: number };
+
+export type Zeitungsdaten = { stand: string; zeitungen: Zeitung[]; gruppen: Gruppe[] };
+
+// Columns instead of objects: about 11,000 municipalities.
+export type Ortsdaten = {
+  name: string[];
+  bez: string[];
+  kreis: number[];
+  ew: number[];
+  lon: number[];
+  lat: number[];
+  plz: string[];
+  slug: string[];
+  kreise: { name: string; bez: string; land: string }[];
+  // Uninhabited area -> municipality whose papers colour it.
+  wie: Record<string, number>;
+};
+
+export type Ort = { i: number; name: string; bez: string; kreis: string; kreisBez: string; land: string; ew: number; lon: number; lat: number; plz: string[]; slug: string };
+
+export type Stand = 'aktiv' | 'ruhend' | 'historisch';
+
+// One line per school paper for map, list and search. Details are in schuelerzeitungen/<land>.json.
+export type SzKurz = {
+  id: string;
+  name: string | null;
+  schule: string;
+  ort: string;
+  land: string;
+  art: string;
+  stand: Stand;
+  // Year of the newest evidence, first known year.
+  bis: number | null;
+  von: number | null;
+  medium: 'print' | 'online' | 'beides' | null;
+  punkt: number;
+};
+
+export type SzDetail = {
+  id: string;
+  frueher?: string[];
+  gegruendet?: number;
+  letzterNachweis?: string;
+  ersterNachweis?: string;
+  aktuellGenannt?: boolean;
+  eingestellt?: boolean;
+  erscheint?: string;
+  preis?: string;
+  auflage?: string;
+  umfang?: string;
+  beschreibung?: string;
+  kontakt?: string;
+  links?: { website?: string; seite?: string; instagram?: string; ausgaben?: string; archiv?: string };
+  auszeichnungen?: { wettbewerb: string; jahr?: number; platz?: string; kategorie?: string; quelle?: string }[];
+  katalog?: { titel: string; url: string }[];
+  quellen: Quelle[];
+  notiz?: string;
+};
+
+export type SzPunkt = { lon: number; lat: number; schule: string; strasse?: string; plz?: string; ort: string; land: string; art: string; website?: string; ungenau?: boolean };
+
+export type Schuldaten = { stand: string; zeitungen: SzKurz[]; punkte: SzPunkt[] };

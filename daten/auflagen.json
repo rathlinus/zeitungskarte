@@ -1,0 +1,92 @@
+{
+ "alfelder-zeitung": {
+  "verkauft": 3803,
+  "epaper": 570,
+  "stand": "2026-Q3",
+  "ivw": ["994"]
+ },
+ "deister-und-weserzeitung": {
+  "verkauft": 10783,
+  "stand": "2026-Q3",
+  "ivw": ["107"]
+ },
+ "die-harke": {
+  "verkauft": 11968,
+  "epaper": 3259,
+  "stand": "2026-Q3",
+  "ivw": ["1236"]
+ },
+ "einbecker-morgenpost": {
+  "verkauft": 5064,
+  "stand": "2026-Q3",
+  "ivw": ["1341"]
+ },
+ "gandersheimer-kreisblatt": {
+  "verkauft": 2188,
+  "epaper": 298,
+  "stand": "2026-Q3",
+  "ivw": ["1065"]
+ },
+ "goslarsche-zeitung": {
+  "verkauft": 14450,
+  "epaper": 2819,
+  "stand": "2026-Q3",
+  "ivw": ["1062"]
+ },
+ "hildesheimer-allgemeine-zeitung": {
+  "verkauft": 21022,
+  "epaper": 4041,
+  "stand": "2026-Q3",
+  "ivw": ["1083"]
+ },
+ "leine-deister-zeitung": {
+  "verkauft": 3219,
+  "epaper": 553,
+  "stand": "2026-Q3",
+  "ivw": ["1072"]
+ },
+ "neue-deister-zeitung": {
+  "verkauft": 4278,
+  "epaper": 1102,
+  "stand": "2026-Q3",
+  "ivw": ["1269"]
+ },
+ "pyrmonter-nachrichten": {
+  "verkauft": 2029,
+  "stand": "2026-Q3",
+  "ivw": ["1661"]
+ },
+ "sarstedter-anzeiger": {
+  "verkauft": 941,
+  "stand": "2026-Q3",
+  "ivw": ["3152"]
+ },
+ "schaumburg-lippische-landes-zeitung": {
+  "verkauft": 1736,
+  "stand": "2026-Q3",
+  "ivw": ["999"]
+ },
+ "schaumburger-nachrichten": {
+  "verkauft": 9031,
+  "epaper": 2252,
+  "stand": "2026-Q3",
+  "ivw": ["1288"]
+ },
+ "schaumburger-zeitung": {
+  "verkauft": 3294,
+  "stand": "2026-Q3",
+  "ivw": ["1258"]
+ },
+ "seesener-beobachter": {
+  "verkauft": 2725,
+  "epaper": 432,
+  "stand": "2026-Q3",
+  "ivw": ["1361"]
+ },
+ "taeglicher-anzeiger-holzminden": {
+  "verkauft": 6166,
+  "epaper": 1167,
+  "stand": "2026-Q3",
+  "ivw": ["1092"]
+ }
+}
