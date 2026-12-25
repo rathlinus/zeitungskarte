@@ -31,7 +31,7 @@ function Ueber() {
       <p>Aufgenommen sind Zeitungen, Magazine und Blogs, die Schülerinnen und Schüler einer Schule machen, von der Grundschule bis zur Berufsschule. Gefunden wurden sie auf den Websites der Schulen, in den Siegerlisten der Schülerzeitungswettbewerbe, in der Zeitschriftendatenbank und in Presseberichten.</p>
       <dl>
         <div><dt>aktiv</dt><dd>Nachweis seit dem Schuljahr 2025/26, oder die Schule nennt die Zeitung heute auf ihrer Website.</dd></div>
-        <div><dt>länger nicht nachgewiesen</dt><dd>Der neueste Nachweis stammt aus den Jahren 2018 bis 2025.</dd></div>
+        <div><dt>länger nicht nachgewiesen</dt><dd>Der neueste Nachweis stammt aus den Jahren 2018 bis 2025 oder hat kein Datum.</dd></div>
         <div><dt>historisch</dt><dd>Der neueste Nachweis ist älter, oder die Zeitung wurde eingestellt.</dd></div>
       </dl>
       <p>Der Name fehlt, wenn die Schule nur eine Schülerzeitungs-AG erwähnt. Namen von Schülerinnen, Schülern und Lehrkräften stehen hier nicht.</p>
@@ -46,7 +46,8 @@ function Ueber() {
         <li>Hintergrundkarte: © <Aussen href="https://www.openstreetmap.org/copyright">OpenStreetMap</Aussen>-Mitwirkende, aufbereitet von <Aussen href="https://protomaps.com">Protomaps</Aussen></li>
         <li>Postleitzahlen: <Aussen href="https://www.openplzapi.org">OpenPLZ</Aussen>, ODbL</li>
         <li>Schulverzeichnis: <Aussen href="https://jedeschule.codefor.de">JedeSchule</Aussen> und die Schulverzeichnisse der Länder</li>
-        <li>Schülerzeitungen in Bibliotheken: <Aussen href="https://zdb-katalog.de">Zeitschriftendatenbank</Aussen></li>
+        <li>Schülerzeitungen in Bibliotheken: <Aussen href="https://zdb-katalog.de">Zeitschriftendatenbank</Aussen> und <Aussen href="https://schularchive.bbf.dipf.de">Schularchive der BBF</Aussen></li>
+        <li>Abgeschaltete Websites von Schulen: <Aussen href="https://web.archive.org">Internet Archive</Aussen> und <Aussen href="https://commoncrawl.org">Common Crawl</Aussen></li>
         <li>Auflagen: <Aussen href="https://www.ivw.de">IVW</Aussen></li>
       </ul>
       <p className="fuss"><Verweis href="/impressum">Impressum</Verweis> <Verweis href="/datenschutz">Datenschutz</Verweis></p>

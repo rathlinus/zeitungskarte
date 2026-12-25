@@ -7,7 +7,7 @@ export const OHNE_NAMEN = 'Schülerzeitung';
 const MEDIUM = { print: 'gedruckt', online: 'online', beides: 'gedruckt und online' } as const;
 
 export const standText = (z: SzKurz): string =>
-  z.stand === 'aktiv' ? 'aktiv' : z.stand === 'ruhend' ? `zuletzt ${z.bis ?? 'ohne Datum'} nachgewiesen` : z.bis ? `historisch, zuletzt ${z.bis}` : 'historisch';
+  z.stand === 'aktiv' ? (z.bis ? 'aktiv' : 'aktiv laut Schulwebsite') : z.stand === 'ruhend' ? (z.bis ? `zuletzt ${z.bis} nachgewiesen` : 'ohne Datum belegt') : z.bis ? `historisch, zuletzt ${z.bis}` : 'historisch';
 
 const Fakt = ({ was, children }: { was: string; children: React.ReactNode }) => (children ? <div><dt>{was}</dt><dd>{children}</dd></div> : null);
 const Aussen = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} target="_blank" rel="noreferrer">{children}</a>;
