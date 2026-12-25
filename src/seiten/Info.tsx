@@ -29,8 +29,8 @@ function Ueber({ zahlen }: { zahlen: Zahlen | null }) {
       <h2>Schülerzeitungen</h2>
       <p>Aufgenommen sind Zeitungen, Magazine und Blogs, die Schülerinnen und Schüler einer Schule machen, von der Grundschule bis zur Berufsschule. Gefunden wurden sie auf den Websites der Schulen, in den Siegerlisten der Schülerzeitungswettbewerbe, in der Zeitschriftendatenbank, in der Wikipedia und in Presseberichten.</p>
       <dl>
-        <div><dt>{STAND_TEXT.aktiv}</dt><dd>Nachweis seit dem Schuljahr 2025/26, oder die Schule nennt die Zeitung heute auf ihrer Website.</dd></div>
-        <div><dt>{STAND_TEXT.ruhend}</dt><dd>Der neueste Nachweis stammt aus den Jahren 2018 bis 2025 oder hat kein Datum.</dd></div>
+        <div><dt>{STAND_TEXT.aktiv}</dt><dd>Es gibt einen Nachweis seit dem Schuljahr 2025/26. Oder die Schule stellt die Zeitung heute auf ihrer Website vor, und dort steht kein älteres Datum.</dd></div>
+        <div><dt>{STAND_TEXT.ruhend}</dt><dd>Der neueste Nachweis stammt aus den Jahren 2018 bis 2025 oder hat kein Datum. Das gilt auch, wenn die Zeitung noch auf der Schulwebsite steht, die neueste Ausgabe dort aber älter ist.</dd></div>
         <div><dt>{STAND_TEXT.historisch}</dt><dd>Der neueste Nachweis ist älter, oder die Zeitung wurde eingestellt.</dd></div>
       </dl>
       <p>Der Name fehlt, wenn die Schule nur eine Schülerzeitungs-AG erwähnt. Namen von Schülerinnen, Schülern und Lehrkräften stehen hier nicht.</p>
@@ -66,7 +66,7 @@ const Datenschutz = () => (
   <article className="text">
     <h1>Datenschutz</h1>
     <p>Diese Website setzt keine Cookies, zählt keine Besuche und lädt nichts von fremden Servern. Auch Karte und Schriften kommen vom eigenen Server.</p>
-    <p>Beim Aufruf speichert der Webserver für kurze Zeit die üblichen Protokolldaten: IP-Adresse, Zeitpunkt, aufgerufene Adresse und Browserkennung. Sie dienen nur dem Betrieb und der Abwehr von Angriffen (Art. 6 Abs. 1 Buchst. f DSGVO).</p>
+    <p>Beim Aufruf speichert der Webserver für 90 Tage die üblichen Protokolldaten: IP-Adresse, Zeitpunkt, aufgerufene Adresse und Browserkennung. Sie dienen nur dem Betrieb und der Abwehr von Angriffen (Art. 6 Abs. 1 Buchst. f DSGVO).</p>
     <p>Wenn du zwischen hellem und dunklem Farbschema wechselst, merkt sich dein Browser die Wahl. Sie wird nicht übertragen.</p>
     <p>Einträge zu Schülerzeitungen nennen die Zeitung und die Schule, keine Personen. Wer einen Eintrag ändern oder entfernen lassen möchte, schreibt an <a href="mailto:info@linusrath.de">info@linusrath.de</a>.</p>
     <p>Verantwortlich: Linus Rath, <Verweis href="/impressum">Impressum</Verweis>. Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und Widerspruch und kannst dich bei einer Datenschutzaufsichtsbehörde beschweren.</p>
