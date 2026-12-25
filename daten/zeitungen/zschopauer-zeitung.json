@@ -1,0 +1,130 @@
+{
+ "id": "zschopauer-zeitung",
+ "name": "Zschopauer Zeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "freie-presse",
+ "mantel": {
+  "von": "freie-presse",
+  "text": "Überregionale Seiten der Freien Presse aus Chemnitz"
+ },
+ "verlag": "Chemnitzer Verlag und Druck GmbH & Co. KG",
+ "gruppe": "Medien Union (Ludwigshafen)",
+ "sitz": {
+  "ort": "Zschopau",
+  "ags": "14521690"
+ },
+ "website": "https://www.freiepresse.de/erzgebirge/zschopau",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Freien Presse für Zschopau und Umgebung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Zschopauer Zeitung",
+   "belegung": "635",
+   "kern": ["14521010", "14521090", "14521150", "14521200", "14521220", "14521240", "14521270", "14521670", "14521690"],
+   "auflage": {
+    "verkauft": 4529,
+    "stand": "2026-Q3",
+    "quelle": "Mediadaten Nr. 44, Ausgabenübersicht 2027, Seite 1; darin 1.330 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Freie Presse Karte und Titelseiten",
+     "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2026/Karte_und_Mockup_Freie_Presse.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Freie Presse Mediadaten Nr. 41",
+     "url": "https://www.freiepresse.de/FILES/ANZEIGEN/FreiePresseMediadaten_Nr41_01012024.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.freiepresse.de/erzgebirge/zschopau",
+     "art": "web"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die vereinfachte Karte des Verlags zeigt Drebach und Teile von Wolkenstein bei Annaberg. Eine Verbreitungstabelle auf Basis der IVW-Zahlen von 2024 nennt Drebach unter den drei stärksten Gemeinden der Zschopauer Ausgabe. Über Wolkenstein berichtet die Website überwiegend im Teil Zschopau, teils auch im Teil Marienberg."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4529,
+  "stand": "2026-Q3",
+  "beleg": "Mediadaten Nr. 44, Ausgabenübersicht 2027, Seite 1; darin 1.330 E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nr. 44, Ausgabenübersicht 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/Freie_Presse_Ausgaben_Auflagen_IVWIII_26_2027_Website_NLM.pdf"
+  },
+  {
+   "titel": "Mediadaten Nr. 44, Orts- und Grundpreise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/FP_Orts-und_Grundpreise_2027_Website_NLM.pdf"
+  },
+  {
+   "titel": "Mediadaten Nr. 44, Beilagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/FP_Beilagen_2027_Website_NLM_NEU.pdf"
+  },
+  {
+   "titel": "Mediadaten Freie Presse 2027 (Webseite)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/mediadaten/freie-presse/2027/"
+  },
+  {
+   "titel": "Karte der Lokalausgaben",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2026/Karte_und_Mockup_Freie_Presse.png"
+  },
+  {
+   "titel": "Mediadaten Nr. 41",
+   "gueltig_ab": "2024-01-01",
+   "url": "https://www.freiepresse.de/FILES/ANZEIGEN/FreiePresseMediadaten_Nr41_01012024.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.freiepresse.de/verlag/zschopauer-zeitung-artikel11411469",
+   "was": "Name der Lokalausgabe, Lokalredaktion"
+  },
+  {
+   "url": "https://www.freiepresse.de/erzgebirge/zschopau",
+   "was": "Lokalteil der Website: welche Orte die Redaktion betreut (Stand Dezember 2026)"
+  },
+  {
+   "url": "https://www.freiepresse.de/sitemaps/articles_last2months.xml",
+   "was": "Zuordnung der Orte zu den Lokalteilen"
+  },
+  {
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/Freie_Presse_Ausgaben_Auflagen_IVWIII_26_2027_Website_NLM.pdf",
+   "was": "Ausgabe, Belegungsnummer und Auflage"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  },
+  {
+   "url": "https://www.freiepresse.de/impressum",
+   "was": "Verlag und Herausgeber"
+  },
+  {
+   "url": "https://web.archive.org/web/20250324005736/https://pryntad.com/de/zeitungen/freie-presse-zschopau",
+   "was": "Gemeinden mit den meisten Exemplaren, berechnet auf Basis IVW 2. Quartal 2024 (Archivkopie)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Freie_Presse",
+   "was": "Format"
+  }
+ ],
+ "notiz": "Gründungsjahr der Lokalausgabe nicht gefunden.",
+ "ivw": ["2745"],
+ "ivw_notiz": "Die IVW weist die Ausgabe als „Freie Presse Zschopau“ mit 3.963 verkauften Exemplaren aus. Die Zahl des Verlags ist höher, weil er die E-Paper-Abos aller Ausgaben anteilig auf die Lokalausgaben verteilt."
+}

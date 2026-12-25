@@ -1,0 +1,175 @@
+{
+ "id": "kreiszeitung-syke",
+ "name": "Kreiszeitung",
+ "weitere_namen": ["Kreiszeitung Syke", "Syker Zeitung"],
+ "art": "hauptzeitung",
+ "verlag": "Kreiszeitung Verlagsgesellschaft mbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Syke",
+  "ags": "03251041"
+ },
+ "website": "https://www.kreiszeitung.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1859,
+ "geschichte": "Die Zeitung geht auf ein 1859 in der Grafschaft Hoya gegründetes Blatt und die Syker Zeitung zurück. Seit 1952 erschien sie als Kreiszeitung für die Grafschaft Hoya, in den 1970er Jahren kamen die Blätter in Verden, Achim, Diepholz und Sulingen dazu.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "nord",
+   "name": "Kreiszeitung Nord",
+   "belegung": "4S1011",
+   "kern": ["03251037", "03251041", "03251047"],
+   "auflage": {
+    "verbreitet": 22572,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten 2027, Seite 12. Darin sind die 16.839 E-Paper aller Ausgaben enthalten."
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Tageszeitungen 2027",
+     "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Tageszeitungen 2027",
+     "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf",
+     "seite": 12,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte stimmt mit den Gemeindegrenzen überein."
+  },
+  {
+   "id": "bassum",
+   "name": "Kreiszeitung Bassum",
+   "belegung": "4S1014",
+   "kern": ["03251007", "03251042"],
+   "auflage": {
+    "verbreitet": 19909,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten 2027, Seite 12. Darin sind die 16.839 E-Paper aller Ausgaben enthalten."
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Tageszeitungen 2027",
+     "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Tageszeitungen 2027",
+     "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf",
+     "seite": 12,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte stimmt mit den Gemeindegrenzen überein."
+  },
+  {
+   "id": "harpstedt",
+   "name": "Kreiszeitung Harpstedt",
+   "belegung": "4S1015",
+   "kern": ["03458001", "03458002", "03458004", "03458006", "03458008", "03458011", "03458012", "03458015"],
+   "auflage": {
+    "verbreitet": 17394,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten 2027, Seite 13. Darin sind die 16.839 E-Paper aller Ausgaben enthalten."
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Tageszeitungen 2027",
+     "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Tageszeitungen 2027",
+     "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf",
+     "seite": 13,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte stimmt mit den Gemeindegrenzen überein."
+  },
+  {
+   "id": "ost",
+   "name": "Kreiszeitung Ost",
+   "belegung": "4S1013",
+   "kern": ["03251002", "03251026", "03251033", "03251049", "03256003", "03256007", "03256008", "03256009", "03256010", "03256011", "03256013", "03256014", "03256015", "03256028", "03256035"],
+   "auflage": {
+    "verbreitet": 20469,
+    "stand": "2026-Q2",
+    "quelle": "Mediadaten 2027, Seite 13. Darin sind die 16.839 E-Paper aller Ausgaben enthalten."
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten Tageszeitungen 2027",
+     "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf",
+     "seite": 7,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten Tageszeitungen 2027",
+     "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf",
+     "seite": 13,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Die Karte stimmt mit den Gemeindegrenzen überein. Die Liste nennt Bruchhausen-Vilsen, Hoya und Eystrup, die Karte schließt auch Haßbergen ein."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 30140,
+  "verbreitet": 30308,
+  "gedruckt": 14925,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Kreiszeitung Syke D1, Montag bis Samstag, Ausgabe A mit den E-Papern"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Tageszeitungen 2027, Preisliste Nr. 53",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.mediengruppe-kreiszeitung.de/files/MK/mediadaten/Mediadaten_MK%20Tageszeitungen%202027.pdf"
+  },
+  {
+   "titel": "Mediadaten Tageszeitungen 2026, Preisliste Nr. 52",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://www.mediengruppe-kreiszeitung.de/files/mediadaten/Mediadaten_MK%20Tageszeitungen%202026.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.kreiszeitung.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kreiszeitung",
+   "was": "Geschichte, Kopfblätter, Eigentümer"
+  },
+  {
+   "url": "https://www.mediengruppe-kreiszeitung.de/uberuns",
+   "was": "Verlagsgeschichte"
+  },
+  {
+   "url": "https://epaper.kreiszeitung.de/titles/",
+   "was": "Eigene Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Die Kopfblätter mit eigenem Titel stehen in eigenen Dateien. Laut Wikipedia hat der Verlag in Syke eine eigene Vollredaktion, die auch andere Blätter der Ippen-Gruppe mit überregionalen Seiten beliefert. Ob das 2026 unverändert gilt, ist nicht mit einer neueren Quelle belegt.",
+ "ivw": ["2028"],
+ "ivw_notiz": "Die IVW meldet unter 9536 (Kreiszeitung Gesamt) auch die Kopfblätter und die Rotenburger Kreiszeitung, verkauft 56.484. Die E-Paper der Kopfblätter Achim, Verden, Diepholz und Sulingen stehen nur bei der Ausgabe Syke."
+}

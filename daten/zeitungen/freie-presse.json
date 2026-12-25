@@ -1,0 +1,131 @@
+{
+ "id": "freie-presse",
+ "name": "Freie Presse",
+ "kuerzel": "FP",
+ "art": "hauptzeitung",
+ "verlag": "Chemnitzer Verlag und Druck GmbH & Co. KG",
+ "gruppe": "Medien Union (Ludwigshafen)",
+ "sitz": {
+  "ort": "Chemnitz",
+  "ags": "14511000"
+ },
+ "website": "https://www.freiepresse.de/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1946,
+ "geschichte": "Erschien zuerst am 20. Mai 1946 in Zwickau als Zeitung der SED. Am 1. Januar 1963 wurde sie mit der Chemnitzer „Volksstimme“ zur Bezirkszeitung für den Bezirk Karl-Marx-Stadt zusammengelegt. Seit 1990 gehört sie zur Medien Union aus Ludwigshafen.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "600",
+   "kern": ["14511000", "14521010", "14521020", "14521035", "14521040", "14521060", "14521080", "14521090", "14521110", "14521120", "14521130", "14521140", "14521150", "14521160", "14521170", "14521180", "14521200", "14521210", "14521220", "14521230", "14521240", "14521250", "14521260", "14521270", "14521280", "14521290", "14521310", "14521320", "14521330", "14521340", "14521355", "14521370", "14521380", "14521390", "14521400", "14521410", "14521420", "14521430", "14521440", "14521450", "14521460", "14521495", "14521500", "14521510", "14521520", "14521530", "14521540", "14521550", "14521560", "14521570", "14521590", "14521600", "14521610", "14521620", "14521630", "14521640", "14521670", "14521690", "14521700", "14521710", "14522010", "14522020", "14522035", "14522050", "14522060", "14522070", "14522090", "14522110", "14522120", "14522140", "14522150", "14522170", "14522180", "14522190", "14522200", "14522210", "14522230", "14522240", "14522250", "14522260", "14522280", "14522290", "14522300", "14522320", "14522330", "14522340", "14522350", "14522360", "14522380", "14522390", "14522400", "14522420", "14522430", "14522440", "14522460", "14522470", "14522480", "14522490", "14522500", "14522520", "14522530", "14522540", "14522550", "14522570", "14522580", "14522590", "14522600", "14523010", "14523020", "14523030", "14523040", "14523050", "14523060", "14523080", "14523090", "14523100", "14523120", "14523130", "14523150", "14523160", "14523170", "14523190", "14523200", "14523230", "14523245", "14523260", "14523270", "14523280", "14523290", "14523300", "14523310", "14523320", "14523330", "14523340", "14523360", "14523365", "14523370", "14523380", "14523410", "14523420", "14523430", "14523440", "14523450", "14523460", "14524010", "14524020", "14524030", "14524040", "14524050", "14524060", "14524070", "14524080", "14524090", "14524100", "14524110", "14524120", "14524130", "14524140", "14524150", "14524160", "14524170", "14524180", "14524190", "14524200", "14524210", "14524220", "14524230", "14524240", "14524250", "14524260", "14524270", "14524280", "14524290", "14524300", "14524310", "14524320", "14524330"],
+   "teile": [
+    {
+     "gemeinde": "14522510",
+     "teil": "Roßwein, Otzdorf, Grunau, Littdorf, Hohenlauft, Goldborn"
+    }
+   ],
+   "auflage": {
+    "verkauft": 158830,
+    "stand": "2026-Q3",
+    "quelle": "Mediadaten Nr. 44, Ausgabenübersicht 2027, Seite 1; darin 49.793 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Freie Presse Karte und Titelseiten",
+     "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2026/Karte_und_Mockup_Freie_Presse.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Freie Presse Mediadaten Nr. 41",
+     "url": "https://www.freiepresse.de/FILES/ANZEIGEN/FreiePresseMediadaten_Nr41_01012024.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "titel": "Freie Presse Ausgaben und Auflagen 2027",
+     "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/Freie_Presse_Ausgaben_Auflagen_IVWIII_26_2027_Website_NLM.pdf",
+     "seite": 1,
+     "art": "liste"
+    }
+   ],
+   "sicherheit": "hoch",
+   "notiz": "Das Gebiet ist die Summe der 19 Lokalausgaben, die alle einen eigenen Namen und einen eigenen Eintrag haben. Der Norden Mittelsachsens um Döbeln und Leisnig gehört laut Karte des Verlags nicht dazu. Bei Roßwein schneidet die Grenze auf der Karte das Stadtgebiet."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 158830,
+  "stand": "2026-Q3",
+  "beleg": "Mediadaten Nr. 44, Ausgabenübersicht 2027, Seite 1; darin 49.793 E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nr. 44, Ausgabenübersicht 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/Freie_Presse_Ausgaben_Auflagen_IVWIII_26_2027_Website_NLM.pdf"
+  },
+  {
+   "titel": "Mediadaten Nr. 44, Orts- und Grundpreise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/FP_Orts-und_Grundpreise_2027_Website_NLM.pdf"
+  },
+  {
+   "titel": "Mediadaten Nr. 44, Beilagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/FP_Beilagen_2027_Website_NLM_NEU.pdf"
+  },
+  {
+   "titel": "Mediadaten Freie Presse 2027 (Webseite)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/mediadaten/freie-presse/2027/"
+  },
+  {
+   "titel": "Karte der Lokalausgaben",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2026/Karte_und_Mockup_Freie_Presse.png"
+  },
+  {
+   "titel": "Mediadaten Nr. 41",
+   "gueltig_ab": "2024-01-01",
+   "url": "https://www.freiepresse.de/FILES/ANZEIGEN/FreiePresseMediadaten_Nr41_01012024.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.freiepresse.de/impressum",
+   "was": "Verlag und Herausgeber"
+  },
+  {
+   "url": "https://www.freiepresse-mediengruppe.de/ueber-uns",
+   "was": "Gründung 1946, Zusammenlegung 1963, Medien Union 1990"
+  },
+  {
+   "url": "https://germany.mom-gmr.org/de/media/print/outlet/freie-presse-115715/",
+   "was": "Eigentümer, Herkunft als SED-Zeitung"
+  },
+  {
+   "url": "https://chemnitzer-geschichtsverein.de/freie-presse/",
+   "was": "Zusammenlegung mit der Volksstimme 1963"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Freie_Presse",
+   "was": "Erstausgabe und Format"
+  },
+  {
+   "url": "https://www.freiepresse.de/verlag/verlag-vor-ort",
+   "was": "Liste der Lokalredaktionen"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  }
+ ],
+ "notiz": "Die Mediadaten bieten außerdem Regionalausgaben an, die mehrere Lokalausgaben bündeln: 620 Region Zwickau (621 bis 624), 630 Region Erzgebirge (631 bis 636), 640 Region Vogtland (641 bis 644) und 650 Region Mittelsachsen (651 bis 654).",
+ "ivw": ["2730"],
+ "ivw_notiz": "Gesamtausgabe. Die 19 Lokalausgaben haben eigene IVW-Nummern und stehen bei den einzelnen Titeln."
+}

@@ -1,4 +1,4 @@
-import { belege, istLokal, lokaleZeitungen } from '../src/karte/bild';
+import { belege, einheit, istLokal, lokaleTitel, lokaleZeitungen } from '../src/karte/bild';
 import type { Ortsdaten, Zeitung } from '../src/typen';
 
 const FARBEN = 10;
@@ -12,7 +12,7 @@ export function faerbe(zeitungen: Zeitung[], orte: Ortsdaten, nachbarn: number[]
   lokal.forEach((l, i) => { verbinde(l, l); for (const n of nachbarn[i]!) verbinde(l, lokal[n]!); });
   const farbe = zeitungen.map(() => -1);
   const benutzt = Array<number>(FARBEN).fill(0);
-  const offen = new Set(zeitungen.flatMap((z, i) => (istLokal(z) ? [i] : [])));
+  const offen = new Set(zeitungen.flatMap((z, i) => (istLokal(z) && einheit(d)[i] === i ? [i] : [])));
   while (offen.size) {
     let best = -1, wert = -1;
     for (const i of offen) {
@@ -25,17 +25,18 @@ export function faerbe(zeitungen: Zeitung[], orte: Ortsdaten, nachbarn: number[]
     benutzt[frei[0]!]!++;
     offen.delete(best);
   }
-  zeitungen.forEach((z, i) => { z.farbe = Math.max(0, farbe[i]!); });
+  zeitungen.forEach((z, i) => { z.farbe = Math.max(0, farbe[einheit(d)[i]!]!); });
 }
 
 // Puts each paper's name where its area is widest.
 export function punkte(zeitungen: Zeitung[], orte: Ortsdaten, nachbarn: number[][]) {
   const d = { stand: '', gruppen: [], zeitungen };
-  const erste = belege(d, orte).map((b) => lokaleZeitungen(b, d)[0] ?? -1);
+  const bel = belege(d, orte);
+  const erste = bel.map((b) => lokaleZeitungen(b, d)[0] ?? -1);
+  const titel = bel.map((b) => lokaleTitel(b, d)[0] ?? -1);
   zeitungen.forEach((z, zi) => {
     if (!istLokal(z)) return;
-    const eigene = erste.flatMap((e, i) => (e === zi ? [i] : []));
-    const alle = eigene.length ? eigene : [];
+    const alle = (einheit(d)[zi] === zi ? erste : titel).flatMap((e, i) => (e === zi ? [i] : []));
     if (!alle.length) return;
     const drin = new Set(alle);
     const grenze = new Set(alle.flatMap((i) => nachbarn[i]!.filter((n) => !drin.has(n))));

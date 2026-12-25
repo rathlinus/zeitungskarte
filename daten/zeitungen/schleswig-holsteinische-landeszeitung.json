@@ -1,0 +1,98 @@
+{
+ "id": "schleswig-holsteinische-landeszeitung",
+ "name": "Schleswig-Holsteinische Landeszeitung",
+ "kuerzel": "LAZ",
+ "art": "kopfblatt",
+ "gehoert_zu": "flensburger-tageblatt",
+ "mantel": {
+  "von": "neue-osnabruecker-zeitung",
+  "text": "Überregionale Seiten aus der gemeinsamen Zentralredaktion von NOZ und sh:z in Osnabrück"
+ },
+ "verlag": "Schleswig-Holsteinischer Zeitungsverlag GmbH & Co. KG",
+ "gruppe": "NOZ/mh:n Medien",
+ "sitz": {
+  "ort": "Rendsburg",
+  "ags": "01058135"
+ },
+ "website": "https://www.shz.de/lokales/landeszeitung/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1807,
+ "geschichte": "Als Gründungsjahr gilt 1807. 1986 brachte der Rendsburger Verleger die Zeitung in den Flensburger Zeitungsverlag ein, daraus entstand der sh:z.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "101018",
+   "kern": ["01058003", "01058010", "01058013", "01058014", "01058015", "01058021", "01058023", "01058024", "01058025", "01058026", "01058027", "01058029", "01058031", "01058034", "01058036", "01058045", "01058046", "01058047", "01058048", "01058049", "01058054", "01058055", "01058056", "01058061", "01058062", "01058065", "01058068", "01058070", "01058071", "01058072", "01058073", "01058075", "01058077", "01058078", "01058085", "01058086", "01058089", "01058097", "01058100", "01058101", "01058113", "01058115", "01058117", "01058118", "01058119", "01058120", "01058122", "01058124", "01058125", "01058129", "01058132", "01058134", "01058135", "01058136", "01058140", "01058146", "01058148", "01058151", "01058154", "01058155", "01058156", "01058158", "01058159", "01058161", "01058164", "01058167", "01058168", "01058172", "01059001", "01059005", "01059024", "01059050", "01059053", "01059058", "01059087", "01059088", "01059188"],
+   "rand": ["01058028", "01058094", "01058171"],
+   "auflage": {
+    "verkauft": 17792,
+    "mo_fr": 17482,
+    "sa": 19218,
+    "stand": "2025-Q2",
+    "quelle": "Mediadaten sh:z 2026, Seite 3 (Verlagsangabe, gedruckt und digital)"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten sh:z 2026",
+     "url": "https://noz-mhn.de/app/uploads/2026/03/26-0265-Mediadaten-shz-2026_WEB-005.pdf",
+     "seite": 3,
+     "art": "karte"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte des Verlags wurde an den Gemeindegrenzen ausgerichtet. Als Randgebiet eingetragen sind Gemeinden, durch die die Grenze auf der Karte verläuft. Zwischen Nortorf und Hohenwestedt überlagern sich die Flächen mit dem Holsteinischen Courier, dort ist die Zuordnung einzelner Gemeinden unsicher (Nortorf, Brammer, Grauel, Hohenwestedt)."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 17792,
+  "mo_fr": 17482,
+  "sa": 19218,
+  "stand": "2025-Q2",
+  "beleg": "Mediadaten sh:z 2026, Seite 3 (Verlagsangabe, gedruckt und digital)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten sh:z 2026, Preisliste Nr. 39",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://noz-mhn.de/app/uploads/2026/03/26-0265-Mediadaten-shz-2026_WEB-005.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://noz-mhn.de/vermarktung/shz-mediadaten/",
+   "was": "Mediadaten, Erscheinungsweise, Gebiet in Stichworten"
+  },
+  {
+   "url": "https://mein.shz.de/epaper",
+   "was": "Erscheint weiter unter diesem Namen (Ausgaben bis 24. Dezember 2026)"
+  },
+  {
+   "url": "https://www.shz.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.newsroom.de/news/aktuelle-meldungen/vermischtes-3/nicht-von-der-stange-wie-nozmhn-zeitung-neu-produziert-975444/",
+   "was": "Mantel aus der Zentralredaktion in Osnabrück"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Schleswig-Holsteinischer_Zeitungsverlag",
+   "was": "Gründungsjahr, Gebiet und Jahr des Beitritts zum Verlag"
+  },
+  {
+   "url": "https://malterer.de/holg/Press.pdf",
+   "was": "Entstehung des sh:z 1986"
+  }
+ ],
+ "ivw": ["2008"],
+ "ivw_notiz": "Die IVW-Zahlen für das 3. Quartal 2026 weisen E-Paper bei den Einzelausgaben nicht aus und sind deshalb viel niedriger als die Verlagsangabe."
+}

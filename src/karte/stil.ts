@@ -9,6 +9,8 @@ export type Kartenbild = {
   flaechen: Flaeche[];
   // Groups of municipalities; a border is drawn wherever two neighbours belong to different groups.
   gebiete: number[][];
+  // Local editions inside an area, separated by a thin line.
+  ausgaben?: number[][];
   namen: FeatureCollection<Point>;
   punkte: FeatureCollection<Point> | null;
   // Municipality that is open in the panel.
@@ -36,7 +38,7 @@ export function stil(b: Kartenbild, dunkel: boolean, wurzel: string): StyleSpeci
   const t = dunkel ? THEMA.dunkel : THEMA.hell;
   const mitMuster = b.flaechen.filter((f) => f.muster && f.muster.length > 1);
   const schulen = b.punkte !== null;
-  const klasse = (feld: 'l' | 'r') => match(feld, b.gebiete.map((gemeinden, i) => ({ gemeinden, wert: i + 1 })), 0);
+  const klasse = (feld: 'l' | 'r', gruppen = b.gebiete) => match(feld, gruppen.map((gemeinden, i) => ({ gemeinden, wert: i + 1 })), 0);
   const linie = (id: string, e: number, minzoom: number, breite: ExpressionSpecification | number, deckkraft: number): LayerSpecification => ({
     id, type: 'line', source: 'gebiete', 'source-layer': 'grenzen', minzoom, filter: ['==', ['get', 'e'], e],
     paint: { 'line-color': t.linie, 'line-width': breite, 'line-opacity': deckkraft }, layout: { 'line-join': 'round' },
@@ -76,6 +78,12 @@ export function stil(b: Kartenbild, dunkel: boolean, wurzel: string): StyleSpeci
     linie('grenze-kreis', 2, 6.2, ['interpolate', ['linear'], ['zoom'], 6.2, 0.3, 12, 1.2], dunkel ? 0.42 : 0.35),
     linie('grenze-land', 1, 4, ['interpolate', ['linear'], ['zoom'], 4, 0.6, 12, 2], dunkel ? 0.6 : 0.5),
   );
+  if (b.ausgaben?.length) {
+    layers.push({
+      id: 'ausgabe', type: 'line', source: 'gebiete', 'source-layer': 'grenzen', minzoom: 6.5, filter: ['!=', klasse('l', b.ausgaben), klasse('r', b.ausgaben)] as FilterSpecification,
+      layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': t.linie, 'line-width': ['interpolate', ['linear'], ['zoom'], 6.5, 0.3, 9, 0.9, 12, 1.4], 'line-opacity': 0.55 },
+    });
+  }
   if (b.gebiete.length) {
     layers.push({
       id: 'gebiet', type: 'line', source: 'gebiete', 'source-layer': 'grenzen', filter: ['!=', klasse('l'), klasse('r')] as FilterSpecification,
@@ -94,11 +102,12 @@ export function stil(b: Kartenbild, dunkel: boolean, wurzel: string): StyleSpeci
     orte('orte-gross', ['all', ['==', ['get', 'kind'], 'locality'], ['>=', ['coalesce', ['get', 'population_rank'], 0], 11]], schulen ? 5 : 6.4, 24, ['interpolate', ['linear'], ['zoom'], 5, 11, 12, 20], HALBFETT),
   );
   if (b.namen.features.length) {
-    layers.push({
-      id: 'zeitungsnamen', type: 'symbol', source: 'namen',
-      layout: { 'text-field': ['get', 't'], 'text-font': FETT, 'text-size': ['interpolate', ['linear'], ['zoom'], 5, ['*', 0.62, ['get', 'g']], 9, ['*', 1.25, ['get', 'g']]], 'text-max-width': 6, 'text-line-height': 1.05, 'text-padding': 3, 'symbol-sort-key': ['get', 'r'] },
+    const namensschild = (id: string, lokal: boolean, minzoom: number): LayerSpecification => ({
+      id, type: 'symbol', source: 'namen', minzoom, filter: ['==', ['get', 'lokal'], lokal],
+      layout: { 'text-field': ['get', 't'], 'text-font': lokal ? HALBFETT : FETT, 'text-size': ['interpolate', ['linear'], ['zoom'], 5, ['*', 0.62, ['get', 'g']], 9, ['*', lokal ? 1.05 : 1.25, ['get', 'g']]], 'text-max-width': 6, 'text-line-height': 1.05, 'text-padding': 3, 'symbol-sort-key': ['get', 'r'] },
       paint: { 'text-color': t.schrift, 'text-halo-color': t.hof, 'text-halo-width': HOF },
     });
+    layers.push(namensschild('ausgabennamen', true, b.ausgaben ? 8.2 : 5), namensschild('zeitungsnamen', false, 4));
   }
   if (schulen) {
     const farbe = ['match', ['get', 's'], 'aktiv', STAND_FARBE.aktiv[dunkel ? 'dunkel' : 'hell'], 'ruhend', STAND_FARBE.ruhend[dunkel ? 'dunkel' : 'hell'], STAND_FARBE.historisch[dunkel ? 'dunkel' : 'hell']] as ExpressionSpecification;

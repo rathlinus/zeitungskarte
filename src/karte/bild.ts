@@ -45,34 +45,54 @@ const gruppiere = <K,>(paare: Iterable<[K, number]>) => {
 
 const LEER: FeatureCollection<Point> = { type: 'FeatureCollection', features: [] };
 
-// Local papers with a regular edition here, one entry per paper.
-export const lokaleZeitungen = (b: Belegung, d: Zeitungsdaten) => {
-  const kern = [...new Set(b.filter((x) => x.wie === 'kern' && istLokal(d.zeitungen[x.z]!)).map((x) => x.z))];
-  return kern.length ? kern : [...new Set(b.filter((x) => x.wie === 'teil' && istLokal(d.zeitungen[x.z]!)).map((x) => x.z))];
+// Local editions without their own masthead ("Chemnitzer Zeitung" of the "Freie Presse") share colour and name with the main paper.
+const einheiten = new WeakMap<Zeitungsdaten, number[]>();
+export const einheit = (d: Zeitungsdaten): number[] => {
+  let e = einheiten.get(d);
+  if (!e) {
+    const nr = new Map(d.zeitungen.map((z, i) => [z.id, i]));
+    e = d.zeitungen.map((z, i) => (z.art === 'lokalausgabe' && z.gehoertZu ? nr.get(z.gehoertZu) ?? i : i));
+    einheiten.set(d, e);
+  }
+  return e;
 };
+
+// Titles with a regular local edition here. Where a paper appears under a title of its own, the main paper is left out.
+export const lokaleTitel = (b: Belegung, d: Zeitungsdaten): number[] => {
+  const mit = (wie: 'kern' | 'teil') => [...new Set(b.filter((x) => x.wie === wie && istLokal(d.zeitungen[x.z]!)).map((x) => x.z))];
+  const kern = mit('kern');
+  const l = kern.length ? kern : mit('teil');
+  const eltern = new Set(l.map((i) => d.zeitungen[i]!.gehoertZu).filter(Boolean));
+  return l.filter((i) => !eltern.has(d.zeitungen[i]!.id));
+};
+
+export const lokaleZeitungen = (b: Belegung, d: Zeitungsdaten): number[] => [...new Set(lokaleTitel(b, d).map((i) => einheit(d)[i]!))];
 
 const namen = (d: Zeitungsdaten, nur?: Set<number>): FeatureCollection<Point> => ({
   type: 'FeatureCollection',
   features: d.zeitungen.flatMap((z, i): Feature<Point>[] => z.punkt && (!nur || nur.has(i))
-    ? [{ type: 'Feature', properties: { t: z.name, g: z.groesse ?? 12, r: -(z.groesse ?? 12) }, geometry: { type: 'Point', coordinates: z.punkt } }] : []),
+    ? [{ type: 'Feature', properties: { t: z.name, g: z.groesse ?? 12, r: -(z.groesse ?? 12), lokal: einheit(d)[i] !== i }, geometry: { type: 'Point', coordinates: z.punkt } }] : []),
 });
 
 export function zeitungsbild(d: Zeitungsdaten, bel: Belegung[], f: Faerbung, dunkel: boolean, wahl: { zeitung?: number; gruppe?: string; ort?: number }): Kartenbild {
   const ort = wahl.ort ?? null;
   if (wahl.zeitung !== undefined) {
     const z = d.zeitungen[wahl.zeitung]!;
-    const familie = [z, ...d.zeitungen.filter((k) => k.gehoertZu === z.id)];
+    const kinder = d.zeitungen.filter((k) => k.gehoertZu === z.id);
+    const inKindern = new Set(kinder.flatMap((k) => k.ausgaben.flatMap((a) => a.kern)));
+    // The own area comes last, so the titles inside it keep their colour.
+    const familie = [...kinder, z];
     const teile = familie.flatMap((k) => k.ausgaben.filter((a) => !a.bundesweit).map((a) => ({ k, a })));
     const flaechen: Flaeche[] = [];
     const schon = new Set<number>();
     for (const { k, a } of teile) {
       const neu = a.kern.filter((i) => !schon.has(i) && schon.add(i));
-      flaechen.push({ gemeinden: neu, farbe: k === z ? flaeche(z.farbe, dunkel) : flaeche(k.farbe, dunkel) });
+      flaechen.push({ gemeinden: neu, farbe: flaeche(k.farbe, dunkel) });
     }
     const schwach = [...new Set(teile.flatMap(({ a }) => [...a.rand, ...a.teile.map((t) => t[0])]))].filter((i) => !schon.has(i));
     const leer = dunkel ? '#222327' : '#ffffff';
     if (schwach.length) flaechen.push({ gemeinden: schwach, farbe: leer, muster: [flaeche(z.farbe, dunkel), leer] });
-    return { flaechen, gebiete: [...teile.map(({ a }) => a.kern), schwach].filter((g) => g.length), namen: LEER, punkte: null, ort, punkt: null };
+    return { flaechen, gebiete: [...teile.map(({ k, a }) => (k === z ? a.kern.filter((i) => !inKindern.has(i)) : a.kern)), schwach].filter((g) => g.length), namen: kinder.length ? namen(d, new Set(d.zeitungen.flatMap((k, i) => (kinder.includes(k) ? [i] : [])))) : LEER, punkte: null, ort, punkt: null };
   }
   if (wahl.gruppe !== undefined) {
     const von = new Set(d.zeitungen.flatMap((z, i) => (z.gruppe === wahl.gruppe ? [i] : [])));
@@ -89,7 +109,8 @@ export function zeitungsbild(d: Zeitungsdaten, bel: Belegung[], f: Faerbung, dun
   const schluessel = lokal.map((l) => (f === 'gruppe' ? [...new Map(l.map((z) => [d.zeitungen[z]!.gruppe, z])).values()] : l));
   const m = gruppiere(schluessel.flatMap((l, i): [string, number][] => (l.length ? [[l.slice(0, 4).map(farbe).join(), i]] : [])));
   const gebiete = gruppiere(schluessel.flatMap((l, i): [string, number][] => (l.length ? [[f === 'gruppe' ? d.zeitungen[l[0]!]!.gruppe : String(l[0]), i]] : [])));
-  return { flaechen: [...m].map(([k, gemeinden]) => { const muster = [...new Set(k.split(','))]; return { gemeinden, farbe: muster[0]!, muster }; }), gebiete: [...gebiete.values()], namen: f === 'zeitung' ? namen(d) : LEER, punkte: null, ort, punkt: null };
+  const ausgaben = f === 'zeitung' ? gruppiere(bel.flatMap((b, i): [number, number][] => { const t = lokaleTitel(b, d); return t.length ? [[t[0]!, i]] : []; })) : new Map<number, number[]>();
+  return { flaechen: [...m].map(([k, gemeinden]) => { const muster = [...new Set(k.split(','))]; return { gemeinden, farbe: muster[0]!, muster }; }), gebiete: [...gebiete.values()], ausgaben: [...ausgaben.values()], namen: f === 'zeitung' ? namen(d) : LEER, punkte: null, ort, punkt: null };
 }
 
 export const schulbild = (d: Schuldaten, sichtbar: number[], punkt: number | null): Kartenbild => {

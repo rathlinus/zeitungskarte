@@ -1,0 +1,97 @@
+{
+ "id": "isenhagener-kreisblatt",
+ "name": "Isenhagener Kreisblatt",
+ "kuerzel": "IK",
+ "art": "kopfblatt",
+ "gehoert_zu": "allgemeine-zeitung-der-lueneburger-heide",
+ "mantel": {
+  "von": "allgemeine-zeitung-der-lueneburger-heide",
+  "text": "Überregionale Seiten von der Allgemeinen Zeitung in Uelzen"
+ },
+ "verlag": "C. Beckers Buchdruckerei GmbH & Co. KG",
+ "gruppe": "Ippen-Gruppe",
+ "sitz": {
+  "ort": "Wittingen",
+  "ags": "03151040"
+ },
+ "website": "https://www.az-online.de/isenhagener-land/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1888,
+ "geschichte": "Die Zeitung erschien ab 1888 als Wittinger Zeitung und trägt seit den 1890er Jahren den Namen Isenhagener Kreisblatt. 1943 ging sie in der Aller-Zeitung auf, später erschien sie wieder in Wittingen.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "100005",
+   "kern": ["03151003", "03151005", "03151007", "03151008", "03151010", "03151011", "03151019", "03151021", "03151024", "03151026", "03151028", "03151029", "03151031", "03151032", "03151033", "03151035", "03151036", "03151038", "03151040"],
+   "auflage": {
+    "verkauft": 4785,
+    "verbreitet": 4959,
+    "gedruckt": 3217,
+    "stand": "2026-Q3",
+    "quelle": "IVW"
+   },
+   "beleg": [
+    {
+     "titel": "Preisliste AZ Gesamt 2026",
+     "url": "https://az-online.de/content/az-online-de/downloads/pdf/Preisliste_AZ_Gesamt_2026_Druck_6.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.az-online.de/isenhagener-land/",
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte ist vereinfacht und nennt Wittingen, Hankensbüttel, Wesendorf und Brome. Das Ortsmenü der Website nennt dieselben Orte. Zugeordnet sind die ganzen Samtgemeinden, die genaue Südgrenze ist nicht belegt. Die Website führt auch Gifhorn, auf der Karte liegt die Stadt außerhalb."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 4785,
+  "verbreitet": 4959,
+  "gedruckt": 3217,
+  "stand": "2026-Q3",
+  "beleg": "IVW 3. Quartal 2026, Isenhagener Kreisblatt Allgemeine Zeitung, Montag bis Samstag"
+ },
+ "mediadaten": [
+  {
+   "titel": "Preisliste Nr. 70, AZ Gesamt",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://az-online.de/content/az-online-de/downloads/pdf/Preisliste_AZ_Gesamt_2026_Druck_6.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.az-online.de/ueber-uns/impressum/",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://epaper.az-online.de/titles/",
+   "was": "Eigene Ausgabe im E-Paper, Dezember 2026"
+  },
+  {
+   "url": "https://nikolaidis-marketing.de/verlag/isenhagener-kreisblatt/",
+   "was": "Gründung 1888 als Wittinger Zeitung, Kreisblatt seit 1896"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/1445155-4",
+   "was": "Erscheinungsverlauf 1898 bis 1943"
+  },
+  {
+   "url": "https://ld.zdb-services.de/resource/2679303-9",
+   "was": "Jahrgangszählung ab 1960"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Erscheint laut IVW im 3. Quartal 2026 montags bis samstags, Auflage"
+  }
+ ],
+ "notiz": "Eine Preisliste für 2027 war im Dezember 2026 noch nicht online. Der Mantel aus Uelzen ist aus der Zugehörigkeit zum selben Verlag erschlossen. Beim Namen Isenhagener Kreisblatt nennt eine Quelle 1896, die ZDB beginnt 1898.",
+ "ivw": ["1324"]
+}

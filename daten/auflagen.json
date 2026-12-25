@@ -1,14 +1,59 @@
 {
+ "achimer-kreisblatt": {
+  "verkauft": 10208,
+  "stand": "2026-Q3",
+  "ivw": ["2039"]
+ },
  "alfelder-zeitung": {
   "verkauft": 3803,
   "epaper": 570,
   "stand": "2026-Q3",
   "ivw": ["994"]
  },
+ "allgemeine-zeitung-der-lueneburger-heide": {
+  "verkauft": 12133,
+  "epaper": 4046,
+  "stand": "2026-Q3",
+  "ivw": ["1304"]
+ },
+ "annaberger-zeitung": {
+  "verkauft": 7669,
+  "epaper": 1595,
+  "stand": "2026-Q3",
+  "ivw": ["2752"]
+ },
+ "auer-zeitung": {
+  "verkauft": 8184,
+  "epaper": 1671,
+  "stand": "2026-Q3",
+  "ivw": ["2754"]
+ },
+ "auerbacher-zeitung": {
+  "verkauft": 6165,
+  "epaper": 1343,
+  "stand": "2026-Q3",
+  "ivw": ["2757"]
+ },
+ "barmstedter-zeitung": {
+  "verkauft": 4054,
+  "stand": "2026-Q3",
+  "ivw": ["9073"]
+ },
+ "chemnitzer-zeitung": {
+  "verkauft": 24472,
+  "epaper": 5770,
+  "stand": "2026-Q3",
+  "ivw": ["2731"]
+ },
  "deister-und-weserzeitung": {
   "verkauft": 10783,
   "stand": "2026-Q3",
   "ivw": ["107"]
+ },
+ "der-insel-bote": {
+  "verkauft": 1234,
+  "stand": "2026-Q3",
+  "ivw": ["2209"]
  },
  "die-harke": {
   "verkauft": 11968,
@@ -16,16 +61,65 @@
   "stand": "2026-Q3",
   "ivw": ["1236"]
  },
+ "diepholzer-kreisblatt": {
+  "verkauft": 7637,
+  "stand": "2026-Q3",
+  "ivw": ["1436"]
+ },
+ "eckernfoerder-zeitung": {
+  "verkauft": 3429,
+  "stand": "2026-Q3",
+  "ivw": ["1044"]
+ },
  "einbecker-morgenpost": {
   "verkauft": 5064,
   "stand": "2026-Q3",
   "ivw": ["1341"]
+ },
+ "elmshorner-nachrichten": {
+  "verkauft": 4054,
+  "stand": "2026-Q3",
+  "ivw": ["9073"]
+ },
+ "flensburger-tageblatt": {
+  "verkauft": 12575,
+  "stand": "2026-Q3",
+  "ivw": ["2258"]
+ },
+ "floehaer-zeitung": {
+  "verkauft": 3877,
+  "epaper": 809,
+  "stand": "2026-Q3",
+  "ivw": ["2733"]
+ },
+ "freiberger-zeitung": {
+  "verkauft": 10119,
+  "epaper": 2531,
+  "stand": "2026-Q3",
+  "ivw": ["2735"]
+ },
+ "freie-presse": {
+  "verkauft": 158830,
+  "epaper": 49793,
+  "stand": "2026-Q3",
+  "ivw": ["2730"]
  },
  "gandersheimer-kreisblatt": {
   "verkauft": 2188,
   "epaper": 298,
   "stand": "2026-Q3",
   "ivw": ["1065"]
+ },
+ "glauchauer-zeitung": {
+  "verkauft": 5142,
+  "epaper": 1071,
+  "stand": "2026-Q3",
+  "ivw": ["2747"]
+ },
+ "glueckstaedter-fortuna": {
+  "verkauft": 7888,
+  "stand": "2026-Q3",
+  "ivw": ["5936"]
  },
  "goslarsche-zeitung": {
   "verkauft": 14450,
@@ -39,11 +133,57 @@
   "stand": "2026-Q3",
   "ivw": ["1083"]
  },
+ "hohenstein-ernstthaler-zeitung": {
+  "verkauft": 4820,
+  "epaper": 1061,
+  "stand": "2026-Q3",
+  "ivw": ["2739"]
+ },
+ "holsteinischer-courier": {
+  "verkauft": 5172,
+  "stand": "2026-Q3",
+  "ivw": ["1238"]
+ },
+ "husumer-nachrichten": {
+  "verkauft": 10679,
+  "stand": "2026-Q3",
+  "ivw": ["12951"]
+ },
+ "isenhagener-kreisblatt": {
+  "verkauft": 4785,
+  "epaper": 1877,
+  "stand": "2026-Q3",
+  "ivw": ["1324"]
+ },
+ "kreiszeitung-syke": {
+  "verkauft": 30140,
+  "epaper": 17159,
+  "stand": "2026-Q3",
+  "ivw": ["2028"]
+ },
  "leine-deister-zeitung": {
   "verkauft": 3219,
   "epaper": 553,
   "stand": "2026-Q3",
   "ivw": ["1072"]
+ },
+ "marienberger-zeitung": {
+  "verkauft": 5470,
+  "epaper": 1131,
+  "stand": "2026-Q3",
+  "ivw": ["2755"]
+ },
+ "mittweidaer-zeitung": {
+  "verkauft": 4785,
+  "epaper": 996,
+  "stand": "2026-Q3",
+  "ivw": ["2737"]
+ },
+ "muendener-allgemeine": {
+  "verkauft": 3904,
+  "epaper": 868,
+  "stand": "2026-Q3",
+  "ivw": ["1616"]
  },
  "neue-deister-zeitung": {
   "verkauft": 4278,
@@ -51,10 +191,71 @@
   "stand": "2026-Q3",
   "ivw": ["1269"]
  },
+ "norddeutsche-rundschau": {
+  "verkauft": 7888,
+  "stand": "2026-Q3",
+  "ivw": ["5936"]
+ },
+ "nordfriesland-tageblatt": {
+  "verkauft": 10679,
+  "stand": "2026-Q3",
+  "ivw": ["12951"]
+ },
+ "northeimer-neueste-nachrichten": {
+  "verkauft": 9913,
+  "epaper": 2160,
+  "stand": "2026-Q3",
+  "ivw": ["1992"]
+ },
+ "oberes-vogtland": {
+  "verkauft": 6521,
+  "epaper": 1427,
+  "stand": "2026-Q3",
+  "ivw": ["3080"]
+ },
+ "ostholsteiner-anzeiger": {
+  "verkauft": 2264,
+  "stand": "2026-Q3",
+  "ivw": ["1045"]
+ },
+ "pinneberger-tageblatt": {
+  "verkauft": 3996,
+  "stand": "2026-Q3",
+  "ivw": ["1360"]
+ },
+ "plauener-zeitung": {
+  "verkauft": 10160,
+  "epaper": 2397,
+  "stand": "2026-Q3",
+  "ivw": ["12293"]
+ },
  "pyrmonter-nachrichten": {
   "verkauft": 2029,
   "stand": "2026-Q3",
   "ivw": ["1661"]
+ },
+ "quickborner-tageblatt": {
+  "verkauft": 3996,
+  "stand": "2026-Q3",
+  "ivw": ["1360"]
+ },
+ "reichenbacher-zeitung": {
+  "verkauft": 4882,
+  "epaper": 1072,
+  "stand": "2026-Q3",
+  "ivw": ["2759"]
+ },
+ "rochlitzer-zeitung": {
+  "verkauft": 3485,
+  "epaper": 627,
+  "stand": "2026-Q3",
+  "ivw": ["2741"]
+ },
+ "rotenburger-kreiszeitung": {
+  "verkauft": 6665,
+  "epaper": 2027,
+  "stand": "2026-Q3",
+  "ivw": ["1257"]
  },
  "sarstedter-anzeiger": {
   "verkauft": 941,
@@ -77,16 +278,124 @@
   "stand": "2026-Q3",
   "ivw": ["1258"]
  },
+ "schenefelder-tageblatt": {
+  "verkauft": 3996,
+  "stand": "2026-Q3",
+  "ivw": ["1360"]
+ },
+ "schlei-bote": {
+  "verkauft": 7197,
+  "stand": "2026-Q3",
+  "ivw": ["12950"]
+ },
+ "schleswig-holsteinische-landeszeitung": {
+  "verkauft": 9115,
+  "stand": "2026-Q3",
+  "ivw": ["2008"]
+ },
+ "schleswiger-nachrichten": {
+  "verkauft": 7197,
+  "stand": "2026-Q3",
+  "ivw": ["12950"]
+ },
+ "schwarzenberger-zeitung": {
+  "verkauft": 4024,
+  "epaper": 849,
+  "stand": "2026-Q3",
+  "ivw": ["2756"]
+ },
  "seesener-beobachter": {
   "verkauft": 2725,
   "epaper": 432,
   "stand": "2026-Q3",
   "ivw": ["1361"]
  },
+ "sollinger-allgemeine": {
+  "verkauft": 9913,
+  "epaper": 2160,
+  "stand": "2026-Q3",
+  "ivw": ["1992"]
+ },
+ "stollberger-zeitung": {
+  "verkauft": 6374,
+  "epaper": 1157,
+  "stand": "2026-Q3",
+  "ivw": ["2743"]
+ },
+ "stormarner-tageblatt": {
+  "verkauft": 1855,
+  "stand": "2026-Q3",
+  "ivw": ["1358"]
+ },
+ "sulinger-kreiszeitung": {
+  "verkauft": 7637,
+  "stand": "2026-Q3",
+  "ivw": ["1436"]
+ },
+ "sylter-rundschau": {
+  "verkauft": 2288,
+  "stand": "2026-Q3",
+  "ivw": ["2210"]
+ },
  "taeglicher-anzeiger-holzminden": {
   "verkauft": 6166,
   "epaper": 1167,
   "stand": "2026-Q3",
   "ivw": ["1092"]
+ },
+ "thedinghaeuser-zeitung": {
+  "verkauft": 10208,
+  "stand": "2026-Q3",
+  "ivw": ["2039"]
+ },
+ "uetersener-nachrichten": {
+  "verkauft": 1555,
+  "stand": "2026-Q3",
+  "ivw": ["1303"]
+ },
+ "verdener-aller-zeitung": {
+  "verkauft": 10208,
+  "stand": "2026-Q3",
+  "ivw": ["2039"]
+ },
+ "visselhoeveder-nachrichten": {
+  "verkauft": 6665,
+  "epaper": 2027,
+  "stand": "2026-Q3",
+  "ivw": ["1257"]
+ },
+ "wedel-schulauer-tageblatt": {
+  "verkauft": 1155,
+  "stand": "2026-Q3",
+  "ivw": ["1363"]
+ },
+ "werdauer-zeitung": {
+  "verkauft": 5502,
+  "epaper": 1128,
+  "stand": "2026-Q3",
+  "ivw": ["2749"]
+ },
+ "wildeshauser-zeitung": {
+  "verkauft": 1834,
+  "epaper": 786,
+  "stand": "2026-Q3",
+  "ivw": ["2332"]
+ },
+ "wilstersche-zeitung": {
+  "verkauft": 7888,
+  "stand": "2026-Q3",
+  "ivw": ["5936"]
+ },
+ "zschopauer-zeitung": {
+  "verkauft": 3963,
+  "epaper": 764,
+  "stand": "2026-Q3",
+  "ivw": ["2745"]
+ },
+ "zwickauer-zeitung": {
+  "verkauft": 13944,
+  "epaper": 3122,
+  "stand": "2026-Q3",
+  "ivw": ["2751"]
  }
 }

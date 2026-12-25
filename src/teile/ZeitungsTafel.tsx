@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { datum, ort, zahl } from '../daten';
-import { istLokal, type Belegung } from '../karte/bild';
+import { istLokal, lokaleTitel, type Belegung } from '../karte/bild';
 import type { Ausgabe, Ortsdaten, Zeitung, Zeitungsdaten } from '../typen';
 import { Icon } from './Icon';
 import { Verweis } from './Verweis';
@@ -12,14 +12,17 @@ export const Logo = ({ z }: { z: Zeitung }) => (z.logo ? <img className="zlogo" 
 function Zeile({ z, a, zusatz, d }: { z: Zeitung; a?: Ausgabe; zusatz?: string; d: Zeitungsdaten }) {
   const haupt = z.gehoertZu ? d.zeitungen.find((x) => x.id === z.gehoertZu) : undefined;
   const lokal = a && !a.bundesweit && a.name !== z.name && a.name !== 'Gesamtausgabe' && z.ausgaben.length > 1 ? a.name : null;
+  // A local edition without its own masthead is listed under the main paper's name.
+  const kopf = haupt && z.art === 'lokalausgabe' ? haupt : z;
   return (
     <li>
       <Verweis href={`/zeitung/${z.id}`} className="zeile">
         <span className="zeile-text">
-          <Logo z={z} />
-          {z.logo && <span className="sr">{z.name}</span>}
+          <Logo z={kopf} />
+          {kopf.logo && <span className="sr">{kopf.name}</span>}
+          {kopf !== z && <span>Lokalausgabe {z.name}</span>}
           {lokal && <span>Ausgabe {lokal}</span>}
-          {haupt && <span>Ausgabe der Zeitung {haupt.name}</span>}
+          {haupt && kopf === z && <span>gehört zu: {haupt.name}</span>}
           {zusatz && <span>{zusatz}</span>}
           {auflage(z) && <span>{auflage(z)}</span>}
         </span>
@@ -33,8 +36,9 @@ export function OrtTafel({ i, d, o, bel }: { i: number; d: Zeitungsdaten; o: Ort
   const x = ort(o, i);
   const hier = bel[i]!;
   const einmal = (l: Belegung) => [...new Map(l.map((b) => [b.z, b])).values()];
-  const kern = einmal(hier.filter((b) => b.wie === 'kern' && istLokal(d.zeitungen[b.z]!)));
-  const drin = new Set(kern.map((b) => b.z));
+  const titel = new Set(lokaleTitel(hier, d));
+  const kern = einmal(hier.filter((b) => b.wie === 'kern' && titel.has(b.z)));
+  const drin = new Set(hier.filter((b) => b.wie === 'kern' && istLokal(d.zeitungen[b.z]!)).map((b) => b.z));
   const teil = einmal(hier.filter((b) => b.wie === 'teil' && !drin.has(b.z)));
   teil.forEach((b) => drin.add(b.z));
   const rand = einmal(hier.filter((b) => b.wie === 'rand' && !drin.has(b.z)));

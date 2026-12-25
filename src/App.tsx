@@ -107,7 +107,7 @@ export function App() {
   };
 
   const seite = route.seite === 'liste' || route.seite === 'info' || route.seite === 'impressum' || route.seite === 'datenschutz';
-  const rand = breit ? { top: 40, bottom: 40, left: tafel ? 440 : 40, right: 40 } : { top: 20, bottom: tafel ? innerHeight * 0.5 : 30, left: 20, right: 20 };
+  const rand = breit ? { top: 40, bottom: 40, left: tafel ? 440 : 40, right: 40 } : { top: 16, bottom: tafel ? innerHeight * 0.5 : 150, left: 16, right: 16 };
   const anzahl = useMemo(() => sd && ({ aktiv: 0, ruhend: 0, historisch: 0, ...Object.fromEntries(['aktiv', 'ruhend', 'historisch'].map((s) => [s, sd.zeitungen.filter((z) => z.stand === s).length])) } as Record<Stand, number>), [sd]);
 
   return (

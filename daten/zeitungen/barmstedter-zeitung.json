@@ -1,0 +1,116 @@
+{
+ "id": "barmstedter-zeitung",
+ "name": "Barmstedter Zeitung",
+ "art": "kopfblatt",
+ "gehoert_zu": "flensburger-tageblatt",
+ "mantel": {
+  "von": "neue-osnabruecker-zeitung",
+  "text": "Überregionale Seiten aus der gemeinsamen Zentralredaktion von NOZ und sh:z in Osnabrück"
+ },
+ "verlag": "A. Beig Druckerei und Verlag GmbH & Co. KG",
+ "gruppe": "NOZ/mh:n Medien",
+ "sitz": {
+  "ort": "Barmstedt",
+  "ags": "01056002"
+ },
+ "website": "https://www.shz.de/lokales/barmstedter-zeitung/",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "gegruendet": 1879,
+ "geschichte": "Die erste Ausgabe erschien am 5. April 1879. Seit 2001 gehört die Zeitung zum Verlag A. Beig.",
+ "format": "Berliner Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Gesamtausgabe",
+   "belegung": "104678",
+   "kern": ["01056002", "01056004", "01056006", "01056008", "01056010", "01056014", "01056022", "01056026", "01056034", "01056035", "01056051"],
+   "rand": ["01056003", "01056011", "01056030", "01056038"],
+   "auflage": {
+    "verkauft": 1495,
+    "mo_fr": 1468,
+    "sa": 1618,
+    "stand": "2025-Q2",
+    "quelle": "Mediadaten sh:z 2026, Seite 3 (Verlagsangabe, gedruckt und digital)"
+   },
+   "beleg": [
+    {
+     "titel": "Mediadaten A. Beig 2026",
+     "url": "https://noz-mhn.de/app/uploads/2023/08/Beig-Mediadaten_2026_Stand06012026.pdf",
+     "seite": 15,
+     "art": "karte"
+    },
+    {
+     "titel": "Mediadaten sh:z 2026",
+     "url": "https://noz-mhn.de/app/uploads/2026/03/26-0265-Mediadaten-shz-2026_WEB-005.pdf",
+     "seite": 3,
+     "art": "karte"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss B6-38-09",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2009/B6-38-09.pdf?__blob=publicationFile&v=2",
+     "seite": 19,
+     "art": "text"
+    },
+    {
+     "titel": "Bundeskartellamt Beschluss B6-38-09",
+     "url": "https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Fusionskontrolle/2009/B6-38-09.pdf?__blob=publicationFile&v=2",
+     "seite": 21,
+     "art": "text"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die Karte zeigt nur die Nordausgabe des Kreises Pinneberg als Ganzes. Die Aufteilung auf die Titel folgt einem Beschluss des Bundeskartellamts von 2009. Danach überschneiden sich Barmstedter Zeitung und Elmshorner Nachrichten in mehreren Gemeinden, die mit geringer Überschneidung sind Randgebiet. Bei Ellerhoop ist die Zuordnung unsicher."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 1495,
+  "mo_fr": 1468,
+  "sa": 1618,
+  "stand": "2025-Q2",
+  "beleg": "Mediadaten sh:z 2026, Seite 3 (Verlagsangabe, gedruckt und digital)"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten A. Beig 2026, Preisliste Nr. 45",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://noz-mhn.de/app/uploads/2023/08/Beig-Mediadaten_2026_Stand06012026.pdf"
+  },
+  {
+   "titel": "Mediadaten sh:z 2026, Preisliste Nr. 39",
+   "gueltig_ab": "2026-01-01",
+   "url": "https://noz-mhn.de/app/uploads/2026/03/26-0265-Mediadaten-shz-2026_WEB-005.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://noz-mhn.de/vermarktung/shz-mediadaten/",
+   "was": "Mediadaten, Erscheinungsweise, Gebiet in Stichworten"
+  },
+  {
+   "url": "https://mein.shz.de/epaper",
+   "was": "Erscheint weiter unter diesem Namen (Ausgaben bis 24. Dezember 2026)"
+  },
+  {
+   "url": "https://www.shz.de/impressum",
+   "was": "Verlag"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "IVW-Meldung, 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.newsroom.de/news/aktuelle-meldungen/vermischtes-3/nicht-von-der-stange-wie-nozmhn-zeitung-neu-produziert-975444/",
+   "was": "Mantel aus der Zentralredaktion in Osnabrück"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Barmstedter_Zeitung",
+   "was": "Gründung und Geschichte"
+  }
+ ],
+ "ivw": ["9073"],
+ "ivw_notiz": "Die IVW weist Elmshorner Nachrichten und Barmstedter Zeitung gemeinsam aus. Die IVW-Zahlen für das 3. Quartal 2026 weisen E-Paper bei den Einzelausgaben nicht aus und sind deshalb viel niedriger als die Verlagsangabe."
+}

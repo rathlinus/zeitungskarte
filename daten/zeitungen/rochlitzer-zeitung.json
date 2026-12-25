@@ -1,0 +1,130 @@
+{
+ "id": "rochlitzer-zeitung",
+ "name": "Rochlitzer Zeitung",
+ "art": "lokalausgabe",
+ "gehoert_zu": "freie-presse",
+ "mantel": {
+  "von": "freie-presse",
+  "text": "Überregionale Seiten der Freien Presse aus Chemnitz"
+ },
+ "verlag": "Chemnitzer Verlag und Druck GmbH & Co. KG",
+ "gruppe": "Medien Union (Ludwigshafen)",
+ "sitz": {
+  "ort": "Rochlitz",
+  "ags": "14522490"
+ },
+ "website": "https://www.freiepresse.de/mittelsachsen/rochlitz",
+ "erscheint": {
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "text": "Montag bis Samstag",
+  "nur_epaper": []
+ },
+ "geschichte": "Lokalausgabe der Freien Presse für Rochlitz, Penig, Geringswalde, Hartha und Umgebung.",
+ "format": "Rheinisches Format",
+ "ausgaben": [
+  {
+   "id": "gesamt",
+   "name": "Rochlitzer Zeitung",
+   "belegung": "654",
+   "kern": ["14522120", "14522190", "14522250", "14522280", "14522290", "14522350", "14522460", "14522490", "14522530", "14522580", "14522600"],
+   "auflage": {
+    "verkauft": 3990,
+    "stand": "2026-Q3",
+    "quelle": "Mediadaten Nr. 44, Ausgabenübersicht 2027, Seite 1; darin 1.132 E-Paper"
+   },
+   "beleg": [
+    {
+     "titel": "Freie Presse Karte und Titelseiten",
+     "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2026/Karte_und_Mockup_Freie_Presse.png",
+     "art": "karte"
+    },
+    {
+     "titel": "Freie Presse Mediadaten Nr. 41",
+     "url": "https://www.freiepresse.de/FILES/ANZEIGEN/FreiePresseMediadaten_Nr41_01012024.pdf",
+     "seite": 4,
+     "art": "karte"
+    },
+    {
+     "url": "https://www.freiepresse.de/mittelsachsen/rochlitz",
+     "art": "web"
+    }
+   ],
+   "sicherheit": "mittel",
+   "notiz": "Die vereinfachte Karte des Verlags zieht die Grenze zur Chemnitzer Ausgabe durch Penig, Lunzenau und Königshain-Wiederau. Die Website führt alle drei im Teil Rochlitz. Am Nordwestrand reicht die Fläche der Karte ein bis zwei Kilometer nach Colditz und Geithain hinein; das wurde als Ungenauigkeit gewertet. Über Döbeln und Leisnig berichtet die Website nur gelegentlich, auf der Karte liegen beide außerhalb."
+  }
+ ],
+ "auflage_verlag": {
+  "verkauft": 3990,
+  "stand": "2026-Q3",
+  "beleg": "Mediadaten Nr. 44, Ausgabenübersicht 2027, Seite 1; darin 1.132 E-Paper"
+ },
+ "mediadaten": [
+  {
+   "titel": "Mediadaten Nr. 44, Ausgabenübersicht 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/Freie_Presse_Ausgaben_Auflagen_IVWIII_26_2027_Website_NLM.pdf"
+  },
+  {
+   "titel": "Mediadaten Nr. 44, Orts- und Grundpreise 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/FP_Orts-und_Grundpreise_2027_Website_NLM.pdf"
+  },
+  {
+   "titel": "Mediadaten Nr. 44, Beilagen 2027",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/FP_Beilagen_2027_Website_NLM_NEU.pdf"
+  },
+  {
+   "titel": "Mediadaten Freie Presse 2027 (Webseite)",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/mediadaten/freie-presse/2027/"
+  },
+  {
+   "titel": "Karte der Lokalausgaben",
+   "gueltig_ab": "2027-01-01",
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2026/Karte_und_Mockup_Freie_Presse.png"
+  },
+  {
+   "titel": "Mediadaten Nr. 41",
+   "gueltig_ab": "2024-01-01",
+   "url": "https://www.freiepresse.de/FILES/ANZEIGEN/FreiePresseMediadaten_Nr41_01012024.pdf"
+  }
+ ],
+ "quellen": [
+  {
+   "url": "https://www.freiepresse.de/verlag/rochlitzer-zeitung-artikel11411456",
+   "was": "Name der Lokalausgabe, Lokalredaktion"
+  },
+  {
+   "url": "https://www.freiepresse.de/mittelsachsen/rochlitz",
+   "was": "Lokalteil der Website: welche Orte die Redaktion betreut (Stand Dezember 2026)"
+  },
+  {
+   "url": "https://www.freiepresse.de/sitemaps/articles_last2months.xml",
+   "was": "Zuordnung der Orte zu den Lokalteilen"
+  },
+  {
+   "url": "https://www.next-level-media.de/fileadmin/user_upload/Mediadaten_2027/Freie_Presse_Ausgaben_Auflagen_IVWIII_26_2027_Website_NLM.pdf",
+   "was": "Ausgabe, Belegungsnummer und Auflage"
+  },
+  {
+   "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
+   "was": "Auflage im 3. Quartal 2026, Erscheinen montags bis samstags"
+  },
+  {
+   "url": "https://www.freiepresse.de/impressum",
+   "was": "Verlag und Herausgeber"
+  },
+  {
+   "url": "https://web.archive.org/web/20260813054938/https://pryntad.com/de/zeitungen/freie-presse-rochlitz",
+   "was": "Gemeinden mit den meisten Exemplaren, berechnet auf Basis IVW 2. Quartal 2024 (Archivkopie)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Freie_Presse",
+   "was": "Format"
+  }
+ ],
+ "notiz": "Gründungsjahr der Lokalausgabe nicht gefunden.",
+ "ivw": ["2741"],
+ "ivw_notiz": "Die IVW weist die Ausgabe als „Freie Presse Rochlitz“ mit 3.485 verkauften Exemplaren aus. Die Zahl des Verlags ist höher, weil er die E-Paper-Abos aller Ausgaben anteilig auf die Lokalausgaben verteilt."
+}
