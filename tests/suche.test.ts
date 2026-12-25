@@ -26,5 +26,6 @@ describe('Suche', () => {
   });
   it('faltet Sonderzeichen', () => {
     expect(falte('  Größe – „Öko“ ')).toBe('groesse oeko');
+    expect(falte('Größe'.normalize('NFD'))).toBe('groesse');
   });
 });

@@ -6,7 +6,7 @@ import type { Ortsdaten, Schuldaten, Zeitungsdaten } from './typen';
 export type Fund = { art: 'ort' | 'zeitung' | 'gruppe' | 'schulzeitung'; text: string; zusatz: string; pfad: string; rang: number; ort?: number };
 
 export const falte = (s: string) =>
-  s.toLowerCase().replace(/ß/g, 'ss').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  s.normalize('NFC').toLowerCase().replace(/ß/g, 'ss').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 
 // `namen` are the spellings that count as an exact hit, `schluessel` is everything the words may match.
 type Eintrag = { namen: string[]; schluessel: string; fund: Omit<Fund, 'rang'>; gewicht: number };
