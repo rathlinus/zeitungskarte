@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { belege, lokaleZeitungen, schulbild } from '../src/karte/bild';
+import { belege, lokaleTitel, lokaleZeitungen, schulbild } from '../src/karte/bild';
 import type { Ausgabe, Ortsdaten, Schuldaten, Zeitung, Zeitungsdaten } from '../src/typen';
 
 const orte: Ortsdaten = {
@@ -38,5 +38,24 @@ describe('Punkte der Schülerzeitungen', () => {
     const f = schulbild(d, [0, 1], null).punkte!.features;
     expect(f).toHaveLength(1);
     expect(f[0]!.properties).toMatchObject({ s: 'aktiv', n: 0 });
+  });
+});
+
+describe('Lokalausgaben und ihre Hauptzeitung', () => {
+  const d = daten([
+    zeitung('freie-presse', 1, [ausgabe({ kern: [0, 1, 2] })]),
+    zeitung('chemnitzer', 1, [ausgabe({ kern: [1] })], { art: 'lokalausgabe', gehoertZu: 'freie-presse' }),
+    zeitung('eigener-titel', 2, [ausgabe({ kern: [2] })], { art: 'kopfblatt', gehoertZu: 'freie-presse' }),
+  ]);
+  const b = belege(d, orte);
+  it('zählt eine Lokalausgabe zur Hauptzeitung und nicht doppelt', () => {
+    expect(lokaleTitel(b[1]!, d)).toEqual([1]);
+    expect(lokaleZeitungen(b[1]!, d)).toEqual([0]);
+  });
+  it('zeigt ein Kopfblatt unter eigenem Namen statt der Hauptzeitung', () => {
+    expect(lokaleZeitungen(b[2]!, d)).toEqual([2]);
+  });
+  it('nennt die Hauptzeitung, wo es keine Lokalausgabe gibt', () => {
+    expect(lokaleZeitungen(b[0]!, d)).toEqual([0]);
   });
 });
