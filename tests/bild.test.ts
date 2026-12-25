@@ -1,0 +1,42 @@
+import { describe, expect, it } from 'vitest';
+import { belege, lokaleZeitungen, schulbild } from '../src/karte/bild';
+import type { Ausgabe, Ortsdaten, Schuldaten, Zeitung, Zeitungsdaten } from '../src/typen';
+
+const orte: Ortsdaten = {
+  name: ['A', 'B', 'C', 'Wald'], bez: ['', '', '', ''], kreis: [0, 0, 1, 1], ew: [1000, 5000, 2000, 0], lon: [0, 1, 2, 3], lat: [0, 0, 0, 0], plz: ['', '', '', ''], slug: ['a', 'b', 'c', 'wald'],
+  kreise: [{ name: 'K0', bez: '', land: 'NI' }, { name: 'K1', bez: '', land: 'NI' }], wie: { 3: 2 },
+};
+const ausgabe = (x: Partial<Ausgabe>): Ausgabe => ({ id: 'g', name: 'Gesamt', kern: [], rand: [], teile: [], sicherheit: 'hoch', ...x });
+const zeitung = (id: string, i: number, ausgaben: Ausgabe[], x: Partial<Zeitung> = {}): Zeitung => ({ id, name: id, art: 'hauptzeitung', verlag: '', gruppe: '', sitz: { ort: '', i }, erscheint: { tage: ['Mo'] }, ausgaben, mediadaten: [], quellen: [], farbe: 0, ...x });
+const daten = (zeitungen: Zeitung[]): Zeitungsdaten => ({ stand: '', zeitungen, gruppen: [] });
+
+describe('Belegung einer Gemeinde', () => {
+  it('nennt die Zeitung aus dem eigenen Ort zuerst, dann die aus dem Kreis', () => {
+    const d = daten([zeitung('fern', 2, [ausgabe({ kern: [0, 1, 2] })]), zeitung('kreis', 1, [ausgabe({ kern: [0, 1] })]), zeitung('ort', 0, [ausgabe({ kern: [0] })])]);
+    expect(belege(d, orte)[0]!.map((b) => d.zeitungen[b.z]!.id)).toEqual(['ort', 'kreis', 'fern']);
+  });
+  it('zählt Boulevard und Randgebiete nicht als Lokalzeitung', () => {
+    const d = daten([zeitung('bild', 0, [ausgabe({ kern: [0] })], { art: 'boulevard' }), zeitung('rand', 1, [ausgabe({ rand: [0] })]), zeitung('lokal', 0, [ausgabe({ kern: [0] })])]);
+    expect(lokaleZeitungen(belege(d, orte)[0]!, d)).toEqual([2]);
+  });
+  it('nimmt Teilgebiete nur, wenn keine Zeitung die ganze Gemeinde abdeckt', () => {
+    const d = daten([zeitung('teil', 1, [ausgabe({ teile: [[0, 'Nord'], [2, 'Dorf']] })]), zeitung('ganz', 0, [ausgabe({ kern: [0] })])]);
+    const b = belege(d, orte);
+    expect(lokaleZeitungen(b[0]!, d)).toEqual([1]);
+    expect(lokaleZeitungen(b[2]!, d)).toEqual([0]);
+  });
+  it('färbt unbewohnte Gebiete wie den Nachbarn', () => {
+    const d = daten([zeitung('c', 2, [ausgabe({ kern: [2] })])]);
+    expect(belege(d, orte)[3]).toEqual(belege(d, orte)[2]);
+  });
+});
+
+describe('Punkte der Schülerzeitungen', () => {
+  it('zeigt je Schule den besten Stand und den Namen dazu', () => {
+    const z = (id: string, stand: 'aktiv' | 'historisch', punkt: number, name: string | null) => ({ id, name, schule: 's', ort: 'o', land: 'NI', art: '', stand, bis: null, von: null, medium: null, punkt });
+    const d: Schuldaten = { stand: '', punkte: [{ lon: 9, lat: 52, schule: 's', ort: 'o', land: 'NI', art: '' }], zeitungen: [z('alt', 'historisch', 0, 'Alt'), z('neu', 'aktiv', 0, 'Neu')] };
+    const f = schulbild(d, [0, 1], null).punkte!.features;
+    expect(f).toHaveLength(1);
+    expect(f[0]!.properties).toMatchObject({ s: 'aktiv', n: 0 });
+  });
+});

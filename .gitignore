@@ -1,8 +1,8 @@
 node_modules
 dist
 mediadaten
+karte
 public/daten
-public/karte
 public/logos
 *.log
 .DS_Store
