@@ -26,7 +26,7 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "23",
-   "kern": ["09674111", "09674118", "09674120", "09674121", "09674129", "09674130", "09674133", "09674139", "09674147", "09674149", "09674153", "09674159", "09674160", "09674163", "09674164", "09674171", "09674180", "09674184", "09674187", "09674190", "09674195", "09674201", "09674210", "09674219", "09674221", "09674223"],
+   "kern": ["09674111", "09674118", "09674120", "09674121", "09674129", "09674130", "09674133", "09674147", "09674149", "09674153", "09674159", "09674160", "09674163", "09674164", "09674171", "09674180", "09674184", "09674187", "09674190", "09674195", "09674201", "09674210", "09674219", "09674221", "09674223"],
    "auflage": {
     "verkauft": 4502,
     "verbreitet": 4582,
@@ -48,7 +48,7 @@
     }
    ],
    "sicherheit": "mittel",
-   "notiz": "Haßfurter Tagblatt und Bote vom Haßgau haben eine gemeinsame Belegung und eine gemeinsame Redaktion. Die Karte zeigt für beide zusammen den Landkreis Haßberge, eine Grenze zwischen ihnen nennt der Verlag nicht. Der Kopf nennt den Boten „Zeitung für den Landkreis Haßberge“. Wikipedia nennt nur den nördlichen Landkreis."
+   "notiz": "Haßfurter Tagblatt und Bote vom Haßgau haben eine gemeinsame Belegung und eine gemeinsame Redaktion. Die Karte zeigt für beide zusammen den Landkreis Haßberge ohne Gädheim, das beim Schweinfurter Tagblatt liegt. Eine Grenze zwischen ihnen nennt der Verlag nicht. Der Kopf nennt den Boten „Zeitung für den Landkreis Haßberge“. Wikipedia nennt nur den nördlichen Landkreis."
   }
  ],
  "mediadaten": [

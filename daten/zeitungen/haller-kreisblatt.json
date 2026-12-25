@@ -16,9 +16,9 @@
  },
  "website": "https://www.haller-kreisblatt.de",
  "erscheint": {
-  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
-  "text": "Montag bis Samstag",
-  "nur_epaper": []
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
  },
  "gegruendet": 1882,
  "geschichte": "Das Haller Kreisblatt wurde 1882 gegründet und war bis Ende 2020 ein Familienbetrieb. Seit dem 1. Januar 2021 gehört es zur Neuen Westfälischen.",
@@ -72,7 +72,7 @@
  "quellen": [
   {
    "url": "https://epaper.nw.de/",
-   "was": "Titelkopf vom 24. Dezember 2026"
+   "was": "Titelkopf vom 24. Dezember 2026, Erscheinungstage"
   },
   {
    "url": "https://de.wikipedia.org/wiki/Haller_Kreisblatt",

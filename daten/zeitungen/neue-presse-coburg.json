@@ -27,8 +27,7 @@
    "id": "coburg",
    "name": "Coburg mit Haßberge",
    "belegung": "MCOB",
-   "kern": ["09463000", "09473112", "09473120", "09473121", "09473132", "09473134", "09473138", "09473141", "09473144", "09473151", "09473153", "09473158", "09473159", "09473165", "09473166", "09473170", "09473174", "09473175", "09674121", "09674130", "09674149", "09674171", "09674184", "09674190", "09674210", "09674223"],
-   "rand": ["09478111", "09478116", "09478127", "09478139", "09478143", "09478144", "09478145", "09478155", "09478165", "09478176"],
+   "kern": ["09463000", "09473112", "09473120", "09473121", "09473132", "09473134", "09473138", "09473141", "09473144", "09473151", "09473153", "09473158", "09473159", "09473165", "09473166", "09473170", "09473174", "09473175", "09478111", "09478116", "09478127", "09478139", "09478143", "09478144", "09478145", "09478155", "09478165", "09478176", "09674121", "09674130", "09674149", "09674171", "09674184", "09674190", "09674210", "09674223"],
    "auflage": {
     "verkauft": 8136,
     "verbreitet": 8696,
@@ -56,8 +55,8 @@
      "art": "liste"
     }
    ],
-   "sicherheit": "hoch",
-   "notiz": "Der Landkreis Lichtenfels ohne Ebensfeld gehört auf der Karte zum Verbreitungsgebiet der Hauptausgabe. Der Verlag nennt ihn aber weder bei der Ausgabe Coburg (Stadt, Landkreis und Haßberge) noch bei Kronach. Er steht deshalb hier als Randgebiet."
+   "sicherheit": "mittel",
+   "notiz": "Der Landkreis Lichtenfels ohne Ebensfeld gehört auf der Karte voll zum Verbreitungsgebiet der Zeitung. Der Verlag sagt aber nicht, ob dort die Ausgabe Coburg oder Kronach erscheint. Er steht hier bei Coburg, diese Zuordnung ist unsicher."
   },
   {
    "id": "kronach",

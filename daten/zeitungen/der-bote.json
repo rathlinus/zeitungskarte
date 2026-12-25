@@ -34,6 +34,10 @@
     {
      "gemeinde": "09564000",
      "teil": "Altenfurt, Brunn, Fischbach, Moorenbrunn"
+    },
+    {
+     "gemeinde": "09574145",
+     "teil": "Püscheldorf"
     }
    ],
    "auflage": {
@@ -56,7 +60,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Die eigene Karte nennt auch die Nürnberger Stadtteile Altenfurt, Brunn, Fischbach und Moorenbrunn."
+   "notiz": "Die eigene Karte nennt auch die Nürnberger Stadtteile Altenfurt, Brunn, Fischbach und Moorenbrunn sowie Püscheldorf in der Gemeinde Offenhausen. Das übrige Offenhausen gehört zum Gebiet der Hersbrucker Zeitung."
   }
  ],
  "auflage_verlag": {

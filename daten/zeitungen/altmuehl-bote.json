@@ -27,7 +27,7 @@
    "id": "gesamt",
    "name": "Gunzenhausen",
    "belegung": "39",
-   "kern": ["09577111", "09577114", "09577122", "09577133", "09577136", "09577138", "09577140", "09577149", "09577150", "09577159", "09577162", "09577172", "09577179"],
+   "kern": ["09571177", "09571178", "09571189", "09577111", "09577114", "09577122", "09577133", "09577136", "09577138", "09577140", "09577149", "09577150", "09577159", "09577162", "09577172", "09577179"],
    "auflage": {
     "verkauft": 4516,
     "verbreitet": 4634,
@@ -50,7 +50,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Beide Karten des Verlags zeigen dasselbe Gebiet, die Übersicht wurde genau auf die Gemeindegrenzen gelegt. Wikipedia nennt zusätzlich Orte in den Landkreisen Ansbach, Donau-Ries und Roth, die der Verlag nicht zeigt."
+   "notiz": "Auf beiden Karten des Verlags gehören auch Merkendorf, Mitteleschenbach und Ornbau im Landkreis Ansbach zum Gebiet. Dort ist auch die Fränkische Landeszeitung verbreitet."
   }
  ],
  "auflage_verlag": {

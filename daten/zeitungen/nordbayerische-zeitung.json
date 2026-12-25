@@ -121,6 +121,10 @@
     {
      "gemeinde": "09564000",
      "teil": "Altenfurt, Brunn, Fischbach, Moorenbrunn"
+    },
+    {
+     "gemeinde": "09574145",
+     "teil": "Püscheldorf"
     }
    ],
    "beleg": [
@@ -138,24 +142,30 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Gebiet der Belegung 31. Dort verkauft der Verlag die Nordbayerische Zeitung zusammen mit dem Kopfblatt der Nürnberger Nachrichten."
+   "notiz": "Gebiet der Belegung 31. Dort verkauft der Verlag die Nordbayerische Zeitung zusammen mit dem Kopfblatt der Nürnberger Nachrichten. Die Karte des Boten nennt auch Püscheldorf in der Gemeinde Offenhausen."
   },
   {
    "id": "hersbruck",
    "name": "NZ Hersbruck",
    "belegung": "34",
-   "kern": ["09371157", "09574111", "09574120", "09574128", "09574129", "09574131", "09574132", "09574135", "09574145", "09574147", "09574150", "09574160", "09574161"],
-   "rand": ["09371128", "09371140", "09574140"],
+   "kern": ["09371128", "09371140", "09371157", "09574111", "09574120", "09574128", "09574129", "09574131", "09574132", "09574135", "09574145", "09574147", "09574150", "09574160", "09574161"],
+   "rand": ["09574140"],
    "beleg": [
     {
      "titel": "Preisliste Gesamt 2027",
      "url": "https://vnp.de/wp-content/uploads/Preisliste_Gesamt_2027.pdf",
      "seite": 6,
      "art": "karte"
+    },
+    {
+     "titel": "Preisliste Hersbrucker Zeitung 2027",
+     "url": "https://vnp.de/wp-content/uploads/Preisliste_HZ_2027.pdf",
+     "seite": 2,
+     "art": "karte"
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Gebiet der Belegung 34. Dort verkauft der Verlag die Nordbayerische Zeitung zusammen mit dem Kopfblatt der Nürnberger Nachrichten."
+   "notiz": "Gebiet der Belegung 34. Dort verkauft der Verlag die Nordbayerische Zeitung zusammen mit dem Kopfblatt der Nürnberger Nachrichten. Neuhaus an der Pegnitz liegt auf der Gesamtkarte im Gebiet der Ausgabe Pegnitz. Die Karte der Hersbrucker Zeitung zeigt den Ort schraffiert, weil dort auch andere Zeitungen verbreitet sind. Deshalb ist Neuhaus hier Randgebiet."
   },
   {
    "id": "lauf",

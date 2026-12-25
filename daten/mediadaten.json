@@ -651,6 +651,29 @@
   "seiten": 3
  },
  {
+  "datei": "berliner-verlag/2026-07-ostdeutsche-allgemeine-mediadaten-2026-v2.pdf",
+  "titel": "Ostdeutsche Allgemeine Mediadaten 2026 V2",
+  "art": "preisliste",
+  "zeitungen": ["ostdeutsche-allgemeine-zeitung"],
+  "stand": "2026-07",
+  "url": "https://berlinerverlag.com/wp-content/uploads/2026/07/2026-OAZ-Mediadaten-V2.pdf",
+  "abgerufen": "2026-12-25",
+  "sha256": "27d3399bdd90b1f949df219dabc329b896303eff6fbf29211fb1cb566da24041",
+  "bytes": 1291848,
+  "seiten": 14
+ },
+ {
+  "datei": "berliner-verlag/2026-12-ostdeutsche-allgemeine-abo-und-wochenzeitung.html",
+  "titel": "Ostdeutsche Allgemeine Abo und Wochenzeitung",
+  "art": "webseite",
+  "zeitungen": ["ostdeutsche-allgemeine-zeitung"],
+  "stand": "2026-12",
+  "url": "https://ostdeutscheallgemeine.com/checkout",
+  "abgerufen": "2026-12-25",
+  "sha256": "bfe791e8ead3fe9cfb403aad3464fd97d3934addd20e8ca52c047526a1e01014",
+  "bytes": 71211
+ },
+ {
   "datei": "berliner-verlag/2026-12-ostdeutsche-allgemeine-zeitung-impressum.pdf",
   "titel": "Ostdeutsche Allgemeine Zeitung Impressum",
   "art": "webseite",
@@ -2482,6 +2505,18 @@
   "abgerufen": "2026-12-25",
   "sha256": "09d602d886a60146203ee841f2e7e0e26780b48b46d59dd8135c36ffcafb3311",
   "bytes": 749085,
+  "seiten": 5
+ },
+ {
+  "datei": "heimatbote-ostheimer/2026-12-vg-schoellkrippen-mitgliedsgemeinden-und-allianz-kahlgrund-spessart.pdf",
+  "titel": "VG Schöllkrippen - Mitgliedsgemeinden und Allianz Kahlgrund-Spessart",
+  "art": "webseite",
+  "zeitungen": ["der-heimatbote"],
+  "stand": "2026-12",
+  "url": "https://www.vg-schoellkrippen.de/die-verwaltungsgemeinschaft/mitgliedsgemeinden",
+  "abgerufen": "2026-12-25",
+  "sha256": "321df0ab08804ff231b0a6a8b7209a66e705224c26f32163593d55db00e0b52e",
+  "bytes": 6684390,
   "seiten": 5
  },
  {
@@ -5099,6 +5134,17 @@
   "bytes": 169808
  },
  {
+  "datei": "merkurtz/2026-12-landkarte-tz.png",
+  "titel": "Landkarte tz",
+  "art": "verbreitungskarte",
+  "zeitungen": ["tz-muenchen"],
+  "stand": "2026-12",
+  "url": "https://merkurtz.media/wp-content/uploads/2024/10/Landkarte-tz.png",
+  "abgerufen": "2026-12-25",
+  "sha256": "828e8907af5dd2668502c85053717f145eb3a0af9a44d1d343202a1a0a573e80",
+  "bytes": 173739
+ },
+ {
   "datei": "merkurtz/2026-12-orte-der-lokalredaktionen.pdf",
   "titel": "Orte der Lokalredaktionen",
   "art": "webseite",
@@ -5109,6 +5155,17 @@
   "sha256": "ca91da5afc99569cb6561d2bec2308f24e64883881e707484a1c83e5b79525f8",
   "bytes": 202439,
   "seiten": 2
+ },
+ {
+  "datei": "merkurtz/2026-12-tz-muenchen-verbreitungsgebiet.html",
+  "titel": "tz München Verbreitungsgebiet",
+  "art": "webseite",
+  "zeitungen": ["tz-muenchen"],
+  "stand": "2026-12",
+  "url": "https://merkurtz.media/tz-muenchen/",
+  "abgerufen": "2026-12-25",
+  "sha256": "198376917f541427f432dda870c5a9aaf9c0fe4373368595f6c192f1671ff152",
+  "bytes": 136492
  },
  {
   "datei": "merkurtz/2026-12-verbreitungsgebiet-dachauer-nachrichten.pdf",
@@ -5360,6 +5417,28 @@
   "sha256": "a4102d06688ae7402f15614a657ca2205318acce0571194b1ba3e1d8817ac71f",
   "bytes": 2842954,
   "seiten": 4
+ },
+ {
+  "datei": "nd/2026-12-nd-genossenschaft-und-erscheinungsweise.html",
+  "titel": "nd Genossenschaft und Erscheinungsweise",
+  "art": "webseite",
+  "zeitungen": ["nd"],
+  "stand": "2026-12",
+  "url": "https://genossenschaft.nd-aktuell.de/",
+  "abgerufen": "2026-12-25",
+  "sha256": "b86c6a3b92f7aad32ff2d700a7bde5022ba3fef6eac0e7b134e9ea5ada04bf8e",
+  "bytes": 72675
+ },
+ {
+  "datei": "nd/2026-12-nd-profil-laut-zeitung-de.html",
+  "titel": "nd Profil laut Zeitung.de",
+  "art": "webseite",
+  "zeitungen": ["nd"],
+  "stand": "2026-12",
+  "url": "https://www.zeitung.de/medien/neues-deutschland/",
+  "abgerufen": "2026-12-25",
+  "sha256": "3b2e262ad46a659ab96312965e7373d6228f6f0f982d486a0dad5303893fe4bd",
+  "bytes": 26808
  },
  {
   "datei": "neue-pressegesellschaft-brandenburg/2020-01-verbreitungsgebiet-karten-2020-lausitzer-rundschau.pdf",
@@ -7212,6 +7291,17 @@
   "seiten": 38
  },
  {
+  "datei": "rheinmainmedia/2026-12-frankfurter-rundschau-profil-laut-zeitung-de.html",
+  "titel": "Frankfurter Rundschau Profil laut Zeitung.de",
+  "art": "webseite",
+  "zeitungen": ["frankfurter-rundschau"],
+  "stand": "2026-12",
+  "url": "https://www.zeitung.de/medien/frankfurter-rundschau/",
+  "abgerufen": "2026-12-25",
+  "sha256": "19f15f60fe9363f13e6e125ac293fddd62acbc736dac7710a897eb0bc7995a1c",
+  "bytes": 26361
+ },
+ {
   "datei": "rheinmainmedia/2027-01-rmm-mediadaten-2027.pdf",
   "titel": "RMM Mediadaten 2027",
   "art": "preisliste",
@@ -7663,6 +7753,17 @@
   "seiten": 9
  },
  {
+  "datei": "taz/2026-12-taz-erscheinungsweise-laut-zeitung-de.html",
+  "titel": "taz Erscheinungsweise laut Zeitung.de",
+  "art": "webseite",
+  "zeitungen": ["taz"],
+  "stand": "2026-12",
+  "url": "https://www.zeitung.de/medien/taz/",
+  "abgerufen": "2026-12-25",
+  "sha256": "e0300a58567e27af7e705803c68b5cfa81b1dd526a13dfad47ab56b0aeb93444",
+  "bytes": 27792
+ },
+ {
   "datei": "theodor-koerner/2027-01-gaeubote-preisliste-2027.pdf",
   "titel": "Anzeigen-Preisliste Nr. 70",
   "art": "preisliste",
@@ -7697,6 +7798,18 @@
   "sha256": "04b5f1cd596d1ac6aae13f06bbf1e6a5af529c4dbc08c1378b575cb22bb219c5",
   "bytes": 6904131,
   "seiten": 34
+ },
+ {
+  "datei": "vbzv/2026-12-vbzv-mitgliedsverlage-und-erscheinungsorte.pdf",
+  "titel": "VBZV Mitgliedsverlage und Erscheinungsorte",
+  "art": "webseite",
+  "zeitungen": ["der-westallgaeuer", "traunsteiner-tagblatt", "treuchtlinger-kurier", "weissenburger-tagblatt"],
+  "stand": "2026-12",
+  "url": "https://www.vbzv.de/mitglieder/",
+  "abgerufen": "2026-12-25",
+  "sha256": "9f56f5c56d7318f856d4344b7adf3e6f5a48f38c6de8f8fd955827875ca645b6",
+  "bytes": 144116,
+  "seiten": 12
  },
  {
   "datei": "vorlaender-und-rothmaler/2027-01-preisliste-nr-68.pdf",
@@ -7816,6 +7929,17 @@
   "seiten": 28
  },
  {
+  "datei": "wm-gruppe/2026-12-boersen-zeitung-profil-laut-zeitung-de.html",
+  "titel": "Börsen-Zeitung Profil laut Zeitung.de",
+  "art": "webseite",
+  "zeitungen": ["boersen-zeitung"],
+  "stand": "2026-12",
+  "url": "https://www.zeitung.de/medien/boersen-zeitung/",
+  "abgerufen": "2026-12-25",
+  "sha256": "1b580b3eb1906ed5cb703e3444d70494d1e677b00d39f9c4b97e8787dd1e1c15",
+  "bytes": 26986
+ },
+ {
   "datei": "wm-gruppe/2026-12-boersen-zeitung-verlagsangaben.pdf",
   "titel": "Börsen-Zeitung Verlagsangaben",
   "art": "webseite",
@@ -7850,6 +7974,17 @@
   "sha256": "d0ef7e79b828033772f66a54a67caa3ec33b76077bb79b829a106a456a2e508d",
   "bytes": 1679865,
   "seiten": 18
+ },
+ {
+  "datei": "yeni-oezguer-politika/2026-12-yeni-oezguer-politika-anzeigen.html",
+  "titel": "Yeni Özgür Politika Anzeigen",
+  "art": "webseite",
+  "zeitungen": ["yeni-oezguer-politika"],
+  "stand": "2026-12",
+  "url": "https://www.ozgurpolitika.com/sayfa-reklam-1859",
+  "abgerufen": "2026-12-25",
+  "sha256": "07a5032e40867f5833f4c06d499405bdc9797ca78e193665f3988217a698866d",
+  "bytes": 14847
  },
  {
   "datei": "yeni-oezguer-politika/2026-12-yeni-oezguer-politika-impressum.pdf",

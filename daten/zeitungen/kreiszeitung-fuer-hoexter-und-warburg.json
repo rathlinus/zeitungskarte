@@ -16,9 +16,9 @@
  },
  "website": "https://www.nw.de/lokal/kreis_hoexter",
  "erscheint": {
-  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
-  "text": "Montag bis Samstag",
-  "nur_epaper": []
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
  },
  "gegruendet": 2021,
  "geschichte": "Die Ausgabe entstand am 1. Februar 2021 aus der Höxterschen Kreiszeitung und der Kreiszeitung für Warburg, zwei Lokalausgaben der Neuen Westfälischen.",
@@ -62,7 +62,7 @@
  "quellen": [
   {
    "url": "https://epaper.nw.de/",
-   "was": "Ausgabenliste und Titelkopf des E-Papers, 24. Dezember 2026"
+   "was": "Ausgabenliste und Titelkopf des E-Papers, 24. Dezember 2026, Erscheinungstage"
   },
   {
    "url": "https://de.wikipedia.org/wiki/Neue_Westf%C3%A4lische",

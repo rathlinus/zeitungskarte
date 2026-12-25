@@ -15,9 +15,9 @@
  },
  "website": "https://www.nw.de/lokal/kreis_paderborn/paderborn",
  "erscheint": {
-  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
-  "text": "Montag bis Samstag",
-  "nur_epaper": []
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
  },
  "gegruendet": 1975,
  "geschichte": "Unter diesem Namen erscheint die Lokalausgabe seit dem 2. Januar 1975. Sie ging aus der Paderborner Zeitung und den Bürener Nachrichten der Neuen Westfälischen hervor.",
@@ -61,7 +61,7 @@
  "quellen": [
   {
    "url": "https://epaper.nw.de/",
-   "was": "Ausgabenliste und Titelkopf des E-Papers, 24. Dezember 2026"
+   "was": "Ausgabenliste und Titelkopf des E-Papers, 24. Dezember 2026, Erscheinungstage"
   },
   {
    "url": "https://de.wikipedia.org/wiki/Neue_Westf%C3%A4lische",

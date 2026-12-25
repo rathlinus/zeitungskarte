@@ -105,8 +105,7 @@
    "id": "eschenbach-kemnath-erbendorf",
    "name": "Eschenbach/Kemnath/Erbendorf",
    "belegung": "4",
-   "kern": ["09374117", "09374124", "09374129", "09374140", "09374148", "09374149", "09374155", "09374157", "09374163", "09377113", "09377115", "09377116", "09377127", "09377128", "09377129", "09377132", "09377133", "09377143", "09377148", "09377149", "09472164", "09472190"],
-   "rand": ["09472138", "09479138"],
+   "kern": ["09374117", "09374124", "09374129", "09374140", "09374148", "09374149", "09374155", "09374157", "09374163", "09377113", "09377115", "09377116", "09377127", "09377128", "09377129", "09377132", "09377133", "09377143", "09377148", "09377149", "09472138", "09472164", "09472190", "09479138"],
    "auflage": {
     "verkauft": 6539,
     "verbreitet": 7006,
@@ -129,7 +128,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Nagel und Fichtelberg liegen auf der Karte direkt auf der Außengrenze und sind deshalb als Randgebiet eingetragen. Im E-Paper erscheinen Eschenbach und Erbendorf-Kemnath getrennt."
+   "notiz": "Fichtelberg, Mehlmeisel, Nagel und Speichersdorf liegen außerhalb der Oberpfalz, gehören auf der Verlagskarte aber zum Gebiet. Im E-Paper erscheinen Eschenbach und Erbendorf-Kemnath getrennt."
   },
   {
    "id": "schwandorf",
@@ -159,7 +158,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Der Süden des Landkreises ist auf der Karte als Postauflage gekennzeichnet und deshalb Randgebiet. Die Beschriftung von Thanstein steht in der voll gefärbten Fläche, ein Teil des Gemeindegebiets reicht in die Postauflage."
+   "notiz": "Der Süden des Landkreises ist auf der Karte als Postauflage gekennzeichnet und deshalb Randgebiet. Thanstein liegt ganz in der voll gefärbten Fläche."
   }
  ],
  "auflage_verlag": {

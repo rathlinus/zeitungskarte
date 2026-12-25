@@ -15,9 +15,9 @@
  },
  "website": "https://www.nw.de/lokal/kreis_herford/loehne",
  "erscheint": {
-  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa"],
-  "text": "Montag bis Samstag",
-  "nur_epaper": []
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "text": "Montag bis Samstag, sonntags nur als E-Paper",
+  "nur_epaper": ["So"]
  },
  "gegruendet": 1967,
  "geschichte": "Die Löhner Nachrichten erscheinen seit dem 3. Juli 1967 als Lokalausgabe der Neuen Westfälischen.",
@@ -65,7 +65,7 @@
  "quellen": [
   {
    "url": "https://epaper.nw.de/",
-   "was": "Ausgabenliste und Titelkopf des E-Papers, 24. Dezember 2026"
+   "was": "Ausgabenliste und Titelkopf des E-Papers, 24. Dezember 2026, Erscheinungstage"
   },
   {
    "url": "https://de.wikipedia.org/wiki/Neue_Westf%C3%A4lische",

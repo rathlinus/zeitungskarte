@@ -38,6 +38,8 @@ export type Zeitung = {
   quellen: Quelle[];
   notiz?: string;
   logo?: string;
+  /** Widest sharp display of a small bitmap logo in CSS pixels. */
+  logoBreite?: number;
   // Palette index, never shared by neighbouring papers.
   farbe: number;
   // Where the name stands on the map, and how big.

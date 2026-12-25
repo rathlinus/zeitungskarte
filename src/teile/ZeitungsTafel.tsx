@@ -12,7 +12,7 @@ const auflage = (z: Zeitung) => {
   return `${zahl(a.verkauft)} verkaufte Exemplare${mit.length ? ` zusammen mit ${mit.length > 2 ? `${mit.length} weiteren Titeln` : mit.join(' und ')}` : ''}`;
 };
 
-export const Logo = ({ z }: { z: Zeitung }) => (z.logo ? <img className="zlogo" src={z.logo} alt={z.name} loading="lazy" /> : <span className="zname">{z.name}</span>);
+export const Logo = ({ z }: { z: Zeitung }) => (z.logo ? <img className="zlogo" src={z.logo} alt={z.name} loading="lazy" style={z.logoBreite ? { maxWidth: Math.min(220, z.logoBreite) } : undefined} /> : <span className="zname">{z.name}</span>);
 
 function Zeile({ z, ausgaben = [], teil = false, d }: { z: Zeitung; ausgaben?: { a: number; teil?: string }[]; teil?: boolean; d: Zeitungsdaten }) {
   const haupt = z.gehoertZu ? d.zeitungen.find((x) => x.id === z.gehoertZu) : undefined;
@@ -65,7 +65,7 @@ export function ZeitungTafel({ z, d, o, onAusgabe }: { z: Zeitung; d: Zeitungsda
   const schwestern = kinder.filter((k) => k.art !== 'lokalausgabe');
   return (
     <article>
-      {z.logo && <img className="zlogo gross" src={z.logo} alt="" />}
+      {z.logo && <img className="zlogo gross" src={z.logo} alt="" style={z.logoBreite ? { maxWidth: z.logoBreite } : undefined} />}
       <h1>{z.name}</h1>
       {haupt && <p className="unter">Ausgabe der Zeitung <Verweis href={`/zeitung/${haupt.id}`}>{haupt.name}</Verweis></p>}
       {z.geschichte && <p>{z.geschichte}</p>}

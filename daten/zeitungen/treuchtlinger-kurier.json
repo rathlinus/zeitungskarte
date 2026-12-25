@@ -85,9 +85,13 @@
   {
    "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
    "was": "Auflage, 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.vbzv.de/mitglieder/",
+   "was": "Eigener Titel, Verlag"
   }
  ],
- "notiz": "Die Preisliste 2026 nennt die Belegung 43 noch „Weißenburger Tagblatt mit Treuchtlinger Kurier“, die Preisliste 2027 nur noch „Weißenburger Tagblatt“. Ob die Zeitung 2027 noch einen eigenen Kopf hat, ist offen. Die Websites nn.de und nordbayern.de schließen KI-Programme aus und wurden nicht ausgewertet.",
+ "notiz": "Die Preisliste 2026 nennt die Belegung 43 noch „Weißenburger Tagblatt mit Treuchtlinger Kurier“, die Preisliste 2027 nur noch „Weißenburger Tagblatt“. Der Verband Bayerischer Zeitungsverleger führt den Treuchtlinger Kurier im Dezember 2026 weiter als eigenen Titel. Die Websites nn.de und nordbayern.de schließen KI-Programme aus und wurden nicht ausgewertet.",
  "ivw": ["2454"],
  "ivw_notiz": "Die IVW meldet die Zeitung zusammen mit dem Weißenburger Tagblatt und nennt sie im Titel nicht mehr."
 }

@@ -130,8 +130,7 @@
    "id": "neustadt-bad-windsheim",
    "name": "Neustadt/Scheinfeld/Uffenheim und Bad Windsheim",
    "belegung": "56",
-   "kern": ["09575112", "09575113", "09575115", "09575116", "09575117", "09575118", "09575119", "09575121", "09575122", "09575124", "09575125", "09575127", "09575128", "09575129", "09575130", "09575133", "09575134", "09575135", "09575138", "09575143", "09575144", "09575145", "09575146", "09575147", "09575150", "09575152", "09575153", "09575155", "09575156", "09575157", "09575161", "09575163", "09575165", "09575166", "09575167", "09575168", "09575179", "09575181"],
-   "rand": ["09675127"],
+   "kern": ["09575112", "09575113", "09575115", "09575116", "09575117", "09575118", "09575119", "09575121", "09575122", "09575124", "09575125", "09575127", "09575128", "09575129", "09575130", "09575133", "09575134", "09575135", "09575138", "09575143", "09575144", "09575145", "09575146", "09575147", "09575150", "09575152", "09575153", "09575155", "09575156", "09575157", "09575161", "09575163", "09575165", "09575166", "09575167", "09575168", "09575179", "09575181", "09675127"],
    "auflage": {
     "verkauft": 9184,
     "verbreitet": 9584,
@@ -157,10 +156,16 @@
      "url": "https://vnp.de/wp-content/uploads/FLZ_PREISLISTE_2026_Maerz2_verringert.pdf",
      "seite": 11,
      "art": "liste"
+    },
+    {
+     "titel": "FLZ Preisliste 2026 (März)",
+     "url": "https://vnp.de/wp-content/uploads/FLZ_PREISLISTE_2026_Maerz2_verringert.pdf",
+     "seite": 19,
+     "art": "karte"
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Eine gemeinsame Ausgabe seit der Übernahme der Windsheimer Zeitung. Deren früheres Gebiet ist auf der Karte mit einer Linie abgesetzt: Bad Windsheim, Burgbernheim, Gallmersgarten, Illesheim, Ipsheim, Marktbergel und Obernzenn. Geiselwind liegt auf der Karte der Fränkischen Landeszeitung am Nordrand der Fläche, auf der Karte des Verlags Nürnberger Presse außerhalb."
+   "notiz": "Eine gemeinsame Ausgabe seit der Übernahme der Windsheimer Zeitung. Deren früheres Gebiet ist auf der Karte mit einer Linie abgesetzt: Bad Windsheim, Burgbernheim, Gallmersgarten, Illesheim, Ipsheim, Marktbergel und Obernzenn. Geiselwind liegt auf beiden Karten der Fränkischen Landeszeitung im Gebiet und auf der Tourenkarte in einem Zustellbezirk. Die Übersicht des Verlags Nürnberger Presse zeigt den Ort nicht."
   }
  ],
  "auflage_verlag": {

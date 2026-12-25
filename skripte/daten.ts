@@ -49,6 +49,7 @@ const zeitungen: Zeitung[] = roh.map((z) => {
   const v = z.auflage_verlag;
   const mit = a ? gemeinsam.get(a.ivw.join())!.filter((i) => i !== z.id).map((i) => name.get(i)!) : [];
   const logo = ['svg', 'png', 'webp'].find((e) => existsSync(`daten/logos/${z.id}.${e}`));
+  const breite = logo === 'png' ? Math.round(readFileSync(`daten/logos/${z.id}.png`).readUInt32BE(16) / 1.6) : 0;
   return {
     id: z.id, name: z.name, kuerzel: z.kuerzel, art: z.art, gehoertZu: z.gehoert_zu, verlag: z.verlag, gruppe: gr.get(z.gruppe)!, sitz: { ort: z.sitz.ort, i: nr.get(z.sitz.ags)! }, website: z.website,
     erscheint: { tage: z.erscheint.tage, text: z.erscheint.text, ...(z.erscheint.nur_epaper?.length ? { nurEpaper: z.erscheint.nur_epaper } : {}) },
@@ -62,7 +63,7 @@ const zeitungen: Zeitung[] = roh.map((z) => {
       ...(x.beleg?.[0]?.url ? { beleg: { titel: x.beleg[0].titel ?? 'Quelle', url: x.beleg[0].url, seite: x.beleg[0].seite } } : {}),
     })),
     mediadaten: (z.mediadaten ?? []).filter((m) => m.url).map((m) => ({ titel: m.titel, gueltigAb: m.gueltig_ab, url: m.url! })),
-    quellen: z.quellen, notiz: z.notiz, logo: logo && `/logos/${z.id}.${logo}`, farbe: 0,
+    quellen: z.quellen, notiz: z.notiz, logo: logo && `/logos/${z.id}.${logo}`, ...(breite && breite < 260 ? { logoBreite: breite } : {}), farbe: 0,
   };
 });
 const nachbarn = gemeinden.map((g) => g.nachbarn.map((a) => nr.get(a)!));

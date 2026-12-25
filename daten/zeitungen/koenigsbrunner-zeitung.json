@@ -10,8 +10,8 @@
  "verlag": "Presse-Druck- und Verlags-GmbH",
  "gruppe": "pd media (bis November 2026 Mediengruppe Pressedruck)",
  "sitz": {
-  "ort": "Königsbrunn",
-  "ags": "09772163"
+  "ort": "Schwabmünchen",
+  "ags": "09772200"
  },
  "website": "https://www.augsburger-allgemeine.de/schwabmuenchen",
  "erscheint": {
@@ -83,7 +83,7 @@
    "was": "IVW-Meldung, 3. Quartal 2026"
   }
  ],
- "notiz": "Die Ausgabe K trägt den Kopf „Augsburger Allgemeine“, der Name „Königsbrunner Zeitung“ steht im Untertitel. Ein Gründungsjahr ließ sich nicht belegen.",
+ "notiz": "Die Ausgabe K trägt den Kopf „Augsburger Allgemeine“, der Name „Königsbrunner Zeitung“ steht im Untertitel. Ein Gründungsjahr ließ sich nicht belegen. Die Preisliste nennt für beide Zeitungen eine gemeinsame Anschrift in Schwabmünchen.",
  "ivw": ["1687"],
  "ivw_notiz": "Die IVW und die Preisliste melden die Schwabmünchner Allgemeine und die Königsbrunner Zeitung mit einer gemeinsamen Zahl."
 }

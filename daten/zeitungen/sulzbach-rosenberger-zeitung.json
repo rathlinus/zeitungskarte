@@ -28,13 +28,7 @@
    "id": "gesamt",
    "name": "Sulzbach-Rosenberg mit Auerbach",
    "belegung": "72",
-   "kern": ["09371113", "09371116", "09371119", "09371131", "09371135", "09371140", "09371141", "09371144", "09371151", "09371157"],
-   "teile": [
-    {
-     "gemeinde": "09371128",
-     "teil": "Eschenfelden, Pruppach, Riglashof, Eggenberg, Ratzenhof"
-    }
-   ],
+   "kern": ["09371113", "09371116", "09371119", "09371128", "09371131", "09371135", "09371140", "09371141", "09371151", "09371157"],
    "auflage": {
     "verkauft": 4625,
     "verbreitet": 4876,
@@ -57,7 +51,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Der Westen von Hirschbach mit dem Hauptort liegt auf der Karte außerhalb des Gebiets. Die genannten Ortsteile sind aus der Lage auf der Karte bestimmt."
+   "notiz": "Die Flächen der Verlagskarte folgen den Gemeindegrenzen. Hirschbach liegt mit allen Ortsteilen im Gebiet, Poppenricht gehört zur Amberger Zeitung."
   }
  ],
  "auflage_verlag": {

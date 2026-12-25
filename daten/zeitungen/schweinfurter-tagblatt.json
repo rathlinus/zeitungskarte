@@ -25,7 +25,7 @@
    "id": "gesamt",
    "name": "Gesamtausgabe",
    "belegung": "30 / 3P",
-   "kern": ["09662000", "09678115", "09678123", "09678128", "09678132", "09678135", "09678136", "09678138", "09678160", "09678168", "09678170", "09678174", "09678175", "09678176", "09678178", "09678181", "09678186", "09678190", "09678192", "09678193", "09678196"],
+   "kern": ["09662000", "09674139", "09678115", "09678123", "09678128", "09678132", "09678135", "09678136", "09678138", "09678160", "09678168", "09678170", "09678174", "09678175", "09678176", "09678178", "09678181", "09678186", "09678190", "09678192", "09678193", "09678196"],
    "beleg": [
     {
      "titel": "Mediadaten 2027 Grundpreise",
@@ -40,7 +40,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Gebiet nach der Ausgabenkarte 2027. Die Linien der Karte folgen den Gemeindegrenzen. Schweinfurter Tagblatt und Volkszeitung erscheinen nebeneinander, die Karte zeigt ein gemeinsames Gebiet. Der Raum Gerolzhofen hat eine eigene Ausgabe der Main-Post."
+   "notiz": "Gebiet nach der Ausgabenkarte 2027. Die Linien der Karte folgen den Gemeindegrenzen. Schweinfurter Tagblatt und Volkszeitung erscheinen nebeneinander, die Karte zeigt ein gemeinsames Gebiet. Der Raum Gerolzhofen hat eine eigene Ausgabe der Main-Post. Gädheim im Landkreis Haßberge liegt auf der Karte ebenfalls im Schweinfurter Gebiet."
   }
  ],
  "mediadaten": [

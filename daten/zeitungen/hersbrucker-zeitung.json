@@ -27,8 +27,8 @@
    "id": "gesamt",
    "name": "Hersbruck",
    "belegung": "34",
-   "kern": ["09371157", "09574111", "09574120", "09574128", "09574129", "09574131", "09574132", "09574135", "09574145", "09574147", "09574150", "09574160", "09574161"],
-   "rand": ["09371128", "09371140", "09574140"],
+   "kern": ["09371128", "09371140", "09371157", "09574111", "09574120", "09574128", "09574129", "09574131", "09574132", "09574135", "09574145", "09574147", "09574150", "09574160", "09574161"],
+   "rand": ["09574140"],
    "auflage": {
     "verkauft": 4023,
     "verbreitet": 4133,
@@ -51,7 +51,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Der Verlag schraffiert Neuhaus und den westlichen Rand des Landkreises Amberg-Sulzbach, weil die Zeitung dort neben anderen Blättern verbreitet ist. Diese Gemeinden sind Randgebiet. Weigendorf liegt auf der Karte im voll gefärbten Teil."
+   "notiz": "Der Verlag schraffiert auf seiner Karte Neuhaus und den westlichen Rand des Landkreises Amberg-Sulzbach mit Etzelwang, Hirschbach und Weigendorf, weil dort auch andere Zeitungen verbreitet sind. Neuhaus liegt auf der Gesamtkarte im Gebiet der Ausgabe Pegnitz und ist deshalb Randgebiet."
   }
  ],
  "auflage_verlag": {

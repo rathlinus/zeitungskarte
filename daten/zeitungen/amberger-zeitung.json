@@ -28,7 +28,7 @@
    "id": "gesamt",
    "name": "Amberg und Landkreis",
    "belegung": "7",
-   "kern": ["09361000", "09371111", "09371118", "09371120", "09371121", "09371122", "09371123", "09371126", "09371127", "09371129", "09371132", "09371136", "09371146", "09371148", "09371150", "09371154", "09371156"],
+   "kern": ["09361000", "09371111", "09371118", "09371120", "09371121", "09371122", "09371123", "09371126", "09371127", "09371129", "09371132", "09371136", "09371144", "09371146", "09371148", "09371150", "09371154", "09371156"],
    "beleg": [
     {
      "titel": "Oberpfalz Medien Tarif 2027",
@@ -44,7 +44,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Die Karte des Verlags wurde auf die Gemeindegrenzen gelegt (mittlere Abweichung etwa 1 Kilometer)."
+   "notiz": "Die Flächen der Verlagskarte folgen den Gemeindegrenzen. Poppenricht gehört dort zu dieser Ausgabe."
   }
  ],
  "mediadaten": [

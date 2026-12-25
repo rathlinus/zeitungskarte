@@ -8,7 +8,7 @@
   "von": "augsburger-allgemeine",
   "text": "Mantel von der Augsburger Allgemeinen, Allgäu-Seiten von der Allgäuer Zeitung"
  },
- "verlag": "Holzer Druck und Medien GmbH & Co. KG",
+ "verlag": "Holzer Druck und Medien Druckerei und Zeitungsverlag GmbH & Co. KG",
  "gruppe": "Holzer",
  "sitz": {
   "ort": "Weiler-Simmerberg",
@@ -49,7 +49,7 @@
     }
    ],
    "sicherheit": "hoch",
-   "notiz": "Die Karte zeigt die Außengrenze ohne Gemeindenamen für jeden Ort. Sie folgt den Gemeindegrenzen im Landkreis Lindau. Lindau, Bodolz, Nonnenhorn und Wasserburg liegen außerhalb."
+   "notiz": "Die Karte zeigt die Außengrenze, nennt aber nicht jeden Ort. Sie folgt den Gemeindegrenzen im Landkreis Lindau und schließt Weißensberg ein. Lindau, Bodolz, Nonnenhorn und Wasserburg liegen außerhalb."
   }
  ],
  "auflage_verlag": {
@@ -85,9 +85,13 @@
   {
    "url": "https://ivw.de/wp-content/uploads/2026/10/Ali20263_extern.csv",
    "was": "Auflage, 3. Quartal 2026"
+  },
+  {
+   "url": "https://www.westallgaeuer-zeitung.de/impressum/",
+   "was": "Verlag"
   }
  ],
- "notiz": "Der Holzer-Verlag gibt die Zeitung gemeinsam mit dem Allgäuer Zeitungsverlag heraus. Das Impressum der Website ließ sich nicht laden.",
+ "notiz": "Der Holzer-Verlag gibt die Zeitung gemeinsam mit dem Allgäuer Zeitungsverlag heraus.",
  "ivw": ["1738"],
  "ivw_notiz": "Die IVW nennt als Verlag die Allgäuer Zeitungsverlag GmbH."
 }
